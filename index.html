@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = '2ad236bb';
+  var LOCAL = 'bbe3b03f';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -77,6 +77,9 @@ h1{font-family:var(--display);font-size:clamp(36px,7vw,60px);line-height:1.14;le
 .row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:0}
 .label{font-size:14px;font-weight:600}
+.cntwrap{display:flex;flex-direction:column;align-items:flex-end;gap:7px}
+.roundhint{margin:0;font-size:12px;color:var(--ink-soft)}
+.roundhint b{color:var(--ink);font-weight:600}
 .segment{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--paper)}
 .segment button{border:0;border-right:1px solid var(--line);background:transparent;padding:8px 12px;font-size:13px;color:var(--ink-soft);white-space:nowrap}
 .segment button:last-child{border-right:0}
@@ -198,6 +201,7 @@ h1{font-family:var(--display);font-size:clamp(36px,7vw,60px);line-height:1.14;le
   .stats>div{padding:14px 12px}
   .stats b{font-size:21px}
   .row{flex-direction:column;align-items:flex-start;gap:10px}
+  .cntwrap{align-items:flex-start}
   .segment button{padding:8px 9px;font-size:12.5px}
   .topic-grid{grid-template-columns:repeat(2,1fr)}
   .topic{padding:13px;min-height:72px}
@@ -241,7 +245,8 @@ function bankOf(q){ return q.bank || (BANKS[0] && BANKS[0].id) || 'medstat'; }
 var app = document.getElementById('app');
 var ABCD = ['A','B','C','D'];
 var K = {wrong:'quiz_wrong_v1', flag:'quiz_flag_v1', hist:'quiz_hist_v1',
-         stat:'quiz_stat_v1', sess:'quiz_session_v1'};
+         stat:'quiz_stat_v1', sess:'quiz_session_v1',
+         seen:'quiz_seen_v1', round:'quiz_round_v1'};
 var esc = function(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
   return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
 var store = {
@@ -325,6 +330,47 @@ function pool(){
 function shuffle(a){
   for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; }
   return a;
+}
+/* ---------- 抽题：优先没做过的题，一轮做完再开新一轮 ---------- */
+function seenMap(){ var m = store.get(K.seen, {}); return (m && typeof m === 'object') ? m : {}; }
+function markSeen(ids){
+  var m = seenMap(), t = Date.now();
+  ids.forEach(function(id){ m[id] = t; });
+  store.set(K.seen, m);
+}
+function seenCount(list){
+  var m = seenMap(), n = 0;
+  list.forEach(function(q){ if(m[q.id]) n++; });
+  return n;
+}
+/* want=0 表示「全部」。返回 {list, fresh, old, note}
+   规则：本套只取本轮没做过的题；本轮做完了自动开新一轮。
+   结果是：同一套内不重复、与上一套也不重复，直到全库过一遍。 */
+function drawSet(list, want){
+  var m = seenMap();
+  var fresh = [], done = [];
+  list.forEach(function(q){ (m[q.id] ? done : fresh).push(q); });
+  var rk = 'r_' + st.bank;
+  var rounds = store.get(K.round, {}) || {};
+  if(!fresh.length && done.length){            // 这一轮做完了 → 开新一轮
+    list.forEach(function(q){ delete m[q.id]; });
+    store.set(K.seen, m);
+    fresh = list.slice(); done = [];
+    rounds[rk] = (rounds[rk] || 0) + 1;
+    store.set(K.round, rounds);
+  }
+  var note = rounds[rk] ? ('已完成 ' + rounds[rk] + ' 轮') : '';
+  if(!want){
+    return {list: shuffle(list.slice()), fresh: fresh.length, old: done.length,
+            note: note ? note + '，本套重做全库' : ''};
+  }
+  var n = Math.min(want, list.length);
+  var picked = shuffle(fresh.slice()).slice(0, Math.min(n, fresh.length));
+  if(picked.length < n){
+    note = '本轮只剩 ' + fresh.length + ' 题没做，本套 ' + picked.length + ' 题，做完就开新一轮'
+         + (note ? '；' + note : '');
+  }
+  return {list: shuffle(picked), fresh: picked.length, old: 0, note: note};
 }
 function marksHtml(list, current){
   return list.map(function(x,i){
@@ -474,10 +520,15 @@ function renderHome(){
           '<button data-act="mode" data-v="instant" aria-pressed="'+(st.mode==='instant')+'">即时判读</button>' +
           '<button data-act="mode" data-v="exam" aria-pressed="'+(st.mode==='exam')+'">交卷后判读</button>' +
         '</div></div>' +
-        '<div class="row"><span class="label">本套题量</span><div class="segment">' +
-          [10,20,50,100,200,0].map(function(n){
-            return '<button data-act="count" data-v="'+n+'" aria-pressed="'+(st.count===n)+'">'+(n?n+' 题':'全部')+'</button>';
-          }).join('') +
+        '<div class="row"><span class="label">本套题量</span><div class="cntwrap">' +
+          '<div class="segment">' +
+            [10,20,50,100,200,0].map(function(n){
+              return '<button data-act="count" data-v="'+n+'" aria-pressed="'+(st.count===n)+'">'+(n?n+' 题':'全部')+'</button>';
+            }).join('') +
+          '</div>' +
+          '<p class="roundhint">本轮已做 <b>'+seenCount(pool())+'</b> / '+pool().length+' 题' +
+            ((store.get(K.round,{})||{})['r_'+st.bank] ? '　已完成 '+((store.get(K.round,{})||{})['r_'+st.bank])+' 轮' : '') +
+            '　<button class="linkbtn" data-act="resetseen">重置进展</button></p>' +
         '</div></div>' +
       '</section>' +
       (BANKS.length>1 ? '<h2 class="section-title">选择题库 <small>切换后专题会跟着变</small></h2>' +
@@ -614,11 +665,12 @@ function renderWrongBook(){
     '</section></main>';
 }
 
-function startWith(list, instant){
+function startWith(list, instant, note){
   if(!list.length){ st.hint='这个专题暂时没有题'; renderHome(); return; }
   st.queue = shuffle(list.slice());
   st.i = 0; st.chosen = {}; st.results = []; st.started = Date.now();
-  st.locked = false; st.hint = ''; st.view = 'quiz';
+  st.locked = false; st.hint = note || ''; st.view = 'quiz';
+  markSeen(st.queue.map(function(q){ return q.id; }));
   if(instant === true) st.mode = 'instant';
   render();
 }
@@ -916,9 +968,15 @@ document.addEventListener('click', function(e){
   else if(act==='bank'){ st.bank=v; st.topic='__all__'; renderHome(); }
   else if(act==='mode'){ st.mode=v; renderHome(); }
   else if(act==='count'){ st.count=parseInt(v,10); renderHome(); }
+  else if(act==='resetseen'){
+    var m = seenMap();
+    pool().forEach(function(q){ delete m[q.id]; });
+    var rr = store.get(K.round, {}) || {}; rr['r_' + st.bank] = 0;
+    store.set(K.seen, m); store.set(K.round, rr); renderHome();
+  }
   else if(act==='start'){
-    var p = shuffle(pool());
-    startWith(st.count ? p.slice(0,st.count) : p);
+    var d = drawSet(pool(), st.count);
+    startWith(d.list, false, d.note);
   }
   else if(act==='wrongbook'){ st.view='wrongbook'; render(); }
   else if(act==='home' || act==='exit'){ st.view='home'; render(); }
