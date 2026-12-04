@@ -10532,7 +10532,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：题干说\"不会干扰\"，故 ×。病毒污染会严重干扰实验",
   "version": 2,
   "page": null,
   "no": 1
@@ -10562,7 +10562,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：范围窄（漏掉动物实验规范化），且非\"新兴\"、非单一学科",
   "version": 2,
   "page": null,
   "no": 2
@@ -10592,7 +10592,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：它是独立综合性学科，不隶属动物学",
   "version": 2,
   "page": null,
   "no": 3
@@ -10682,7 +10682,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：它是独立学科",
   "version": 2,
   "page": null,
   "no": 6
@@ -10802,7 +10802,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：还含微生物质量监测、疾病防控、繁育管理、麻醉镇痛、福利保障",
   "version": 2,
   "page": null,
   "no": 10
@@ -10832,7 +10832,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：须人工繁育、遗传背景清楚、微生物/环境受控、质量合格的标准化动物",
   "version": 2,
   "page": null,
   "no": 11
@@ -10862,7 +10862,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：还有禽、鱼、两栖、爬行等",
   "version": 2,
   "page": null,
   "no": 12
@@ -10892,7 +10892,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：类比的是**人与动物**，借动物模型研究人类疾病",
   "version": 2,
   "page": null,
   "no": 13
@@ -11042,7 +11042,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：实用性极强，各国大力发展",
   "version": 2,
   "page": null,
   "no": 18
@@ -11132,7 +11132,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：核心是**功能基因组学**",
   "version": 2,
   "page": null,
   "no": 21
@@ -11162,7 +11162,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：进入后基因组/功能基因组时代",
   "version": 2,
   "page": null,
   "no": 22
@@ -11192,7 +11192,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：说反了，是功能基因组",
   "version": 2,
   "page": null,
   "no": 23
@@ -11222,7 +11222,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：是更科学、人道地使用动物",
   "version": 2,
   "page": null,
   "no": 24
@@ -11252,7 +11252,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：前提是保证实验科学性/统计效力",
   "version": 2,
   "page": null,
   "no": 25
@@ -11282,7 +11282,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：是用低等生物/细胞组织/计算机模拟替代高等动物实验",
   "version": 2,
   "page": null,
   "no": 26
@@ -11342,7 +11342,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：优化是减少痛苦、改进操作、麻醉镇痛等",
   "version": 2,
   "page": null,
   "no": 28
@@ -11492,7 +11492,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：现阶段只能部分替代",
   "version": 2,
   "page": null,
   "no": 35
@@ -11792,7 +11792,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：强碱通常作用更强",
   "version": 2,
   "page": null,
   "no": 45
@@ -11852,7 +11852,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：病毒无细胞结构，对抗生素不敏感",
   "version": 2,
   "page": null,
   "no": 47
@@ -11882,7 +11882,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：细菌无成形细胞核，仅拟核/核质",
   "version": 2,
   "page": null,
   "no": 48
@@ -12092,7 +12092,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：杀灭所有微生物（含芽孢）称**灭菌**；消毒不一定杀芽孢",
   "version": 2,
   "page": null,
   "no": 55
@@ -12122,7 +12122,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：部分高效消毒剂（含氯、戊二醛等）可用于灭菌，表述太绝对",
   "version": 2,
   "page": null,
   "no": 56
@@ -12212,7 +12212,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：是**垂直传播**",
   "version": 2,
   "page": null,
   "no": 59
@@ -12242,7 +12242,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：二者不同",
   "version": 2,
   "page": null,
   "no": 60
@@ -12362,7 +12362,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：并非都适合，实验动物重在扑杀隔离",
   "version": 2,
   "page": null,
   "no": 64
@@ -12422,7 +12422,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：重在扑杀、隔离、消毒，避免影响实验",
   "version": 2,
   "page": null,
   "no": 66
@@ -12482,7 +12482,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：原卷判 ×。应**定期**（一般每年一次）体检，\"经常\"不等于定期",
   "version": 2,
   "page": null,
   "no": 68
@@ -12512,7 +12512,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：应及时上报、按规定处理",
   "version": 2,
   "page": null,
   "no": 69
@@ -12572,7 +12572,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：应设在饲养区之外/下风向独立区域",
   "version": 2,
   "page": null,
   "no": 71
@@ -12692,7 +12692,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：因动物种类、来源、设施而不同",
   "version": 2,
   "page": null,
   "no": 75
@@ -12812,7 +12812,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：人、动物也可作为机械传播者",
   "version": 2,
   "page": null,
   "no": 79
@@ -12902,7 +12902,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：隐性感染可带毒排毒，严重影响实验",
   "version": 2,
   "page": null,
   "no": 82
@@ -13082,7 +13082,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：可携带淋巴细胞性脉络丛脑膜炎病毒",
   "version": 2,
   "page": null,
   "no": 88
@@ -13142,7 +13142,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：可严重干扰实验",
   "version": 2,
   "page": null,
   "no": 90
@@ -13292,7 +13292,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：会影响",
   "version": 2,
   "page": null,
   "no": 95
@@ -13532,7 +13532,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：只发生于兔",
   "version": 2,
   "page": null,
   "no": 103
@@ -13622,7 +13622,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：还可经呼吸道等",
   "version": 2,
   "page": null,
   "no": 106
@@ -13682,7 +13682,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：环境抵抗力强",
   "version": 2,
   "page": null,
   "no": 108
@@ -13712,7 +13712,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：各年龄段均可感染",
   "version": 2,
   "page": null,
   "no": 109
@@ -13952,7 +13952,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：也可间接接触、污染物品传播",
   "version": 2,
   "page": null,
   "no": 117
@@ -13982,7 +13982,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：妊娠母猫可经胎盘垂直传播",
   "version": 2,
   "page": null,
   "no": 118
@@ -14162,7 +14162,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：对实验/饲养人员有严重威胁",
   "version": 2,
   "page": null,
   "no": 124
@@ -14222,7 +14222,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：幼年动物更易感",
   "version": 2,
   "page": null,
   "no": 126
@@ -14252,7 +14252,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：实际较敏感",
   "version": 2,
   "page": null,
   "no": 127
@@ -14282,7 +14282,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：其他动物也可感染",
   "version": 2,
   "page": null,
   "no": 128
@@ -14342,7 +14342,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：危害大，不可忽视",
   "version": 2,
   "page": null,
   "no": 130
@@ -14672,7 +14672,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：可造成大批死亡",
   "version": 2,
   "page": null,
   "no": 141
@@ -15062,7 +15062,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：SPF 必须排除",
   "version": 2,
   "page": null,
   "no": 154
@@ -15182,7 +15182,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：慢性也影响",
   "version": 2,
   "page": null,
   "no": 158
@@ -15302,7 +15302,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：危害大",
   "version": 2,
   "page": null,
   "no": 162
@@ -15332,7 +15332,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：主要在上呼吸道/鼻腔",
   "version": 2,
   "page": null,
   "no": 163
@@ -15362,7 +15362,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：更常见于豚鼠、兔",
   "version": 2,
   "page": null,
   "no": 164
@@ -15482,7 +15482,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：小鼠妊娠约 19–21 天",
   "version": 2,
   "page": null,
   "no": 168
@@ -15512,7 +15512,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：说反：小鼠有胆囊，大鼠无胆囊",
   "version": 2,
   "page": null,
   "no": 169
@@ -15632,7 +15632,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：每胎一般 6–12 只",
   "version": 2,
   "page": null,
   "no": 173
@@ -15782,7 +15782,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：KM 是封闭群，BALB/c 是近交系",
   "version": 2,
   "page": null,
   "no": 178
@@ -15842,7 +15842,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：需灭菌/净化水",
   "version": 2,
   "page": null,
   "no": 180
@@ -15962,7 +15962,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：新生仔无视力、需哺乳",
   "version": 2,
   "page": null,
   "no": 184
@@ -15992,7 +15992,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：说反：小鼠约5对，大鼠6对",
   "version": 2,
   "page": null,
   "no": 185
@@ -16142,7 +16142,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：主要在发情期/发情前期",
   "version": 2,
   "page": null,
   "no": 190
@@ -16262,7 +16262,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：体温调节能力差",
   "version": 2,
   "page": null,
   "no": 194
@@ -16322,7 +16322,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：性情温顺，不善攀登跳跃",
   "version": 2,
   "page": null,
   "no": 196
@@ -16502,7 +16502,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：豚鼠为全年多发情",
   "version": 2,
   "page": null,
   "no": 202
@@ -16562,7 +16562,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：地鼠全年多发情",
   "version": 2,
   "page": null,
   "no": 204
@@ -16622,7 +16622,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：地鼠最**短**；最长是**豚鼠**",
   "version": 2,
   "page": null,
   "no": 206
@@ -16652,7 +16652,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：见教材对应知识点",
   "version": 2,
   "page": null,
   "no": 207
@@ -16772,7 +16772,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：地鼠为夜行性",
   "version": 2,
   "page": null,
   "no": 211
@@ -16862,7 +16862,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：约 2–3 年",
   "version": 2,
   "page": null,
   "no": 214
@@ -17012,7 +17012,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：表述不准确",
   "version": 2,
   "page": null,
   "no": 219
@@ -17072,7 +17072,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：家兔属**兔形目**",
   "version": 2,
   "page": null,
   "no": 221
@@ -17132,7 +17132,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：兔是刺激性排卵；犬为自发性排卵",
   "version": 2,
   "page": null,
   "no": 223
@@ -17252,7 +17252,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：兔非严格季节性",
   "version": 2,
   "page": null,
   "no": 227
@@ -17492,7 +17492,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：可喂标准颗粒饲料",
   "version": 2,
   "page": null,
   "no": 235
@@ -17552,7 +17552,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：兔不反刍",
   "version": 2,
   "page": null,
   "no": 237
@@ -17612,7 +17612,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：犬多春、秋两季发情",
   "version": 2,
   "page": null,
   "no": 239
@@ -17792,7 +17792,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：猫为季节性多发情，与犬不同",
   "version": 2,
   "page": null,
   "no": 245
@@ -17822,7 +17822,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：猫为诱导排卵，犬不是",
   "version": 2,
   "page": null,
   "no": 246
@@ -17852,7 +17852,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：猫偏独居",
   "version": 2,
   "page": null,
   "no": 247
@@ -17882,7 +17882,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：猫夜视好，犬视力并不特别敏锐",
   "version": 2,
   "page": null,
   "no": 248
@@ -17942,7 +17942,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：一般 7–14 天睁眼",
   "version": 2,
   "page": null,
   "no": 250
@@ -18122,7 +18122,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：颊囊主要储存食物",
   "version": 2,
   "page": null,
   "no": 256
@@ -18212,7 +18212,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：猕猴能合成，家兔不能",
   "version": 2,
   "page": null,
   "no": 259
@@ -18242,7 +18242,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：教材口径为\"**唯一**\"（257 题\"唯一\"版判 √），\"之一\"稀释了唯一性，故判 ×。记法：见\"唯一\"判 √，见\"之一/重要之一\"判 ×",
   "version": 2,
   "page": null,
   "no": 260
@@ -18302,7 +18302,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：马属奇蹄目",
   "version": 2,
   "page": null,
   "no": 262
@@ -18332,7 +18332,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：马不是反刍动物",
   "version": 2,
   "page": null,
   "no": 263
@@ -18362,7 +18362,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：猪皮与人皮肤**结构相似**、常用于烧伤创面敷盖（261 题＝√），但说\"非常相同\"太绝对",
   "version": 2,
   "page": null,
   "no": 264
@@ -18392,7 +18392,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：体型介于大鼠与豚鼠之间",
   "version": 2,
   "page": null,
   "no": 265
@@ -18572,7 +18572,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：鼠兔为草食性",
   "version": 2,
   "page": null,
   "no": 271
@@ -18632,7 +18632,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：鼠兔体型小于家兔",
   "version": 2,
   "page": null,
   "no": 273
@@ -19082,7 +19082,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：鸽属**鸽形目**",
   "version": 2,
   "page": null,
   "no": 288
@@ -19142,7 +19142,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：鸡红细胞**有**细胞核（本题因表述判 ×）",
   "version": 2,
   "page": null,
   "no": 290
@@ -19232,7 +19232,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：甲醛刺激性强，不宜对活体频繁喷雾（常空舍熏蒸）",
   "version": 2,
   "page": null,
   "no": 293
@@ -19322,7 +19322,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：鸽听觉也灵敏",
   "version": 2,
   "page": null,
   "no": 296
@@ -19412,7 +19412,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：部分鱼皮肤/辅助器官也参与",
   "version": 2,
   "page": null,
   "no": 299
@@ -19442,7 +19442,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：繁殖方式多样（卵生、卵胎生、胎生）",
   "version": 2,
   "page": null,
   "no": 300
@@ -19682,7 +19682,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：蟾蜍与青蛙离体心脏均能搏动较长时间",
   "version": 2,
   "page": null,
   "no": 308
@@ -19772,7 +19772,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：多在采食后休息/夜间反刍",
   "version": 2,
   "page": null,
   "no": 311
@@ -19862,7 +19862,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：绵羊也是4个胃",
   "version": 2,
   "page": null,
   "no": 314
@@ -19982,7 +19982,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：多数真菌需氧/兼性厌氧",
   "version": 2,
   "page": null,
   "no": 318
@@ -20042,7 +20042,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：有暂时性寄生虫（蚊、蚤等）",
   "version": 2,
   "page": null,
   "no": 320
@@ -20102,7 +20102,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：隐性感染可明显干扰实验",
   "version": 2,
   "page": null,
   "no": 322
@@ -20132,7 +20132,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：会显著影响实验结果",
   "version": 2,
   "page": null,
   "no": 323
@@ -20252,7 +20252,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：慢性型多不典型；急性/全身型才明显",
   "version": 2,
   "page": null,
   "no": 327
@@ -20312,7 +20312,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：形成小生态，不易消灭",
   "version": 2,
   "page": null,
   "no": 329
@@ -20522,7 +20522,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：有毛囊螨/疥螨等；阴性也不能完全排除",
   "version": 2,
   "page": null,
   "no": 336
@@ -20612,7 +20612,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：中间宿主体内为**无性**繁殖；有性在猫肠上皮",
   "version": 2,
   "page": null,
   "no": 339
@@ -20642,7 +20642,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：数据颠倒/不准确",
   "version": 2,
   "page": null,
   "no": 340
@@ -20702,7 +20702,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：主要经**消化道**（食入卵囊）",
   "version": 2,
   "page": null,
   "no": 342
@@ -20732,7 +20732,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：潮湿温暖环境高发",
   "version": 2,
   "page": null,
   "no": 343
@@ -20852,7 +20852,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：应隔离/淘汰+环境消毒",
   "version": 2,
   "page": null,
   "no": 347
@@ -20912,7 +20912,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：明显影响，必须重视",
   "version": 2,
   "page": null,
   "no": 349
@@ -20942,7 +20942,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：多经媒介（蜱、蚤）传播；患病动物多淘汰",
   "version": 2,
   "page": null,
   "no": 350
@@ -21002,7 +21002,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：危害同样严重",
   "version": 2,
   "page": null,
   "no": 352
@@ -21032,7 +21032,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：为非政府/国际学术组织",
   "version": 2,
   "page": null,
   "no": 353
@@ -21092,7 +21092,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：共**八章**",
   "version": 2,
   "page": null,
   "no": 355
@@ -21122,7 +21122,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：挂靠**中国食品药品检定研究院（中检院）**",
   "version": 2,
   "page": null,
   "no": 356
@@ -21182,7 +21182,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：规范范围更广，非专门针对实验动物",
   "version": 2,
   "page": null,
   "no": 358
@@ -21242,7 +21242,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：实行统一/分级管理",
   "version": 2,
   "page": null,
   "no": 360
@@ -21272,7 +21272,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：无证禁养禁繁育禁经营（含自用）",
   "version": 2,
   "page": null,
   "no": 361
@@ -21332,7 +21332,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：需正确固定（握持颈背皮肤/固定器）",
   "version": 2,
   "page": null,
   "no": 363
@@ -21452,7 +21452,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：挂牌法用于犬、兔等较大动物；大/小鼠常用染色法、耳号、剪趾/剪耳编号。",
   "version": 2,
   "page": null,
   "no": 367
@@ -21482,7 +21482,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：酒精刺激性强、易致疼痛与组织损伤，宜用碘伏等温和消毒剂。",
   "version": 2,
   "page": null,
   "no": 368
@@ -21542,7 +21542,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：剪刀应略抬高、逆毛方向轻剪，紧贴皮肤极易剪伤。",
   "version": 2,
   "page": null,
   "no": 370
@@ -21632,7 +21632,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：提示麻醉过深，应立即停药、减量并抢救，而非弃用。",
   "version": 2,
   "page": null,
   "no": 373
@@ -21662,7 +21662,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：硫喷妥钠是静脉全身麻醉药；浸润麻醉用普鲁卡因、利多卡因。",
   "version": 2,
   "page": null,
   "no": 374
@@ -21722,7 +21722,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：应从左口角插入，深度约口至剑突/最后肋骨水平，'膈肌'表述不规范。",
   "version": 2,
   "page": null,
   "no": 376
@@ -21752,7 +21752,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：受进食状态、胃肠吸收、首过效应影响，口服剂量不够精确。",
   "version": 2,
   "page": null,
   "no": 377
@@ -21812,7 +21812,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：从耳尖远端细静脉开始、由远及近，保护血管便于反复采血。",
   "version": 2,
   "page": null,
   "no": 379
@@ -21872,7 +21872,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：针与皮肤成 30°~45° 刺入，垂直易入肌肉/腹腔。",
   "version": 2,
   "page": null,
   "no": 381
@@ -21962,7 +21962,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：应头低位，使腹腔脏器前移，避免针头刺伤肠管。",
   "version": 2,
   "page": null,
   "no": 384
@@ -22022,7 +22022,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：按图中标注判✘；复习时对照本组 385(√)、387(✘)、388(✘) 的给药与采血标准操作一起记。",
   "version": 2,
   "page": null,
   "no": 386
@@ -22052,7 +22052,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：须经鼻孔或借开口器/喉镜明视下插管，盲插易入食管。",
   "version": 2,
   "page": null,
   "no": 387
@@ -22082,7 +22082,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：鼠尾可多次剪尾/割尾采血，由尾尖向尾根逐段进行。",
   "version": 2,
   "page": null,
   "no": 388
@@ -22172,7 +22172,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：可多次但次数有限，过多会导致应激、贫血并干扰实验数据。",
   "version": 2,
   "page": null,
   "no": 391
@@ -22202,7 +22202,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：应自内眼角、眼球与眶壁之间约 45° 刺入。",
   "version": 2,
   "page": null,
   "no": 392
@@ -22322,7 +22322,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：胸骨左缘第 2~3 肋间、距胸骨约 0.5 cm 进针。",
   "version": 2,
   "page": null,
   "no": 396
@@ -22352,7 +22352,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：耳缘静脉正是少量多次采血/注射的首选部位。",
   "version": 2,
   "page": null,
   "no": 397
@@ -22502,7 +22502,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：代谢笼（代谢笼架）是收集尿液、粪便的常用标准方法。",
   "version": 2,
   "page": null,
   "no": 402
@@ -22532,7 +22532,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：处死方式会影响血液学、生化、组织形态等指标，须固定并与实验目的匹配。",
   "version": 2,
   "page": null,
   "no": 403
@@ -22592,7 +22592,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：寿命、代谢速率差异大，同等时长占生命周期比例完全不同。",
   "version": 2,
   "page": null,
   "no": 405
@@ -22622,7 +22622,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：一般雌性更敏感（性激素与动情周期影响），实验常选雄性以减小波动。",
   "version": 2,
   "page": null,
   "no": 406
@@ -22712,7 +22712,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：研究妊娠、胚胎、疾病模型时正需使用，非绝对禁止。",
   "version": 2,
   "page": null,
   "no": 409
@@ -22742,7 +22742,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：种属差异显著，动物结果外推至人须谨慎，不能等号化。",
   "version": 2,
   "page": null,
   "no": 410
@@ -22772,7 +22772,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：海水鱼尿液多为低渗/等渗调节，靠鳃与肾保水排盐。",
   "version": 2,
   "page": null,
   "no": 411
@@ -22802,7 +22802,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：草食动物尿偏碱、肉食动物尿偏酸，题干说反。",
   "version": 2,
   "page": null,
   "no": 412
@@ -22892,7 +22892,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：犬消化系统发达，正适合消化生理与慢性实验。",
   "version": 2,
   "page": null,
   "no": 415
@@ -22922,7 +22922,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：犬是消化道瘘管、唾液腺瘘等经典模型动物。",
   "version": 2,
   "page": null,
   "no": 416
@@ -23012,7 +23012,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：草食动物盲肠发达、明显更长（微生物发酵）。",
   "version": 2,
   "page": null,
   "no": 419
@@ -23072,7 +23072,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：微循环首选小鼠耳廓、蛙肠系膜/舌、兔结膜需特定条件；该表述不当。",
   "version": 2,
   "page": null,
   "no": 421
@@ -23102,7 +23102,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：蛙肠系膜薄而透明，是微循环观察的经典材料。",
   "version": 2,
   "page": null,
   "no": 422
@@ -23132,7 +23132,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：犬循环系统发达，可用于微循环与血流动力学研究。",
   "version": 2,
   "page": null,
   "no": 423
@@ -23192,7 +23192,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：兔甲状旁腺分散、位置不固定，不易完整摘除；犬位置较固定更适合。",
   "version": 2,
   "page": null,
   "no": 425
@@ -23222,7 +23222,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：犬辨色能力差，条件刺激宜用声音、光亮度而非红绿。",
   "version": 2,
   "page": null,
   "no": 426
@@ -23252,7 +23252,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：兔减压神经独立成束，正是观察减压神经的理想材料。",
   "version": 2,
   "page": null,
   "no": 427
@@ -23282,7 +23282,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：仅在造成开放性气胸/需正压通气时使用，非'一定'。",
   "version": 2,
   "page": null,
   "no": 428
@@ -23372,7 +23372,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：可经胆管插管收集胆汁，仍能开展胆汁/消化功能研究。",
   "version": 2,
   "page": null,
   "no": 431
@@ -23432,7 +23432,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：豚鼠缺 L-古洛糖酸内酯氧化酶(GULO)，不能合成 VC，正是 VC 缺乏经典模型。",
   "version": 2,
   "page": null,
   "no": 433
@@ -23492,7 +23492,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：兔、猫均为刺激性排卵动物。",
   "version": 2,
   "page": null,
   "no": 435
@@ -23582,7 +23582,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：种属差异大：人/猴/犬/兔多抑制，小鼠/猫多兴奋；笼统归为抑制错。",
   "version": 2,
   "page": null,
   "no": 438
@@ -23612,7 +23612,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：按标准配对记：小鼠、猫兴奋；人、猴、犬、兔抑制。",
   "version": 2,
   "page": null,
   "no": 439
@@ -23792,7 +23792,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：裸鼠无胸腺、T 细胞缺陷，排斥弱，是移植瘤首选。",
   "version": 2,
   "page": null,
   "no": 445
@@ -23822,7 +23822,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：应选成年健康动物，体重、器官功能与酶活性稳定。",
   "version": 2,
   "page": null,
   "no": 446
@@ -23912,7 +23912,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：宜用雄性，避开雌性动情周期对痛阈的干扰。",
   "version": 2,
   "page": null,
   "no": 449
@@ -23972,7 +23972,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：首选家兔：体温反应灵敏，是热原检查与发热模型经典动物。",
   "version": 2,
   "page": null,
   "no": 451
@@ -24092,7 +24092,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：豚鼠易致喘、支气管痉挛明显，是平喘药筛选首选。",
   "version": 2,
   "page": null,
   "no": 455
@@ -24122,7 +24122,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：犬有呕吐反射；兔呕吐中枢不发达、几乎无呕吐。",
   "version": 2,
   "page": null,
   "no": 456
@@ -24182,7 +24182,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：常用雄性大鼠或犬，避免动情周期造成水盐代谢波动。",
   "version": 2,
   "page": null,
   "no": 458
@@ -24242,7 +24242,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：猪（尤其小型猪）皮肤结构与人相近，是皮肤与烧伤研究理想模型。",
   "version": 2,
   "page": null,
   "no": 460
@@ -24272,7 +24272,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：猴心血管系统与人最接近，同样适用且价值更高。",
   "version": 2,
   "page": null,
   "no": 461
@@ -24332,7 +24332,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：腭裂/唇裂模型多用小鼠、大鼠、仓鼠等。",
   "version": 2,
   "page": null,
   "no": 463
@@ -24452,7 +24452,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：覆盖妊娠后期→分娩→哺乳→子代出生后生长发育全过程。",
   "version": 2,
   "page": null,
   "no": 467
@@ -24482,7 +24482,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：任何毒性试验都须使用质量合格、等级明确的动物。",
   "version": 2,
   "page": null,
   "no": 468
@@ -24542,7 +24542,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：SD 与 Wistar 均为长期毒性常用品系。",
   "version": 2,
   "page": null,
   "no": 470
@@ -24602,7 +24602,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：兔对放射线敏感反而不作首选；常用小鼠、大鼠等。",
   "version": 2,
   "page": null,
   "no": 472
@@ -24632,7 +24632,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：裸鼠免疫缺陷，适合皮肤移植、皮肤病与皮肤肿瘤研究。",
   "version": 2,
   "page": null,
   "no": 473
@@ -24692,7 +24692,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：'复制'指人工诱发；自发模型发病率/时间不可控，需定向培育固定性状。",
   "version": 2,
   "page": null,
   "no": 475
@@ -24782,7 +24782,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：属自发性动物模型中的突变系遗传病模型。",
   "version": 2,
   "page": null,
   "no": 478
@@ -24872,7 +24872,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：抗疾病型＝不易/不发生该病，用于研究天然抵抗力。",
   "version": 2,
   "page": null,
   "no": 481
@@ -24962,7 +24962,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：属于（解表、清热、泻下、祛风湿、利水渗湿、温里、活血化瘀等）。",
   "version": 2,
   "page": null,
   "no": 484
@@ -24992,7 +24992,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：包括先天性遗传突变（裸鼠/SCID/Beige/CBA-N）与获得性两类。",
   "version": 2,
   "page": null,
   "no": 485
@@ -25052,7 +25052,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：二者先天无胸腺，正是 T 淋巴细胞功能缺陷代表。",
   "version": 2,
   "page": null,
   "no": 487
@@ -25082,7 +25082,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：Beige(bg/bg) 缺陷主要在 NK 细胞活性；B 细胞缺陷代表是 CBA/N。",
   "version": 2,
   "page": null,
   "no": 488
@@ -25142,7 +25142,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：裸鼠是人癌异种移植瘤最常用、最重要的模型。",
   "version": 2,
   "page": null,
   "no": 490
@@ -25292,7 +25292,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：应用自发性高血压大鼠 SHR；SD 血压正常，仅作正常对照。",
   "version": 2,
   "page": null,
   "no": 495
@@ -25352,7 +25352,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：供体＝PMSG/hCG 超排后与正常雄鼠交配取受精卵；结扎雄鼠用于制备假孕受体。",
   "version": 2,
   "page": null,
   "no": 497
@@ -25382,7 +25382,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：受体＝正常雌鼠与输精管结扎雄鼠交配形成假孕鼠（与 497 正好互换）。",
   "version": 2,
   "page": null,
   "no": 498
@@ -25502,7 +25502,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：屏障动物一经取出不得返回，防止病原带入、应激与品系混淆。",
   "version": 2,
   "page": null,
   "no": 502
@@ -25532,7 +25532,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：遗传监测只测遗传组成（生化标记、皮肤移植、微卫星/SNP、下颌骨等）。",
   "version": 2,
   "page": null,
   "no": 503
@@ -25682,7 +25682,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：那是遗传污染；漂变是小群体内残余杂合等位基因随机固定、亚系分化。",
   "version": 2,
   "page": null,
   "no": 508
@@ -25772,7 +25772,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：只有生殖（性）细胞突变能经配子遗传；体细胞突变仅存于个体细胞克隆。",
   "version": 2,
   "page": null,
   "no": 511
@@ -26222,7 +26222,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：连续 20 代全同胞交配后纯合度约 98.6%，品系内互交不分离。",
   "version": 2,
   "page": null,
   "no": 526
@@ -26522,7 +26522,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：不少于 25 对且无血缘关系；'15 只'是遗传检测抽样下限，别混。",
   "version": 2,
   "page": null,
   "no": 537
@@ -26702,7 +26702,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：用定期（计划）交配或循环交配；随机留种到 F2 会性状分离、丧失均一性。",
   "version": 2,
   "page": null,
   "no": 548
@@ -26822,7 +26822,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：小鼠选 10 条染色体上 13 个生化位点；大鼠选 9 个位点。",
   "version": 2,
   "page": null,
   "no": 553
@@ -26852,7 +26852,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：单位点改变＝同源突变系；同源导入系需经杂交/回交主动导入，命名如 B10.129-H-12b。",
   "version": 2,
   "page": null,
   "no": 555
@@ -27062,7 +27062,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：清洁级仅 5 项：鼠痘、小鼠肝炎、仙台＋必要时汉坦、LCMV。",
   "version": 2,
   "page": null,
   "no": 563
@@ -27092,7 +27092,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：清洁级清单短，不含嗜肺巴氏杆菌、绿脓杆菌等 SPF 追加项。",
   "version": 2,
   "page": null,
   "no": 565
@@ -27122,7 +27122,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：清洁级大鼠仅汉坦病毒＋仙台病毒 2 项。",
   "version": 2,
   "page": null,
   "no": 567
@@ -27212,7 +27212,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：五字诀正相反：慢（增重）、晚（性成熟）、少（产仔）、高（成活率）、长（寿命）。",
   "version": 2,
   "page": null,
   "no": 570
@@ -27362,7 +27362,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：无菌动物抗辐射较强：普通动物辐射后常死于继发细菌感染，无菌动物无此问题。",
   "version": 2,
   "page": null,
   "no": 575
@@ -27392,7 +27392,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：必须剖腹产或无菌卵孵化，并在无菌隔离器内培育。",
   "version": 2,
   "page": null,
   "no": 576
@@ -27512,7 +27512,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：每 3 个月至少检测一次；无菌动物每年至少一次。",
   "version": 2,
   "page": null,
   "no": 581
@@ -27692,7 +27692,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：管理制度、SOP 与人员素质同硬件一样是质量控制的决定因素。",
   "version": 2,
   "page": null,
   "no": 587
@@ -27752,7 +27752,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：那是生产型设施；使用型用于研究、试验、教学、生物制品/药品生产等动物试验。",
   "version": 2,
   "page": null,
   "no": 589
@@ -27812,7 +27812,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：生产型专指实验动物繁育与生产；题干把使用型定义安到生产型上。",
   "version": 2,
   "page": null,
   "no": 591
@@ -27872,7 +27872,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：纯合后失去杂合基因型的广泛适应能力，环境须更严格恒定。",
   "version": 2,
   "page": null,
   "no": 594
@@ -27962,7 +27962,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：环境温度接近体温时靠蒸发散热，高湿抑制蒸发，影响显著。",
   "version": 2,
   "page": null,
   "no": 597
@@ -27992,7 +27992,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：会造成生育力减退、妊娠障碍、流产、食仔等明确后果。",
   "version": 2,
   "page": null,
   "no": 598
@@ -28112,7 +28112,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：原则正相反：控制细菌繁殖 > 除掉细菌（防过滤器/表冷器二次滋生）。",
   "version": 2,
   "page": null,
   "no": 602
@@ -28142,7 +28142,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：一般生物洁净室保持正压，防外界脏空气渗入（保护对象）。",
   "version": 2,
   "page": null,
   "no": 603
@@ -28172,7 +28172,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：生物安全洁净室保持负压，只允许外围空气向内漏（保护外界与人）。",
   "version": 2,
   "page": null,
   "no": 604
@@ -28322,7 +28322,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：那是集中式；混合式为集中处理＋局部机组、新风与回风混合。",
   "version": 2,
   "page": null,
   "no": 609
@@ -28472,7 +28472,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：乱流＝非单向流（稀释作用）；层流才是单向流。",
   "version": 2,
   "page": null,
   "no": 614
@@ -28532,7 +28532,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：层流（单向流）造价高；大多数洁净室用乱流（非单向流）。",
   "version": 2,
   "page": null,
   "no": 616
@@ -28652,7 +28652,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：高效滤 <1 μm（0.3 μm 级，H13/H14），装在送风系统末端。",
   "version": 2,
   "page": null,
   "no": 620
@@ -28682,7 +28682,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：末端是高效（HEPA）；中效设在机组正压段、滤 1~10 μm。",
   "version": 2,
   "page": null,
   "no": 621
@@ -28712,7 +28712,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：生物洁净必须初效→中效→高效三级，末端 HEPA 不可省（末级决定洁净度）。",
   "version": 2,
   "page": null,
   "no": 623
@@ -29162,7 +29162,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：洁净准备室（洁净物品/缓冲）压力与洁净度应高于动物生产区。",
   "version": 2,
   "page": null,
   "no": 639
@@ -29222,7 +29222,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：门应向压力高侧开（正压向内、负压向外），靠闭门器自闭；室内不宜锁死以便逃生。",
   "version": 2,
   "page": null,
   "no": 641
@@ -29282,7 +29282,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：地面平整而不滑、无缝易冲洗，接墙做圆弧；粗糙面易藏污，仅潮湿/大动物区局部允许。",
   "version": 2,
   "page": null,
   "no": 643
@@ -29642,7 +29642,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：氨浓度是纯动态指标（仅动物存在、垫料分解时产生），静态验收不含此项。",
   "version": 2,
   "page": null,
   "no": 656
@@ -29732,7 +29732,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：须按计量部门要求定期检定/校准并受控使用。",
   "version": 2,
   "page": null,
   "no": 660
@@ -29792,7 +29792,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：SOP 必须成文、受控、可操作、实用，是质量体系的基本文件。",
   "version": 2,
   "page": null,
   "no": 663
@@ -29822,7 +29822,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：须杠改：单线划去（原字可辨）、旁注正确值、签名＋日期＋原因；禁涂改液/刮擦。",
   "version": 2,
   "page": null,
   "no": 664
@@ -29852,7 +29852,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：应 1 人记录、1 人复核，双人签字。",
   "version": 2,
   "page": null,
   "no": 665
@@ -29942,7 +29942,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：饮水每天更换、一瓶一盒固定对应，防止笼间交叉污染。",
   "version": 2,
   "page": null,
   "no": 668
@@ -30062,7 +30062,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：Ⅱ级柜前窗为向内吸入的负压气流（护人）＋HEPA 垂直下降气流（护样）；正压是超净台特征。",
   "version": 2,
   "page": null,
   "no": 672
@@ -30122,7 +30122,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：按题库判✘：IVC 是以饲养盒为单位的屏障级独立通风饲养设备，用途与等级范围被放大。",
   "version": 2,
   "page": null,
   "no": 674
@@ -30152,7 +30152,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：它带净化装置，属净化（屏障）笼器具；普通笼器具＝笼箱＋笼架＋饮水瓶，不带强制净化。",
   "version": 2,
   "page": null,
   "no": 675
@@ -30362,7 +30362,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：颗粒料＝大/小鼠＋豚鼠＋兔（硬颗粒磨牙）；膨化料＝狗、猫。",
   "version": 2,
   "page": null,
   "no": 683
@@ -30392,7 +30392,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：成品与原料必须分类分开存放、标志清楚、注明生产日期，不得混贮。",
   "version": 2,
   "page": null,
   "no": 685
@@ -30542,7 +30542,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：GB 14924.2 明确：不得掺入抗生素、驱虫剂、防腐剂、色素、促生长剂及激素。",
   "version": 2,
   "page": null,
   "no": 690
@@ -30632,7 +30632,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：酸败产生醛酮类有毒物、破坏脂溶性维生素、降低适口性，绝不可食用。",
   "version": 2,
   "page": null,
   "no": 694
@@ -30782,7 +30782,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：标签是强制项：品名、成分、生产日期、批号、保质期、厂名、适用动物级别等。",
   "version": 2,
   "page": null,
   "no": 699
@@ -30812,7 +30812,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：溶于脂肪＝脂溶性；溶于水＝水溶性，名称说反。",
   "version": 2,
   "page": null,
   "no": 700
@@ -30842,7 +30842,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：脂溶＝A、D、E、K；水溶＝B 族、C（举例对调）。",
   "version": 2,
   "page": null,
   "no": 701
@@ -30872,7 +30872,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：10~25 只用最佳避免近交法；>100 只才用随选法。",
   "version": 2,
   "page": null,
   "no": 540
@@ -30902,7 +30902,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：分档：10~25 最佳避免近交 → 26~100 循环 → >100 随选（随机）。",
   "version": 2,
   "page": null,
   "no": 542
@@ -30932,7 +30932,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：须经国家指定的环境监测中心监测并出示达标证明，且接受不定期抽检。",
   "version": 2,
   "page": null,
   "no": 658
@@ -30962,7 +30962,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判 × 的原因：一般要求静态检测；空气洁净度与沉降菌都在检测范围内。",
   "version": 2,
   "page": null,
   "no": 662
@@ -30994,7 +30994,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "实验动物科学自 20 世纪 50 年代诞生，已成独立学科（题 1，C）",
   "version": 2,
   "page": null,
   "no": 1
@@ -31218,7 +31218,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "实验动物资源 多样化 是必然趋势（题 8，C）",
   "version": 2,
   "page": null,
   "no": 8
@@ -31250,7 +31250,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "人类第一个基因组草图：2000 年 6 月完成（题9）。\n人类基因组草图 2000 年 6 月完成；小鼠是继人之后第二个完成基因组测序的哺乳类（题 9、10）",
   "version": 2,
   "page": null,
   "no": 9
@@ -31282,7 +31282,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠是继人之后第二个开始并完成基因组测序的哺乳类（题10、639）。\n人类基因组草图 2000 年 6 月完成；小鼠是继人之后第二个完成基因组测序的哺乳类（题 9、10）",
   "version": 2,
   "page": null,
   "no": 10
@@ -31314,7 +31314,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠与人类功能基因同源性 ＞90%（题11）。\n小鼠与人类功能基因同源性 >90%，是基因功能/基因改造最理想模式动物（题 11–13）",
   "version": 2,
   "page": null,
   "no": 11
@@ -31346,7 +31346,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "研究人类基因功能最理想的模式动物＝小鼠（题12、13、437、638）。",
   "version": 2,
   "page": null,
   "no": 12
@@ -31378,7 +31378,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠与人类功能基因同源性 >90%，是基因功能/基因改造最理想模式动物（题 11–13）\n研究人类基因功能最理想的模式动物＝小鼠（题12、13、437、638）。",
   "version": 2,
   "page": null,
   "no": 13
@@ -31474,7 +31474,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "妊娠期哺乳类最短（16 d）；冬眠＋假妊娠；夜行性；牙齿坚硬可咬断细铁丝，兴奋时发金属音响（题88）。",
   "version": 2,
   "page": null,
   "no": 16
@@ -31602,7 +31602,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠：生物医学研究中使用量最大（题 34）；初生红色（题 20）；昼伏夜出",
   "version": 2,
   "page": null,
   "no": 20
@@ -32050,7 +32050,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "生物医学研究中使用量最大（题34）；昼伏夜出；初生红色；5 对乳头。\n小鼠：生物医学研究中使用量最大（题 34）；初生红色（题 20）；昼伏夜出",
   "version": 2,
   "page": null,
   "no": 34
@@ -32146,7 +32146,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "维生素 A 过量可致繁殖紊乱＋胚胎畸形（题37）。\n维生素 A 过量 → 小鼠繁殖紊乱 + 胚胎畸形（题 37）",
   "version": 2,
   "page": null,
   "no": 37
@@ -32722,7 +32722,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "门：大鼠、小鼠、豚鼠均属 脊椎动物门（题 55、62、64）",
   "version": 2,
   "page": null,
   "no": 55
@@ -32850,7 +32850,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "散热器官是尾巴（题60）。\n大鼠：散热器官是尾巴（题 60）；无胆囊（题 81）；成年 250–450 g",
   "version": 2,
   "page": null,
   "no": 60
@@ -32882,7 +32882,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "门：大鼠、小鼠、豚鼠均属 脊椎动物门（题 55、62、64）",
   "version": 2,
   "page": null,
   "no": 62
@@ -32946,7 +32946,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "门：大鼠、小鼠、豚鼠均属 脊椎动物门（题 55、62、64）",
   "version": 2,
   "page": null,
   "no": 64
@@ -33010,7 +33010,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体内缺 VC 合成酶（实为 L-古洛糖酸内酯氧化酶 GULO）→坏血病模型（题67、77、433）。",
   "version": 2,
   "page": null,
   "no": 67
@@ -33106,7 +33106,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "无尾（题71）；出生即有视力（题70）；草食性。",
   "version": 2,
   "page": null,
   "no": 70
@@ -33138,7 +33138,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "无尾（题71）；出生即有视力（题70）；草食性。",
   "version": 2,
   "page": null,
   "no": 71
@@ -33266,7 +33266,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "免疫学研究首选（题75）；结核病诊断与病理首选（题463、647）；镇咳药筛选／平喘药首选（题467、469）。",
   "version": 2,
   "page": null,
   "no": 75
@@ -33330,7 +33330,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体内缺 VC 合成酶（实为 L-古洛糖酸内酯氧化酶 GULO）→坏血病模型（题67、77、433）。",
   "version": 2,
   "page": null,
   "no": 77
@@ -33362,7 +33362,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "最早获得无菌动物的实验动物（题78）；1 对乳腺；体温调节能力差；性情温顺、不善攀登跳跃；对青霉素等抗生素极敏感。",
   "version": 2,
   "page": null,
   "no": 78
@@ -33426,7 +33426,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "大鼠：散热器官是尾巴（题 60）；无胆囊（题 81）；成年 250–450 g\n无胆囊（题81、459、484）——不能做胆囊功能研究，但可胆管插管收集胆汁（题460）。",
   "version": 2,
   "page": null,
   "no": 81
@@ -33618,7 +33618,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "妊娠期哺乳类最短（16 d）；冬眠＋假妊娠；夜行性；牙齿坚硬可咬断细铁丝，兴奋时发金属音响（题88）。",
   "version": 2,
   "page": null,
   "no": 88
@@ -33810,7 +33810,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "眼科实验首选（题94）；发热与致热原检查首选（题458、465）；免疫血清制备（题473、649）。",
   "version": 2,
   "page": null,
   "no": 94
@@ -34194,7 +34194,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "胸腔有完整纵隔，分成互不相通的左右两部分（题107、428、482）→开胸与心脏实验。",
   "version": 2,
   "page": null,
   "no": 107
@@ -34322,7 +34322,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "视力差且红绿色盲（题113、456）→条件反射不能用红绿作刺激，宜用声音、光亮度。",
   "version": 2,
   "page": null,
   "no": 113
@@ -34354,7 +34354,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "几乎无汗腺，靠加快呼吸散热（题114）；有呕吐反射（题470）。",
   "version": 2,
   "page": null,
   "no": 114
@@ -34578,7 +34578,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "对脂肪耐受力强（题121）；春秋季单发情。",
   "version": 2,
   "page": null,
   "no": 121
@@ -34610,7 +34610,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "条件反射实验常用（题122）；实验外科与慢性实验最易调教（题453、489）；长期毒性大动物用 Beagle 犬（题480）；甲状旁腺位置固定，适合摘除（判断题425）。",
   "version": 2,
   "page": null,
   "no": 122
@@ -35218,7 +35218,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "颊囊贮存食物，缺腺体与完整淋巴回流，双侧对称→微循环观察首选（题491）；猕猴也有颊囊（题141）。",
   "version": 2,
   "page": null,
   "no": 141
@@ -35314,7 +35314,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "脊髓灰质炎疫苗的制造与检定（题144）。",
   "version": 2,
   "page": null,
   "no": 144
@@ -35346,7 +35346,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "RHLA 与人类 HLA 相似且高度多态（题145）。",
   "version": 2,
   "page": null,
   "no": 145
@@ -35570,7 +35570,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "皮肤烧伤实验首选（题153、452、474、481）；皮肤结构与人相似（但\"非常相同\"太绝对，判断题264×）。",
   "version": 2,
   "page": null,
   "no": 153
@@ -35634,7 +35634,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "大小介于大鼠与小鼠之间（题156）；成年 78 g；寿命 2–4 年；性成熟 10–12 周。",
   "version": 2,
   "page": null,
   "no": 156
@@ -35794,7 +35794,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "应激时糖皮质激素与黄体酮显著升高（题161）。",
   "version": 2,
   "page": null,
   "no": 161
@@ -35858,7 +35858,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "独特脑血管解剖→脑缺血模型（题164）；有类似人类自发性癫痫（题163）。",
   "version": 2,
   "page": null,
   "no": 163
@@ -35890,7 +35890,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "独特脑血管解剖→脑缺血模型（题164）；有类似人类自发性癫痫（题163）。",
   "version": 2,
   "page": null,
   "no": 164
@@ -36050,7 +36050,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体形似家兔但更小；草食；换毛；自然过剩排卵、过剩着床（题169）。",
   "version": 2,
   "page": null,
   "no": 169
@@ -36082,7 +36082,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "可替代兔检验猪瘟苗、羊厌气三联苗（题170）。",
   "version": 2,
   "page": null,
   "no": 170
@@ -36210,7 +36210,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "鸡：无汗腺、无膀胱（题175）；红细胞有核（题180）；无齿，靠肌胃＋沙粒磨碎（题181）；体温 41.5 ℃；最常用禽类。",
   "version": 2,
   "page": null,
   "no": 175
@@ -36274,7 +36274,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "灵长目；老龄后尾根、后腿外侧、腰臀块状脱毛，似人类斑秃（题177）。",
   "version": 2,
   "page": null,
   "no": 177
@@ -36370,7 +36370,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "鸡：无汗腺、无膀胱（题175）；红细胞有核（题180）；无齿，靠肌胃＋沙粒磨碎（题181）；体温 41.5 ℃；最常用禽类。",
   "version": 2,
   "page": null,
   "no": 180
@@ -36402,7 +36402,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "鸡：无汗腺、无膀胱（题175）；红细胞有核（题180）；无齿，靠肌胃＋沙粒磨碎（题181）；体温 41.5 ℃；最常用禽类。",
   "version": 2,
   "page": null,
   "no": 181
@@ -36434,7 +36434,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "鸟纲：鸡、鸽（题 182、185）",
   "version": 2,
   "page": null,
   "no": 182
@@ -37042,7 +37042,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "反刍/多胃：牛、绵羊均 4 个胃（题 206、207，B）",
   "version": 2,
   "page": null,
   "no": 206
@@ -37874,7 +37874,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "发展 4 阶段：潜伏期 → 前驱期 → 明显期(发病期) → 转归期（题 234，B）",
   "version": 2,
   "page": null,
   "no": 234
@@ -37906,7 +37906,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "基本特征：动物间直接或间接经媒介相互传播（题 236）",
   "version": 2,
   "page": null,
   "no": 236
@@ -37938,7 +37938,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "根本方针：预防 + 控制（题 237）；根本措施＝注意卫生、加强消毒、消灭病原体（题 247）",
   "version": 2,
   "page": null,
   "no": 237
@@ -38002,7 +38002,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "传播途径：病原体由传染源排出，经一定方式侵入其他易感动物所经途径（题 239，C）",
   "version": 2,
   "page": null,
   "no": 239
@@ -38034,7 +38034,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "被分泌物/排泄物污染的设施、饲料、饮水、垫料、空气、用具 → 传播媒介（题 240）",
   "version": 2,
   "page": null,
   "no": 240
@@ -38066,7 +38066,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "易感性高低取决于病原体种类毒力 + 动物特异免疫状态（题 241）",
   "version": 2,
   "page": null,
   "no": 241
@@ -38258,7 +38258,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "根本方针：预防 + 控制（题 237）；根本措施＝注意卫生、加强消毒、消灭病原体（题 247）",
   "version": 2,
   "page": null,
   "no": 247
@@ -38674,7 +38674,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "新引进须防 B 病毒与结核（题260）。",
   "version": 2,
   "page": null,
   "no": 260
@@ -41202,7 +41202,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "带虫现象：保持一定免疫力同时保持一定虫体感染（341）\n带虫现象：动物对寄生虫保持一定免疫力，同时保持一定量虫体感染（题341）。",
   "version": 2,
   "page": null,
   "no": 341
@@ -41234,7 +41234,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "皮肤真菌：接触感染为主；处理=全群淘汰 + 用具房间彻底熏蒸消毒（342、343）",
   "version": 2,
   "page": null,
   "no": 342
@@ -41266,7 +41266,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "皮肤真菌：接触感染为主；处理=全群淘汰 + 用具房间彻底熏蒸消毒（342、343）",
   "version": 2,
   "page": null,
   "no": 343
@@ -41298,7 +41298,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "血液原虫：静脉采血制血片染色镜检（344）",
   "version": 2,
   "page": null,
   "no": 344
@@ -41330,7 +41330,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "弓形虫：终末宿主猫、小鼠为主要中间宿主；人多为隐性感染；动物可流产/死胎；磺胺类 + 抗菌增效剂（345–347）",
   "version": 2,
   "page": null,
   "no": 345
@@ -41394,7 +41394,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "弓形虫：终末宿主猫、小鼠为主要中间宿主；人多为隐性感染；动物可流产/死胎；磺胺类 + 抗菌增效剂（345–347）",
   "version": 2,
   "page": null,
   "no": 347
@@ -41426,7 +41426,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "球虫：感染人的为等孢子球虫；兔球虫经肠道/消化道（食入虫卵污染饲料）传播，3 月龄最易感（348–350）",
   "version": 2,
   "page": null,
   "no": 348
@@ -41458,7 +41458,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "家兔球虫最易感：3 月龄（350）\n球虫：感染人的为等孢子球虫；兔球虫经肠道/消化道（食入虫卵污染饲料）传播，3 月龄最易感（348–350）",
   "version": 2,
   "page": null,
   "no": 350
@@ -41490,7 +41490,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "螨病：病变部刮取皮屑查虫体确诊；阿维菌素、灭虫丁注射液，内外结合给药（351、352）；鼠癣螨、鼠肉螨宿主均为小鼠（539、540）",
   "version": 2,
   "page": null,
   "no": 351
@@ -41522,7 +41522,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "螨病：病变部刮取皮屑查虫体确诊；阿维菌素、灭虫丁注射液，内外结合给药（351、352）；鼠癣螨、鼠肉螨宿主均为小鼠（539、540）",
   "version": 2,
   "page": null,
   "no": 352
@@ -41554,7 +41554,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "血液寄生虫：节肢动物为传播媒介；感染后嗜酸性粒细胞增多干扰血液学指标（353、354）；防治核心=切断传播途径 + 加强易感动物卫生管理（355）",
   "version": 2,
   "page": null,
   "no": 353
@@ -41586,7 +41586,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "血液寄生虫：节肢动物为传播媒介；感染后嗜酸性粒细胞增多干扰血液学指标（353、354）；防治核心=切断传播途径 + 加强易感动物卫生管理（355）",
   "version": 2,
   "page": null,
   "no": 354
@@ -41618,7 +41618,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "血液寄生虫：节肢动物为传播媒介；感染后嗜酸性粒细胞增多干扰血液学指标（353、354）；防治核心=切断传播途径 + 加强易感动物卫生管理（355）",
   "version": 2,
   "page": null,
   "no": 355
@@ -41682,7 +41682,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "澳大利亚：《实验动物管理与使用法》（357）",
   "version": 2,
   "page": null,
   "no": 357
@@ -41714,7 +41714,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "《实验动物质量管理办法》：1997 年 12 月由国家科技部与国家技术监督局联合制发（358）",
   "version": 2,
   "page": null,
   "no": 358
@@ -41746,7 +41746,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "国家中心（环境、病理）挂靠中国医学科学院实验动物研究所（359）",
   "version": 2,
   "page": null,
   "no": 359
@@ -41778,7 +41778,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "国家实验动物种子中心：国内仅建立啮齿类种子中心（360）",
   "version": 2,
   "page": null,
   "no": 360
@@ -41810,7 +41810,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "统一负责国外引种；其他单位不得直接向国外引种后作为种子对外提供（361、377）",
   "version": 2,
   "page": null,
   "no": 361
@@ -41874,7 +41874,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "有效期 5 年，实行年检制；年检不合格吊销；期满重新申请（363、370、371、650）\n常见错误说法：许可证长期有效、各部门可共用、向质监部门申请、饲料只需\"一般卫生要求\"（363、369、371、367）",
   "version": 2,
   "page": null,
   "no": 363
@@ -41906,7 +41906,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "不得从事实验动物商业性活动，必须有专用场所（364）",
   "version": 2,
   "page": null,
   "no": 364
@@ -41938,7 +41938,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "上岗持实验动物从业人员岗位证书；需高/中/初级科技人员与饲育人员合理配比，无大专学历硬性要求（365、372）",
   "version": 2,
   "page": null,
   "no": 365
@@ -41970,7 +41970,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "GLP（良好实验室操作规范）：专用于新药临床前安全性评价（366）",
   "version": 2,
   "page": null,
   "no": 366
@@ -42002,7 +42002,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "申请要点：种子来自国家保种中心或认可种源单位；设施、饲料垫料饮水、质量管理制度符合国标；使用单位的动物须来自有生产许可证的单位（367、368）\n两类：生产许可证（367）、使用许可证（368），省级科技厅（科委、局）受理、组织专家评审、审批发放（369）",
   "version": 2,
   "page": null,
   "no": 367
@@ -42034,7 +42034,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "申请要点：种子来自国家保种中心或认可种源单位；设施、饲料垫料饮水、质量管理制度符合国标；使用单位的动物须来自有生产许可证的单位（367、368）\n两类：生产许可证（367）、使用许可证（368），省级科技厅（科委、局）受理、组织专家评审、审批发放（369）",
   "version": 2,
   "page": null,
   "no": 368
@@ -42066,7 +42066,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "两类：生产许可证（367）、使用许可证（368），省级科技厅（科委、局）受理、组织专家评审、审批发放（369）\n常见错误说法：许可证长期有效、各部门可共用、向质监部门申请、饲料只需\"一般卫生要求\"（363、369、371、367）",
   "version": 2,
   "page": null,
   "no": 369
@@ -42098,7 +42098,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "有效期 5 年，实行年检制；年检不合格吊销；期满重新申请（363、370、371、650）",
   "version": 2,
   "page": null,
   "no": 370
@@ -42130,7 +42130,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "有效期 5 年，实行年检制；年检不合格吊销；期满重新申请（363、370、371、650）\n常见错误说法：许可证长期有效、各部门可共用、向质监部门申请、饲料只需\"一般卫生要求\"（363、369、371、367）",
   "version": 2,
   "page": null,
   "no": 371
@@ -42162,7 +42162,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "上岗持实验动物从业人员岗位证书；需高/中/初级科技人员与饲育人员合理配比，无大专学历硬性要求（365、372）",
   "version": 2,
   "page": null,
   "no": 372
@@ -42194,7 +42194,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "国家级按 GB/T15481 认可；中级以上职称人员 ≥50%（373）\n质量检测机构：国家、省两级管理（373、629）",
   "version": 2,
   "page": null,
   "no": 373
@@ -42258,7 +42258,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "省级归省科技主管部门领导，承担许可证年检技术检测与不定期检测（375）",
   "version": 2,
   "page": null,
   "no": 375
@@ -42290,7 +42290,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "任务：引种/收集/保存品种品系、研究保种新技术、培育新品种品系、为国内外用户提供标准种子（376、666）",
   "version": 2,
   "page": null,
   "no": 376
@@ -42322,7 +42322,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "统一负责国外引种；其他单位不得直接向国外引种后作为种子对外提供（361、377）",
   "version": 2,
   "page": null,
   "no": 377
@@ -42354,7 +42354,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "麻醉深度须适度：过深抑制正常反应，过浅疼痛刺激改变功能（378）",
   "version": 2,
   "page": null,
   "no": 378
@@ -42386,7 +42386,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "家兔：先抓颈背部毛皮、手托臀部/腹部，禁抓双耳、勿抓腹部（379）",
   "version": 2,
   "page": null,
   "no": 379
@@ -42482,7 +42482,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "染色液：3–5% 苦味酸、2% 硝酸银、0.5% 中性品红；墨汁不宜（382）",
   "version": 2,
   "page": null,
   "no": 382
@@ -42514,7 +42514,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "编号规则：先左后右、先上后下（383）；单一颜色可标 1–10 号（634）",
   "version": 2,
   "page": null,
   "no": 383
@@ -42546,7 +42546,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "烙印法染液：溶于酒精的黑墨（384）",
   "version": 2,
   "page": null,
   "no": 384
@@ -42578,7 +42578,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "吸入麻醉：最常用乙醚（420），也用氯仿（644）；乙醚易致上呼吸道分泌物增多，可先用阿托品；角膜反射消失、瞳孔突然放大应立即停麻；呼吸停止须抢救而非放弃（385）",
   "version": 2,
   "page": null,
   "no": 385
@@ -42610,7 +42610,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "注射麻醉：大鼠/小鼠/豚鼠常用腹腔，兔/犬/猴多用静脉（386）；腹腔+静脉给药法操作简便、过程平稳，最常用（421）",
   "version": 2,
   "page": null,
   "no": 386
@@ -42642,7 +42642,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "局部麻醉最常用浸润麻醉（387）",
   "version": 2,
   "page": null,
   "no": 387
@@ -42674,7 +42674,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "经口：灌胃法剂量准确优于口服法；兔犬灌胃需确认胃管在胃内（查气泡）（388、424）",
   "version": 2,
   "page": null,
   "no": 388
@@ -42738,7 +42738,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "静脉：小鼠大鼠尾静脉（75% 酒精擦拭充盈、从尾末端平行进针；忌 70–80℃ 热水浸泡，389）；家兔耳缘静脉（390）；猴小隐/股/皮下头静脉均可（391）",
   "version": 2,
   "page": null,
   "no": 390
@@ -42770,7 +42770,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "静脉：小鼠大鼠尾静脉（75% 酒精擦拭充盈、从尾末端平行进针；忌 70–80℃ 热水浸泡，389）；家兔耳缘静脉（390）；猴小隐/股/皮下头静脉均可（391）",
   "version": 2,
   "page": null,
   "no": 391
@@ -42802,7 +42802,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "皮下：猫、犬在颈背部（392）",
   "version": 2,
   "page": null,
   "no": 392
@@ -42834,7 +42834,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "皮内：针头紧贴皮内，出现白色桔皮样隆起（393）",
   "version": 2,
   "page": null,
   "no": 393
@@ -42866,7 +42866,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "肌肉：大/小鼠/豚鼠大腿外侧肌肉（394）；犬、猴臀部肌肉（395）",
   "version": 2,
   "page": null,
   "no": 394
@@ -42898,7 +42898,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "肌肉：大/小鼠/豚鼠大腿外侧肌肉（394）；犬、猴臀部肌肉（395）",
   "version": 2,
   "page": null,
   "no": 395
@@ -42930,7 +42930,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "腹腔：鼠下腹两侧向头方刺入、回抽无血/尿（396）；兔下腹近腹白线左右 1 cm（397）；犬脐后腹白线两侧 1–2 cm（398）",
   "version": 2,
   "page": null,
   "no": 396
@@ -42962,7 +42962,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "腹腔：鼠下腹两侧向头方刺入、回抽无血/尿（396）；兔下腹近腹白线左右 1 cm（397）；犬脐后腹白线两侧 1–2 cm（398）",
   "version": 2,
   "page": null,
   "no": 397
@@ -42994,7 +42994,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "腹腔：鼠下腹两侧向头方刺入、回抽无血/尿（396）；兔下腹近腹白线左右 1 cm（397）；犬脐后腹白线两侧 1–2 cm（398）",
   "version": 2,
   "page": null,
   "no": 398
@@ -43410,7 +43410,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠/大鼠大量取血：股动脉（411）；兔少量多次：耳缘静脉（425）；兔耳静脉一次 5–10 ml、心脏一次 20–25 ml（412）；犬大量连续采血：颈静脉（413）",
   "version": 2,
   "page": null,
   "no": 411
@@ -43442,7 +43442,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠/大鼠大量取血：股动脉（411）；兔少量多次：耳缘静脉（425）；兔耳静脉一次 5–10 ml、心脏一次 20–25 ml（412）；犬大量连续采血：颈静脉（413）",
   "version": 2,
   "page": null,
   "no": 412
@@ -43474,7 +43474,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠/大鼠大量取血：股动脉（411）；兔少量多次：耳缘静脉（425）；兔耳静脉一次 5–10 ml、心脏一次 20–25 ml（412）；犬大量连续采血：颈静脉（413）",
   "version": 2,
   "page": null,
   "no": 413
@@ -43506,7 +43506,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "尿液：大/小鼠用代谢笼法（414）；采集未污染尿液用导尿法（415）；压迫膀胱法适用于犬（486）",
   "version": 2,
   "page": null,
   "no": 414
@@ -43538,7 +43538,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "尿液：大/小鼠用代谢笼法（414）；采集未污染尿液用导尿法（415）；压迫膀胱法适用于犬（486）",
   "version": 2,
   "page": null,
   "no": 415
@@ -43570,7 +43570,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "处死：化学药物法首选 CO₂、氯化钾（416）；家兔常用空气栓塞法（417）",
   "version": 2,
   "page": null,
   "no": 416
@@ -43602,7 +43602,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "处死：化学药物法首选 CO₂、氯化钾（416）；家兔常用空气栓塞法（417）",
   "version": 2,
   "page": null,
   "no": 417
@@ -43634,7 +43634,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小动物急性实验常用剪毛法（418）；大动物手术常用剃毛法（419）；急性实验最常用题库另标剃毛法（643，两题口径不一，见第 11 章）",
   "version": 2,
   "page": null,
   "no": 418
@@ -43666,7 +43666,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小动物急性实验常用剪毛法（418）；大动物手术常用剃毛法（419）；急性实验最常用题库另标剃毛法（643，两题口径不一，见第 11 章）",
   "version": 2,
   "page": null,
   "no": 419
@@ -43698,7 +43698,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "吸入麻醉：最常用乙醚（420），也用氯仿（644）；乙醚易致上呼吸道分泌物增多，可先用阿托品；角膜反射消失、瞳孔突然放大应立即停麻；呼吸停止须抢救而非放弃（385）",
   "version": 2,
   "page": null,
   "no": 420
@@ -43730,7 +43730,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "注射麻醉：大鼠/小鼠/豚鼠常用腹腔，兔/犬/猴多用静脉（386）；腹腔+静脉给药法操作简便、过程平稳，最常用（421）",
   "version": 2,
   "page": null,
   "no": 421
@@ -43794,7 +43794,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "大动物（猫、犬、猪、非人灵长类）全麻前禁食 ≥8 h（423）",
   "version": 2,
   "page": null,
   "no": 423
@@ -43826,7 +43826,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "经口：灌胃法剂量准确优于口服法；兔犬灌胃需确认胃管在胃内（查气泡）（388、424）",
   "version": 2,
   "page": null,
   "no": 424
@@ -43858,7 +43858,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠/大鼠大量取血：股动脉（411）；兔少量多次：耳缘静脉（425）；兔耳静脉一次 5–10 ml、心脏一次 20–25 ml（412）；犬大量连续采血：颈静脉（413）",
   "version": 2,
   "page": null,
   "no": 425
@@ -43890,7 +43890,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "自发性：自然发生，缺点=来源困难、种类有限（426）",
   "version": 2,
   "page": null,
   "no": 426
@@ -43922,7 +43922,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "抗疾病型：特定疾病不会在该动物身上发生（427）",
   "version": 2,
   "page": null,
   "no": 427
@@ -43954,7 +43954,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "生物医学模型：利用特殊解剖生理结构，如兔胸腔由纵隔分成互不相通的左右两部分（428、482）\n胸腔有完整纵隔，分成互不相通的左右两部分（题107、428、482）→开胸与心脏实验。",
   "version": 2,
   "page": null,
   "no": 428
@@ -44050,7 +44050,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "免疫缺陷：裸鼠/裸大鼠=先天性 T 细胞缺陷、常用于人体肿瘤移植（431、434）；CBA/N 小鼠=B 细胞缺陷（432）；Beige 小鼠=NK 细胞缺陷（433）",
   "version": 2,
   "page": null,
   "no": 431
@@ -44082,7 +44082,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "免疫缺陷：裸鼠/裸大鼠=先天性 T 细胞缺陷、常用于人体肿瘤移植（431、434）；CBA/N 小鼠=B 细胞缺陷（432）；Beige 小鼠=NK 细胞缺陷（433）",
   "version": 2,
   "page": null,
   "no": 432
@@ -44114,7 +44114,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体内缺 VC 合成酶（实为 L-古洛糖酸内酯氧化酶 GULO）→坏血病模型（题67、77、433）。\n免疫缺陷：裸鼠/裸大鼠=先天性 T 细胞缺陷、常用于人体肿瘤移植（431、434）；CBA/N 小鼠=B 细胞缺陷（432）；Beige 小鼠=NK 细胞缺陷（433）",
   "version": 2,
   "page": null,
   "no": 433
@@ -44146,7 +44146,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "免疫缺陷：裸鼠/裸大鼠=先天性 T 细胞缺陷、常用于人体肿瘤移植（431、434）；CBA/N 小鼠=B 细胞缺陷（432）；Beige 小鼠=NK 细胞缺陷（433）",
   "version": 2,
   "page": null,
   "no": 434
@@ -44178,7 +44178,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "SHR 大鼠：抗高血压药物筛选（435）",
   "version": 2,
   "page": null,
   "no": 435
@@ -44210,7 +44210,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "公认模式动物：果蝇、斑马鱼、小鼠；大鼠通常不算（436）\n公认模式动物：果蝇、斑马鱼、小鼠；大鼠通常不算（题436）。",
   "version": 2,
   "page": null,
   "no": 436
@@ -44242,7 +44242,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "人类基因功能最理想模式动物 = 小鼠（437、638）；继人之后第二个开始并完成基因组测序的哺乳类 = 小鼠（639）\n研究人类基因功能最理想的模式动物＝小鼠（题12、13、437、638）。",
   "version": 2,
   "page": null,
   "no": 437
@@ -44274,7 +44274,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "诱发性：人工诱发，转基因动物模型属此类（438）",
   "version": 2,
   "page": null,
   "no": 438
@@ -44306,7 +44306,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "手段：显微注射转基因、基因化学/放射诱变、基因定位突变（题439\"以上都是\"）。\n遗传工程手段：显微注射转基因、基因化学/放射诱变、基因定位突变（439）；基因敲除研究最深入的是小鼠（440）；显微注射应将外源基因注入受精卵雄性原核（441）；随机插入即得到转基因小鼠（442）",
   "version": 2,
   "page": null,
   "no": 439
@@ -44338,7 +44338,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "基因敲除研究最深入的是小鼠（题440）。\n遗传工程手段：显微注射转基因、基因化学/放射诱变、基因定位突变（439）；基因敲除研究最深入的是小鼠（440）；显微注射应将外源基因注入受精卵雄性原核（441）；随机插入即得到转基因小鼠（442）",
   "version": 2,
   "page": null,
   "no": 440
@@ -44370,7 +44370,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "显微注射：外源基因注入受精卵雄性原核（题441）；随机插入即得转基因小鼠（题442）。\n遗传工程手段：显微注射转基因、基因化学/放射诱变、基因定位突变（439）；基因敲除研究最深入的是小鼠（440）；显微注射应将外源基因注入受精卵雄性原核（441）；随机插入即得到转基因小鼠（442）",
   "version": 2,
   "page": null,
   "no": 441
@@ -44402,7 +44402,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "显微注射：外源基因注入受精卵雄性原核（题441）；随机插入即得转基因小鼠（题442）。\n遗传工程手段：显微注射转基因、基因化学/放射诱变、基因定位突变（439）；基因敲除研究最深入的是小鼠（440）；显微注射应将外源基因注入受精卵雄性原核（441）；随机插入即得到转基因小鼠（442）",
   "version": 2,
   "page": null,
   "no": 442
@@ -44434,7 +44434,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "实验动物基本要求：个体均一性、容易获得、遗传稳定性（443）",
   "version": 2,
   "page": null,
   "no": 443
@@ -44466,7 +44466,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选择原则：慢性实验/长周期选幼龄（444）、一般实验选成年（487）、幼龄更敏感（445）；结果外推需多物种 + 多次重复 + 科学分析（446）",
   "version": 2,
   "page": null,
   "no": 444
@@ -44498,7 +44498,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选择原则：慢性实验/长周期选幼龄（444）、一般实验选成年（487）、幼龄更敏感（445）；结果外推需多物种 + 多次重复 + 科学分析（446）",
   "version": 2,
   "page": null,
   "no": 445
@@ -44530,7 +44530,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选择原则：慢性实验/长周期选幼龄（444）、一般实验选成年（487）、幼龄更敏感（445）；结果外推需多物种 + 多次重复 + 科学分析（446）",
   "version": 2,
   "page": null,
   "no": 446
@@ -44562,7 +44562,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "国内科研标准＝清洁动物（题447）；国际公认标准＝SPF 动物（题448）。\n等级：国内科研标准 = 清洁动物（447）；国际公认标准 = SPF 动物（448）",
   "version": 2,
   "page": null,
   "no": 447
@@ -44594,7 +44594,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "国内科研标准＝清洁动物（题447）；国际公认标准＝SPF 动物（题448）。\n等级：国内科研标准 = 清洁动物（447）；国际公认标准 = SPF 动物（448）",
   "version": 2,
   "page": null,
   "no": 448
@@ -44626,7 +44626,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "渗透压：淡水动物尿低渗、海水动物等渗、陆生动物高渗（449–451）\n鱼类尿液：淡水低渗、海水等渗、陆生高渗（题449–451）；\"海水鱼尿高渗\"×。",
   "version": 2,
   "page": null,
   "no": 449
@@ -44690,7 +44690,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "渗透压：淡水动物尿低渗、海水动物等渗、陆生动物高渗（449–451）\n鱼类尿液：淡水低渗、海水等渗、陆生高渗（题449–451）；\"海水鱼尿高渗\"×。",
   "version": 2,
   "page": null,
   "no": 451
@@ -44722,7 +44722,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "皮肤烧伤实验首选（题153、452、474、481）；皮肤结构与人相似（但\"非常相同\"太绝对，判断题264×）。",
   "version": 2,
   "page": null,
   "no": 452
@@ -44754,7 +44754,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "条件反射实验常用（题122）；实验外科与慢性实验最易调教（题453、489）；长期毒性大动物用 Beagle 犬（题480）；甲状旁腺位置固定，适合摘除（判断题425）。",
   "version": 2,
   "page": null,
   "no": 453
@@ -44786,7 +44786,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "冠状动脉循环在解剖学、血流动力学上与人相似，高胆固醇饮食易致动脉粥样硬化典型病灶（题645、454）。",
   "version": 2,
   "page": null,
   "no": 454
@@ -44818,7 +44818,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "循环系统机制分析、神经节传导阻滞、血压研究首选（题455、466、475）。",
   "version": 2,
   "page": null,
   "no": 455
@@ -44850,7 +44850,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "犬：有呕吐反射、红绿色盲（不能用红绿做条件刺激）（456、470）\n视力差且红绿色盲（题113、456）→条件反射不能用红绿作刺激，宜用声音、光亮度。",
   "version": 2,
   "page": null,
   "no": 456
@@ -44882,7 +44882,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "减压神经独立成束（题457、483）→观察减压神经对心脏的作用。",
   "version": 2,
   "page": null,
   "no": 457
@@ -44914,7 +44914,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "眼科实验首选（题94）；发热与致热原检查首选（题458、465）；免疫血清制备（题473、649）。",
   "version": 2,
   "page": null,
   "no": 458
@@ -44946,7 +44946,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "兔：减压神经独立分支；胸腔纵隔分隔；刺激性排卵；无呕吐反射；无胆囊说法不适用（459 指大鼠）；体温 39.2℃（直肠）\n大鼠：无胆囊（459、484）；减压神经与迷走、交感合并为迷走交感干（483 题中该描述对应兔为干扰项，按原书答案 B 兔）",
   "version": 2,
   "page": null,
   "no": 459
@@ -44978,7 +44978,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "无胆囊（题81、459、484）——不能做胆囊功能研究，但可胆管插管收集胆汁（题460）。",
   "version": 2,
   "page": null,
   "no": 460
@@ -45010,7 +45010,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "无胆囊（中国地鼠，题82）；易发真性糖尿病（题461）。",
   "version": 2,
   "page": null,
   "no": 461
@@ -45042,7 +45042,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "豚鼠/猴：不能合成 VitC（462）\n维生素 C：灵长类与豚鼠缺乏 L-谷氨酸氧化酶，须人工添加（577、462）",
   "version": 2,
   "page": null,
   "no": 462
@@ -45074,7 +45074,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "免疫学研究首选（题75）；结核病诊断与病理首选（题463、647）；镇咳药筛选／平喘药首选（题467、469）。",
   "version": 2,
   "page": null,
   "no": 463
@@ -45106,7 +45106,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "眼科实验首选（题94）；发热与致热原检查首选（题458、465）；免疫血清制备（题473、649）。",
   "version": 2,
   "page": null,
   "no": 465
@@ -45138,7 +45138,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "循环系统机制分析、神经节传导阻滞、血压研究首选（题455、466、475）。",
   "version": 2,
   "page": null,
   "no": 466
@@ -45170,7 +45170,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "免疫学研究首选（题75）；结核病诊断与病理首选（题463、647）；镇咳药筛选／平喘药首选（题467、469）。",
   "version": 2,
   "page": null,
   "no": 467
@@ -45202,7 +45202,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "无呕吐反射（题471）；对化学/电刺激不敏感，很少用于镇咳药筛选（题468）。",
   "version": 2,
   "page": null,
   "no": 468
@@ -45234,7 +45234,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "免疫学研究首选（题75）；结核病诊断与病理首选（题463、647）；镇咳药筛选／平喘药首选（题467、469）。",
   "version": 2,
   "page": null,
   "no": 469
@@ -45266,7 +45266,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "几乎无汗腺，靠加快呼吸散热（题114）；有呕吐反射（题470）。\n犬：有呕吐反射、红绿色盲（不能用红绿做条件刺激）（456、470）",
   "version": 2,
   "page": null,
   "no": 470
@@ -45298,7 +45298,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "无呕吐反射（题471）；对化学/电刺激不敏感，很少用于镇咳药筛选（题468）。",
   "version": 2,
   "page": null,
   "no": 471
@@ -45330,7 +45330,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "利尿/抗利尿药研究不用家兔（472）",
   "version": 2,
   "page": null,
   "no": 472
@@ -45362,7 +45362,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "眼科实验首选（题94）；发热与致热原检查首选（题458、465）；免疫血清制备（题473、649）。",
   "version": 2,
   "page": null,
   "no": 473
@@ -45394,7 +45394,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "皮肤烧伤实验首选（题153、452、474、481）；皮肤结构与人相似（但\"非常相同\"太绝对，判断题264×）。",
   "version": 2,
   "page": null,
   "no": 474
@@ -45426,7 +45426,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "循环系统机制分析、神经节传导阻滞、血压研究首选（题455、466、475）。",
   "version": 2,
   "page": null,
   "no": 475
@@ -45490,7 +45490,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "不麻醉即可耐受手术切割皮肤肌肉的疼痛（题477）。",
   "version": 2,
   "page": null,
   "no": 477
@@ -45554,7 +45554,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "长期毒性试验的啮齿类首选（题479）。",
   "version": 2,
   "page": null,
   "no": 479
@@ -45586,7 +45586,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "条件反射实验常用（题122）；实验外科与慢性实验最易调教（题453、489）；长期毒性大动物用 Beagle 犬（题480）；甲状旁腺位置固定，适合摘除（判断题425）。",
   "version": 2,
   "page": null,
   "no": 480
@@ -45618,7 +45618,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "皮肤烧伤实验首选（题153、452、474、481）；皮肤结构与人相似（但\"非常相同\"太绝对，判断题264×）。",
   "version": 2,
   "page": null,
   "no": 481
@@ -45650,7 +45650,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "生物医学模型：利用特殊解剖生理结构，如兔胸腔由纵隔分成互不相通的左右两部分（428、482）\n胸腔有完整纵隔，分成互不相通的左右两部分（题107、428、482）→开胸与心脏实验。",
   "version": 2,
   "page": null,
   "no": 482
@@ -45682,7 +45682,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "减压神经独立成束（题457、483）→观察减压神经对心脏的作用。\n大鼠：无胆囊（459、484）；减压神经与迷走、交感合并为迷走交感干（483 题中该描述对应兔为干扰项，按原书答案 B 兔）",
   "version": 2,
   "page": null,
   "no": 483
@@ -45714,7 +45714,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "大鼠：无胆囊（459、484）；减压神经与迷走、交感合并为迷走交感干（483 题中该描述对应兔为干扰项，按原书答案 B 兔）\n无胆囊（题81、459、484）——不能做胆囊功能研究，但可胆管插管收集胆汁（题460）。",
   "version": 2,
   "page": null,
   "no": 484
@@ -45746,7 +45746,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "高脂/高胆固醇饲料易形成动脉粥样硬化与高脂血症模型（题485）。",
   "version": 2,
   "page": null,
   "no": 485
@@ -45778,7 +45778,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "尿液：大/小鼠用代谢笼法（414）；采集未污染尿液用导尿法（415）；压迫膀胱法适用于犬（486）",
   "version": 2,
   "page": null,
   "no": 486
@@ -45810,7 +45810,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选择原则：慢性实验/长周期选幼龄（444）、一般实验选成年（487）、幼龄更敏感（445）；结果外推需多物种 + 多次重复 + 科学分析（446）",
   "version": 2,
   "page": null,
   "no": 487
@@ -45874,7 +45874,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "条件反射实验常用（题122）；实验外科与慢性实验最易调教（题453、489）；长期毒性大动物用 Beagle 犬（题480）；甲状旁腺位置固定，适合摘除（判断题425）。",
   "version": 2,
   "page": null,
   "no": 489
@@ -45938,7 +45938,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "微循环首选金黄地鼠颊囊：壁薄色淡透光好、伸缩性大、双侧对称可自身对照（491）\n颊囊贮存食物，缺腺体与完整淋巴回流，双侧对称→微循环观察首选（题491）；猕猴也有颊囊（题141）。",
   "version": 2,
   "page": null,
   "no": 491
@@ -45970,7 +45970,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "遗传污染：其他品系动物与本品系交配（492）",
   "version": 2,
   "page": null,
   "no": 492
@@ -46002,7 +46002,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "遗传漂变：残留杂合基因分离形成亚系（493）；成因=外来基因组杂交、残余杂合性、DNA 序列突变；饲养环境突然改变不属于（652）",
   "version": 2,
   "page": null,
   "no": 493
@@ -46034,7 +46034,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "突变：基因组中某个碱基置换、缺失或插入引起等位基因改变（494）",
   "version": 2,
   "page": null,
   "no": 494
@@ -46066,7 +46066,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "遗传：子代与亲代在形态、生理、生化上的一致性（495）",
   "version": 2,
   "page": null,
   "no": 495
@@ -46098,7 +46098,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "分离定律：一对基因在纯合/杂交状态均保持独立性，形成性细胞时彼此分离（496）",
   "version": 2,
   "page": null,
   "no": 496
@@ -46130,7 +46130,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "自由组合定律：两对及以上相对性状，各对基因分离互不干扰、组合随机（497）",
   "version": 2,
   "page": null,
   "no": 497
@@ -46162,7 +46162,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "基因连锁：基因数远多于染色体数，多个基因位于同一条染色体（498）",
   "version": 2,
   "page": null,
   "no": 498
@@ -46194,7 +46194,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "基因连锁图：圆头表示着丝点、黑线按细胞学长度比例表示相对遗传距离（499）",
   "version": 2,
   "page": null,
   "no": 499
@@ -46226,7 +46226,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "近交系数：随机交配群体中后代从亲代随机取得一对同源等位基因的概率，也表示个体近交程度（500）",
   "version": 2,
   "page": null,
   "no": 500
@@ -46450,7 +46450,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "封闭群：非近亲交配、不从外部引入新个体、至少连续繁殖 4 代以上；命名 N:NIH（516、507）",
   "version": 2,
   "page": null,
   "no": 507
@@ -46482,7 +46482,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "杂交群：不同品系/种群杂交后代；命名 B6D2F1（517、508）",
   "version": 2,
   "page": null,
   "no": 508
@@ -46642,7 +46642,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "命名结构解读（513、514）：B10.129-H-12b = 背景 C57BL/10sn(B10)，供体 129/J，导入基因 H-12b；C57BL/6J-TgN(CD8Ge)23Jwg = J 来源 C57BL/6、转入 CD8 基因组、Gordon(Jwg) 实验室第 23 号显微注射小鼠",
   "version": 2,
   "page": null,
   "no": 513
@@ -46674,7 +46674,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "命名结构解读（513、514）：B10.129-H-12b = 背景 C57BL/10sn(B10)，供体 129/J，导入基因 H-12b；C57BL/6J-TgN(CD8Ge)23Jwg = J 来源 C57BL/6、转入 CD8 基因组、Gordon(Jwg) 实验室第 23 号显微注射小鼠",
   "version": 2,
   "page": null,
   "no": 514
@@ -46706,7 +46706,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "封闭群：非近亲交配、不从外部引入新个体、至少连续繁殖 4 代以上；命名 N:NIH（516、507）",
   "version": 2,
   "page": null,
   "no": 516
@@ -46738,7 +46738,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "杂交群：不同品系/种群杂交后代；命名 B6D2F1（517、508）",
   "version": 2,
   "page": null,
   "no": 517
@@ -46770,7 +46770,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "皮肤移植法：每品系随机抽取 ≥4 只同性别成年动物，进行同系异体皮肤移植（521）",
   "version": 2,
   "page": null,
   "no": 521
@@ -46802,7 +46802,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "普通级：不携带所规定的人兽共患病病原、动物烈性传染病病原（522）",
   "version": 2,
   "page": null,
   "no": 522
@@ -46834,7 +46834,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "清洁级：+ 排除对动物危害大、对科研干扰大的病原（523）",
   "version": 2,
   "page": null,
   "no": 523
@@ -46866,7 +46866,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "SPF（无特定病原体）：+ 排除主要潜在感染、条件致病、对实验干扰大的病原（524）",
   "version": 2,
   "page": null,
   "no": 524
@@ -46898,7 +46898,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "无菌动物：无可检出的一切生命体（525）",
   "version": 2,
   "page": null,
   "no": 525
@@ -46930,7 +46930,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "普通级兔排除：兔出血症病毒（526）",
   "version": 2,
   "page": null,
   "no": 526
@@ -46962,7 +46962,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "普通级豚鼠排除：淋巴细胞脉络丛脑膜炎病毒（527）",
   "version": 2,
   "page": null,
   "no": 527
@@ -46994,7 +46994,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "普通级猴排除：猴 B 病毒（528）",
   "version": 2,
   "page": null,
   "no": 528
@@ -47026,7 +47026,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "悉生动物：隔离系统内饲育，向无菌动物接种一种或几种已知菌，体内外仅有人工计划接种的已知微生物/寄生虫（529）",
   "version": 2,
   "page": null,
   "no": 529
@@ -47058,7 +47058,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "频率：普通级、清洁级、SPF 级均 每 3 个月至少 1 次；无菌动物 每年至少 1 次（530–533）",
   "version": 2,
   "page": null,
   "no": 530
@@ -47154,7 +47154,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "频率：普通级、清洁级、SPF 级均 每 3 个月至少 1 次；无菌动物 每年至少 1 次（530–533）",
   "version": 2,
   "page": null,
   "no": 533
@@ -47186,7 +47186,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "取样对象：成年动物（534）",
   "version": 2,
   "page": null,
   "no": 534
@@ -47218,7 +47218,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "取样数量：群体 <100 → >5 只；100–500 → >10 只；>500 → >20 只；每个隔离器 2 只（535–538）",
   "version": 2,
   "page": null,
   "no": 535
@@ -47250,7 +47250,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "取样数量：群体 <100 → >5 只；100–500 → >10 只；>500 → >20 只；每个隔离器 2 只（535–538）",
   "version": 2,
   "page": null,
   "no": 538
@@ -47282,7 +47282,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "螨病：病变部刮取皮屑查虫体确诊；阿维菌素、灭虫丁注射液，内外结合给药（351、352）；鼠癣螨、鼠肉螨宿主均为小鼠（539、540）",
   "version": 2,
   "page": null,
   "no": 539
@@ -47314,7 +47314,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "螨病：病变部刮取皮屑查虫体确诊；阿维菌素、灭虫丁注射液，内外结合给药（351、352）；鼠癣螨、鼠肉螨宿主均为小鼠（539、540）",
   "version": 2,
   "page": null,
   "no": 540
@@ -47346,7 +47346,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "演出型公式 R=(A+B+C)×D+E：A 种的共同反应、B 品种品系特有反应、C 个体反应、D 环境影响（541）、E 误差；Russell 与 Bruch 1959 年提出\"基因型→表现型→演出型\"（671）",
   "version": 2,
   "page": null,
   "no": 541
@@ -47410,7 +47410,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "集中式：冷源与全部空气处理设备集中在同一机房，经风道送风（543）\n空调系统按空气处理设备设置分三种：集中式、半集中式、局部式；\"半局部式\"不属于（543、675）",
   "version": 2,
   "page": null,
   "no": 543
@@ -47442,7 +47442,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "空气乱流：稀释冲淡尘源，上送下回，气流自上而下与尘粒沉降一致（544）",
   "version": 2,
   "page": null,
   "no": 544
@@ -47476,7 +47476,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "空气层流：流向单一、断面速度均匀，气流充满洁净室断面把灰尘压至下风侧排出（545，注意第 11 章存疑说明）",
   "version": 2,
   "page": null,
   "no": 545
@@ -47508,7 +47508,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "空气矢流：弧形送风口、侧上角送风对侧下角回风，靠流线不交叉推动排污（546）",
   "version": 2,
   "page": null,
   "no": 546
@@ -47540,7 +47540,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "粗效：新风口，粗/中孔泡沫塑料，过滤 >10 μm（547）",
   "version": 2,
   "page": null,
   "no": 547
@@ -47572,7 +47572,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "中效：系统正压处，中/细孔泡沫塑料或纤维，过滤 1–10 μm，保护高效过滤器（548）",
   "version": 2,
   "page": null,
   "no": 548
@@ -47604,7 +47604,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "高效：系统末端，玻璃纤维/石棉纤维/合成纤维滤纸，过滤 <1 μm（549）",
   "version": 2,
   "page": null,
   "no": 549
@@ -47636,7 +47636,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "生物安全柜 / 感染性动物实验设施：物理学隔离 + 负压通风，防有害气溶胶外传（550、551）",
   "version": 2,
   "page": null,
   "no": 550
@@ -47668,7 +47668,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "生物安全柜 / 感染性动物实验设施：物理学隔离 + 负压通风，防有害气溶胶外传（550、551）",
   "version": 2,
   "page": null,
   "no": 551
@@ -47700,7 +47700,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "对应环境：普通级↔普通环境；清洁级、SPF↔屏障环境；无菌级↔隔离环境（552–556）",
   "version": 2,
   "page": null,
   "no": 552
@@ -47828,7 +47828,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "对应环境：普通级↔普通环境；清洁级、SPF↔屏障环境；无菌级↔隔离环境（552–556）",
   "version": 2,
   "page": null,
   "no": 556
@@ -47860,7 +47860,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "环境指标：只有氨气浓度是动态监测（557）；饲养室湿度指相对湿度（618）；氨 ≤14 mg/m³（619）；噪声 ≤60 dB（620）",
   "version": 2,
   "page": null,
   "no": 557
@@ -47892,7 +47892,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "检样最少数量：塑料笼箱、饮水瓶 10–15 只/次/批；网盖、笼架 3–5 只/次/批（573、574）",
   "version": 2,
   "page": null,
   "no": 573
@@ -47924,7 +47924,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "检样最少数量：塑料笼箱、饮水瓶 10–15 只/次/批；网盖、笼架 3–5 只/次/批（573、574）",
   "version": 2,
   "page": null,
   "no": 574
@@ -47956,7 +47956,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "普通笼器具：笼箱+笼架+饮水瓶，不带强制性空气净化装置（575）",
   "version": 2,
   "page": null,
   "no": 575
@@ -47988,7 +47988,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "净化笼器：层流架、隔离器、带空气过滤帽的塑料笼等（576）",
   "version": 2,
   "page": null,
   "no": 576
@@ -48020,7 +48020,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "维生素 C：灵长类与豚鼠缺乏 L-谷氨酸氧化酶，须人工添加（577、462）",
   "version": 2,
   "page": null,
   "no": 577
@@ -48052,7 +48052,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "粗饲料：粗纤维 ≥18%，每 kg 干物质消化能 ≤10467 kJ，如籽实收获后副产品（578）",
   "version": 2,
   "page": null,
   "no": 578
@@ -48084,7 +48084,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "青绿饲料：富含叶绿素，牧草、蔬菜、茎叶枝叶、水生植物（579）",
   "version": 2,
   "page": null,
   "no": 579
@@ -48116,7 +48116,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "青贮饲料：厌氧 + 乳酸菌发酵，pH 3.8–4.2 保存营养（580）",
   "version": 2,
   "page": null,
   "no": 580
@@ -48148,7 +48148,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "能量饲料：粗纤维 <18% 或消化能 ≥10467 kJ/kg，谷类籽实、块根块茎及加工副产品（581）",
   "version": 2,
   "page": null,
   "no": 581
@@ -48180,7 +48180,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "配合饲料：按营养需要 + 配方工业化生产的均匀混合物（582）",
   "version": 2,
   "page": null,
   "no": 582
@@ -48212,7 +48212,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "浓缩饲料：以蛋白质饲料为主 + 矿物质 + 添加剂预混料，不能直接饲喂，须与能量/粗饲料混合（583）",
   "version": 2,
   "page": null,
   "no": 583
@@ -48244,7 +48244,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "添加剂预混料：营养性（氨基酸、维生素）+ 非营养性（促生长剂、黏合剂、防霉剂）+ 载体，分别包装按比例加入（584）",
   "version": 2,
   "page": null,
   "no": 584
@@ -48276,7 +48276,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "代乳饲料：可替代自然乳的全价配合饲料（585）",
   "version": 2,
   "page": null,
   "no": 585
@@ -48308,7 +48308,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "大/小鼠/兔最常用：颗粒饲料（586）",
   "version": 2,
   "page": null,
   "no": 586
@@ -48340,7 +48340,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "最佳灭菌：辐照——有效摧毁微生物、无残留、营养破坏极小（587）；饲料灭菌法含高压、熏蒸、辐照，湿热不属于（673）",
   "version": 2,
   "page": null,
   "no": 587
@@ -48372,7 +48372,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "贮存颗粒料含水率 <11%（588）",
   "version": 2,
   "page": null,
   "no": 588
@@ -48404,7 +48404,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "蛋白质→氨基酸：体内不能合成或合成不足、必须由饲料供给=必需氨基酸（589）；体内能合成=非必需氨基酸（590）",
   "version": 2,
   "page": null,
   "no": 589
@@ -48436,7 +48436,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "碳水化合物：约占全部营养物质 70%，供能、构成组织、可转脂肪（591）；分粗纤维（刺激肠黏膜、促蠕动排便，瘤胃/盲肠微生物发酵成脂肪酸，592）与无氮浸出物（供能转脂，593）",
   "version": 2,
   "page": null,
   "no": 591
@@ -48532,7 +48532,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "脂肪：真脂肪=脂肪酸+甘油（594）；类脂肪=再加磷脂、糖脂等含氮物（595）",
   "version": 2,
   "page": null,
   "no": 594
@@ -48564,7 +48564,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "矿物质/维生素：缺钙、磷→异嗜、食欲不振、生产力繁殖力下降、佝偻病/骨软症/易骨折（596）；VA→上皮、视网膜、生长、生殖（598）；VD→调节钙磷代谢、骨矿化（599）；VE→生殖泌乳，鲜草、青绿饲料、干草、种子胚芽丰富（600）",
   "version": 2,
   "page": null,
   "no": 596
@@ -48596,7 +48596,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "饲料产品检测抽样：大小鼠、兔、豚鼠 0.5 kg/次/批（597）",
   "version": 2,
   "page": null,
   "no": 597
@@ -48628,7 +48628,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "矿物质/维生素：缺钙、磷→异嗜、食欲不振、生产力繁殖力下降、佝偻病/骨软症/易骨折（596）；VA→上皮、视网膜、生长、生殖（598）；VD→调节钙磷代谢、骨矿化（599）；VE→生殖泌乳，鲜草、青绿饲料、干草、种子胚芽丰富（600）",
   "version": 2,
   "page": null,
   "no": 598
@@ -48660,7 +48660,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "矿物质/维生素：缺钙、磷→异嗜、食欲不振、生产力繁殖力下降、佝偻病/骨软症/易骨折（596）；VA→上皮、视网膜、生长、生殖（598）；VD→调节钙磷代谢、骨矿化（599）；VE→生殖泌乳，鲜草、青绿饲料、干草、种子胚芽丰富（600）",
   "version": 2,
   "page": null,
   "no": 599
@@ -48692,7 +48692,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "矿物质/维生素：缺钙、磷→异嗜、食欲不振、生产力繁殖力下降、佝偻病/骨软症/易骨折（596）；VA→上皮、视网膜、生长、生殖（598）；VD→调节钙磷代谢、骨矿化（599）；VE→生殖泌乳，鲜草、青绿饲料、干草、种子胚芽丰富（600）",
   "version": 2,
   "page": null,
   "no": 600
@@ -48980,7 +48980,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "温湿度：动物实验适宜 21–27℃（611）、40–70%（612）；题库将\"对散热主要影响\"归为湿度（621，见第 11 章）；家兔放射敏感性秋冬降低（615）",
   "version": 2,
   "page": null,
   "no": 611
@@ -49012,7 +49012,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "温湿度：动物实验适宜 21–27℃（611）、40–70%（612）；题库将\"对散热主要影响\"归为湿度（621，见第 11 章）；家兔放射敏感性秋冬降低（615）",
   "version": 2,
   "page": null,
   "no": 612
@@ -49076,7 +49076,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "不可随时调整饲料配方（题614）。\n其他：动物需一定活动空间、不同种空间要求不同；不可随时调整饲料配方（614）；幼年比成年敏感、幼年反应性不如成年稳定、年龄与体重成正比（609）；健康动物对药物耐受量远大于有病动物、潜在感染会影响结果（610）",
   "version": 2,
   "page": null,
   "no": 614
@@ -49108,7 +49108,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "家兔放射敏感性降低季节：秋冬（615）\n温湿度：动物实验适宜 21–27℃（611）、40–70%（612）；题库将\"对散热主要影响\"归为湿度（621，见第 11 章）；家兔放射敏感性秋冬降低（615）",
   "version": 2,
   "page": null,
   "no": 615
@@ -49204,7 +49204,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "环境指标：只有氨气浓度是动态监测（557）；饲养室湿度指相对湿度（618）；氨 ≤14 mg/m³（619）；噪声 ≤60 dB（620）",
   "version": 2,
   "page": null,
   "no": 618
@@ -49236,7 +49236,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "环境指标：只有氨气浓度是动态监测（557）；饲养室湿度指相对湿度（618）；氨 ≤14 mg/m³（619）；噪声 ≤60 dB（620）",
   "version": 2,
   "page": null,
   "no": 619
@@ -49268,7 +49268,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "环境指标：只有氨气浓度是动态监测（557）；饲养室湿度指相对湿度（618）；氨 ≤14 mg/m³（619）；噪声 ≤60 dB（620）",
   "version": 2,
   "page": null,
   "no": 620
@@ -49300,7 +49300,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "温湿度：动物实验适宜 21–27℃（611）、40–70%（612）；题库将\"对散热主要影响\"归为湿度（621，见第 11 章）；家兔放射敏感性秋冬降低（615）",
   "version": 2,
   "page": null,
   "no": 621
@@ -49332,7 +49332,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "进出口：进口原种须向国家科技部指定的保种、育种、质量监测单位登记；出口报科技部审批；检疫按《中华人民共和国进出口动植物检疫条例》（622）",
   "version": 2,
   "page": null,
   "no": 622
@@ -49364,7 +49364,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "世界最大实验大/小鼠商品化生产销售公司：美国查士利华实验室（Charles River）（623）",
   "version": 2,
   "page": null,
   "no": 623
@@ -49396,7 +49396,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "ICLAS 官网 iclas.org；AAALAC aalac.org；AALAS aalas.org；Jackson Jax.org（624）",
   "version": 2,
   "page": null,
   "no": 624
@@ -49428,7 +49428,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "中国实验动物信息网 lascn.net（625）",
   "version": 2,
   "page": null,
   "no": 625
@@ -49844,7 +49844,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "鸟纲：鸡、鸽（题 182、185）",
   "version": 2,
   "page": null,
   "no": 185
@@ -50164,7 +50164,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "兔、猫：刺激性排卵（464）",
   "version": 2,
   "page": null,
   "no": 464
@@ -50228,7 +50228,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "封闭群引种数量：小型啮齿类 ≥25 对，以保持遗传异质性与基因多态性（518、668）",
   "version": 2,
   "page": null,
   "no": 518
@@ -50260,7 +50260,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "生化标记基因检测：近交系小鼠选位于 10 条染色体上的 13 个生化位点（519）；近交系大鼠选 9 个位点（520、670）",
   "version": 2,
   "page": null,
   "no": 519
@@ -50292,7 +50292,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "生化标记基因检测：近交系小鼠选位于 10 条染色体上的 13 个生化位点（519）；近交系大鼠选 9 个位点（520、670）",
   "version": 2,
   "page": null,
   "no": 520
@@ -50484,7 +50484,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "屏障环境空气洁净度：1 万级（561）",
   "version": 2,
   "page": null,
   "no": 561
@@ -50868,7 +50868,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "蛋白质→氨基酸：体内不能合成或合成不足、必须由饲料供给=必需氨基酸（589）；体内能合成=非必需氨基酸（590）",
   "version": 2,
   "page": null,
   "no": 590
@@ -50900,7 +50900,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "脂肪：真脂肪=脂肪酸+甘油（594）；类脂肪=再加磷脂、糖脂等含氮物（595）",
   "version": 2,
   "page": null,
   "no": 595
@@ -50932,7 +50932,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "其他：动物需一定活动空间、不同种空间要求不同；不可随时调整饲料配方（614）；幼年比成年敏感、幼年反应性不如成年稳定、年龄与体重成正比（609）；健康动物对药物耐受量远大于有病动物、潜在感染会影响结果（610）",
   "version": 2,
   "page": null,
   "no": 609
@@ -50964,7 +50964,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "其他：动物需一定活动空间、不同种空间要求不同；不可随时调整饲料配方（614）；幼年比成年敏感、幼年反应性不如成年稳定、年龄与体重成正比（609）；健康动物对药物耐受量远大于有病动物、潜在感染会影响结果（610）",
   "version": 2,
   "page": null,
   "no": 610
@@ -50996,7 +50996,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "3R 不含\"废止\"（题626）。\n3R = Replacement 替代、Reduction 减少、Refinement 优化，不含\"废止\"（626）",
   "version": 2,
   "page": null,
   "no": 626
@@ -51028,7 +51028,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "不符合 3R：分批购买实验动物用于同一实验（题627）——应一次规划、减少总用量。\n不符合 3R：分批购买实验动物用于同一动物实验（应一次性规划、减少动物用量）（627）",
   "version": 2,
   "page": null,
   "no": 627
@@ -51060,7 +51060,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "质量不标准不会导致\"实验动物大批死亡\"（628）\n质量不标准的后果：论文科学性/可行性下降、敏感性与重复性差致动物浪费、生物制品与药品评价不被承认影响出口；不包括\"实验动物大批死亡\"（628）",
   "version": 2,
   "page": null,
   "no": 628
@@ -51092,7 +51092,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "《质量管理办法》不含\"由科技部直接监督管理\"（实行国家和省两级）（629）\n质量检测机构：国家、省两级管理（373、629）",
   "version": 2,
   "page": null,
   "no": 629
@@ -51124,7 +51124,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "上岗考试不含\"实验动物室的设计和建设\"（630）；人员不需掌握\"驯服技能\"（637）",
   "version": 2,
   "page": null,
   "no": 630
@@ -51156,7 +51156,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "猫夏季不发情（631）",
   "version": 2,
   "page": null,
   "no": 631
@@ -51188,7 +51188,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "病毒抵抗力：耐低温、对电磁辐射敏感、多数可存于 50% 甘油；酸碱抵抗力差异大（故\"差异不大\"错误）（632）",
   "version": 2,
   "page": null,
   "no": 632
@@ -51220,7 +51220,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "灭菌方法：热灭菌、冷灭菌、Co⁶⁰ 辐照灭菌；消毒灵不是灭菌方法（633）\n三大灭菌方法：热灭菌法、冷灭菌法、Co⁶⁰ 辐照灭菌法。\"消毒灵\"不是一个灭菌方法（题633）。",
   "version": 2,
   "page": null,
   "no": 633
@@ -51252,7 +51252,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "编号规则：先左后右、先上后下（383）；单一颜色可标 1–10 号（634）",
   "version": 2,
   "page": null,
   "no": 634
@@ -51284,7 +51284,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "常用编号法：染色法、耳缘剪孔法、烙印法；拔毛法不是（635）",
   "version": 2,
   "page": null,
   "no": 635
@@ -51316,7 +51316,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "烙印法是编号法，不能用来除毛（题636）。\n除毛可用拔毛/剃毛/脱毛，烙印法不可（636）",
   "version": 2,
   "page": null,
   "no": 636
@@ -51348,7 +51348,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "上岗考试不含\"实验动物室的设计和建设\"（630）；人员不需掌握\"驯服技能\"（637）",
   "version": 2,
   "page": null,
   "no": 637
@@ -51380,7 +51380,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "人类基因功能最理想模式动物 = 小鼠（437、638）；继人之后第二个开始并完成基因组测序的哺乳类 = 小鼠（639）\n研究人类基因功能最理想的模式动物＝小鼠（题12、13、437、638）。",
   "version": 2,
   "page": null,
   "no": 638
@@ -51412,7 +51412,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠是继人之后第二个开始并完成基因组测序的哺乳类（题10、639）。\n人类基因功能最理想模式动物 = 小鼠（437、638）；继人之后第二个开始并完成基因组测序的哺乳类 = 小鼠（639）",
   "version": 2,
   "page": null,
   "no": 639
@@ -51444,7 +51444,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "ICLAS：1961 年与 WHO 合作，1979 年改名为国际实验动物科学协会（640）",
   "version": 2,
   "page": null,
   "no": 640
@@ -51476,7 +51476,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "《实验动物管理条例》：1988 年经国务院批准、国家科技部第 2 号令，是全国实验动物工作的法律依据与管理准则（641、665）",
   "version": 2,
   "page": null,
   "no": 641
@@ -51508,7 +51508,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "环境/动物因素对结果：种属、品种品系、年龄体重性别都会影响；外形、被毛等不影响（642）",
   "version": 2,
   "page": null,
   "no": 642
@@ -51540,7 +51540,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小动物急性实验常用剪毛法（418）；大动物手术常用剃毛法（419）；急性实验最常用题库另标剃毛法（643，两题口径不一，见第 11 章）",
   "version": 2,
   "page": null,
   "no": 643
@@ -51572,7 +51572,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "非吸入药剂辨析：戊巴比妥钠、硫喷妥钠、1% 盐酸普鲁卡因（644）\n吸入麻醉：最常用乙醚（420），也用氯仿（644）；乙醚易致上呼吸道分泌物增多，可先用阿托品；角膜反射消失、瞳孔突然放大应立即停麻；呼吸停止须抢救而非放弃（385）",
   "version": 2,
   "page": null,
   "no": 644
@@ -51604,7 +51604,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "冠状动脉循环在解剖学、血流动力学上与人相似，高胆固醇饮食易致动脉粥样硬化典型病灶（题645、454）。",
   "version": 2,
   "page": null,
   "no": 645
@@ -51668,7 +51668,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "免疫学研究首选（题75）；结核病诊断与病理首选（题463、647）；镇咳药筛选／平喘药首选（题467、469）。",
   "version": 2,
   "page": null,
   "no": 647
@@ -51700,7 +51700,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "裸鼠特征不含\"寿命极短\"（648）\n裸鼠特征不含\"寿命极短\"（题648）。",
   "version": 2,
   "page": null,
   "no": 648
@@ -51732,7 +51732,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "眼科实验首选（题94）；发热与致热原检查首选（题458、465）；免疫血清制备（题473、649）。",
   "version": 2,
   "page": null,
   "no": 649
@@ -51764,7 +51764,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "有效期 5 年，实行年检制；年检不合格吊销；期满重新申请（363、370、371、650）",
   "version": 2,
   "page": null,
   "no": 650
@@ -51828,7 +51828,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "遗传漂变的成因包括：外来基因组杂交、残余杂合性、DNA 序列突变；\"饲养环境突然改变\"不属于（题652）。\n遗传漂变：残留杂合基因分离形成亚系（493）；成因=外来基因组杂交、残余杂合性、DNA 序列突变；饲养环境突然改变不属于（652）",
   "version": 2,
   "page": null,
   "no": 652
@@ -51860,7 +51860,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "清洁级小鼠无需控制：小鼠细小病毒（653）",
   "version": 2,
   "page": null,
   "no": 653
@@ -51892,7 +51892,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "清洁级大鼠无需控制：鼠痘病毒（654）",
   "version": 2,
   "page": null,
   "no": 654
@@ -51924,7 +51924,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "无菌动物特征（655）：早期生长慢、性成熟晚、产仔少但成活率高、寿命长；消化功能差、肝重下降、解毒能力差、心肾变小；缺乏微生物刺激致免疫发育不良、血清 IgM/IgG 低；盲肠较大（故\"盲肠较小\"是错误描述）",
   "version": 2,
   "page": null,
   "no": 655
@@ -51956,7 +51956,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "气压梯度（高洁净→低洁净）：洁净走廊 > 洁净准备室 > 动物生产区（实验区）> 污物走廊 > 非洁净区（656）",
   "version": 2,
   "page": null,
   "no": 656
@@ -51988,7 +51988,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "雌性小鼠乳腺 5 对（657）",
   "version": 2,
   "page": null,
   "no": 657
@@ -52020,7 +52020,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "寿命：小鼠 1.5–2 年、豚鼠 6 年（658、661）",
   "version": 2,
   "page": null,
   "no": 658
@@ -52052,7 +52052,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体温：小鼠 36.5℃、大鼠 37.5℃、家兔直肠 39.2℃、犬 38.8℃（659–663）",
   "version": 2,
   "page": null,
   "no": 659
@@ -52116,7 +52116,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "寿命：小鼠 1.5–2 年、豚鼠 6 年（658、661）",
   "version": 2,
   "page": null,
   "no": 661
@@ -52180,7 +52180,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体温：小鼠 36.5℃、大鼠 37.5℃、家兔直肠 39.2℃、犬 38.8℃（659–663）",
   "version": 2,
   "page": null,
   "no": 663
@@ -52212,7 +52212,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "各国实验动物学会/类似组织：20 世纪 40 年代先后成立（664）",
   "version": 2,
   "page": null,
   "no": 664
@@ -52244,7 +52244,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "《实验动物管理条例》：1988 年经国务院批准、国家科技部第 2 号令，是全国实验动物工作的法律依据与管理准则（641、665）",
   "version": 2,
   "page": null,
   "no": 665
@@ -52276,7 +52276,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "不负责：质量检测、繁殖新技术研究（666 选\"研究繁殖新技术\"为错项，注意与\"保种新技术\"区分）\n任务：引种/收集/保存品种品系、研究保种新技术、培育新品种品系、为国内外用户提供标准种子（376、666）",
   "version": 2,
   "page": null,
   "no": 666
@@ -52308,7 +52308,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "传播媒介：非生物性=空气/飞沫/尘埃、饲料垫料、饮水水瓶笼具；苍蝇蚊子属于生物性媒介（667）",
   "version": 2,
   "page": null,
   "no": 667
@@ -52340,7 +52340,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "封闭群引种数量：小型啮齿类 ≥25 对，以保持遗传异质性与基因多态性（518、668）",
   "version": 2,
   "page": null,
   "no": 668
@@ -52372,7 +52372,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "繁殖力强的表现：每胎产仔多、对疾病抵抗力强、生长快；\"食欲强\"不算（题669）。",
   "version": 2,
   "page": null,
   "no": 669
@@ -52404,7 +52404,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "生化标记基因检测：近交系小鼠选位于 10 条染色体上的 13 个生化位点（519）；近交系大鼠选 9 个位点（520、670）",
   "version": 2,
   "page": null,
   "no": 670
@@ -52436,7 +52436,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "Russell 与 Bruch 1959 年提出（题671）。\n演出型公式 R=(A+B+C)×D+E：A 种的共同反应、B 品种品系特有反应、C 个体反应、D 环境影响（541）、E 误差；Russell 与 Bruch 1959 年提出\"基因型→表现型→演出型\"（671）",
   "version": 2,
   "page": null,
   "no": 671
@@ -52500,7 +52500,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "饲料灭菌法含高压、熏蒸、辐照；湿热不属于（题673）。\n最佳灭菌：辐照——有效摧毁微生物、无残留、营养破坏极小（587）；饲料灭菌法含高压、熏蒸、辐照，湿热不属于（673）",
   "version": 2,
   "page": null,
   "no": 673
@@ -52532,7 +52532,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "通风系统（674）：感染性设施排风口设病菌吸附装置；室外进/排口设百叶格、风帽或铝板网防雨沙鸟；排风管口应装回阀/防风过滤机组（故\"不应装\"为错误叙述）；顶送、底部对称侧排，不提倡顶送顶排",
   "version": 2,
   "page": null,
   "no": 674
@@ -52564,7 +52564,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "空调系统按空气处理设备设置分三种：集中式、半集中式、局部式；\"半局部式\"不属于（543、675）",
   "version": 2,
   "page": null,
   "no": 675
@@ -52599,7 +52599,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 1
@@ -52634,7 +52634,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "实验动物科学研究范围：实验动物饲育学、实验动物医学、比较医学、动物实验技术（2）",
   "version": 2,
   "page": null,
   "no": 2
@@ -52669,7 +52669,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "实验动物医学：疾病病因/症状/病理/防治、微生物等级标准与检测、微生物对实验的干扰、风险性实验与人畜共患病防治（3）",
   "version": 2,
   "page": null,
   "no": 3
@@ -52704,7 +52704,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 4
@@ -52739,7 +52739,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "实验用动物 ⊃ 实验动物 + 野生动物 + 经济动物 + 观赏动物（5）；实验动物特定含义＝人工培育、遗传背景明确来源清楚、微生物寄生虫人工控制、用于科学实验与检定（15）",
   "version": 2,
   "page": null,
   "no": 5
@@ -52842,7 +52842,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 8
@@ -52910,7 +52910,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 10
@@ -52944,7 +52944,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「废止」不选：3R ＝ 减少 Reduction、替代 Replacement、优化 Refinement，不含废止（单选 626）。",
   "version": 2,
   "page": null,
   "no": 11
@@ -52979,7 +52979,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "反对用动物做实验是愚昧的：动物是人的替代者、\"活的精密仪器\"、疫苗/血清/抗原生产材料、医药质量安全评价的\"天平\"（12）",
   "version": 2,
   "page": null,
   "no": 12
@@ -53013,7 +53013,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「分批购买实验动物用于同一动物实验」不选：违反 3R 的减少原则，应一次性规划、减少动物用量（单选 627 同）。",
   "version": 2,
   "page": null,
   "no": 13
@@ -53047,7 +53047,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「实验动物的大批死亡」不选：质量不标准导致论文科学性下降、敏感重复性差致动物浪费、生物制品药品评价不获承认影响出口，不直接导致大批死亡（单选 628）。",
   "version": 2,
   "page": null,
   "no": 14
@@ -53081,7 +53081,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「人工饲养的动物」不选：实验动物须同时满足人工培育、遗传背景明确来源清楚、微生物寄生虫人工控制、用于科研检定；单纯人工饲养（经济动物、宠物）不够。",
   "version": 2,
   "page": null,
   "no": 15
@@ -53116,7 +53116,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "动物福利五要素：生理 + 环境 + 卫生 + 行为 + 心理；内容包括适当居所、减少伤病、保证表达天性自由、减少恐惧焦虑（16、17）",
   "version": 2,
   "page": null,
   "no": 16
@@ -53151,7 +53151,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "动物福利五要素：生理 + 环境 + 卫生 + 行为 + 心理；内容包括适当居所、减少伤病、保证表达天性自由、减少恐惧焦虑（16、17）",
   "version": 2,
   "page": null,
   "no": 17
@@ -53185,7 +53185,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「由科技部直接进行监督管理」不选：质量实行国家和省两级监督管理（单选 629）。",
   "version": 2,
   "page": null,
   "no": 18
@@ -53219,7 +53219,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「动物生产管理中心」不选：质量保证体系＝国家和地方质量检测中心 + 国家种子中心 + 有关法令规章，没有这一机构。",
   "version": 2,
   "page": null,
   "no": 19
@@ -53252,7 +53252,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "已建种子中心：国家啮齿类实验动物种子中心北京中心、上海分中心（20）；任务＝引进收集保存品种品系、研究保种新技术、培育新品种品系、为用户提供标准种子（300）；设立条件＝长期保种、技术力量与基础、合格繁育设施与检测仪器、突出保种成果（24）",
   "version": 2,
   "page": null,
   "no": 20
@@ -53285,7 +53285,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "许可证只有两类：生产许可证、使用许可证（21）\n全选高频章节：各动物生物学特性（47 题）、各传染病（21 题）、动物模型与药理（18 题）、概论法规（13 题）、专题动物（13 题）。完整清单见全选题专项文件。",
   "version": 2,
   "page": null,
   "no": 21
@@ -53320,7 +53320,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "持证人员：科技人员、专业管理人员、技术工人、笼器具垫料生产人员（22）；要求＝上岗资格证 + 健康证书、熟悉法规制度、掌握生物学特性与解剖生理、熟练操作技能（357），并了解法规、掌握基本知识、取得上岗资格（25）",
   "version": 2,
   "page": null,
   "no": 22
@@ -53389,7 +53389,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "已建种子中心：国家啮齿类实验动物种子中心北京中心、上海分中心（20）；任务＝引进收集保存品种品系、研究保种新技术、培育新品种品系、为用户提供标准种子（300）；设立条件＝长期保种、技术力量与基础、合格繁育设施与检测仪器、突出保种成果（24）",
   "version": 2,
   "page": null,
   "no": 24
@@ -53423,7 +53423,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「熟练掌握动物繁育技术」不选：从业人员要求的是动物实验操作技能、法规制度、生物学特性（357），繁育技术属生产繁育岗位职责，不是动物实验人员必备项。",
   "version": 2,
   "page": null,
   "no": 25
@@ -53490,7 +53490,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「SPF 动物」不选：SPF 属微生物学控制分级，不是遗传学控制分类；遗传学分类只有近交系、杂交群、封闭群三类（对照 28）。",
   "version": 2,
   "page": null,
   "no": 27
@@ -53524,7 +53524,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「封闭群动物」不选：封闭群是遗传学控制分类（27）；微生物学分级为无菌、清洁、普通（本题选项集未列 SPF，见文末辨析）。",
   "version": 2,
   "page": null,
   "no": 28
@@ -53559,7 +53559,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠近交系：BALB/c、DBA、C57BL/6J、C3H（30）；封闭群：ICR、KM、CFW、NIH（32）",
   "version": 2,
   "page": null,
   "no": 30
@@ -53627,7 +53627,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠近交系：BALB/c、DBA、C57BL/6J、C3H（30）；封闭群：ICR、KM、CFW、NIH（32）",
   "version": 2,
   "page": null,
   "no": 32
@@ -53662,7 +53662,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "应用：小鼠＝安全毒性试验、生物效应与药物效价、药物筛选、微生物寄生虫病研究（33）；大鼠＝生理、营养、药物、肿瘤研究（39）",
   "version": 2,
   "page": null,
   "no": 33
@@ -53695,7 +53695,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判断大鼠已交配：阴道涂片、阴道栓检查（34）；雌鼠可接受交配＝发情前期 + 发情期（35）",
   "version": 2,
   "page": null,
   "no": 34
@@ -53728,7 +53728,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "判断大鼠已交配：阴道涂片、阴道栓检查（34）；雌鼠可接受交配＝发情前期 + 发情期（35）",
   "version": 2,
   "page": null,
   "no": 35
@@ -53763,7 +53763,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "毛色：小鼠白/鼠灰/黑/棕（36），大鼠白/棕/黑/黄（40）",
   "version": 2,
   "page": null,
   "no": 36
@@ -53798,7 +53798,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "大鼠近交系：ACI、SHR、F344、BN（37）；封闭群：Wistar、SD、Long-Evans、Brown-Norway（38）",
   "version": 2,
   "page": null,
   "no": 37
@@ -53833,7 +53833,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "大鼠近交系：ACI、SHR、F344、BN（37）；封闭群：Wistar、SD、Long-Evans、Brown-Norway（38）",
   "version": 2,
   "page": null,
   "no": 38
@@ -53868,7 +53868,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "应用：小鼠＝安全毒性试验、生物效应与药物效价、药物筛选、微生物寄生虫病研究（33）；大鼠＝生理、营养、药物、肿瘤研究（39）",
   "version": 2,
   "page": null,
   "no": 39
@@ -53903,7 +53903,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "毛色：小鼠白/鼠灰/黑/棕（36），大鼠白/棕/黑/黄（40）",
   "version": 2,
   "page": null,
   "no": 40
@@ -54004,7 +54004,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "外貌：头大、颈短、耳圆、无尾（43）；毛色白花/黑花/两色/沙色（45）",
   "version": 2,
   "page": null,
   "no": 43
@@ -54037,7 +54037,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体内不能合成 VitC：豚鼠、猕猴（44、248、323）；豚鼠须完全从外界补给，且温度波动要小、环境清洁干燥、饲料新鲜少更换（46）",
   "version": 2,
   "page": null,
   "no": 44
@@ -54072,7 +54072,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "外貌：头大、颈短、耳圆、无尾（43）；毛色白花/黑花/两色/沙色（45）",
   "version": 2,
   "page": null,
   "no": 45
@@ -54107,7 +54107,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体内不能合成 VitC：豚鼠、猕猴（44、248、323）；豚鼠须完全从外界补给，且温度波动要小、环境清洁干燥、饲料新鲜少更换（46）",
   "version": 2,
   "page": null,
   "no": 46
@@ -54142,7 +54142,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "应用：免疫学、血清学诊断、营养学、药理学（47）；不适宜作实验动物：秘鲁种、阿比西尼亚种、安哥拉种（英国种可用）（48）\n全选高频章节：各动物生物学特性（47 题）、各传染病（21 题）、动物模型与药理（18 题）、概论法规（13 题）、专题动物（13 题）。完整清单见全选题专项文件。",
   "version": 2,
   "page": null,
   "no": 47
@@ -54245,7 +54245,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 50
@@ -54280,7 +54280,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "有颊囊：猕猴、地鼠（83）；地鼠、大鼠、兔、豚鼠均为全年多发情（52）",
   "version": 2,
   "page": null,
   "no": 52
@@ -54315,7 +54315,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "中国地鼠近交系：A/GY F42、C/GY F17、8Aa/GY、B/GY F39（53）；金黄地鼠应用＝肿瘤、传染病、组织移植（不含糖尿病）（54）",
   "version": 2,
   "page": null,
   "no": 53
@@ -54349,7 +54349,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「糖尿病的研究」不选：金黄地鼠用于肿瘤、传染病、组织移植；易产生真性糖尿病、适合作糖尿病研究的是中国地鼠（单选 461）。",
   "version": 2,
   "page": null,
   "no": 54
@@ -54417,7 +54417,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "兔：草食、食粪癖、喜安静清洁干燥凉爽、耐冷不耐热（56）；散热靠耳 + 呼吸（63）；刺激性排卵（兔、猫，57）、假妊娠（地鼠、兔，59）、换毛（兔、猫，58）；常用品种大耳白、新西兰、青紫兰、中国本兔（64）；应用＝免疫学/急性实验、药品生物制品检定、胆固醇代谢与动脉粥样硬化、皮肤眼科（65）",
   "version": 2,
   "page": null,
   "no": 56
@@ -54551,7 +54551,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 60
@@ -54586,7 +54586,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 61
@@ -54619,7 +54619,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "杂食性：小型猪、猕猴（320）；草食性：豚鼠、兔、鼠兔、长爪沙鼠（62、95）",
   "version": 2,
   "page": null,
   "no": 62
@@ -54652,7 +54652,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "兔：草食、食粪癖、喜安静清洁干燥凉爽、耐冷不耐热（56）；散热靠耳 + 呼吸（63）；刺激性排卵（兔、猫，57）、假妊娠（地鼠、兔，59）、换毛（兔、猫，58）；常用品种大耳白、新西兰、青紫兰、中国本兔（64）；应用＝免疫学/急性实验、药品生物制品检定、胆固醇代谢与动脉粥样硬化、皮肤眼科（65）",
   "version": 2,
   "page": null,
   "no": 63
@@ -54687,7 +54687,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "兔：草食、食粪癖、喜安静清洁干燥凉爽、耐冷不耐热（56）；散热靠耳 + 呼吸（63）；刺激性排卵（兔、猫，57）、假妊娠（地鼠、兔，59）、换毛（兔、猫，58）；常用品种大耳白、新西兰、青紫兰、中国本兔（64）；应用＝免疫学/急性实验、药品生物制品检定、胆固醇代谢与动脉粥样硬化、皮肤眼科（65）",
   "version": 2,
   "page": null,
   "no": 64
@@ -54722,7 +54722,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "兔：草食、食粪癖、喜安静清洁干燥凉爽、耐冷不耐热（56）；散热靠耳 + 呼吸（63）；刺激性排卵（兔、猫，57）、假妊娠（地鼠、兔，59）、换毛（兔、猫，58）；常用品种大耳白、新西兰、青紫兰、中国本兔（64）；应用＝免疫学/急性实验、药品生物制品检定、胆固醇代谢与动脉粥样硬化、皮肤眼科（65）",
   "version": 2,
   "page": null,
   "no": 65
@@ -54790,7 +54790,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "犬：反应灵敏适应性强、视力差、几乎无汗腺、喜肉脂啃骨（67）；四种神经类型＝多血质/粘液质/胆汁质/忧郁质（68）；春秋季单发情（69、75），发情期分发情前期与发情期（71）；有呕吐反射、红绿色盲（324 把\"红绿信号作条件刺激\"列为不正确项）；适用失血性休克、条件反射（324 B 正确）",
   "version": 2,
   "page": null,
   "no": 67
@@ -54825,7 +54825,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "犬：反应灵敏适应性强、视力差、几乎无汗腺、喜肉脂啃骨（67）；四种神经类型＝多血质/粘液质/胆汁质/忧郁质（68）；春秋季单发情（69、75），发情期分发情前期与发情期（71）；有呕吐反射、红绿色盲（324 把\"红绿信号作条件刺激\"列为不正确项）；适用失血性休克、条件反射（324 B 正确）",
   "version": 2,
   "page": null,
   "no": 68
@@ -54858,7 +54858,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "犬：反应灵敏适应性强、视力差、几乎无汗腺、喜肉脂啃骨（67）；四种神经类型＝多血质/粘液质/胆汁质/忧郁质（68）；春秋季单发情（69、75），发情期分发情前期与发情期（71）；有呕吐反射、红绿色盲（324 把\"红绿信号作条件刺激\"列为不正确项）；适用失血性休克、条件反射（324 B 正确）",
   "version": 2,
   "page": null,
   "no": 69
@@ -54924,7 +54924,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "犬：反应灵敏适应性强、视力差、几乎无汗腺、喜肉脂啃骨（67）；四种神经类型＝多血质/粘液质/胆汁质/忧郁质（68）；春秋季单发情（69、75），发情期分发情前期与发情期（71）；有呕吐反射、红绿色盲（324 把\"红绿信号作条件刺激\"列为不正确项）；适用失血性休克、条件反射（324 B 正确）",
   "version": 2,
   "page": null,
   "no": 71
@@ -54959,7 +54959,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 72
@@ -54994,7 +54994,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 73
@@ -55029,7 +55029,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 74
@@ -55062,7 +55062,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "犬：反应灵敏适应性强、视力差、几乎无汗腺、喜肉脂啃骨（67）；四种神经类型＝多血质/粘液质/胆汁质/忧郁质（68）；春秋季单发情（69、75），发情期分发情前期与发情期（71）；有呕吐反射、红绿色盲（324 把\"红绿信号作条件刺激\"列为不正确项）；适用失血性休克、条件反射（324 B 正确）",
   "version": 2,
   "page": null,
   "no": 75
@@ -55097,7 +55097,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "猫：孤独自由、爪牙尖锐善捕攀、易咳嗽、平衡感好瞬膜敏感（77）；春/秋/冬发情，夏季不发情（78）；视觉敏锐（104）",
   "version": 2,
   "page": null,
   "no": 77
@@ -55131,7 +55131,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「夏季」不选：猫夏季不发情（单选 631），发情季节为春、秋、冬。",
   "version": 2,
   "page": null,
   "no": 78
@@ -55166,7 +55166,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 79
@@ -55201,7 +55201,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 80
@@ -55269,7 +55269,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "猕猴：妊娠判断靠体征、月经、激素检查、乳头变化（82）；应用同猫（84）",
   "version": 2,
   "page": null,
   "no": 82
@@ -55302,7 +55302,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "有颊囊：猕猴、地鼠（83）；地鼠、大鼠、兔、豚鼠均为全年多发情（52）",
   "version": 2,
   "page": null,
   "no": 83
@@ -55405,7 +55405,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小型猪：温驯易调教、喜群居嗅觉灵敏、爱乱拱、对温湿度敏感（86）；国内品系＝西双版纳近交系小耳猪、贵州小型香猪、广西巴马、五指山（88）；国外＝埃塞克斯、科西嘉、oh mini、Clawn mini（89）",
   "version": 2,
   "page": null,
   "no": 86
@@ -55440,7 +55440,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 87
@@ -55475,7 +55475,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小型猪：温驯易调教、喜群居嗅觉灵敏、爱乱拱、对温湿度敏感（86）；国内品系＝西双版纳近交系小耳猪、贵州小型香猪、广西巴马、五指山（88）；国外＝埃塞克斯、科西嘉、oh mini、Clawn mini（89）",
   "version": 2,
   "page": null,
   "no": 88
@@ -55510,7 +55510,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小型猪：温驯易调教、喜群居嗅觉灵敏、爱乱拱、对温湿度敏感（86）；国内品系＝西双版纳近交系小耳猪、贵州小型香猪、广西巴马、五指山（88）；国外＝埃塞克斯、科西嘉、oh mini、Clawn mini（89）",
   "version": 2,
   "page": null,
   "no": 89
@@ -55545,7 +55545,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "豚鼠别名：荷兰猪、天竺鼠、海猪；\"黄耗子\"指长爪沙鼠（90、314）\n长爪沙鼠别名：长爪沙土鼠、黄耗子、沙耗子、蒙古沙鼠（90）；哺乳纲啮齿目仓鼠科（91）；小型草食、全年多发情、成年易咬斗、神经质（92）；应用＝细菌病毒寄生虫、脑神经病肿瘤、内分泌、代谢病（93）",
   "version": 2,
   "page": null,
   "no": 90
@@ -55579,7 +55579,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「食肉目」不选：长爪沙鼠是哺乳纲、啮齿目、仓鼠科，不是食肉目。",
   "version": 2,
   "page": null,
   "no": 91
@@ -55614,7 +55614,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "长爪沙鼠别名：长爪沙土鼠、黄耗子、沙耗子、蒙古沙鼠（90）；哺乳纲啮齿目仓鼠科（91）；小型草食、全年多发情、成年易咬斗、神经质（92）；应用＝细菌病毒寄生虫、脑神经病肿瘤、内分泌、代谢病（93）",
   "version": 2,
   "page": null,
   "no": 92
@@ -55649,7 +55649,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "长爪沙鼠别名：长爪沙土鼠、黄耗子、沙耗子、蒙古沙鼠（90）；哺乳纲啮齿目仓鼠科（91）；小型草食、全年多发情、成年易咬斗、神经质（92）；应用＝细菌病毒寄生虫、脑神经病肿瘤、内分泌、代谢病（93）",
   "version": 2,
   "page": null,
   "no": 93
@@ -55715,7 +55715,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "鼠兔：换毛在冬、夏（97）；旱獭＝哺乳纲啮齿目松鼠科（98）",
   "version": 2,
   "page": null,
   "no": 97
@@ -55749,7 +55749,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「食肉目」不选：旱獭是哺乳纲、啮齿目、松鼠科。",
   "version": 2,
   "page": null,
   "no": 98
@@ -55782,7 +55782,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "变温动物：鱼、蛇（123、335、370）；冬眠：地鼠、金黄地鼠、青蛙、蟾蜍、旱獭（51、99、107、334）；青蛙蟾蜍有变态现象（109）",
   "version": 2,
   "page": null,
   "no": 99
@@ -55815,7 +55815,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "靠呼吸而非出汗散热：犬、鸡（100）；鸡＝鸟纲鸡形目、无膀胱、正常体温 41.5℃（101、356）",
   "version": 2,
   "page": null,
   "no": 100
@@ -55850,7 +55850,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 102
@@ -55883,7 +55883,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "猫：孤独自由、爪牙尖锐善捕攀、易咳嗽、平衡感好瞬膜敏感（77）；春/秋/冬发情，夏季不发情（78）；视觉敏锐（104）",
   "version": 2,
   "page": null,
   "no": 104
@@ -55917,7 +55917,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「黏液」不选：黏液只是体表覆盖物，不是气体交换结构；鱼靠鳃（主）、皮肤、肺（部分种类）交换气体，且皮肤交换能力有限（对照 370 C）。",
   "version": 2,
   "page": null,
   "no": 105
@@ -55987,7 +55987,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 108
@@ -56020,7 +56020,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "变温动物：鱼、蛇（123、335、370）；冬眠：地鼠、金黄地鼠、青蛙、蟾蜍、旱獭（51、99、107、334）；青蛙蟾蜍有变态现象（109）",
   "version": 2,
   "page": null,
   "no": 109
@@ -56053,7 +56053,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "多胃反刍：牛、绵羊；单胃草食：马、兔（110、111、113、119、121）",
   "version": 2,
   "page": null,
   "no": 110
@@ -56086,7 +56086,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "多胃反刍：牛、绵羊；单胃草食：马、兔（110、111、113、119、121）",
   "version": 2,
   "page": null,
   "no": 111
@@ -56119,7 +56119,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "多胃反刍：牛、绵羊；单胃草食：马、兔（110、111、113、119、121）",
   "version": 2,
   "page": null,
   "no": 113
@@ -56153,7 +56153,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「马」不选：马是奇蹄目（112）；偶蹄目为牛、羊、猪/小型猪（319）。",
   "version": 2,
   "page": null,
   "no": 116
@@ -56188,7 +56188,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "牛：反刍采食量大、睡眠短、耐寒不耐热、有补偿性生长（117）；性情急、记忆力好、对抗原敏感、消化系统特殊（马，118）",
   "version": 2,
   "page": null,
   "no": 117
@@ -56223,7 +56223,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 118
@@ -56258,7 +56258,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 120
@@ -56291,7 +56291,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "多胃反刍：牛、绵羊；单胃草食：马、兔（110、111、113、119、121）",
   "version": 2,
   "page": null,
   "no": 121
@@ -56326,7 +56326,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 122
@@ -56359,7 +56359,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "变温动物：鱼、蛇（123、335、370）；冬眠：地鼠、金黄地鼠、青蛙、蟾蜍、旱獭（51、99、107、334）；青蛙蟾蜍有变态现象（109）",
   "version": 2,
   "page": null,
   "no": 123
@@ -56394,7 +56394,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 124
@@ -56428,7 +56428,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「对一般的抗生素和作用于微生物代谢途径的药物敏感」错误：病毒无完整酶系统、无核糖体与 tRNA，抗生素对病毒无效。",
   "version": 2,
   "page": null,
   "no": 125
@@ -56497,7 +56497,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "实验动物病毒分 4 类：人畜共患病原、烈性传染病病原、动物主要传染病病原、污染生物制剂的病原（127）",
   "version": 2,
   "page": null,
   "no": 127
@@ -56532,7 +56532,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "确诊病毒存在：查包涵体、接种动物/鸡胚/细胞、荧光抗体或免疫电镜、血清学方法（128）",
   "version": 2,
   "page": null,
   "no": 128
@@ -56566,7 +56566,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「霉菌」不选：霉菌属真菌，不是细菌；细菌形态只分球菌、杆菌、螺旋菌。",
   "version": 2,
   "page": null,
   "no": 129
@@ -56599,7 +56599,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "细菌形态分球菌、杆菌、螺旋菌（霉菌是真菌）（129）；生长需氧气 + 二氧化碳（130）",
   "version": 2,
   "page": null,
   "no": 130
@@ -56634,7 +56634,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "流行强度带来的危害：携带人畜共患病、烈性传染病毁群、全群带毒难净化反复爆发、干扰实验结果（131、307）",
   "version": 2,
   "page": null,
   "no": 131
@@ -56668,7 +56668,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「传染锁链」不选：流行三环节＝传染源、传播途径、易感动物；\"传染锁链\"是编造的干扰词。",
   "version": 2,
   "page": null,
   "no": 132
@@ -56701,7 +56701,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "传染源＝患病动物 + 外表健康带菌动物；污染垫料饲料、空气属传播媒介/途径（133）",
   "version": 2,
   "page": null,
   "no": 133
@@ -56736,7 +56736,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "流行强度形式：散发性、地方流行性、流行性、爆发（134）；另一题从\"流行范围、传播速度、发病率高低、病例间联系程度\"四维度描述（329）——两题口径不同，都按原书全选",
   "version": 2,
   "page": null,
   "no": 134
@@ -56770,7 +56770,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「交配、舔咬等」不选：这是水平（直接接触）传播；垂直传播专指经胎盘、经卵、经产道。",
   "version": 2,
   "page": null,
   "no": 135
@@ -56804,7 +56804,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「药物无效」错误：不接种疫苗、不用药的原因不是药没用，而是①干扰实验结果使实验无效 ②成为潜在传染源 ③经济上不合算。",
   "version": 2,
   "page": null,
   "no": 136
@@ -56838,7 +56838,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「消毒灵」不选：消毒灵是消毒剂，属消毒范畴（138 化学药液浸泡）；灭菌方法为热灭菌、冷灭菌、Co⁶⁰ 辐照灭菌（单选 633 同）。",
   "version": 2,
   "page": null,
   "no": 137
@@ -56873,7 +56873,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "消毒（全选）：化学药液浸泡、清洗、熏蒸、热消毒（138）",
   "version": 2,
   "page": null,
   "no": 138
@@ -56908,7 +56908,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 139
@@ -56943,7 +56943,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 140
@@ -56978,7 +56978,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 141
@@ -57012,7 +57012,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「皮肤型」不选：淋巴细胞性脉络丛脑膜炎分大脑型、内脏型、迟发型；\"皮肤型\"是鼠痘的临床型（140 C）。",
   "version": 2,
   "page": null,
   "no": 142
@@ -57047,7 +57047,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 143
@@ -57081,7 +57081,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「嗜肺型肝炎病毒可引起肺坏死」错误：鼠肝炎病毒只分嗜神经型（中枢坏死）、嗜肠型（肠内壁损伤）、嗜肝型（肝坏死）三型，无嗜肺型。",
   "version": 2,
   "page": null,
   "no": 144
@@ -57116,7 +57116,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 145
@@ -57151,7 +57151,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 146
@@ -57186,7 +57186,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 147
@@ -57254,7 +57254,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 149
@@ -57321,7 +57321,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「极度喜饮水」错误：狂犬病典型表现是恐水、吞咽肌痉挛致饮水困难，不是喜饮水；另伴极度兴奋狂躁、麻痹、非化脓性脑炎。",
   "version": 2,
   "page": null,
   "no": 151
@@ -57455,7 +57455,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 155
@@ -57489,7 +57489,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「荧光」不选：犬病毒性肝炎抗体检测用补体结合反应、ELISA、间接血凝；荧光抗体法是犬瘟热的血清学诊断（147），属张冠李戴。",
   "version": 2,
   "page": null,
   "no": 156
@@ -57557,7 +57557,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 158
@@ -57592,7 +57592,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 159
@@ -57626,7 +57626,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「不同性别的猴感染 B 病毒有差异」不选：不同年龄、性别的猴均可感染，无性别差异（B 项）；差异体现在野生猴阳性率高于自繁猴、随年龄阳性率上升。",
   "version": 2,
   "page": null,
   "no": 160
@@ -57660,7 +57660,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「大多数猴临床症状明显」错误：猴 B 病毒感染大多症状不明显/隐性，仅见口腔或皮肤水泡溃疡、鼻内少量粘液脓性分泌物，常并发结膜炎腹泻。",
   "version": 2,
   "page": null,
   "no": 161
@@ -57695,7 +57695,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 162
@@ -57730,7 +57730,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "沙门氏菌：流行病学、临床均全选（163、164）；最常见＝鼠伤寒、肠炎沙门菌（331）",
   "version": 2,
   "page": null,
   "no": 163
@@ -57765,7 +57765,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "沙门氏菌：流行病学、临床均全选（163、164）；最常见＝鼠伤寒、肠炎沙门菌（331）",
   "version": 2,
   "page": null,
   "no": 164
@@ -57799,7 +57799,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「与气候、饲料等因素及饲养管理和卫生条件无关」错误：泰泽氏病恰恰密切相关，幼龄初断乳动物感染最重、死亡率最高，故 A 是反向错项。",
   "version": 2,
   "page": null,
   "no": 165
@@ -57834,7 +57834,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "布氏杆菌：全选（166）；巴氏杆菌＝鼻腔炎副鼻腔炎、肺炎、嗜肺巴氏致鼠肺炎中耳炎结膜炎皮下溃疡，无神经性疾病（167）",
   "version": 2,
   "page": null,
   "no": 166
@@ -57868,7 +57868,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「神经性疾病」错误：巴氏杆菌病表现为严重鼻腔炎/副鼻腔炎、肺炎，嗜肺巴氏杆菌致小鼠大鼠肺炎、中耳炎、结膜炎、皮下溃疡，不侵犯神经。",
   "version": 2,
   "page": null,
   "no": 167
@@ -57902,7 +57902,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「营养要求不高，生长速度快」错误：支原体恰恰营养要求高、生长缓慢，这也是它培养分离困难的原因。",
   "version": 2,
   "page": null,
   "no": 168
@@ -57937,7 +57937,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "支原体：能独立生活的最小微生物、可通过细胞滤器、无细胞壁高度多形；营养要求高、生长慢（168 D 错）；流行病学全选（169）；影响＝生殖产科、肿瘤/生殖生物/基因剔除研究、关节炎支原体侵袭大鼠，不造成大量死亡（170）；易经胎盘传播（327）；常见易感种＝肺支原体、溶神经支原体、关节炎支原体（无生殖支原体）（332）",
   "version": 2,
   "page": null,
   "no": 169
@@ -57971,7 +57971,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「动物大量死亡，实验中断」不选：支原体多隐性/慢性感染，主要影响生殖产科、肿瘤与基因剔除研究、致大鼠多发性关节炎，不以大批死亡为特征。",
   "version": 2,
   "page": null,
   "no": 170
@@ -58005,7 +58005,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「人不可感染」错误：肺炎克雷伯杆菌可感染人（条件致病/人畜共患），A 与事实相反。",
   "version": 2,
   "page": null,
   "no": 171
@@ -58040,7 +58040,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "肺炎克雷伯杆菌：人可感染（A 错）、散发或地方流行春秋季、存在于土壤水农产品、经呼吸道为主兼肠道（171）；临床全选（172）",
   "version": 2,
   "page": null,
   "no": 172
@@ -58074,7 +58074,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「呈散发或地方性流行」不选：这是肺炎克雷伯杆菌病的流行特点（171 B），不是志贺氏菌病；志贺氏菌病特点是对人致病、经消化道、发病猕猴与带菌者为传染源。",
   "version": 2,
   "page": null,
   "no": 173
@@ -58109,7 +58109,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "结核病防控全选：检疫隔离、每年 2–4 次预防性消毒、结核菌素全群检疫、犬猫肉制品煮沸牛乳巴氏消毒（174）",
   "version": 2,
   "page": null,
   "no": 174
@@ -58143,7 +58143,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「支气管波氏杆菌」不选：规范菌名是支气管败血波氏杆菌（D），另两种为百日咳、副百日咳波氏杆菌；A 是少字的编造名。",
   "version": 2,
   "page": null,
   "no": 175
@@ -58178,7 +58178,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "支气管败血波氏杆菌：病原＝百日咳、副百日咳、支气管败血波氏杆菌（无\"支气管波氏杆菌\"）（175）；临床与防控全选（176、177）",
   "version": 2,
   "page": null,
   "no": 176
@@ -58213,7 +58213,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "支气管败血波氏杆菌：病原＝百日咳、副百日咳、支气管败血波氏杆菌（无\"支气管波氏杆菌\"）（175）；临床与防控全选（176、177）",
   "version": 2,
   "page": null,
   "no": 177
@@ -58247,7 +58247,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「各品种间无差异」错误：绝对化概括。ABC 限定的是\"专性感染大、小鼠，不分年龄性别品系\"这一易感范围，不能推出跨品种无差异的结论。",
   "version": 2,
   "page": null,
   "no": 178
@@ -58282,7 +58282,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "棒状杆菌：隐性感染、免疫下降时急性爆发、专染大/小鼠不分年龄性别品系（178）；临床全选（179）；防控＝控制环境、屏障系统、清洁级以上动物，不做定期预防治疗（180）",
   "version": 2,
   "page": null,
   "no": 179
@@ -58316,7 +58316,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「对动物进行定期预防治疗」不选：棒状杆菌隐性感染，防控靠控制环境、屏障系统、清洁级以上动物；定期药物预防会干扰实验结果（136）。",
   "version": 2,
   "page": null,
   "no": 180
@@ -58349,7 +58349,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "真菌：按形态分酵母样真菌 + 丝状真菌（霉菌）（181）；最常见致病两类＝浅部真菌 + 深部真菌（182）；毒素影响＝直接影响 + 污染食物饲料间接影响（183）；实验动物真菌病＝皮肤真菌感染 + 组织胞浆菌感染（191）；皮肤病原＝须发癣、小孢子菌（192）；组织胞浆菌确诊＝荧光抗体查咽喉分泌物、培养分离鉴定（193）",
   "version": 2,
   "page": null,
   "no": 181
@@ -58382,7 +58382,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "真菌：按形态分酵母样真菌 + 丝状真菌（霉菌）（181）；最常见致病两类＝浅部真菌 + 深部真菌（182）；毒素影响＝直接影响 + 污染食物饲料间接影响（183）；实验动物真菌病＝皮肤真菌感染 + 组织胞浆菌感染（191）；皮肤病原＝须发癣、小孢子菌（192）；组织胞浆菌确诊＝荧光抗体查咽喉分泌物、培养分离鉴定（193）",
   "version": 2,
   "page": null,
   "no": 182
@@ -58415,7 +58415,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "真菌：按形态分酵母样真菌 + 丝状真菌（霉菌）（181）；最常见致病两类＝浅部真菌 + 深部真菌（182）；毒素影响＝直接影响 + 污染食物饲料间接影响（183）；实验动物真菌病＝皮肤真菌感染 + 组织胞浆菌感染（191）；皮肤病原＝须发癣、小孢子菌（192）；组织胞浆菌确诊＝荧光抗体查咽喉分泌物、培养分离鉴定（193）",
   "version": 2,
   "page": null,
   "no": 183
@@ -58580,7 +58580,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "成虫与幼虫寄生不同宿主 → 终末宿主 + 中间宿主（188）；啮齿类（大鼠、小鼠）常作中间宿主成为传播媒介（194）",
   "version": 2,
   "page": null,
   "no": 188
@@ -58613,7 +58613,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "感染来源＝垫料/水/饲料 + 传播媒介（189）；综合防治＝驱虫 + 环境卫生 + 严格管理制度（190、212 的\"消除传染源 + 切断传播途径\"）",
   "version": 2,
   "page": null,
   "no": 189
@@ -58646,7 +58646,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "感染来源＝垫料/水/饲料 + 传播媒介（189）；综合防治＝驱虫 + 环境卫生 + 严格管理制度（190、212 的\"消除传染源 + 切断传播途径\"）",
   "version": 2,
   "page": null,
   "no": 190
@@ -58679,7 +58679,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "真菌：按形态分酵母样真菌 + 丝状真菌（霉菌）（181）；最常见致病两类＝浅部真菌 + 深部真菌（182）；毒素影响＝直接影响 + 污染食物饲料间接影响（183）；实验动物真菌病＝皮肤真菌感染 + 组织胞浆菌感染（191）；皮肤病原＝须发癣、小孢子菌（192）；组织胞浆菌确诊＝荧光抗体查咽喉分泌物、培养分离鉴定（193）",
   "version": 2,
   "page": null,
   "no": 191
@@ -58712,7 +58712,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "真菌：按形态分酵母样真菌 + 丝状真菌（霉菌）（181）；最常见致病两类＝浅部真菌 + 深部真菌（182）；毒素影响＝直接影响 + 污染食物饲料间接影响（183）；实验动物真菌病＝皮肤真菌感染 + 组织胞浆菌感染（191）；皮肤病原＝须发癣、小孢子菌（192）；组织胞浆菌确诊＝荧光抗体查咽喉分泌物、培养分离鉴定（193）",
   "version": 2,
   "page": null,
   "no": 192
@@ -58745,7 +58745,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "真菌：按形态分酵母样真菌 + 丝状真菌（霉菌）（181）；最常见致病两类＝浅部真菌 + 深部真菌（182）；毒素影响＝直接影响 + 污染食物饲料间接影响（183）；实验动物真菌病＝皮肤真菌感染 + 组织胞浆菌感染（191）；皮肤病原＝须发癣、小孢子菌（192）；组织胞浆菌确诊＝荧光抗体查咽喉分泌物、培养分离鉴定（193）",
   "version": 2,
   "page": null,
   "no": 193
@@ -58778,7 +58778,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "成虫与幼虫寄生不同宿主 → 终末宿主 + 中间宿主（188）；啮齿类（大鼠、小鼠）常作中间宿主成为传播媒介（194）",
   "version": 2,
   "page": null,
   "no": 194
@@ -58811,7 +58811,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "蠕虫诊断＝生前诊断 + 死后诊断（195）；死后诊断手段＝全身性蠕虫学剖解法 + 个别脏器剖解法（196）",
   "version": 2,
   "page": null,
   "no": 195
@@ -58844,7 +58844,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "蠕虫诊断＝生前诊断 + 死后诊断（195）；死后诊断手段＝全身性蠕虫学剖解法 + 个别脏器剖解法（196）",
   "version": 2,
   "page": null,
   "no": 196
@@ -58877,7 +58877,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "血液原虫＝伊氏锥虫、焦虫、住白细胞虫（197）；粪便原虫查球虫卵囊、结肠小袋虫（198）",
   "version": 2,
   "page": null,
   "no": 197
@@ -58910,7 +58910,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "血液原虫＝伊氏锥虫、焦虫、住白细胞虫（197）；粪便原虫查球虫卵囊、结肠小袋虫（198）",
   "version": 2,
   "page": null,
   "no": 198
@@ -58943,7 +58943,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "弓形虫：传染源＝患病动物 + 带虫动物（199）；小鼠、地鼠最敏感（200）；诊断＝病原学 + 血清学（201）；治疗＝磺胺类 + 抗菌增效剂（202）",
   "version": 2,
   "page": null,
   "no": 199
@@ -58976,7 +58976,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "弓形虫：传染源＝患病动物 + 带虫动物（199）；小鼠、地鼠最敏感（200）；诊断＝病原学 + 血清学（201）；治疗＝磺胺类 + 抗菌增效剂（202）",
   "version": 2,
   "page": null,
   "no": 200
@@ -59009,7 +59009,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "弓形虫：传染源＝患病动物 + 带虫动物（199）；小鼠、地鼠最敏感（200）；诊断＝病原学 + 血清学（201）；治疗＝磺胺类 + 抗菌增效剂（202）",
   "version": 2,
   "page": null,
   "no": 201
@@ -59042,7 +59042,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "弓形虫：传染源＝患病动物 + 带虫动物（199）；小鼠、地鼠最敏感（200）；诊断＝病原学 + 血清学（201）；治疗＝磺胺类 + 抗菌增效剂（202）",
   "version": 2,
   "page": null,
   "no": 202
@@ -59075,7 +59075,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "兔球虫分肠球虫 + 肝球虫（203）",
   "version": 2,
   "page": null,
   "no": 203
@@ -59108,7 +59108,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体外寄生虫＝螨、蚤、虱（204）；引起皮炎脱毛剧痒囊肿瘦弱 + 贫血、繁殖力下降（205）；经接触患病动物、污染用具传播，饲养员可媒介（206）",
   "version": 2,
   "page": null,
   "no": 204
@@ -59141,7 +59141,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体外寄生虫＝螨、蚤、虱（204）；引起皮炎脱毛剧痒囊肿瘦弱 + 贫血、繁殖力下降（205）；经接触患病动物、污染用具传播，饲养员可媒介（206）",
   "version": 2,
   "page": null,
   "no": 205
@@ -59174,7 +59174,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体外寄生虫＝螨、蚤、虱（204）；引起皮炎脱毛剧痒囊肿瘦弱 + 贫血、繁殖力下降（205）；经接触患病动物、污染用具传播，饲养员可媒介（206）",
   "version": 2,
   "page": null,
   "no": 206
@@ -59207,7 +59207,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "疥螨寄生＝皮下、腹股沟及被毛深部（207）；痒螨＝皮肤表面、外耳道（208）；特征症状＝皮肤发炎 + 剧痒、脱毛（209）",
   "version": 2,
   "page": null,
   "no": 207
@@ -59240,7 +59240,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "疥螨寄生＝皮下、腹股沟及被毛深部（207）；痒螨＝皮肤表面、外耳道（208）；特征症状＝皮肤发炎 + 剧痒、脱毛（209）",
   "version": 2,
   "page": null,
   "no": 208
@@ -59273,7 +59273,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "疥螨寄生＝皮下、腹股沟及被毛深部（207）；痒螨＝皮肤表面、外耳道（208）；特征症状＝皮肤发炎 + 剧痒、脱毛（209）",
   "version": 2,
   "page": null,
   "no": 209
@@ -59306,7 +59306,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "血液寄生虫易感＝犬、猫（210）；常见病＝钩虫病、丝虫病（211）",
   "version": 2,
   "page": null,
   "no": 210
@@ -59339,7 +59339,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "血液寄生虫易感＝犬、猫（210）；常见病＝钩虫病、丝虫病（211）",
   "version": 2,
   "page": null,
   "no": 211
@@ -59406,7 +59406,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD【反向题】，A「单一颜色可标记 1－10 号」不选是因为它是正确叙述：题干问\"错误的是\"，BCD（两种只到 20 号、三种只到 30 号、四种到 40 号）才是错项；单选 634 也确认 A 正确。",
   "version": 2,
   "page": null,
   "no": 213
@@ -59440,7 +59440,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「拔毛法」不选：拔毛是除毛方法（215），不是编号方法；编号为染色、耳缘剪孔、烙印。",
   "version": 2,
   "page": null,
   "no": 214
@@ -59474,7 +59474,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「烙印法」不选：烙印法是编号标记法（214、单选 384），不是除毛法；除毛为拔毛、剃毛、脱毛。",
   "version": 2,
   "page": null,
   "no": 215
@@ -59507,7 +59507,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "除毛法：拔毛、剃毛、脱毛（烙印法不是）（215）；剪毛法用于急性实验、大动物慢性手术用剃毛法（216）",
   "version": 2,
   "page": null,
   "no": 216
@@ -59541,7 +59541,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「安定」不选：腹腔/静脉麻醉药为戊巴比妥钠、硫喷妥钠、水合氯醛、氨基甲酸乙酯；安定属镇静安定类，不列入该组麻醉药。",
   "version": 2,
   "page": null,
   "no": 217
@@ -59574,7 +59574,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "口服给药：药物混入饲料饮水自由摄取、可掺肉喂犬；剂量不准确，兔口服不用灌胃针（218）",
   "version": 2,
   "page": null,
   "no": 218
@@ -59607,7 +59607,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "前肢皮下头静脉 / 后肢外侧小隐静脉：豚鼠、犬（219）；豚鼠静脉＝耳缘、前肢头静脉、后肢小隐静脉（无尾静脉）（220）；猪＝耳静脉、颈静脉（221）",
   "version": 2,
   "page": null,
   "no": 219
@@ -59641,7 +59641,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「尾静脉」不选：豚鼠尾极短、无可用尾静脉，静脉注射用耳缘静脉、前肢皮下头静脉、后肢小隐静脉；尾静脉是大小鼠专用（单选 389）。",
   "version": 2,
   "page": null,
   "no": 220
@@ -59674,7 +59674,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "前肢皮下头静脉 / 后肢外侧小隐静脉：豚鼠、犬（219）；豚鼠静脉＝耳缘、前肢头静脉、后肢小隐静脉（无尾静脉）（220）；猪＝耳静脉、颈静脉（221）",
   "version": 2,
   "page": null,
   "no": 221
@@ -59709,7 +59709,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "注射方法四类全选：皮内皮下、肌肉静脉、腹腔、鞘内（222）",
   "version": 2,
   "page": null,
   "no": 222
@@ -59742,7 +59742,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "大小鼠豚鼠皮下＝颈后肩胛间、腹部两侧（223）；兔皮下＝背部、耳根部（224）",
   "version": 2,
   "page": null,
   "no": 223
@@ -59775,7 +59775,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "大小鼠豚鼠皮下＝颈后肩胛间、腹部两侧（223）；兔皮下＝背部、耳根部（224）",
   "version": 2,
   "page": null,
   "no": 224
@@ -59808,7 +59808,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "皮内：脱毛消毒 + 白色桔皮样隆起（不提皮肤、不水平刺入皮下）（225）；兔肌肉＝臀部、腰椎旁、股部（无前肢）（226）",
   "version": 2,
   "page": null,
   "no": 225
@@ -59842,7 +59842,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「前肢肌肉」不选：家兔肌肉注射部位为臀部、腰椎旁、股部，无前肢肌肉。",
   "version": 2,
   "page": null,
   "no": 226
@@ -59877,7 +59877,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "大小鼠采血全选：剪尾、眼眶后静脉丛、股动脉、断头（227）",
   "version": 2,
   "page": null,
   "no": 227
@@ -59911,7 +59911,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「大鼠每次可取血 2ml」错误：剪尾采血属少量多次，小鼠去尾尖 1–2 mm、每次约 0.1 ml，大鼠去尾尖 3–5 mm；2 ml 已接近大鼠一次静脉给药量级（单选 405 为 4 ml），不是剪尾取血量。",
   "version": 2,
   "page": null,
   "no": 228
@@ -59945,7 +59945,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「垂直从内眼角刺入」错误：眼眶后静脉丛采血应斜向/沿眶缘刺入，垂直进针易损伤眼球；小鼠一次 0.2–0.3 ml、大鼠 0.5 ml、可短期重复。",
   "version": 2,
   "page": null,
   "no": 229
@@ -59978,7 +59978,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "犬最常用：前肢内侧皮下头静脉、后肢外侧小隐静脉（230）；猴采血四项全选（231）",
   "version": 2,
   "page": null,
   "no": 230
@@ -60013,7 +60013,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "犬最常用：前肢内侧皮下头静脉、后肢外侧小隐静脉（230）；猴采血四项全选（231）",
   "version": 2,
   "page": null,
   "no": 231
@@ -60047,7 +60047,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「膀胱穿刺法」不选：常用集尿法＝代谢笼、导尿、压迫膀胱；膀胱穿刺属侵入性操作，不列常用法（单选 414/415）。",
   "version": 2,
   "page": null,
   "no": 232
@@ -60082,7 +60082,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "安乐死原则全选：减少痛苦、易操作、保证人员安全、不影响实验结果（233）；常用法＝化学药物、断头、空气栓塞/急性失血（击打法、烙印法不是）（234）",
   "version": 2,
   "page": null,
   "no": 233
@@ -60116,7 +60116,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「击打法、烙印法」不选：烙印法是编号标记法（214、单选 384），根本不是处死法；击打法也不属规范安乐死常用法（233 要求减少痛苦、不影响结果）。",
   "version": 2,
   "page": null,
   "no": 234
@@ -60150,7 +60150,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「年龄、体重和性别」不选：这是一般动物选择因素；肿瘤研究的\"品系选择\"看高癌系、低癌系、是否容易诱发。",
   "version": 2,
   "page": null,
   "no": 235
@@ -60185,7 +60185,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "昼夜节律：体温、血糖、基础代谢率、激素分泌（236）；用药影响因素＝给药途径、制剂、剂量、人与动物剂量换算（237）",
   "version": 2,
   "page": null,
   "no": 236
@@ -60220,7 +60220,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "昼夜节律：体温、血糖、基础代谢率、激素分泌（236）；用药影响因素＝给药途径、制剂、剂量、人与动物剂量换算（237）",
   "version": 2,
   "page": null,
   "no": 237
@@ -60255,7 +60255,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "对照方法全选：空白/实验、标准/配对、组间/历史、正常值对照（238）",
   "version": 2,
   "page": null,
   "no": 238
@@ -60289,7 +60289,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「温、湿度」不选：属环境（非生物）因素，不是实验技术因素；技术因素为动物选择、手术技巧、给药方法（346 亦把温度列非生物）。",
   "version": 2,
   "page": null,
   "no": 239
@@ -60323,7 +60323,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「健康动物」不选：题干问\"应剔除\"，健康动物正是要保留的；剔除的是怀孕、哺乳、有病动物。",
   "version": 2,
   "page": null,
   "no": 240
@@ -60358,7 +60358,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "环境条件全选：寒冷炎热、光照、通风不良、噪音（241）",
   "version": 2,
   "page": null,
   "no": 241
@@ -60391,7 +60391,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "尿液渗透压：高渗尿在陆地、沙漠动物（242）；草食类尿碱性、粘度高（243），肉食类酸性、特殊臭味（244）",
   "version": 2,
   "page": null,
   "no": 242
@@ -60424,7 +60424,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "尿液渗透压：高渗尿在陆地、沙漠动物（242）；草食类尿碱性、粘度高（243），肉食类酸性、特殊臭味（244）",
   "version": 2,
   "page": null,
   "no": 243
@@ -60457,7 +60457,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "尿液渗透压：高渗尿在陆地、沙漠动物（242）；草食类尿碱性、粘度高（243），肉食类酸性、特殊臭味（244）",
   "version": 2,
   "page": null,
   "no": 244
@@ -60491,7 +60491,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「眼和血管刺激试验」不选：眼刺激/血管刺激常规用家兔（65 家兔用于皮肤、眼科研究）；犬适用于条件反射、甲状旁腺摘除、慢性毒性试验。",
   "version": 2,
   "page": null,
   "no": 245
@@ -60525,7 +60525,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「大鼠耳廓」不选：外周微循环观察用小鼠耳廓、金黄地鼠颊囊、兔耳廓透明窗；大鼠耳廓不列（单选 491 专讲金黄地鼠颊囊）。",
   "version": 2,
   "page": null,
   "no": 246
@@ -60559,7 +60559,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「易激怒」不选：小鼠体型小、易于饲养管理、对外来刺激敏感，性情并不以\"易激怒\"描述（易激怒多指大鼠、猫等）。",
   "version": 2,
   "page": null,
   "no": 247
@@ -60592,7 +60592,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体内不能合成 VitC：豚鼠、猕猴（44、248、323）；豚鼠须完全从外界补给，且温度波动要小、环境清洁干燥、饲料新鲜少更换（46）",
   "version": 2,
   "page": null,
   "no": 248
@@ -60626,7 +60626,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「家兔对人型结核杆菌也敏感」错误：高度易感、作为结核病诊断与病理研究首选的是豚鼠（单选 463），家兔不敏感。",
   "version": 2,
   "page": null,
   "no": 249
@@ -60694,7 +60694,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "吗啡反应（重要对照）：中枢抑制＝犬、兔、猴、人（251 全选）；中枢兴奋＝猫、小鼠（252）",
   "version": 2,
   "page": null,
   "no": 251
@@ -60727,7 +60727,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "吗啡反应（重要对照）：中枢抑制＝犬、兔、猴、人（251 全选）；中枢兴奋＝猫、小鼠（252）",
   "version": 2,
   "page": null,
   "no": 252
@@ -60761,7 +60761,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「以上都不是」不选：人类遗传研究、药物筛选、毒性试验三项均适宜用封闭群，D 自动排除。",
   "version": 2,
   "page": null,
   "no": 253
@@ -60795,7 +60795,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「操作简单」不选：选用近交系是因为结果准确性、重复性、品系内遗传一致性，与操作难易无关。",
   "version": 2,
   "page": null,
   "no": 254
@@ -60830,7 +60830,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "裸鼠特征全选：无毛、先天无胸腺 T 细胞缺失、细胞免疫缺陷、几乎不排斥异体移植物（255）",
   "version": 2,
   "page": null,
   "no": 255
@@ -60931,7 +60931,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 258
@@ -61097,7 +61097,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「以上都不是」不选：豚鼠对化学刺激、机械刺激敏感，且可刺激喉上神经引起咳嗽，三条理由都成立。",
   "version": 2,
   "page": null,
   "no": 263
@@ -61131,7 +61131,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「兔」错误：家兔无呕吐反射（单选 471、多选 265）；有呕吐反射的是犬、猴、猫。",
   "version": 2,
   "page": null,
   "no": 264
@@ -61165,7 +61165,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「鸽」不选：鸽属鸟纲，可经嗉囊反流/呕吐，不属\"无呕吐反射\"动物；无呕吐反射的是兔、豚鼠、小鼠。",
   "version": 2,
   "page": null,
   "no": 265
@@ -61265,7 +61265,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「一般不选做药物的 LD50 实验」错误：封闭群大小鼠正是 LD50 最常用动物（单选 476），D 与事实相反。",
   "version": 2,
   "page": null,
   "no": 268
@@ -61299,7 +61299,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「不耐受疼痛」不选：树鼩的特点恰恰是耐受疼痛——不麻醉切割皮肤、肌肉、硬脑膜也仅大量流涎、无异常行为、很少挣扎（单选 477 同）。",
   "version": 2,
   "page": null,
   "no": 269
@@ -61333,7 +61333,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「哺乳期毒性试验」不选：生殖毒性只有三段——一般生殖毒性、致畸敏感期、围产期毒性（271/272/273 一一对应），无独立\"哺乳期\"试验。",
   "version": 2,
   "page": null,
   "no": 270
@@ -61368,7 +61368,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "一般生殖毒性观察全选：雄性特征生育力、雌性交配力受孕率、死活胎数、胎仔外观内脏骨骼（271）",
   "version": 2,
   "page": null,
   "no": 271
@@ -61402,7 +61402,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「雌性的交配能力」不选：这是一般生殖毒性试验的观察项（271 B）；致畸敏感期观察黄体数/吸收胎数、死活胎数、胎仔外观内脏骨骼异常。",
   "version": 2,
   "page": null,
   "no": 272
@@ -61436,7 +61436,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「胎仔的外观、骨骼畸形」不选：这是致畸敏感期的观察内容（272 D）；围产期观察分娩期长短、子代生存生长发育行为、泌乳情况。",
   "version": 2,
   "page": null,
   "no": 273
@@ -61471,7 +61471,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "长期毒性试验目的全选：蓄积毒性反应及程度、靶器官与损害可逆性、无毒反应剂量、为人用安全剂量提供参考（274）",
   "version": 2,
   "page": null,
   "no": 274
@@ -61506,7 +61506,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 275
@@ -61540,7 +61540,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「青蛙」不选：皮肤病学研究用裸鼠、近交系小鼠、小型猪（单选 481）；青蛙皮肤结构与人差异大。",
   "version": 2,
   "page": null,
   "no": 276
@@ -61575,7 +61575,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "建立模型意义全选（277）；设计原则＝相似性/重复性、可靠性、适用性/可控性、易行性/经济性（278）",
   "version": 2,
   "page": null,
   "no": 277
@@ -61610,7 +61610,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "建立模型意义全选（277）；设计原则＝相似性/重复性、可靠性、适用性/可控性、易行性/经济性（278）",
   "version": 2,
   "page": null,
   "no": 278
@@ -61644,7 +61644,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「对动物质量和环境设施的要求并不重要」错误：保证模型重复性恰恰依赖标准化实验动物与标准化设施（278 设计原则），D 与 ABC 直接对立。",
   "version": 2,
   "page": null,
   "no": 279
@@ -61678,7 +61678,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「疾病的基本病理过程动物模型」不选：按产生原因分类只有诱发性、自发性、生物医学模型；\"基本病理过程模型\"是按疾病范围/系统分的类。",
   "version": 2,
   "page": null,
   "no": 280
@@ -61713,7 +61713,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "诱发性模型四类全选：物理、化学、生物、复合因素（281）；优点＝简单方便、其他因素易控、短时间可复制大量模型（\"有些病不能人工诱发\"是缺点不是优点）（282）",
   "version": 2,
   "page": null,
   "no": 281
@@ -61747,7 +61747,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「有些人类疾病不能用人工方法诱发动物疾病模型」不选：这是诱发性模型的局限/缺点，不是优点；优点为简单方便、其他因素易控、短时间可复制大量模型。",
   "version": 2,
   "page": null,
   "no": 282
@@ -61781,7 +61781,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「种类多」错误：自发性模型的公认缺点正是来源困难、种类有限（单选 426）；优点是排除人为因素、发生发展与人相似、应用价值高。",
   "version": 2,
   "page": null,
   "no": 283
@@ -61816,7 +61816,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "影响模型质量全选：致模因素、动物因素、实验技术因素、环境因素（284）",
   "version": 2,
   "page": null,
   "no": 284
@@ -61850,7 +61850,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「理气药动物模型」不选：理气药属中药理论分类（286 D）；中医症候分类为阴虚、血虚、厥脱症。",
   "version": 2,
   "page": null,
   "no": 285
@@ -61884,7 +61884,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「血虚动物模型」不选：血虚属中医症候分类（285 B）；中药理论分类为泻下药、清热药、理气药动物模型。",
   "version": 2,
   "page": null,
   "no": 286
@@ -61917,7 +61917,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "T 细胞缺陷：裸小鼠、裸大鼠（287）；Beige 是 NK 缺陷、CBA/N 是 B 细胞缺陷",
   "version": 2,
   "page": null,
   "no": 287
@@ -61951,7 +61951,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「AIDS 小鼠」不选：AIDS 是获得性免疫缺陷，不属\"先天性\"；先天免疫缺陷为裸鼠、CBA/N 小鼠、SCID 小鼠。",
   "version": 2,
   "page": null,
   "no": 288
@@ -61985,7 +61985,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「CBA/N 小鼠」不选：CBA/N 仅为单一 B 淋巴细胞缺陷（单选 432），不是联合缺陷；联合免疫缺陷为 SCID、T.NK 细胞缺陷、T.B.NK 三联缺陷小鼠。",
   "version": 2,
   "page": null,
   "no": 289
@@ -62020,7 +62020,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "裸大鼠用于人肿瘤移植优势全选：体形大、血样足、瘤组织足、易外科手术（290）",
   "version": 2,
   "page": null,
   "no": 290
@@ -62053,7 +62053,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "诱发性肿瘤方式＝原位诱发 + 异位诱发（291）；肿瘤叙述正确＝自发肿瘤更接近人、大部分自发模型经人为定向培养、诱发模型因素条件可控（292）",
   "version": 2,
   "page": null,
   "no": 291
@@ -62087,7 +62087,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「以上说法都不正确」不选：自发肿瘤更接近人发病、大部分自发模型经人为定向培养、诱发模型因素条件可控，三项均正确。",
   "version": 2,
   "page": null,
   "no": 292
@@ -62121,7 +62121,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「兔」不选：公认模式动物＝果蝇、线虫、小鼠（单选 436 连大鼠都不算），兔不是。",
   "version": 2,
   "page": null,
   "no": 293
@@ -62156,7 +62156,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "遗传工程模型手段全选：显微注射转基因、基因定位突变、基因化学诱变、放射性诱变（294）",
   "version": 2,
   "page": null,
   "no": 294
@@ -62191,7 +62191,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "转基因动物医学应用全选：免疫学、病毒性疾病、遗传病、肿瘤与心血管疾病（295）",
   "version": 2,
   "page": null,
   "no": 295
@@ -62226,7 +62226,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "学科重要性：现代科技重要组成部分、生命科学基础与条件、衡量国家或单位科研水平标志、新技术革命更需要（296）",
   "version": 2,
   "page": null,
   "no": 296
@@ -62260,7 +62260,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D《北京市实验动物管理条例》不选：题干限定\"由国家科技部颁布\"，北京条例是地方规章（单选 358/641 的国家法规才是）。",
   "version": 2,
   "page": null,
   "no": 298
@@ -62295,7 +62295,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "已设国家检测中心 4 个：中国药品生物制品检定所、中国医学科学院实验动物研究所、上海生物制品研究所、中国农业科学院上海寄生虫研究所（299）",
   "version": 2,
   "page": null,
   "no": 299
@@ -62330,7 +62330,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "已建种子中心：国家啮齿类实验动物种子中心北京中心、上海分中心（20）；任务＝引进收集保存品种品系、研究保种新技术、培育新品种品系、为用户提供标准种子（300）；设立条件＝长期保种、技术力量与基础、合格繁育设施与检测仪器、突出保种成果（24）",
   "version": 2,
   "page": null,
   "no": 300
@@ -62365,7 +62365,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "国内重要网站：Lascn.net、sydw.com、slaccas.com、jsdw.org（301）",
   "version": 2,
   "page": null,
   "no": 301
@@ -62400,7 +62400,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "国家控制标准 4 类：微生物学等级及监测、寄生虫学等级及监测、哺乳类遗传质量控制、配合饲料/环境及设施（302）",
   "version": 2,
   "page": null,
   "no": 302
@@ -62434,7 +62434,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「以上都不是」不选：亚系符号可为数字、培育单位或人的缩写英文名、数字后再加保持者缩写，三种都合法（304 给出实例）。",
   "version": 2,
   "page": null,
   "no": 303
@@ -62468,7 +62468,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「A/HE」不选：亚系符号须为数字、培育单位或人的缩写英文名称、或数字后再加保持者缩写（303）；规范示例为 DBA/1、C57BL/6J、BALB/c，A/HE 不合命名规范。",
   "version": 2,
   "page": null,
   "no": 304
@@ -62502,7 +62502,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「以上说法都不正确」不选：杂交优势、克服近交衰退、遗传均质性近似近交系，三项均成立。",
   "version": 2,
   "page": null,
   "no": 305
@@ -62536,7 +62536,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「以上说法都不正确」不选：外来基因组杂交、残余杂合性、DNA 序列突变，都是遗传漂移成因（单选 652 另确认\"饲养环境突变不是原因\"）。",
   "version": 2,
   "page": null,
   "no": 306
@@ -62571,7 +62571,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "流行强度带来的危害：携带人畜共患病、烈性传染病毁群、全群带毒难净化反复爆发、干扰实验结果（131、307）\n微生物/寄生虫质控理由全选（307）；无菌动物特征全选：生长慢性成熟晚产仔少成活率高寿命长、消化差肝重下降心肾变小、免疫发育不良、盲肠肥大（308）",
   "version": 2,
   "page": null,
   "no": 307
@@ -62606,7 +62606,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "微生物/寄生虫质控理由全选（307）；无菌动物特征全选：生长慢性成熟晚产仔少成活率高寿命长、消化差肝重下降心肾变小、免疫发育不良、盲肠肥大（308）",
   "version": 2,
   "page": null,
   "no": 308
@@ -62641,7 +62641,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "人畜共患寄生虫病全选：弓形虫、囊虫、蛔虫、螨性皮肤瘙痒（309）",
   "version": 2,
   "page": null,
   "no": 309
@@ -62676,7 +62676,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "寄生虫检测方法全选：肉眼/放大镜观察、透明胶带粘取、被毛检查、皮屑刮取（310）",
   "version": 2,
   "page": null,
   "no": 310
@@ -62710,7 +62710,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「小鼠、兔」不选：兔属兔形目（55），不是啮齿目；常用啮齿类为豚鼠地鼠、小鼠大鼠、沙鼠旱獭三组。",
   "version": 2,
   "page": null,
   "no": 311
@@ -62743,7 +62743,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠性周期 4–5 天，分发情前期、发情期、发情后期、静止期（29）；产后发情，可接受交配仅在发情期 + 发情前期（312）",
   "version": 2,
   "page": null,
   "no": 312
@@ -62776,7 +62776,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "雌雄鉴别：雌鼠生殖器与肛门距离短、中间无毛；雄鼠距离长、中间有毛（313）",
   "version": 2,
   "page": null,
   "no": 313
@@ -62810,7 +62810,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「兔」不选：群居性好的是小鼠、大鼠、豚鼠；家兔喜安静、独居性强（56）。",
   "version": 2,
   "page": null,
   "no": 315
@@ -62844,7 +62844,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「豚鼠、兔、犬」不选：使用量由高到低应为小鼠 > 大鼠 > 兔 > 豚鼠 > 犬，C 把豚鼠排在兔之前，顺序颠倒；A/B/D 三个降序片段均成立。",
   "version": 2,
   "page": null,
   "no": 316
@@ -62877,7 +62877,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "妊娠期约 60 天：豚鼠、犬（317）；长短关系＝小鼠 > 地鼠，地鼠 < 豚鼠（322）",
   "version": 2,
   "page": null,
   "no": 317
@@ -62944,7 +62944,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「马」不选：马为奇蹄目（112）；偶蹄目＝小型猪、牛、羊。",
   "version": 2,
   "page": null,
   "no": 319
@@ -62977,7 +62977,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "杂食性：小型猪、猕猴（320）；草食性：豚鼠、兔、鼠兔、长爪沙鼠（62、95）",
   "version": 2,
   "page": null,
   "no": 320
@@ -63012,7 +63012,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "应用全选：甲肝、乙肝、肿瘤与病毒学、胆石症（321）",
   "version": 2,
   "page": null,
   "no": 321
@@ -63045,7 +63045,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "妊娠期约 60 天：豚鼠、犬（317）；长短关系＝小鼠 > 地鼠，地鼠 < 豚鼠（322）",
   "version": 2,
   "page": null,
   "no": 322
@@ -63079,7 +63079,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD【反向题】，B「犬的神经、血液循环系统发达，适用于失血性休克、条件反射等实验研究」是正确叙述：题干问\"不正确的是\"故不选；错的 A（皮肤汗腺发达，实际几乎无汗腺）、C（红绿信号作条件刺激，犬为红绿色盲）、D（消化系统不发达，实际适合消化系统慢性实验）。",
   "version": 2,
   "page": null,
   "no": 324
@@ -63112,7 +63112,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "树鼩：哺乳纲灵长目（325）；不麻醉切割皮肤肌肉硬脑膜也大量流涎、无异常行为、很少挣扎（269）",
   "version": 2,
   "page": null,
   "no": 325
@@ -63147,7 +63147,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "水平传播（326 全选）：空气飞沫、水/食物/垫料、虫媒、经胎盘 —— 注意此处把\"经胎盘\"列入水平传播，与 135/327/328 冲突，见第 11 章",
   "version": 2,
   "page": null,
   "no": 326
@@ -63180,7 +63180,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "支原体：能独立生活的最小微生物、可通过细胞滤器、无细胞壁高度多形；营养要求高、生长慢（168 D 错）；流行病学全选（169）；影响＝生殖产科、肿瘤/生殖生物/基因剔除研究、关节炎支原体侵袭大鼠，不造成大量死亡（170）；易经胎盘传播（327）；常见易感种＝肺支原体、溶神经支原体、关节炎支原体（无生殖支原体）（332）",
   "version": 2,
   "page": null,
   "no": 327
@@ -63215,7 +63215,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 328
@@ -63250,7 +63250,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "流行强度形式：散发性、地方流行性、流行性、爆发（134）；另一题从\"流行范围、传播速度、发病率高低、病例间联系程度\"四维度描述（329）——两题口径不同，都按原书全选",
   "version": 2,
   "page": null,
   "no": 329
@@ -63316,7 +63316,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "沙门氏菌：流行病学、临床均全选（163、164）；最常见＝鼠伤寒、肠炎沙门菌（331）",
   "version": 2,
   "page": null,
   "no": 331
@@ -63351,7 +63351,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "哺乳期约 21 天：小鼠、大鼠、豚鼠、地鼠（333）",
   "version": 2,
   "page": null,
   "no": 333
@@ -63384,7 +63384,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "变温动物：鱼、蛇（123、335、370）；冬眠：地鼠、金黄地鼠、青蛙、蟾蜍、旱獭（51、99、107、334）；青蛙蟾蜍有变态现象（109）",
   "version": 2,
   "page": null,
   "no": 334
@@ -63417,7 +63417,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "变温动物：鱼、蛇（123、335、370）；冬眠：地鼠、金黄地鼠、青蛙、蟾蜍、旱獭（51、99、107、334）；青蛙蟾蜍有变态现象（109）",
   "version": 2,
   "page": null,
   "no": 335
@@ -63451,7 +63451,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「胃肠道」不选：抗生素/磺胺类致肝、胆、肾毒性损伤，不含胃肠道。",
   "version": 2,
   "page": null,
   "no": 336
@@ -63485,7 +63485,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「大鼠」不选：可常规疫苗免疫的是犬、猫、猴；大鼠小鼠等啮齿类实验动物一般不接种（136：疫苗/药物会干扰实验）。",
   "version": 2,
   "page": null,
   "no": 337
@@ -63519,7 +63519,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「将要死亡的动物」不选：隔离针对新引入、患病、可疑感染动物；濒死动物应按安乐死原则处死，不是隔离对象。",
   "version": 2,
   "page": null,
   "no": 338
@@ -63554,7 +63554,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "腹腔：小鼠 ≤1.0、大鼠 ≤2.0、猫 ≤5.0、兔 ≤5.0 ml（339）",
   "version": 2,
   "page": null,
   "no": 339
@@ -63588,7 +63588,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD【反向题】，B「根据不同的实验目的，选用相应的合格实验动物」是条例合规做法：题干问\"不符合\"故不选（单选 362 D 同）；不合规的是保种不用公认品系、进口原种不登记、繁育室与实验室同区同管。",
   "version": 2,
   "page": null,
   "no": 340
@@ -63622,7 +63622,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「必须具备大专以上学历」错误：法规只要求岗位证书、持证上岗、遵守法规熟练规程，无学历硬性规定（单选 365 同）。",
   "version": 2,
   "page": null,
   "no": 341
@@ -63656,7 +63656,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD【反向题】，C「许可证实行年检管理制度」是正确叙述：题干问\"错误的是\"故不选；单选 371 确认年检制，A/B/D（可不提供合格证、各部门共用、期满无需重审）才是错的。",
   "version": 2,
   "page": null,
   "no": 342
@@ -63690,7 +63690,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D 把背景与供体说反了：B10.129-H-12b 的遗传背景是 B10（C57BL/10sn）、基因供体是 129/J、导入 B10 的基因为 H-12b；D 项写成\"背景 129/J、供体 B10\"，正好颠倒（单选 513）。",
   "version": 2,
   "page": null,
   "no": 343
@@ -63723,7 +63723,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "常用比较观察序列：小鼠→大鼠→犬→猴 或 小鼠→大鼠→犬→小型猪（344）",
   "version": 2,
   "page": null,
   "no": 344
@@ -63756,7 +63756,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "公式 R=(A+B+C)×D+E：(A+B+C) 总括为遗传因素，D 为环境因素；A 是种的共同反应、B 是品种品系特有反应（故 345 中 A、B 解释反了）（345、单选 541/671）",
   "version": 2,
   "page": null,
   "no": 345
@@ -63790,7 +63790,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「温度」不选：温度是非生物（理化）因素；生物因素为饲养密度、社会地位、微生物。",
   "version": 2,
   "page": null,
   "no": 346
@@ -63825,7 +63825,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "感染性设施 SOP 全选：一般管理、特殊管理、安全设备、动物实验 SOP（347）",
   "version": 2,
   "page": null,
   "no": 347
@@ -63858,7 +63858,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "解决保护与利用矛盾：寻求替代物/替代方法、科学合理使用并善待动物；不是\"不再允许\"，也不是把二者对立（348）",
   "version": 2,
   "page": null,
   "no": 348
@@ -63892,7 +63892,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「应选用高级别的并符合国家标准的实验动物」错误：原则是选用与实验目的相应等级的合格动物，不是越高越好（单选 447 国内标准清洁级、448 国际 SPF）。",
   "version": 2,
   "page": null,
   "no": 349
@@ -63960,7 +63960,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "人类脱发研究可用：树鼩、稀毛小鼠、裸鼠（353，唯一含 E 选项的 ADE 答案）",
   "version": 2,
   "page": null,
   "no": 353
@@ -64026,7 +64026,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "错项：红细胞有核反而易提取 DNA（355 A 错）；散热不靠流涎（356 D 错）；鸡视力听觉/易惊恐按原书 355 C 为错项（与 357/369 的常识描述注意区分）\n正确叙述：由原鸡驯化仍具飞翔能力四处觅食不停活动；气压改变会引发歇斯底里，SPF/无菌鸡在屏障或隔离器中饲养须重视（355 BD）；正常体温 41.5℃、耐寒怕热无汗腺、无膀胱（356 ABC）；红细胞有核可用于炎症吞噬试验、马立克氏病是疱疹病毒引起的肿瘤病、摘除公鸡睾丸研究雄激素代谢、可作高血脂与动脉粥样硬化模型（362 全选）",
   "version": 2,
   "page": null,
   "no": 355
@@ -64060,7 +64060,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「鸡散热主要靠伸展双翅，流涎」错误：鸡无汗腺、耐寒怕热、无膀胱，散热主要靠呼吸/喘息（多选 100 明说\"靠呼吸而非出汗\"），不流涎。",
   "version": 2,
   "page": null,
   "no": 356
@@ -64095,7 +64095,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "从业人员要求全选：上岗资格证 + 健康证、熟悉法规制度、掌握生物学特性与解剖生理、熟练操作技能（357）\n持证人员：科技人员、专业管理人员、技术工人、笼器具垫料生产人员（22）；要求＝上岗资格证 + 健康证书、熟悉法规制度、掌握生物学特性与解剖生理、熟练操作技能（357），并了解法规、掌握基本知识、取得上岗资格（25）",
   "version": 2,
   "page": null,
   "no": 357
@@ -64129,7 +64129,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「猪瘟疫苗」不选：鸡胚生产小儿麻疹、黄热病、狂犬病疫苗；猪瘟疫苗不属鸡胚疫苗（对照 360/361 的鸡胚疫苗清单）。",
   "version": 2,
   "page": null,
   "no": 359
@@ -64164,7 +64164,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 360
@@ -64199,7 +64199,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "正确叙述：由原鸡驯化仍具飞翔能力四处觅食不停活动；气压改变会引发歇斯底里，SPF/无菌鸡在屏障或隔离器中饲养须重视（355 BD）；正常体温 41.5℃、耐寒怕热无汗腺、无膀胱（356 ABC）；红细胞有核可用于炎症吞噬试验、马立克氏病是疱疹病毒引起的肿瘤病、摘除公鸡睾丸研究雄激素代谢、可作高血脂与动脉粥样硬化模型（362 全选）",
   "version": 2,
   "page": null,
   "no": 362
@@ -64268,7 +64268,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "感染性疫病研究：支原体引起肺炎、关节炎、慢性呼吸道疾病、卵巢炎（366 全选）",
   "version": 2,
   "page": null,
   "no": 366
@@ -64303,7 +64303,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "营养学研究：B 族维生素缺乏、碘缺乏、维生素 D 缺乏、钙磷代谢调节（367 全选）",
   "version": 2,
   "page": null,
   "no": 367
@@ -64337,7 +64337,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「破坏一侧半规管后…但静止时不会」错误：破坏半规管后静止时同样存在肌紧张协调与姿势障碍，\"静止时不会\"缩小了症状范围。",
   "version": 2,
   "page": null,
   "no": 369
@@ -64371,7 +64371,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「鱼的皮肤具有很强的气体交换功能」错误：鱼主要靠鳃交换气体，皮肤交换能力很弱（\"很强\"是错点；105 虽把皮肤列为可交换途径之一，但强调有限）。",
   "version": 2,
   "page": null,
   "no": 370
@@ -64405,7 +64405,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「动物饲养笼器具及饲料饮水等」不选：动物实验准备三要素＝实验场所、仪器药品试剂、实验动物；笼器具饲料属饲养保障条件，不列入该三项。",
   "version": 2,
   "page": null,
   "no": 371
@@ -64440,7 +64440,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "鱼：变温动物、已开发约 100 种且多数靠市场购买/捕捞、真皮色素细胞致体色多样（皮肤气体交换功能不强）（370 ABD）；消化系统简单但具多数内分泌腺、泌尿终端尿生殖孔且卵生胎生皆有、肾脏兼造血、心脏两腔（372 全选）；饲料蛋白 ≥40%、糖类过多致脂肪肝（373 ABD，脂肪不是最重要能量来源）；肿瘤研究四项全选（377）",
   "version": 2,
   "page": null,
   "no": 372
@@ -64476,7 +64476,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABCD，E「维生素 B6」不选：脂溶性维生素只有 A、D、E、K 四种；B6 属水溶性（B 族），与 375 的泛酸、胆碱、肌醇同类。",
   "version": 2,
   "page": null,
   "no": 374
@@ -64544,7 +64544,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "鱼：变温动物、已开发约 100 种且多数靠市场购买/捕捞、真皮色素细胞致体色多样（皮肤气体交换功能不强）（370 ABD）；消化系统简单但具多数内分泌腺、泌尿终端尿生殖孔且卵生胎生皆有、肾脏兼造血、心脏两腔（372 全选）；饲料蛋白 ≥40%、糖类过多致脂肪肝（373 ABD，脂肪不是最重要能量来源）；肿瘤研究四项全选（377）",
   "version": 2,
   "page": null,
   "no": 377
@@ -64579,7 +64579,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "动物因素全选：种属、品种品系、年龄、生理状态（378）",
   "version": 2,
   "page": null,
   "no": 378
@@ -64614,7 +64614,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "蛙：离体蛙心、腓肠肌坐骨神经、腹直肌与后肢血管灌注、脊髓休克与反射弧、发育/移植免疫/肢体再生/致畸筛选/激素测定/肿瘤（379 全选）",
   "version": 2,
   "page": null,
   "no": 379
@@ -64649,7 +64649,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "马：抗银环蛇毒马血清、胎儿甲种球蛋白血清、抗白喉血清、抗破伤风抗血清（380 全选）；遗传病＝无虹膜症、小脑退化症、白斑病（先天愚型不是）（381）",
   "version": 2,
   "page": null,
   "no": 380
@@ -64683,7 +64683,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「先天愚型」不选：马的遗传病模型为无虹膜症、小脑退化症、白斑病；先天愚型（唐氏综合征）是人类染色体病。",
   "version": 2,
   "page": null,
   "no": 381
@@ -64718,7 +64718,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "实验环境因素全选：温湿度、光照、麻醉深度、饲养密度（382）",
   "version": 2,
   "page": null,
   "no": 382
@@ -64752,7 +64752,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「10%的氨基黑溶液」不选：染色编号用 3–5% 苦味酸、0.5% 中性品红、2% 硝酸银；氨基黑不用于活体被毛染色（单选 382 也把墨汁列为不宜）。",
   "version": 2,
   "page": null,
   "no": 383
@@ -64820,7 +64820,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
   "version": 2,
   "page": null,
   "no": 23
@@ -64855,7 +64855,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "小鼠性周期 4–5 天，分发情前期、发情期、发情后期、静止期（29）；产后发情，可接受交配仅在发情期 + 发情前期（312）",
   "version": 2,
   "page": null,
   "no": 29
@@ -64889,7 +64889,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「英国种」不选：英国种豚鼠适宜作实验动物（常用品系）；题干问\"不适宜\"，不适宜的是秘鲁种、阿比西尼亚种、安哥拉种。",
   "version": 2,
   "page": null,
   "no": 48
@@ -64922,7 +64922,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "无胆囊：大鼠、中国地鼠（49）",
   "version": 2,
   "page": null,
   "no": 49
@@ -64955,7 +64955,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "变温动物：鱼、蛇（123、335、370）；冬眠：地鼠、金黄地鼠、青蛙、蟾蜍、旱獭（51、99、107、334）；青蛙蟾蜍有变态现象（109）",
   "version": 2,
   "page": null,
   "no": 51
@@ -65023,7 +65023,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "猕猴：妊娠判断靠体征、月经、激素检查、乳头变化（82）；应用同猫（84）",
   "version": 2,
   "page": null,
   "no": 84
@@ -65056,7 +65056,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "杂食性：小型猪、猕猴（320）；草食性：豚鼠、兔、鼠兔、长爪沙鼠（62、95）",
   "version": 2,
   "page": null,
   "no": 95
@@ -65090,7 +65090,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 BCD，A「小型猪」不选：有换毛现象的是犬、鼠兔、家兔；小型猪被毛短而恒定，无季节性换毛。",
   "version": 2,
   "page": null,
   "no": 96
@@ -65123,7 +65123,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "靠呼吸而非出汗散热：犬、鸡（100）；鸡＝鸟纲鸡形目、无膀胱、正常体温 41.5℃（101、356）",
   "version": 2,
   "page": null,
   "no": 101
@@ -65191,7 +65191,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "鱼：气体交换经皮肤、鳃、肺（105）；应用＝胚胎、生理生化、内分泌、肿瘤（106）",
   "version": 2,
   "page": null,
   "no": 106
@@ -65226,7 +65226,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "变温动物：鱼、蛇（123、335、370）；冬眠：地鼠、金黄地鼠、青蛙、蟾蜍、旱獭（51、99、107、334）；青蛙蟾蜍有变态现象（109）",
   "version": 2,
   "page": null,
   "no": 107
@@ -65358,7 +65358,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "多胃反刍：牛、绵羊；单胃草食：马、兔（110、111、113、119、121）",
   "version": 2,
   "page": null,
   "no": 119
@@ -65392,7 +65392,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「对酸碱的抵抗力差异不大」错误：不同病毒对酸碱的抵抗力差异很大；病毒的正确特点是耐低温、对电磁辐射敏感、多数可存于 50% 甘油（单选 632 同）。",
   "version": 2,
   "page": null,
   "no": 126
@@ -65425,7 +65425,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体内不能合成 VitC：豚鼠、猕猴（44、248、323）；豚鼠须完全从外界补给，且温度波动要小、环境清洁干燥、饲料新鲜少更换（46）",
   "version": 2,
   "page": null,
   "no": 323
@@ -65458,7 +65458,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "正确叙述：是 HBV 良好模型、是胆石症良好模型（351 BD）；对疱疹病毒敏感、胆汁组成与人相似、自然条件下可发自发性乳腺癌/淋巴肉瘤/表皮肝细胞癌（352 ACD）\n错项辨析：HAV 感染后排毒且可用于甲肝模型研究（故 351 A 错）；对黄曲霉素无天然抵抗力，可用于诱发肿瘤（351 C 错）；幼年树鼩对轮状病毒\"十分敏感\"的说法按原书为错（352 B）",
   "version": 2,
   "page": null,
   "no": 351
@@ -65492,7 +65492,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ACD，B「幼年树鼩对轮状病毒十分敏感…」不选：原书把该叙述判为不正确；树鼩公认应用为对疱疹病毒敏感、胆汁组成与人相似可作胆石症模型、自然条件下可发自发性乳腺癌/淋巴肉瘤/表皮肝细胞癌（与 351 的 BD 口径有出入，见文末）。",
   "version": 2,
   "page": null,
   "no": 352
@@ -65559,7 +65559,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABC，D「猪丹毒疫苗」不选：鸡胚生产新城疫 I 系苗、口蹄疫 AIII 型鼠化病毒、新城疫 L 系苗；猪丹毒疫苗不在其中。",
   "version": 2,
   "page": null,
   "no": 361
@@ -65594,7 +65594,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "许可证常见错误说法（363 全选为\"不正确\"）：仅凭方案完善即可开展实验、生产经营者只需使用许可证、许可证分三种、四年换发一次 → 正解：须取得对应许可、仅生产/使用两类、五年有效期并年检",
   "version": 2,
   "page": null,
   "no": 363
@@ -65627,7 +65627,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "灌胃：小鼠 ≤0.8 ml、大鼠 ≤5.0 ml（365）",
   "version": 2,
   "page": null,
   "no": 365
@@ -65660,7 +65660,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "静脉：大鼠 ≤4.0 ml、兔 ≤10 ml（368）",
   "version": 2,
   "page": null,
   "no": 368
@@ -65694,7 +65694,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「脂肪是鱼类最为重要的能量来源…」错误：鱼类饲料蛋白质含量应在 40% 以上、是首要营养与能量基础（373 B）；脂肪重要但非\"最\"，且整段关于必需脂肪酸合成的表述被原书判错。",
   "version": 2,
   "page": null,
   "no": 373
