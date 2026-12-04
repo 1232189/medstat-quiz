@@ -62782,6 +62782,40 @@ window.QUIZ_DATA = [
   "no": 313
  },
  {
+  "id": "labanimal-m302",
+  "bank": "labanimal",
+  "type": "multiple",
+  "stem": "豚鼠又名：____。",
+  "options": {
+   "A": "荷兰猪",
+   "B": "天竺鼠",
+   "C": "海猪",
+   "D": "黄耗子"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "topic": "多项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 314,
+   "file": "实验动物学 多选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": "选 ABC，D「黄耗子」不选：黄耗子是长爪沙鼠/沙鼠别名（90），豚鼠别名只有荷兰猪、天竺鼠、海猪。",
+  "version": 2,
+  "page": null,
+  "no": 314
+ },
+ {
   "id": "labanimal-m303",
   "bank": "labanimal",
   "type": "multiple",
@@ -63320,6 +63354,40 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": null,
   "no": 331
+ },
+ {
+  "id": "labanimal-m319",
+  "bank": "labanimal",
+  "type": "multiple",
+  "stem": "支原体是一类主要危害大鼠和小鼠的传染病，常见的支原体中，更容易感染实验动物的有：____。",
+  "options": {
+   "A": "肺支原体",
+   "B": "溶神经支原体",
+   "C": "关节炎支原体",
+   "D": "生殖支原体"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "topic": "多项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 332,
+   "file": "实验动物学 多选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": "选 ABC，D「生殖支原体」不选：易感染实验动物的是肺支原体、溶神经支原体、关节炎支原体；生殖支原体不在其列。",
+  "version": 2,
+  "page": null,
+  "no": 332
  },
  {
   "id": "labanimal-m320",
@@ -64480,6 +64548,40 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": null,
   "no": 374
+ },
+ {
+  "id": "labanimal-m356",
+  "bank": "labanimal",
+  "type": "multiple",
+  "stem": "下列属于水溶性维生素的有____。",
+  "options": {
+   "A": "泛酸",
+   "B": "胆碱",
+   "C": "肌醇",
+   "D": "维生素 K"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "topic": "多项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 375,
+   "file": "实验动物学 多选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": "选 ABC，D「维生素 K」不选：VitK 是脂溶性维生素（374 ABCD 已含 K）；水溶性为泛酸、胆碱、肌醇、B 族等。",
+  "version": 2,
+  "page": null,
+  "no": 375
  },
  {
   "id": "labanimal-m357",
