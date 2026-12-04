@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = '4482d623';
+  var LOCAL = 'f7b19f36';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -77,8 +77,8 @@ h1{font-family:var(--display);font-size:clamp(36px,7vw,60px);line-height:1.14;le
 .row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:0}
 .label{font-size:14px;font-weight:600}
-.segment{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--paper)}
-.segment button{border:0;border-right:1px solid var(--line);background:transparent;padding:8px 14px;font-size:13px;color:var(--ink-soft)}
+.segment{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--paper)}
+.segment button{border:0;border-right:1px solid var(--line);background:transparent;padding:8px 12px;font-size:13px;color:var(--ink-soft);white-space:nowrap}
 .segment button:last-child{border-right:0}
 .segment button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .section-title{font-family:var(--display);font-size:23px;margin:38px 0 16px;display:flex;align-items:baseline;gap:12px}
@@ -198,6 +198,7 @@ h1{font-family:var(--display);font-size:clamp(36px,7vw,60px);line-height:1.14;le
   .stats>div{padding:14px 12px}
   .stats b{font-size:21px}
   .row{flex-direction:column;align-items:flex-start;gap:10px}
+  .segment button{padding:8px 9px;font-size:12.5px}
   .topic-grid{grid-template-columns:repeat(2,1fr)}
   .topic{padding:13px;min-height:72px}
   .qfoot{position:sticky;bottom:0;padding:12px 0 calc(12px + env(safe-area-inset-bottom));background:rgba(247,249,250,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);margin:0 -16px;padding-left:16px;padding-right:16px}
@@ -229,7 +230,7 @@ button{touch-action:manipulation}
 </head>
 <body>
 <div id="app"></div>
-<script src="questions.js?v=c3e2e15d"></script>
+<script src="questions.js?v=1d03b265"></script>
 <script src="feedback-config.js?v=b920c553"></script>
 <script>
 (function(){
@@ -474,7 +475,7 @@ function renderHome(){
           '<button data-act="mode" data-v="exam" aria-pressed="'+(st.mode==='exam')+'">交卷后判读</button>' +
         '</div></div>' +
         '<div class="row"><span class="label">本套题量</span><div class="segment">' +
-          [10,20,0].map(function(n){
+          [10,20,50,100,200,0].map(function(n){
             return '<button data-act="count" data-v="'+n+'" aria-pressed="'+(st.count===n)+'">'+(n?n+' 题':'全部')+'</button>';
           }).join('') +
         '</div></div>' +

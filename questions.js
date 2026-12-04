@@ -10523,7 +10523,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 1,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -10535,7 +10535,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 1
  },
  {
   "id": "labanimal-j002",
@@ -10553,7 +10553,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 2,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -10565,7 +10565,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 2
  },
  {
   "id": "labanimal-j003",
@@ -10583,7 +10583,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 3,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -10595,7 +10595,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 3
  },
  {
   "id": "labanimal-j004",
@@ -10673,7 +10673,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 6,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -10685,7 +10685,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 6
  },
  {
   "id": "labanimal-j007",
@@ -10793,7 +10793,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 10,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -10805,7 +10805,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 10
  },
  {
   "id": "labanimal-j011",
@@ -10823,7 +10823,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 11,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -10835,7 +10835,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 11
  },
  {
   "id": "labanimal-j012",
@@ -10853,7 +10853,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 12,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -10865,7 +10865,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 12
  },
  {
   "id": "labanimal-j013",
@@ -10883,7 +10883,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 13,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -10895,7 +10895,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 13
  },
  {
   "id": "labanimal-j014",
@@ -11033,7 +11033,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 18,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11045,7 +11045,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 18
  },
  {
   "id": "labanimal-j019",
@@ -11123,7 +11123,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 21,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11135,7 +11135,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 21
  },
  {
   "id": "labanimal-j022",
@@ -11153,7 +11153,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 22,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11165,7 +11165,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 22
  },
  {
   "id": "labanimal-j023",
@@ -11183,7 +11183,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 23,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11195,7 +11195,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 23
  },
  {
   "id": "labanimal-j024",
@@ -11213,7 +11213,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 24,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11225,7 +11225,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 24
  },
  {
   "id": "labanimal-j025",
@@ -11243,7 +11243,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 25,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11255,7 +11255,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 25
  },
  {
   "id": "labanimal-j026",
@@ -11273,7 +11273,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 26,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11285,7 +11285,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 26
  },
  {
   "id": "labanimal-j027",
@@ -11333,7 +11333,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 28,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11345,7 +11345,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 28
  },
  {
   "id": "labanimal-j029",
@@ -11483,7 +11483,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 35,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11495,7 +11495,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 35
  },
  {
   "id": "labanimal-j034",
@@ -11783,7 +11783,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 45,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11795,7 +11795,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 45
  },
  {
   "id": "labanimal-j044",
@@ -11843,7 +11843,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 47,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11855,7 +11855,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 47
  },
  {
   "id": "labanimal-j046",
@@ -11867,13 +11867,13 @@ window.QUIZ_DATA = [
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 48,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -11885,7 +11885,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 48
  },
  {
   "id": "labanimal-j047",
@@ -12083,7 +12083,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 55,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12095,7 +12095,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 55
  },
  {
   "id": "labanimal-j054",
@@ -12107,13 +12107,13 @@ window.QUIZ_DATA = [
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 56,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12125,7 +12125,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 56
  },
  {
   "id": "labanimal-j055",
@@ -12203,7 +12203,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 59,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12215,7 +12215,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 59
  },
  {
   "id": "labanimal-j058",
@@ -12233,7 +12233,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 60,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12245,7 +12245,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 60
  },
  {
   "id": "labanimal-j059",
@@ -12353,7 +12353,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 64,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12365,7 +12365,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 64
  },
  {
   "id": "labanimal-j063",
@@ -12413,7 +12413,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 66,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12425,7 +12425,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 66
  },
  {
   "id": "labanimal-j065",
@@ -12473,7 +12473,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 68,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12485,7 +12485,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 68
  },
  {
   "id": "labanimal-j067",
@@ -12503,7 +12503,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 69,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12515,7 +12515,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 69
  },
  {
   "id": "labanimal-j068",
@@ -12563,7 +12563,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 71,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12575,7 +12575,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 71
  },
  {
   "id": "labanimal-j070",
@@ -12683,7 +12683,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 75,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12695,7 +12695,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 75
  },
  {
   "id": "labanimal-j074",
@@ -12803,7 +12803,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 79,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12815,7 +12815,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 79
  },
  {
   "id": "labanimal-j078",
@@ -12893,7 +12893,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 82,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -12905,7 +12905,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 82
  },
  {
   "id": "labanimal-j081",
@@ -13073,7 +13073,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 88,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -13085,7 +13085,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 88
  },
  {
   "id": "labanimal-j087",
@@ -13133,7 +13133,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 90,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -13145,7 +13145,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 90
  },
  {
   "id": "labanimal-j089",
@@ -13283,7 +13283,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 95,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -13295,7 +13295,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 95
  },
  {
   "id": "labanimal-j094",
@@ -13523,7 +13523,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 103,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -13535,7 +13535,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 103
  },
  {
   "id": "labanimal-j102",
@@ -13613,7 +13613,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 106,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -13625,7 +13625,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 106
  },
  {
   "id": "labanimal-j105",
@@ -13673,7 +13673,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 108,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -13685,7 +13685,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 108
  },
  {
   "id": "labanimal-j107",
@@ -13703,7 +13703,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 109,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -13715,7 +13715,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 109
  },
  {
   "id": "labanimal-j108",
@@ -13943,7 +13943,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 117,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -13955,7 +13955,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 117
  },
  {
   "id": "labanimal-j116",
@@ -13973,7 +13973,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 118,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -13985,7 +13985,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 118
  },
  {
   "id": "labanimal-j117",
@@ -14153,7 +14153,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 124,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -14165,7 +14165,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 124
  },
  {
   "id": "labanimal-j123",
@@ -14213,7 +14213,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 126,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -14225,7 +14225,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 126
  },
  {
   "id": "labanimal-j125",
@@ -14243,7 +14243,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 127,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -14255,7 +14255,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 127
  },
  {
   "id": "labanimal-j126",
@@ -14273,7 +14273,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 128,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -14285,7 +14285,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 128
  },
  {
   "id": "labanimal-j127",
@@ -14333,7 +14333,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 130,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -14345,7 +14345,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 130
  },
  {
   "id": "labanimal-j129",
@@ -14663,7 +14663,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 141,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -14675,7 +14675,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 141
  },
  {
   "id": "labanimal-j140",
@@ -15053,7 +15053,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 154,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15065,7 +15065,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 154
  },
  {
   "id": "labanimal-j153",
@@ -15173,7 +15173,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 158,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15185,7 +15185,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 158
  },
  {
   "id": "labanimal-j157",
@@ -15293,7 +15293,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 162,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15305,7 +15305,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 162
  },
  {
   "id": "labanimal-j161",
@@ -15323,7 +15323,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 163,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15335,7 +15335,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 163
  },
  {
   "id": "labanimal-j162",
@@ -15353,7 +15353,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 164,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15365,7 +15365,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 164
  },
  {
   "id": "labanimal-j163",
@@ -15473,7 +15473,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 168,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15485,7 +15485,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 168
  },
  {
   "id": "labanimal-j167",
@@ -15503,7 +15503,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 169,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15515,7 +15515,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 169
  },
  {
   "id": "labanimal-j168",
@@ -15623,7 +15623,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 173,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15635,7 +15635,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 173
  },
  {
   "id": "labanimal-j172",
@@ -15773,7 +15773,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 178,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15785,7 +15785,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 178
  },
  {
   "id": "labanimal-j177",
@@ -15833,7 +15833,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 180,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15845,7 +15845,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 180
  },
  {
   "id": "labanimal-j179",
@@ -15953,7 +15953,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 184,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15965,7 +15965,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 184
  },
  {
   "id": "labanimal-j183",
@@ -15983,7 +15983,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 185,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -15995,7 +15995,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 185
  },
  {
   "id": "labanimal-j184",
@@ -16133,7 +16133,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 190,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -16145,7 +16145,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 190
  },
  {
   "id": "labanimal-j189",
@@ -16253,7 +16253,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 194,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -16265,7 +16265,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 194
  },
  {
   "id": "labanimal-j193",
@@ -16313,7 +16313,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 196,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -16325,7 +16325,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 196
  },
  {
   "id": "labanimal-j195",
@@ -16493,7 +16493,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 202,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -16505,7 +16505,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 202
  },
  {
   "id": "labanimal-j201",
@@ -16553,7 +16553,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 204,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -16565,7 +16565,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 204
  },
  {
   "id": "labanimal-j203",
@@ -16613,7 +16613,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 206,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -16625,7 +16625,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 206
  },
  {
   "id": "labanimal-j205",
@@ -16643,7 +16643,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 207,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -16655,7 +16655,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 207
  },
  {
   "id": "labanimal-j206",
@@ -16763,7 +16763,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 211,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -16775,7 +16775,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 211
  },
  {
   "id": "labanimal-j210",
@@ -16853,7 +16853,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 214,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -16865,7 +16865,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 214
  },
  {
   "id": "labanimal-j213",
@@ -17003,7 +17003,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 219,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17015,7 +17015,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 219
  },
  {
   "id": "labanimal-j218",
@@ -17063,7 +17063,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 221,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17075,7 +17075,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 221
  },
  {
   "id": "labanimal-j220",
@@ -17123,7 +17123,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 223,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17135,7 +17135,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 223
  },
  {
   "id": "labanimal-j222",
@@ -17243,7 +17243,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 227,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17255,7 +17255,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 227
  },
  {
   "id": "labanimal-j226",
@@ -17483,7 +17483,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 235,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17495,7 +17495,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 235
  },
  {
   "id": "labanimal-j234",
@@ -17543,7 +17543,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 237,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17555,7 +17555,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 237
  },
  {
   "id": "labanimal-j236",
@@ -17603,7 +17603,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 239,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17615,7 +17615,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 239
  },
  {
   "id": "labanimal-j238",
@@ -17783,7 +17783,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 245,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17795,7 +17795,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 245
  },
  {
   "id": "labanimal-j244",
@@ -17813,7 +17813,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 246,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17825,7 +17825,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 246
  },
  {
   "id": "labanimal-j245",
@@ -17843,7 +17843,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 247,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17855,7 +17855,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 247
  },
  {
   "id": "labanimal-j246",
@@ -17873,7 +17873,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 248,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17885,7 +17885,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 248
  },
  {
   "id": "labanimal-j247",
@@ -17933,7 +17933,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 250,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -17945,7 +17945,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 250
  },
  {
   "id": "labanimal-j249",
@@ -18113,7 +18113,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 256,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -18125,7 +18125,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 256
  },
  {
   "id": "labanimal-j255",
@@ -18203,7 +18203,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 259,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -18215,7 +18215,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 259
  },
  {
   "id": "labanimal-j258",
@@ -18233,7 +18233,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 260,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -18245,7 +18245,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 260
  },
  {
   "id": "labanimal-j259",
@@ -18293,7 +18293,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 262,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -18305,7 +18305,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 262
  },
  {
   "id": "labanimal-j261",
@@ -18323,7 +18323,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 263,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -18335,7 +18335,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 263
  },
  {
   "id": "labanimal-j262",
@@ -18353,7 +18353,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 264,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -18365,7 +18365,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 264
  },
  {
   "id": "labanimal-j263",
@@ -18383,7 +18383,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 265,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -18395,7 +18395,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 265
  },
  {
   "id": "labanimal-j264",
@@ -18563,7 +18563,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 271,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -18575,7 +18575,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 271
  },
  {
   "id": "labanimal-j270",
@@ -18623,7 +18623,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 273,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -18635,7 +18635,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 273
  },
  {
   "id": "labanimal-j272",
@@ -19073,7 +19073,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 288,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -19085,7 +19085,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 288
  },
  {
   "id": "labanimal-j287",
@@ -19133,7 +19133,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 290,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -19145,7 +19145,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 290
  },
  {
   "id": "labanimal-j289",
@@ -19223,7 +19223,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 293,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -19235,7 +19235,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 293
  },
  {
   "id": "labanimal-j292",
@@ -19313,7 +19313,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 296,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -19325,7 +19325,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 296
  },
  {
   "id": "labanimal-j295",
@@ -19403,7 +19403,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 299,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -19415,7 +19415,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 299
  },
  {
   "id": "labanimal-j298",
@@ -19433,7 +19433,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 300,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -19445,7 +19445,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 300
  },
  {
   "id": "labanimal-j299",
@@ -19673,7 +19673,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 308,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -19685,7 +19685,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 308
  },
  {
   "id": "labanimal-j307",
@@ -19763,7 +19763,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 311,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -19775,7 +19775,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 311
  },
  {
   "id": "labanimal-j310",
@@ -19853,7 +19853,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 314,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -19865,7 +19865,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 314
  },
  {
   "id": "labanimal-j313",
@@ -19973,7 +19973,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 318,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -19985,7 +19985,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 318
  },
  {
   "id": "labanimal-j317",
@@ -20033,7 +20033,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 320,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20045,7 +20045,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 320
  },
  {
   "id": "labanimal-j319",
@@ -20093,7 +20093,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 322,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20105,7 +20105,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 322
  },
  {
   "id": "labanimal-j321",
@@ -20123,7 +20123,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 323,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20135,7 +20135,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 323
  },
  {
   "id": "labanimal-j322",
@@ -20243,7 +20243,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 327,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20255,7 +20255,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 327
  },
  {
   "id": "labanimal-j326",
@@ -20303,7 +20303,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 329,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20315,7 +20315,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 329
  },
  {
   "id": "labanimal-j328",
@@ -20513,7 +20513,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 336,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20525,7 +20525,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 336
  },
  {
   "id": "labanimal-j335",
@@ -20603,7 +20603,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 339,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20615,7 +20615,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 339
  },
  {
   "id": "labanimal-j338",
@@ -20633,7 +20633,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 340,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20645,7 +20645,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 340
  },
  {
   "id": "labanimal-j339",
@@ -20693,7 +20693,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 342,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20705,7 +20705,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 342
  },
  {
   "id": "labanimal-j341",
@@ -20723,7 +20723,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 343,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20735,7 +20735,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 343
  },
  {
   "id": "labanimal-j342",
@@ -20843,7 +20843,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 347,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20855,7 +20855,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 347
  },
  {
   "id": "labanimal-j346",
@@ -20903,7 +20903,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 349,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20915,7 +20915,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 349
  },
  {
   "id": "labanimal-j348",
@@ -20933,7 +20933,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 350,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -20945,7 +20945,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 350
  },
  {
   "id": "labanimal-j349",
@@ -20993,7 +20993,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 352,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21005,7 +21005,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 352
  },
  {
   "id": "labanimal-j351",
@@ -21023,7 +21023,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 353,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21035,7 +21035,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 353
  },
  {
   "id": "labanimal-j352",
@@ -21083,7 +21083,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 355,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21095,7 +21095,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 355
  },
  {
   "id": "labanimal-j354",
@@ -21113,7 +21113,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 356,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21125,7 +21125,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 356
  },
  {
   "id": "labanimal-j355",
@@ -21173,7 +21173,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 358,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21185,7 +21185,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 358
  },
  {
   "id": "labanimal-j357",
@@ -21233,7 +21233,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 360,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21245,7 +21245,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 360
  },
  {
   "id": "labanimal-j359",
@@ -21263,7 +21263,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 361,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21275,7 +21275,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 361
  },
  {
   "id": "labanimal-j360",
@@ -21323,7 +21323,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 363,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21335,7 +21335,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 363
  },
  {
   "id": "labanimal-j362",
@@ -21431,7 +21431,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j365",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "挂牌标记法，适用于大鼠、小鼠、豚鼠等动物的编号。",
+  "stem": "挂牌标记法，适用于大鼠、小鼠、豚鼠等动物的编号",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -21443,7 +21443,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 367,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21455,13 +21455,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 367
  },
  {
   "id": "labanimal-j366",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "耳缘剪孔法在剪缘或打孔后，需用酒精消毒局部。",
+  "stem": "耳缘剪孔法在剪缘或打孔后，需用酒精消毒局部",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -21473,7 +21473,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 368,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21485,7 +21485,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 368
  },
  {
   "id": "labanimal-j367",
@@ -21521,7 +21521,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j368",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "剪毛时，剪刀紧贴皮肤，必要时用手提起被毛，以免剪破皮肤。",
+  "stem": "剪毛时，剪刀紧贴皮肤，必要时用手提起被毛，以免剪破皮肤",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -21533,7 +21533,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 370,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21545,7 +21545,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 370
  },
  {
   "id": "labanimal-j369",
@@ -21611,7 +21611,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j371",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "给犬动物麻醉时，发现动物的角膜反射消失，瞳孔突然放大，表明无继续试验的价值，应弃用。",
+  "stem": "给犬动物麻醉时，发现动物的角膜反射消失，瞳孔突然放大，表明无继续试验的价值，应弃用",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -21623,7 +21623,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 373,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21635,13 +21635,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 373
  },
  {
   "id": "labanimal-j372",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "常用的浸润麻醉药是1%硫喷妥钠。",
+  "stem": "常用的浸润麻醉药是1%硫喷妥钠",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -21653,7 +21653,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 374,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21665,7 +21665,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 374
  },
  {
   "id": "labanimal-j373",
@@ -21701,7 +21701,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j374",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "灌胃时，将灌胃针从鼠的右口角插入口中，沿咽前壁慢慢插入食道，使其前端达到膈肌位置。",
+  "stem": "灌胃时，将灌胃针从鼠的右口角插入口中，沿咽前壁慢慢插入食道，使其前端达到膈肌位置",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -21713,7 +21713,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 376,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21725,13 +21725,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 376
  },
  {
   "id": "labanimal-j375",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "口服给药法简单方便，剂量准确。",
+  "stem": "口服给药法简单方便，剂量准确",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -21743,7 +21743,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 377,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21755,7 +21755,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 377
  },
  {
   "id": "labanimal-j376",
@@ -21791,7 +21791,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j377",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "耳缘静脉注射时，应尽量选粗的静脉处进针。",
+  "stem": "耳缘静脉注射时，应尽量选粗的静脉处进针",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -21803,7 +21803,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 379,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21815,7 +21815,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 379
  },
  {
   "id": "labanimal-j378",
@@ -21851,7 +21851,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j379",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "皮下注射针头垂直刺入皮下，拔针时手指捏住针刺部位，防止药液外漏。",
+  "stem": "皮下注射针头垂直刺入皮下，拔针时手指捏住针刺部位，防止药液外漏",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -21863,7 +21863,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 381,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21875,7 +21875,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 381
  },
  {
   "id": "labanimal-j380",
@@ -21941,7 +21941,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j382",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "大鼠、小鼠腹腔注射时，应使动物头处于高位。",
+  "stem": "大鼠、小鼠腹腔注射时，应使动物头处于高位",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -21953,7 +21953,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 384,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -21965,7 +21965,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 384
  },
  {
   "id": "labanimal-j383",
@@ -22001,7 +22001,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j384",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "犬腹腔注射部位脐前腹白线两侧边1~2cm处。",
+  "stem": "犬腹腔注射部位脐前腹白线两侧边1~2cm处",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22013,7 +22013,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 386,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22025,13 +22025,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 386
  },
  {
   "id": "labanimal-j385",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "兔、犬等灌胃一般可直接将胃管插入口中。",
+  "stem": "兔、犬等灌胃一般可直接将胃管插入口中",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22043,7 +22043,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 387,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22055,13 +22055,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 387
  },
  {
   "id": "labanimal-j386",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "大鼠、小鼠剪尾采血，每只鼠只能采一次。",
+  "stem": "大鼠、小鼠剪尾采血，每只鼠只能采一次",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22073,7 +22073,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 388,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22085,7 +22085,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 388
  },
  {
   "id": "labanimal-j387",
@@ -22151,37 +22151,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j389",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "大鼠、小鼠剪尾采血，每只可采血10次以上。",
-  "options": {
-   "T": "正确",
-   "F": "错误"
-  },
-  "answer": [
-   "T"
-  ],
-  "topic": "判断题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "医学动物实验学-判断.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-j390",
-  "bank": "labanimal",
-  "type": "judge",
-  "stem": "眼眶后静脉丛采血，以45度从外眼角刺入。",
+  "stem": "大鼠、小鼠剪尾采血，每只可采血10次以上",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22193,7 +22163,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 391,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22205,7 +22175,37 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 391
+ },
+ {
+  "id": "labanimal-j390",
+  "bank": "labanimal",
+  "type": "judge",
+  "stem": "眼眶后静脉丛采血，以45度从外眼角刺入",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "topic": "判断题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 392,
+   "file": "医学动物实验学-判断.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 392
  },
  {
   "id": "labanimal-j391",
@@ -22301,7 +22301,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j394",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "家兔心脏采血法，心脏穿刺部位在第3肋骨间，胸骨左缘8cm处。",
+  "stem": "家兔心脏采血法，心脏穿刺部位在第3肋骨间，胸骨左缘8cm处",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22313,7 +22313,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 396,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22325,13 +22325,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 396
  },
  {
   "id": "labanimal-j395",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "家兔耳缘静脉采血，常用于采血量多时。",
+  "stem": "家兔耳缘静脉采血，常用于采血量多时",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22343,7 +22343,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 397,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22355,7 +22355,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 397
  },
  {
   "id": "labanimal-j396",
@@ -22481,7 +22481,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j400",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "大小鼠代谢笼法集尿费时费事，并需专用笼具，一般不使用该法。",
+  "stem": "大小鼠代谢笼法集尿费时费事，并需专用笼具，一般不使用该法",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22493,7 +22493,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 402,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22505,13 +22505,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 402
  },
  {
   "id": "labanimal-j401",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "对实验动物采取安乐死，主要是为了减轻动物的痛苦，对实验结果并无影响。",
+  "stem": "对实验动物采取安乐死，主要是为了减轻动物的痛苦，对实验结果并无影响",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22523,7 +22523,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 403,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22535,7 +22535,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 403
  },
  {
   "id": "labanimal-j402",
@@ -22571,7 +22571,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j403",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "用犬做实验经过一年观察期和用大鼠做实验经过相同观察期，其生物学意义基本相同。",
+  "stem": "用犬做实验经过一年观察期和用大鼠做实验经过相同观察期，其生物学意义基本相同",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22583,7 +22583,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 405,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22595,13 +22595,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 405
  },
  {
   "id": "labanimal-j404",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "研究发现，毒物对不同性别大小鼠的毒性有差异，一般雌性的敏感性稍小于雄性。",
+  "stem": "研究发现，毒物对不同性别大小鼠的毒性有差异，一般雌性的敏感性稍小于雄性",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22613,7 +22613,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 406,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22625,7 +22625,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 406
  },
  {
   "id": "labanimal-j405",
@@ -22691,7 +22691,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j407",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "动物实验中不可以使用怀孕、哺乳、患病、瘦弱及营养不良的实验动物。",
+  "stem": "动物实验中不可以使用怀孕、哺乳、患病、瘦弱及营养不良的实验动物",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22703,7 +22703,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 409,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22715,13 +22715,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 409
  },
  {
   "id": "labanimal-j408",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "对动物无效的药物临床也无效，反之亦成立。",
+  "stem": "对动物无效的药物临床也无效，反之亦成立",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22733,7 +22733,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 410,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22745,13 +22745,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 410
  },
  {
   "id": "labanimal-j409",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "海水中生活的动物尿液是高渗的。",
+  "stem": "海水中生活的动物尿液是高渗的",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22763,7 +22763,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 411,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22775,13 +22775,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 411
  },
  {
   "id": "labanimal-j410",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "草食类动物尿液显酸性，粘度高，而肉食类动物尿液显碱性，且有特殊的气味。",
+  "stem": "草食类动物尿液显酸性，粘度高，而肉食类动物尿液显碱性，且有特殊的气味",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22793,7 +22793,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 412,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22805,7 +22805,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 412
  },
  {
   "id": "labanimal-j411",
@@ -22871,7 +22871,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j413",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "犬的消化系统不发达，不适合进行消化系统的慢性实验。",
+  "stem": "犬的消化系统不发达，不适合进行消化系统的慢性实验",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22883,7 +22883,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 415,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22895,13 +22895,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 415
  },
  {
   "id": "labanimal-j414",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "犬不适合用于微循环的实验研究。",
+  "stem": "犬不适合用于微循环的实验研究",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -22913,7 +22913,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 416,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -22925,7 +22925,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 416
  },
  {
   "id": "labanimal-j415",
@@ -22991,7 +22991,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j417",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "肉食类动物的盲肠比草食类动物的长。",
+  "stem": "肉食类动物的盲肠比草食类动物的长",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23003,7 +23003,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 419,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23015,7 +23015,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 419
  },
  {
   "id": "labanimal-j418",
@@ -23051,7 +23051,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j419",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "灰兔眼部适宜做微循环实验。",
+  "stem": "灰兔眼部适宜做微循环实验",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23063,7 +23063,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 421,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23075,13 +23075,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 421
  },
  {
   "id": "labanimal-j420",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "青蛙肠系膜不适宜做微循环观察。",
+  "stem": "青蛙肠系膜不适宜做微循环观察",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23093,7 +23093,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 422,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23105,13 +23105,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 422
  },
  {
   "id": "labanimal-j421",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "犬的血液循环系统不发达，不适合用于微循环的实验研究。",
+  "stem": "犬的血液循环系统不发达，不适合用于微循环的实验研究",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23123,7 +23123,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 423,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23135,7 +23135,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 423
  },
  {
   "id": "labanimal-j422",
@@ -23171,7 +23171,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j423",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "兔的甲状旁腺分布较散，适于作甲状旁腺摘除实验。",
+  "stem": "兔的甲状旁腺分布较散，适于作甲状旁腺摘除实验",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23183,7 +23183,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 425,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23195,13 +23195,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 425
  },
  {
   "id": "labanimal-j424",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "用犬作条件反射实验时，常用红绿色信号作为条件刺激物。",
+  "stem": "用犬作条件反射实验时，常用红绿色信号作为条件刺激物",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23213,7 +23213,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 426,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23225,13 +23225,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 426
  },
  {
   "id": "labanimal-j425",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "家兔颈部的交感神经、迷走神经和减压神经不独立行走，因此观察减压神经对心脏的作用时，不能选用兔。",
+  "stem": "家兔颈部的交感神经、迷走神经和减压神经不独立行走，因此观察减压神经对心脏的作用时，不能选用兔",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23243,7 +23243,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 427,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23255,13 +23255,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 427
  },
  {
   "id": "labanimal-j426",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "用家免试做开胸和心脏试验时，动物一定要人工呼吸。",
+  "stem": "用家免试做开胸和心脏试验时，动物一定要人工呼吸",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23273,7 +23273,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 428,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23285,7 +23285,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 428
  },
  {
   "id": "labanimal-j427",
@@ -23351,7 +23351,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j429",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "大鼠无胆囊，不适合作胆管插管收集胆汁，进行消化功能研究。",
+  "stem": "大鼠无胆囊，不适合作胆管插管收集胆汁，进行消化功能研究",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23363,7 +23363,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 431,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23375,7 +23375,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 431
  },
  {
   "id": "labanimal-j430",
@@ -23411,7 +23411,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j431",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "豚鼠体内缺乏合成维生素C的酶，不能合成维生素C，不适于作维生素C缺乏症实验研究。",
+  "stem": "豚鼠体内缺乏合成维生素C的酶，不能合成维生素C，不适于作维生素C缺乏症实验研究",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23423,7 +23423,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 433,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23435,7 +23435,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 433
  },
  {
   "id": "labanimal-j432",
@@ -23471,7 +23471,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j433",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "兔是典型的刺激性排卵动物，而猫不是。",
+  "stem": "兔是典型的刺激性排卵动物，而猫不是",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23483,7 +23483,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 435,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23495,7 +23495,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 435
  },
  {
   "id": "labanimal-j434",
@@ -23561,7 +23561,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j436",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "吗啡对兔、猴、人、猫产生中枢抑制。",
+  "stem": "吗啡对兔、猴、人、猫产生中枢抑制",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23573,7 +23573,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 438,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23585,13 +23585,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 438
  },
  {
   "id": "labanimal-j437",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "吗啡对家犬、兔、人、小鼠产生中枢兴奋。",
+  "stem": "吗啡对家犬、兔、人、小鼠产生中枢兴奋",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23603,7 +23603,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 439,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23615,7 +23615,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 439
  },
  {
   "id": "labanimal-j438",
@@ -23771,7 +23771,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j443",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "裸鼠对异体移植免疫排斥反应较大。",
+  "stem": "裸鼠对异体移植免疫排斥反应较大",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23783,7 +23783,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 445,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23795,13 +23795,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 445
  },
  {
   "id": "labanimal-j444",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "进行临床前药物动力研究中，不一定选用成年的动物。",
+  "stem": "进行临床前药物动力研究中，不一定选用成年的动物",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23813,7 +23813,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 446,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23825,7 +23825,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 446
  },
  {
   "id": "labanimal-j445",
@@ -23891,7 +23891,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j447",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "镇痛药研究一般选用健康成年小鼠或大鼠，且以雌性为宜。",
+  "stem": "镇痛药研究一般选用健康成年小鼠或大鼠，且以雌性为宜",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23903,7 +23903,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 449,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23915,7 +23915,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 449
  },
  {
   "id": "labanimal-j448",
@@ -23951,7 +23951,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j449",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "豚鼠的体温调节能力强，所以解热药研究首选豚鼠。",
+  "stem": "豚鼠的体温调节能力强，所以解热药研究首选豚鼠",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -23963,7 +23963,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 451,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -23975,7 +23975,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 451
  },
  {
   "id": "labanimal-j450",
@@ -24071,7 +24071,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j453",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "支气管扩张药物研究一般不选用豚鼠。",
+  "stem": "支气管扩张药物研究一般不选用豚鼠",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24083,7 +24083,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 455,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24095,13 +24095,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 455
  },
  {
   "id": "labanimal-j454",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "兔有呕吐反射，而犬则没有。",
+  "stem": "兔有呕吐反射，而犬则没有",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24113,7 +24113,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 456,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24125,7 +24125,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 456
  },
  {
   "id": "labanimal-j455",
@@ -24161,7 +24161,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j456",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "利尿药物或抗利尿药物的研究一般以雌性大鼠或犬为佳。",
+  "stem": "利尿药物或抗利尿药物的研究一般以雌性大鼠或犬为佳",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24173,7 +24173,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 458,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24185,7 +24185,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 458
  },
  {
   "id": "labanimal-j457",
@@ -24221,7 +24221,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j458",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "猪的皮肤结构与人相差大，一般不用于人烧伤后的敷盖物。",
+  "stem": "猪的皮肤结构与人相差大，一般不用于人烧伤后的敷盖物",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24233,7 +24233,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 460,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24245,13 +24245,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 460
  },
  {
   "id": "labanimal-j459",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "猫与人类的循环系统相似，血压稳定，适合用于药物对循环系统作用机制的分析，而猴 则不适用。",
+  "stem": "猫与人类的循环系统相似，血压稳定，适合用于药物对循环系统作用机制的分析，而猴 则不适用",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24263,7 +24263,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 461,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24275,7 +24275,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 461
  },
  {
   "id": "labanimal-j460",
@@ -24311,7 +24311,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j461",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "人类腭裂与兔腭裂在形态发生和病理形成方面有相似性，因此兔适于各类唇裂，腭裂的 实验研究。",
+  "stem": "人类腭裂与兔腭裂在形态发生和病理形成方面有相似性，因此兔适于各类唇裂，腭裂的 实验研究",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24323,7 +24323,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 463,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24335,7 +24335,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 463
  },
  {
   "id": "labanimal-j462",
@@ -24431,7 +24431,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j465",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "围产期毒性试验的目的是判断雌性动物在妊娠后期给药对子代的影响。",
+  "stem": "围产期毒性试验的目的是判断雌性动物在妊娠后期给药对子代的影响",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24443,7 +24443,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 467,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24455,13 +24455,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 467
  },
  {
   "id": "labanimal-j466",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "急性毒性试验是简单的试验，对实验动物质量没有严格要求，这符合经济节约的原则。",
+  "stem": "急性毒性试验是简单的试验，对实验动物质量没有严格要求，这符合经济节约的原则",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24473,7 +24473,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 468,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24485,7 +24485,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 468
  },
  {
   "id": "labanimal-j467",
@@ -24521,7 +24521,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j468",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "长期毒性试验常用SD大鼠，不能用Wistar大鼠。",
+  "stem": "长期毒性试验常用SD大鼠，不能用Wistar大鼠",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24533,7 +24533,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 470,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24545,7 +24545,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 470
  },
  {
   "id": "labanimal-j469",
@@ -24581,7 +24581,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j470",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "兔对放射线十分敏感，因此常选用兔进行放射医学研究。",
+  "stem": "兔对放射线十分敏感，因此常选用兔进行放射医学研究",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24593,7 +24593,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 472,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24605,13 +24605,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 472
  },
  {
   "id": "labanimal-j471",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "裸鼠不适合皮肤病学研究。",
+  "stem": "裸鼠不适合皮肤病学研究",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24623,7 +24623,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 473,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24635,7 +24635,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 473
  },
  {
   "id": "labanimal-j472",
@@ -24671,7 +24671,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j473",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "易自发地出现某些相应病变的动物，适宜作为复制该病变的动物模型。",
+  "stem": "易自发地出现某些相应病变的动物，适宜作为复制该病变的动物模型",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24683,7 +24683,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 475,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24695,7 +24695,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 475
  },
  {
   "id": "labanimal-j474",
@@ -24761,7 +24761,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j476",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "由于基因突变的异常表现通过遗传育种手段保留下来的动物模型属于诱发性动物模型。",
+  "stem": "由于基因突变的异常表现通过遗传育种手段保留下来的动物模型属于诱发性动物模型",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24773,7 +24773,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 478,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24785,7 +24785,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 478
  },
  {
   "id": "labanimal-j477",
@@ -24851,7 +24851,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j479",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "抗疾病实验动物模型是指特定的疾病容易在某种动物身上发生，从而可以用来探讨这种动物对该疾病的抵抗力。",
+  "stem": "抗疾病实验动物模型是指特定的疾病容易在某种动物身上发生，从而可以用来探讨这种动物对该疾病的抵抗力",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24863,7 +24863,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 481,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24875,7 +24875,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 481
  },
  {
   "id": "labanimal-j480",
@@ -24941,7 +24941,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j482",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "利水渗湿药动物模型不属于中药理论分类的动物模型。",
+  "stem": "利水渗湿药动物模型不属于中药理论分类的动物模型",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24953,7 +24953,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 484,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24965,13 +24965,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 484
  },
  {
   "id": "labanimal-j483",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "免疫缺陷动物仅是指用人工方法造成动物一种或多种免疫系统组成成分缺陷的动物。",
+  "stem": "免疫缺陷动物仅是指用人工方法造成动物一种或多种免疫系统组成成分缺陷的动物",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -24983,7 +24983,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 485,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -24995,7 +24995,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 485
  },
  {
   "id": "labanimal-j484",
@@ -25031,7 +25031,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j485",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "裸小鼠、裸大鼠不属于T淋巴细胞功能缺陷动物。",
+  "stem": "裸小鼠、裸大鼠不属于T淋巴细胞功能缺陷动物",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -25043,7 +25043,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 487,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -25055,13 +25055,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 487
  },
  {
   "id": "labanimal-j486",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "Beige小鼠属于B淋巴细胞功能缺陷动物。",
+  "stem": "Beige小鼠属于B淋巴细胞功能缺陷动物",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -25073,7 +25073,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 488,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -25085,7 +25085,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 488
  },
  {
   "id": "labanimal-j487",
@@ -25121,7 +25121,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j488",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "裸小鼠一般不用于肿瘤学的研究。",
+  "stem": "裸小鼠一般不用于肿瘤学的研究",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -25133,7 +25133,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 490,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -25145,7 +25145,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 490
  },
  {
   "id": "labanimal-j489",
@@ -25271,7 +25271,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j493",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "SD大鼠是筛选抗高血压药物的良好动物模型。",
+  "stem": "SD大鼠是筛选抗高血压药物的良好动物模型",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -25283,7 +25283,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 495,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -25295,7 +25295,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 495
  },
  {
   "id": "labanimal-j494",
@@ -25331,7 +25331,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j495",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "显微注射转基因小鼠的供体雌鼠是通过正常雌鼠与结扎雄鼠交配产生。",
+  "stem": "显微注射转基因小鼠的供体雌鼠是通过正常雌鼠与结扎雄鼠交配产生",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -25343,7 +25343,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 497,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -25355,13 +25355,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 497
  },
  {
   "id": "labanimal-j496",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "显微注射转基因小鼠的受体母鼠是通过注射激素的雌鼠与正常雄鼠交配而得。",
+  "stem": "显微注射转基因小鼠的受体母鼠是通过注射激素的雌鼠与正常雄鼠交配而得",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -25373,7 +25373,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 498,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -25385,7 +25385,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 498
  },
  {
   "id": "labanimal-j497",
@@ -25481,7 +25481,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j500",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "为了不浪费动物，多领取的动物可以返回饲养室。",
+  "stem": "为了不浪费动物，多领取的动物可以返回饲养室",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -25493,7 +25493,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 502,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -25505,13 +25505,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 502
  },
  {
   "id": "labanimal-j501",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "遗传监测就是通过基因、饲养环境和饲料营养检验等方法来测定实验动物品系的遗传组成是否发生变化。",
+  "stem": "遗传监测就是通过基因、饲养环境和饲料营养检验等方法来测定实验动物品系的遗传组成是否发生变化",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -25523,7 +25523,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 503,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -25535,7 +25535,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 503
  },
  {
   "id": "labanimal-j502",
@@ -25661,7 +25661,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j506",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "遗传漂变是最常见的实验动物管理事故，通常是指由于其他品系动物与本品系动物发生交配所致。",
+  "stem": "遗传漂变是最常见的实验动物管理事故，通常是指由于其他品系动物与本品系动物发生交配所致",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -25673,7 +25673,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 508,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -25685,7 +25685,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 508
  },
  {
   "id": "labanimal-j507",
@@ -25751,7 +25751,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j509",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "动物性细胞发生突变能传给后代，体细胞发生突变也会影响个体的整体或性细胞，因此也会传给后代。",
+  "stem": "动物性细胞发生突变能传给后代，体细胞发生突变也会影响个体的整体或性细胞，因此也会传给后代",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -25763,7 +25763,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 511,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -25775,7 +25775,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 511
  },
  {
   "id": "labanimal-j510",
@@ -26201,7 +26201,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j524",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "近交品系动物中虽然任何一个基因位点上纯合子的概率高达99%，也可能繁殖出不完全一致的杂合子，品系内个体相互交配也会出现形状分离。",
+  "stem": "近交品系动物中虽然任何一个基因位点上纯合子的概率高达99%，也可能繁殖出不完全一致的杂合子，品系内个体相互交配也会出现形状分离",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -26213,7 +26213,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 526,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -26225,7 +26225,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 526
  },
  {
   "id": "labanimal-j525",
@@ -26501,19 +26501,19 @@ window.QUIZ_DATA = [
   "id": "labanimal-j534",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "为保持封闭群动物的遗传异质性及基因多态性，引种动物数量要足够多，小型啮齿类封闭群动物引种数目一般不能少于25对。",
+  "stem": "为保持封闭群动物的遗传异质性及基因多态性，引种动物数量要足够多，小型啮齿类封闭群动物引种数目一般不能少于15对",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 537,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -26525,7 +26525,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 537
  },
  {
   "id": "labanimal-j535",
@@ -26681,19 +26681,19 @@ window.QUIZ_DATA = [
   "id": "labanimal-j540",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "繁殖杂交F1小鼠的目的，为了能在一定时间内，提供较大量的遗传均一的实验动物,因此交配方法最好采用循环交配或定期交配进行生产。",
+  "stem": "繁殖杂交F1小鼠的目的，为了能在一定时间内，提供较大量的遗传均一的实验动物,因此交配方法最好采用循环交配或随机交配进行生产",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 548,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -26705,7 +26705,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 548
  },
  {
   "id": "labanimal-j541",
@@ -26801,19 +26801,19 @@ window.QUIZ_DATA = [
   "id": "labanimal-j544",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "生化标记基因检测法是近交系动物遗传纯度常规检测中的常规方法。近交系小鼠选择位于10个染色体上的13个生化位点，近交系大鼠选择9个生化位点，作为遗传检测的生化标记。",
+  "stem": "生化标记基因检测法是近交系动物遗传纯度常规检测中的常规方法。近交系小鼠选择9个生化位点，近交系大鼠选择位于10个染色体上的13个生化位点，作为遗传检测的生化标记",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 553,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -26825,25 +26825,25 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 553
  },
  {
   "id": "labanimal-j545",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "近交系动物经生化标记基因检测法检测发现有一个位点的标记基因与标准遗传概貌不一致，则为可疑，增加检样位点数目和增加检测方法后重检，确实只有一个标记基因改变可命名为同源突变系。",
+  "stem": "近交系动物经生化标记基因检测法检测发现有一个位点的标记基因与标准遗传概貌不一致，则为可疑，增加检样位点数目和增加检测方法后重检，确实只有一个标记基因改变可命名为同源导入系",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 555,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -26855,7 +26855,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 555
  },
  {
   "id": "labanimal-j546",
@@ -27041,19 +27041,19 @@ window.QUIZ_DATA = [
   "id": "labanimal-j552",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "SPF级小鼠需要控制的病毒指标是淋巴细胞脉络丛脑膜炎病毒、汉坦病毒、鼠痘病毒、小鼠肝炎病毒、仙台病毒、小鼠肺炎病毒、呼肠孤病毒Ⅲ型、小鼠细小病毒、小鼠脑脊髓炎病毒、小鼠腺病毒及多瘤病毒。",
+  "stem": "清洁级小鼠需要控制的病毒指标是淋巴细胞脉络丛脑膜炎病毒、汉坦病毒、鼠痘病毒、小鼠肝炎病毒、仙台病毒、小鼠肺炎病毒、呼肠孤病毒Ⅲ型、小鼠细小病毒、小鼠脑脊髓炎病毒、小鼠腺病毒及多瘤病毒",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 563,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27065,25 +27065,25 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 563
  },
  {
   "id": "labanimal-j553",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "SPF级大鼠需控制的病原菌指标为沙门菌、单核细胞增生性李斯特杆菌、假结核耶尔森菌、小肠结肠炎耶尔森菌、皮肤病原真菌、念珠状链杆菌、支原体、鼠棒状杆菌、泰泽病原体、支气管鲍特杆菌、嗜肺巴氏杆菌、肺炎克雷伯杆菌、金黄色葡萄球菌、乙型溶血性链球菌和绿脓杆菌。",
+  "stem": "清洁级大鼠需控制的病原菌指标为沙门菌、单核细胞增生性李斯特杆菌、假结核耶尔森菌、小肠结肠炎耶尔森菌、皮肤病原真菌、念珠状链杆菌、支原体、鼠棒状杆菌、泰泽病原体、支气管鲍特杆菌、嗜肺巴氏杆菌、肺炎克雷伯杆菌、金黄色葡萄球菌、乙型溶血性链球菌和绿脓杆菌",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 565,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27095,25 +27095,25 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 565
  },
  {
   "id": "labanimal-j554",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "SPF级大鼠需要控制的病毒指标是汉坦病毒、仙台病毒、小鼠肺炎病毒、呼肠孤病毒Ⅲ型、大鼠细小病毒RV株、大鼠细小病毒H-1株及大鼠冠状病毒/大鼠涎泪腺炎病毒。",
+  "stem": "清洁级大鼠需要控制的病毒指标是汉坦病毒、仙台病毒、小鼠肺炎病毒、呼肠孤病毒Ⅲ型、大鼠细小病毒RV株、大鼠细小病毒H-1株及大鼠冠状病毒/大鼠涎泪腺炎病毒",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 567,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27125,7 +27125,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 567
  },
  {
   "id": "labanimal-j555",
@@ -27191,7 +27191,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j557",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "无菌动物与普通动物相比，无菌动物早期生长较快、性成熟较早、产仔数量多但成活率低、寿命较长。",
+  "stem": "无菌动物与普通动物相比，无菌动物早期生长较快、性成熟较早、产仔数量多但成活率低、寿命较长",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -27203,7 +27203,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 570,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27215,7 +27215,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 570
  },
  {
   "id": "labanimal-j558",
@@ -27341,7 +27341,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j562",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "无菌动物抗辐射能力差，受辐射后往往由于细菌感染引起并发症而造成动物死亡。",
+  "stem": "无菌动物抗辐射能力差，受辐射后往往由于细菌感染引起并发症而造成动物死亡",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -27353,7 +27353,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 575,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27365,13 +27365,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 575
  },
  {
   "id": "labanimal-j563",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "无菌动物不一定来源于剖腹产或无菌卵的孵化。所以无菌动物适合于作一些特殊的研究试验，如微生物学寄生虫学研究、免疫学研究、肿瘤学研究、老年学研究、营养学研究、放射医学研究、心血管疾病研究、毒理和药理学研究等。",
+  "stem": "无菌动物不一定来源于剖腹产或无菌卵的孵化。所以无菌动物适合于作一些特殊的研究试验，如微生物学寄生虫学研究、免疫学研究、肿瘤学研究、老年学研究、营养学研究、放射医学研究、心血管疾病研究、毒理和药理学研究等",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -27383,7 +27383,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 576,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27395,7 +27395,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 576
  },
  {
   "id": "labanimal-j564",
@@ -27491,19 +27491,19 @@ window.QUIZ_DATA = [
   "id": "labanimal-j567",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "实验动物微生物和寄生虫的检测频率要求：普通动物、清洁动物、无特定病原体动物，每三个月至少检测动物一次；无菌动物，每年至少检测动物一次。",
+  "stem": "实验动物微生物和寄生虫的检测频率要求：普通动物、清洁动物、无特定病原体动物，每六个月至少检测动物一次；无菌动物，每年至少检测动物一次",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 581,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27515,7 +27515,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 581
  },
  {
   "id": "labanimal-j568",
@@ -27671,7 +27671,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j573",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "动物设施内环境控制及维持只要有好的硬件条件，管理制度和工作人员的素质并不很重要。",
+  "stem": "动物设施内环境控制及维持只要有好的硬件条件，管理制度和工作人员的素质并不很重要",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -27683,7 +27683,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 587,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27695,7 +27695,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 587
  },
  {
   "id": "labanimal-j574",
@@ -27731,7 +27731,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j575",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "生产使用型设施指用于实验动物繁育、生产的建筑物、设备以及包括运行管理在内的总和。",
+  "stem": "生产使用型设施指用于实验动物繁育、生产的建筑物、设备以及包括运行管理在内的总和",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -27743,7 +27743,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 589,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27755,7 +27755,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 589
  },
  {
   "id": "labanimal-j576",
@@ -27791,7 +27791,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j577",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "动物生产型设施指以研究、试验、教学、生物制品药品生产等为目的进行动物饲育、试验的建筑物，设备以及包括运行管理在内的总和。",
+  "stem": "动物生产型设施指以研究、试验、教学、生物制品药品生产等为目的进行动物饲育、试验的建筑物，设备以及包括运行管理在内的总和",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -27803,7 +27803,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 591,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27815,7 +27815,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 591
  },
  {
   "id": "labanimal-j578",
@@ -27851,19 +27851,19 @@ window.QUIZ_DATA = [
   "id": "labanimal-j579",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "各种动物对环境的适应能力并不相同。近交系动物的基因纯合程度可达98．6％以上。由于基因纯合，动物失去了杂合基因型能较广泛的适应环境的能力。因此，它在繁殖与生长中需要更为严格的环境条件。",
+  "stem": "各种动物对环境的适应能力并不相同。近交系动物的基因纯合程度可达98．6％以上。由于基因纯合，动物有了杂合基因型能较广泛的适应环境的能力。因此，它在繁殖与生长中的环境条件可放宽",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 594,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27875,7 +27875,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 594
  },
  {
   "id": "labanimal-j580",
@@ -27941,7 +27941,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j582",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "空气湿度的大小对实验动物的散热率不一定有显著影响，但高温、高湿的环境，尤其不利于动物的散热。",
+  "stem": "空气湿度的大小对实验动物的散热率不一定有显著影响，但高温、高湿的环境，尤其不利于动物的散热",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -27953,7 +27953,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 597,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27965,13 +27965,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 597
  },
  {
   "id": "labanimal-j583",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "噪声对实验动物生殖生理不一定会造成严重不良影响。但有时可使大、小鼠生育力减退，妊娠障碍和流产，甚至出现食仔现象。",
+  "stem": "噪声对实验动物生殖生理不一定会造成严重不良影响。但有时可使大、小鼠生育力减退，妊娠障碍和流产，甚至出现食仔现象",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -27983,7 +27983,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 598,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -27995,7 +27995,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 598
  },
  {
   "id": "labanimal-j584",
@@ -28091,7 +28091,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j587",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "生物洁净技术：指以有生命微粒控制为对象的洁净技术。它强调将工程学和卫生学措施结合起来，采用多种手段，形成了一种有效控制微生物的综合措施，其技术意义是除掉细菌要比控制细菌繁殖更重要，这是生物洁净技术的一个很重要原则。",
+  "stem": "生物洁净技术：指以有生命微粒控制为对象的洁净技术。它强调将工程学和卫生学措施结合起来，采用多种手段，形成了一种有效控制微生物的综合措施，其技术意义是除掉细菌要比控制细菌繁殖更重要，这是生物洁净技术的一个很重要原则",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -28103,7 +28103,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 602,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -28115,13 +28115,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 602
  },
  {
   "id": "labanimal-j588",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "一般生物洁净技术设施，主要控制有生命微粒对工作对象的污染，同时其内部材料要能经受各种灭菌制剂侵蚀，内部一般保持负压。",
+  "stem": "一般生物洁净技术设施，主要控制有生命微粒对工作对象的污染，同时其内部材料要能经受各种灭菌制剂侵蚀，内部一般保持负压",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -28133,7 +28133,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 603,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -28145,13 +28145,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 603
  },
  {
   "id": "labanimal-j589",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "生物学安全洁净技术设施，主要控制工作对象有生命微粒对外界和人的污染，内部保持正压。",
+  "stem": "生物学安全洁净技术设施，主要控制工作对象有生命微粒对外界和人的污染，内部保持正压",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -28163,7 +28163,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 604,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -28175,7 +28175,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 604
  },
  {
   "id": "labanimal-j590",
@@ -28301,7 +28301,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j594",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "混合式空调系统：集中冷源（冷机、水泵）系统，并将全部空气处理设备（风机、空气表冷器、加湿器、过滤器、加热器等）都集中在同一机房内，将处理过的空气通过风道（管）、风口送至实验动物屏障设施区域内。",
+  "stem": "混合式空调系统：集中冷源（冷机、水泵）系统，并将全部空气处理设备（风机、空气表冷器、加湿器、过滤器、加热器等）都集中在同一机房内，将处理过的空气通过风道（管）、风口送至实验动物屏障设施区域内",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -28313,7 +28313,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 609,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -28325,7 +28325,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 609
  },
  {
   "id": "labanimal-j595",
@@ -28451,7 +28451,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j599",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "空气乱流，又称为空气单向流。乱流方式的洁净设施构造简单，施工方便，投资和运行费用较小，因而实验动物设施等大多数洁净室都采用此方式。",
+  "stem": "空气乱流，又称为空气单向流。乱流方式的洁净设施构造简单，施工方便，投资和运行费用较小，因而实验动物设施等大多数洁净室都采用此方式",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -28463,7 +28463,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 614,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -28475,7 +28475,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 614
  },
  {
   "id": "labanimal-j600",
@@ -28511,7 +28511,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j601",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "空气层流，又称为空气非单向流。层流方式的洁净设施构造简单，施工方便，投资和运行费用较小，因而实验动物设施等大多数洁净室都采用此方式。",
+  "stem": "空气层流，又称为空气非单向流。层流方式的洁净设施构造简单，施工方便，投资和运行费用较小，因而实验动物设施等大多数洁净室都采用此方式",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -28523,7 +28523,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 616,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -28535,7 +28535,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 616
  },
  {
   "id": "labanimal-j602",
@@ -28631,7 +28631,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j605",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "空气过滤器中高效空气过滤器设置在设施系统的正压处。一般采用中，细孔泡沫塑料或其它纤维，滤料的过滤器，用于过滤新风及回风，延长高效空气过滤器使用年限，过滤对象是1-10μm的尘粒。",
+  "stem": "空气过滤器中高效空气过滤器设置在设施系统的正压处。一般采用中，细孔泡沫塑料或其它纤维，滤料的过滤器，用于过滤新风及回风，延长高效空气过滤器使用年限，过滤对象是1-10μm的尘粒",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -28643,7 +28643,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 620,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -28655,13 +28655,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 620
  },
  {
   "id": "labanimal-j606",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "空气过滤器中中效空气过滤器设置在设施系统的末端。一般采用玻璃纤维滤纸，石棉纤维滤纸和合成纤维滤纸等三类滤料的滤器，主要用于过滤小于1μm的尘粒。",
+  "stem": "空气过滤器中中效空气过滤器设置在设施系统的末端。一般采用玻璃纤维滤纸，石棉纤维滤纸和合成纤维滤纸等三类滤料的滤器，主要用于过滤小于1μm的尘粒",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -28673,7 +28673,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 621,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -28685,25 +28685,25 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 621
  },
  {
   "id": "labanimal-j607",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "生物洁净技术设施内洁净度要求为10万级以下的空气净化处理，应采用初效、中效、高效空气过滤器三级过滤。",
+  "stem": "生物洁净技术设施内洁净度要求为10万级以下的空气净化处理，应采用初效、中效空气过滤器二级过滤即可",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 623,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -28715,7 +28715,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 623
  },
  {
   "id": "labanimal-j608",
@@ -29141,19 +29141,19 @@ window.QUIZ_DATA = [
   "id": "labanimal-j622",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "屏障环境实验动物设施区域气流方向应从高洁净区向低洁净区。气压梯度遵守洁净走廊>洁净准备室>动物生产区（实验区）>污物走廊>非洁净区。   （",
+  "stem": "屏障环境实验动物设施区域气流方向应从高洁净区向低洁净区。气压梯度遵守洁净走廊>动物生产区（实验区）>洁净准备室>污物走廊>非洁净区",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 639,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -29165,7 +29165,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 639
  },
  {
   "id": "labanimal-j623",
@@ -29201,7 +29201,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j624",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "实验动物设施的门：除负压室之外原则上应向外开，应向压力大的方向开启。门宽和所需设备及饲育用具的大小相称。门要求气密性好，室内装锁，能自行关闭。把手、门锁不外露。门上设观察孔。最好用耐水、耐药性的金属密封门。",
+  "stem": "实验动物设施的门：除负压室之外原则上应向外开，应向压力大的方向开启。门宽和所需设备及饲育用具的大小相称。门要求气密性好，室内装锁，能自行关闭。把手、门锁不外露。门上设观察孔。最好用耐水、耐药性的金属密封门",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -29213,7 +29213,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 641,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -29225,7 +29225,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 641
  },
  {
   "id": "labanimal-j625",
@@ -29273,7 +29273,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 643,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -29285,7 +29285,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 643
  },
  {
   "id": "labanimal-j627",
@@ -29621,19 +29621,19 @@ window.QUIZ_DATA = [
   "id": "labanimal-j638",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，环境监测的其他指标除氨气是动态的，其余都是具有静态和动态两重含义的指标。",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，环境监测的指标都具有静态和动态两重含义的指标",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 656,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -29645,7 +29645,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 656
  },
  {
   "id": "labanimal-j639",
@@ -29711,7 +29711,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j641",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "实验动物环境设施检测仪器、仪器的量程、精度与分辩率应符合设施检测指标要求，可不必按计量部门的要求管理和使用。",
+  "stem": "实验动物环境设施检测仪器、仪器的量程、精度与分辩率应符合设施检测指标要求，可不必按计量部门的要求管理和使用",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -29723,7 +29723,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 660,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -29735,7 +29735,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 660
  },
  {
   "id": "labanimal-j642",
@@ -29771,7 +29771,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j643",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "SOP是标准化操作规程的简称，通常是指常规实验室操作要求如何进行，可不必以书面文件制订的规程，对于书面文件制定的规程要讲究可操作性、实用性。",
+  "stem": "SOP是标准化操作规程的简称，通常是指常规实验室操作要求如何进行，可不必以书面文件制订的规程，对于书面文件制定的规程要讲究可操作性、实用性",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -29783,7 +29783,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 663,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -29795,13 +29795,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 663
  },
  {
   "id": "labanimal-j644",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "SOP(标准化操作规程）中记录每天应有1人记录、1人复核；原始记录中如有错误的地方可以随意涂改，记录如有相同地方，不能用“——”等方式表示。",
+  "stem": "SOP(标准化操作规程）中记录每天应有1人记录、1人复核；原始记录中如有错误的地方可以随意涂改，记录如有相同地方，不能用“——”等方式表示",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -29813,7 +29813,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 664,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -29825,13 +29825,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 664
  },
  {
   "id": "labanimal-j645",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "SOP(标准化操作规程）中记录每天只有1人记录；原始记录中如有错误的地方不得随意涂改，记录如有相同地方，不能用“——”等方式表示。",
+  "stem": "SOP(标准化操作规程）中记录每天只有1人记录；原始记录中如有错误的地方不得随意涂改，记录如有相同地方，不能用“——”等方式表示",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -29843,7 +29843,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 665,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -29855,7 +29855,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 665
  },
  {
   "id": "labanimal-j646",
@@ -29921,7 +29921,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j648",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "给水设备必须按各级别实验动物的管理要求定期清洗消毒。饮水不必每天更换，也可以将饮水瓶由一个鼠盒随意移到另一个鼠盒上。",
+  "stem": "给水设备必须按各级别实验动物的管理要求定期清洗消毒。饮水不必每天更换，也可以将饮水瓶由一个鼠盒随意移到另一个鼠盒上",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -29933,7 +29933,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 668,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -29945,7 +29945,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 668
  },
  {
   "id": "labanimal-j649",
@@ -30041,7 +30041,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j652",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "生物安全柜又称之为生物安全罩，是一种前开式正压通风柜。",
+  "stem": "生物安全柜又称之为生物安全罩，是一种前开式正压通风柜",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -30053,7 +30053,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 672,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -30065,7 +30065,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 672
  },
  {
   "id": "labanimal-j653",
@@ -30101,7 +30101,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j654",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "单体通风净化笼盒(IVC)是在动物笼盒中装置净化通风换气的饲养设备，适用于普通级以上动物实验、饲养。",
+  "stem": "单体通风净化笼盒(IVC)是在动物笼盒中装置净化通风换气的饲养设备，适用于普通级以上动物实验、饲养",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -30113,7 +30113,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 674,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -30125,13 +30125,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 674
  },
  {
   "id": "labanimal-j655",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "普通笼器具，是指不带有强制性空气净化装置的笼器具，它包括笼箱、笼架和饮水瓶以及带空气过滤帽的塑料笼等。",
+  "stem": "普通笼器具，是指不带有强制性空气净化装置的笼器具，它包括笼箱、笼架和饮水瓶以及带空气过滤帽的塑料笼等",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -30143,7 +30143,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 675,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -30155,7 +30155,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 675
  },
  {
   "id": "labanimal-j656",
@@ -30341,19 +30341,19 @@ window.QUIZ_DATA = [
   "id": "labanimal-j662",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "不同种类的实验动物和不同的实验目的，对饲料的加工要求也各不相同。如常用实验动物大鼠、小鼠、豚鼠、兔的饲料，应制成具有一定硬度、不同直径规格的颗粒饲料较为适合其摄食习性。狗、猫则以膨化饲料为好。",
+  "stem": "不同种类的实验动物和不同的实验目的，对饲料的加工要求也各不相同。如常用实验动物大鼠、小鼠、豚鼠、狗的饲料，应制成具有一定硬度、不同直径规格的颗粒饲料较为适合其摄食习性。兔、猫则以膨化饲料为好",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 683,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -30365,25 +30365,25 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 683
  },
  {
   "id": "labanimal-j663",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "成品实验动物饲料贮存要分类存放，标志清楚，注明生产日期，不得与原料混贮。",
+  "stem": "成品实验动物饲料贮存要分类存放，标志清楚，注明生产日期，也可与原料混贮",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 685,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -30395,7 +30395,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 685
  },
  {
   "id": "labanimal-j664",
@@ -30521,7 +30521,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j668",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "采购的实验动物饲料除必需的维生素、微量元素、氨基酸添加剂外，通常不加任何饲料添加剂，但为了防止动物发生疾病，应加少量的抗生素。",
+  "stem": "采购的实验动物饲料除必需的维生素、微量元素、氨基酸添加剂外，通常不加任何饲料添加剂，但为了防止动物发生疾病，应加少量的抗生素",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -30533,7 +30533,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 690,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -30545,7 +30545,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 690
  },
  {
   "id": "labanimal-j669",
@@ -30611,19 +30611,19 @@ window.QUIZ_DATA = [
   "id": "labanimal-j671",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "在制造及储存含高脂肪的特殊饲料时，应注意不饱和脂肪酸极易被氧化，造成必需脂肪 酸的不足。",
+  "stem": "在制造及储存含高脂肪的特殊饲料时，应注意不饱和脂肪酸极易被氧化，造成必需脂肪酸的不足。脂肪氧化酸败后并无多大碍，仍可食用",
   "options": {
    "T": "正确",
    "F": "错误"
   },
   "answer": [
-   "T"
+   "F"
   ],
   "topic": "判断题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 694,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -30635,7 +30635,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 694
  },
  {
   "id": "labanimal-j672",
@@ -30761,7 +30761,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-j676",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "商品化饲料的标签要求可根据用户需要再是否附有标签。",
+  "stem": "商品化饲料的标签要求可根据用户需要再是否附有标签",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -30773,7 +30773,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 699,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -30785,13 +30785,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 699
  },
  {
   "id": "labanimal-j677",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "能溶于脂肪的称水溶性维生素，如维生素K、E；能溶于水的称脂溶性维生素，如维生素B族和维生素C。",
+  "stem": "能溶于脂肪的称水溶性维生素，如维生素K、E；能溶于水的称脂溶性维生素，如维生素B族和维生素C",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -30803,7 +30803,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 700,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -30815,13 +30815,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 700
  },
  {
   "id": "labanimal-j678",
   "bank": "labanimal",
   "type": "judge",
-  "stem": "能溶于脂肪的称脂溶性维生素，如维生素B族和维生素C；能溶于水的称水溶性维生素，如维生素K、E。",
+  "stem": "能溶于脂肪的称脂溶性维生素，如维生素B族和维生素C；能溶于水的称水溶性维生素，如维生素K、E",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -30833,7 +30833,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 701,
    "file": "医学动物实验学-判断.docx"
   },
   "quality": {
@@ -30845,13 +30845,133 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 701
+ },
+ {
+  "id": "labanimal-j679",
+  "bank": "labanimal",
+  "type": "judge",
+  "stem": "为保持封闭群动物的遗传基因稳定，封闭群应足够大，并尽量避免近亲交配。封闭群中每代交配的雄种动物数目为10～25只时，一般采用随机交配法，也可采用循环交配法",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "topic": "判断题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 540,
+   "file": "判断题✘清单（1-365 / 366-734）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 540
+ },
+ {
+  "id": "labanimal-j680",
+  "bank": "labanimal",
+  "type": "judge",
+  "stem": "为保持封闭群动物的遗传基因稳定，封闭群应足够大，并尽量避免近亲交配。当封闭群中每代交配的雄种动物数目为26～100只时，一般采用循环交配法，也可采用最佳避免近交法。封闭群中每代交配的雄种动物数目多于100只时，一般采用最佳避免近交法，也可采用循环交配法",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "topic": "判断题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 542,
+   "file": "判断题✘清单（1-365 / 366-734）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 542
+ },
+ {
+  "id": "labanimal-j681",
+  "bank": "labanimal",
+  "type": "judge",
+  "stem": "我国对实验动物设施采取许可证管理办法，申请获得许可证时，只须通过自检监测，出示环境监测达标证明即可",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "topic": "判断题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 658,
+   "file": "判断题✘清单（1-365 / 366-734）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 658
+ },
+ {
+  "id": "labanimal-j682",
+  "bank": "labanimal",
+  "type": "judge",
+  "stem": "实验动物环境设施内环境技术指标检测一般要求为动态检测,悬浮粒子，落下菌不在检测范围内",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "topic": "判断题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 662,
+   "file": "判断题✘清单（1-365 / 366-734）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 662
  },
  {
   "id": "labanimal-s001",
   "bank": "labanimal",
   "type": "single",
-  "stem": "实验动物科学自 __________诞生以来，至今已成为一门具有自己理论体系的独立性学科。",
+  "stem": "实验动物科学自______诞生以来，至今已成为一门具有自己理论体系的独立性学科。",
   "options": {
    "A": "19世纪50年代",
    "B": "19世纪70年代",
@@ -30865,7 +30985,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 1,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -30877,13 +30997,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 1
  },
  {
   "id": "labanimal-s002",
   "bank": "labanimal",
   "type": "single",
-  "stem": "实验动物又称             。",
+  "stem": "实验动物又称______。",
   "options": {
    "A": "狭义实验动物",
    "B": "广义实验动物",
@@ -30897,7 +31017,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 2,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -30909,13 +31029,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 2
  },
  {
   "id": "labanimal-s003",
   "bank": "labanimal",
   "type": "single",
-  "stem": "实验用动物又称            。",
+  "stem": "实验用动物又称______。",
   "options": {
    "A": "狭义实验动物",
    "B": "广义实验动物",
@@ -30929,7 +31049,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 3,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -30941,13 +31061,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 3
  },
  {
   "id": "labanimal-s004",
   "bank": "labanimal",
   "type": "single",
-  "stem": "__________的出现，为分子生物学、特别是人类功能基因组学研究提供了最好的技术平台。",
+  "stem": "______的出现，为分子生物学、特别是人类功能基因组学研究提供了最好的技术平台。",
   "options": {
    "A": "转基因动物",
    "B": "无菌动物和悉生动物",
@@ -30961,7 +31081,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 4,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -30973,13 +31093,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 4
  },
  {
   "id": "labanimal-s005",
   "bank": "labanimal",
   "type": "single",
-  "stem": "__________的出现，使器官移植成为可能，并使人们发现了与移植相关的组织性抗原，从而为人类的器官移植奠定基础。",
+  "stem": "______的出现，使器官移植成为可能，并使人们发现了与移植相关的组织性抗原，从而为人类的器官移植奠定基础。",
   "options": {
    "A": "转基因动物",
    "B": "无菌动物和悉生动物",
@@ -30993,7 +31113,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 5,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31005,13 +31125,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 5
  },
  {
   "id": "labanimal-s006",
   "bank": "labanimal",
   "type": "single",
-  "stem": "__________的出现，促进了肠道微生物菌丛的研究，使人们认识微生物与免疫、与营养、与人类疾病和衰老的关系。",
+  "stem": "______的出现，促进了肠道微生物菌丛的研究，使人们进一步认识了微生物与免疫、营养、人类疾病和衰老的关系。",
   "options": {
    "A": "转基因动物",
    "B": "无菌动物和悉生动物",
@@ -31025,7 +31145,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 6,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31037,13 +31157,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 6
  },
  {
   "id": "labanimal-s007",
   "bank": "labanimal",
   "type": "single",
-  "stem": "__________ 的出现，使人体的肿瘤能异种移植到裸鼠，为抗癌药的筛选和研究肿瘤做出了贡献。",
+  "stem": "______的出现，使人体的肿瘤能异种移植到裸鼠，为抗癌药的筛选和研究肿瘤做出了贡献。",
   "options": {
    "A": "转基因动物",
    "B": "无菌动物和悉生动物",
@@ -31057,7 +31177,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 7,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31069,13 +31189,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 7
  },
  {
   "id": "labanimal-s008",
   "bank": "labanimal",
   "type": "single",
-  "stem": "实验动物资源       是必然趋势。",
+  "stem": "实验动物资源______是必然趋势。",
   "options": {
    "A": "专一化",
    "B": "单纯化",
@@ -31089,7 +31209,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 8,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31101,13 +31221,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 8
  },
  {
   "id": "labanimal-s009",
   "bank": "labanimal",
   "type": "single",
-  "stem": "人类第一个基因组草图于__________完成，宣告了人类基因组计划的完成。",
+  "stem": "人类第一个基因组草图于______完成，宣告了人类基因组测序工作的完成。",
   "options": {
    "A": "2000年6月",
    "B": "2001年6月",
@@ -31121,7 +31241,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 9,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31133,13 +31253,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 9
  },
  {
   "id": "labanimal-s010",
   "bank": "labanimal",
   "type": "single",
-  "stem": "__________是继人之后第二个开始并完成基因组测序工程的哺乳类动物。",
+  "stem": "______是继人之后第二个开始并完成基因组测序工程的哺乳类动物。",
   "options": {
    "A": "大鼠",
    "B": "小鼠",
@@ -31153,7 +31273,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 10,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31165,13 +31285,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 10
  },
  {
   "id": "labanimal-s011",
   "bank": "labanimal",
   "type": "single",
-  "stem": "与人类的功能基因的同源性高达90%以上。",
+  "stem": "______与人类的功能基因的同源性高达90%以上。",
   "options": {
    "A": "大鼠",
    "B": "小鼠",
@@ -31185,7 +31305,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 11,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31197,13 +31317,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 11
  },
  {
   "id": "labanimal-s012",
   "bank": "labanimal",
   "type": "single",
-  "stem": "__________因其与人类的基因组序列、发育、生化代谢及生理特点相似性而成为研究人类基因功能的最为理想的模式动物。",
+  "stem": "______因其与人类的基因组序列、发育、生化代谢及生理特点相似，而成为研究人类基因功能的最为理想的模式动物。",
   "options": {
    "A": "大鼠",
    "B": "小鼠",
@@ -31217,7 +31337,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 12,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31229,13 +31349,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 12
  },
  {
   "id": "labanimal-s013",
   "bank": "labanimal",
   "type": "single",
-  "stem": "__________ 作为基因改造动物的材料可以真实的模拟人类，因此其基因组的改造和操纵对于功能基因与基因信息学的研究具有不可替代的作用。",
+  "stem": "______作为基因改造动物的材料可以真实的模拟人类，因此其基因组的改造和操纵对于功能基因与基因信息学的研究具有不可替代的作用。",
   "options": {
    "A": "大鼠",
    "B": "小鼠",
@@ -31249,7 +31369,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 13,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31261,13 +31381,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 13
  },
  {
   "id": "labanimal-s014",
   "bank": "labanimal",
   "type": "single",
-  "stem": "善待动物不仅仅是考虑动物的福利，也是因受虐待的动物 __________  。",
+  "stem": "善待动物不仅仅是考虑动物的福利，也是因受虐待的动物______。",
   "options": {
    "A": "会反抗而伤害人",
    "B": "会反抗而伤害动物自己",
@@ -31281,7 +31401,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 14,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31293,7 +31413,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 14
  },
  {
   "id": "labanimal-s015",
@@ -31313,7 +31433,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 15,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31325,13 +31445,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 15
  },
  {
   "id": "labanimal-s016",
   "bank": "labanimal",
   "type": "single",
-  "stem": "下列动物属于啮齿目的为  ______。",
+  "stem": "下列动物属于啮齿目的为______。",
   "options": {
    "A": "犬",
    "B": "大鼠",
@@ -31345,7 +31465,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 16,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31357,7 +31477,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 16
  },
  {
   "id": "labanimal-s017",
@@ -31377,7 +31497,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 17,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31389,13 +31509,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 17
  },
  {
   "id": "labanimal-s018",
   "bank": "labanimal",
   "type": "single",
-  "stem": "鉴别未成年小鼠的性别方法为______。",
+  "stem": "鉴别未成年小鼠的性别的方法为______。",
   "options": {
    "A": "根据生殖器与肛门之间的距离长短以及其中间连线有无毛而确定",
    "B": "根据动物的尾巴的长短而决定",
@@ -31409,7 +31529,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 18,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31421,7 +31541,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 18
  },
  {
   "id": "labanimal-s019",
@@ -31441,7 +31561,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 19,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31453,13 +31573,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 19
  },
  {
   "id": "labanimal-s020",
   "bank": "labanimal",
   "type": "single",
-  "stem": "初生小鼠为 ___________。",
+  "stem": "初生小鼠为______。",
   "options": {
    "A": "红色",
    "B": "粉红色",
@@ -31473,7 +31593,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 20,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31485,13 +31605,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 20
  },
  {
   "id": "labanimal-s021",
   "bank": "labanimal",
   "type": "single",
-  "stem": "下列______ 不是昼伏夜出的动物。",
+  "stem": "下列______不是昼伏夜出的动物。",
   "options": {
    "A": "犬",
    "B": "兔",
@@ -31505,7 +31625,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 21,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31517,7 +31637,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 21
  },
  {
   "id": "labanimal-s022",
@@ -31528,7 +31648,7 @@ window.QUIZ_DATA = [
    "A": "2-4",
    "B": "6-8",
    "C": "8-10",
-   "D": "12—13"
+   "D": "12-13"
   },
   "answer": [
    "D"
@@ -31537,7 +31657,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 22,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31549,7 +31669,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 22
  },
  {
   "id": "labanimal-s023",
@@ -31569,7 +31689,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 23,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31581,7 +31701,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 23
  },
  {
   "id": "labanimal-s024",
@@ -31601,7 +31721,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 24,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31613,7 +31733,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 24
  },
  {
   "id": "labanimal-s025",
@@ -31633,7 +31753,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 25,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31645,13 +31765,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 25
  },
  {
   "id": "labanimal-s026",
   "bank": "labanimal",
   "type": "single",
-  "stem": "BALB／ｃ小鼠属于______动物。",
+  "stem": "BALB/c小鼠属于______动物。",
   "options": {
    "A": "无菌动物",
    "B": "杂交群动物",
@@ -31665,7 +31785,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 26,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31677,13 +31797,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 26
  },
  {
   "id": "labanimal-s027",
   "bank": "labanimal",
   "type": "single",
-  "stem": "C57BL／６Ｊ小鼠属于______动物。",
+  "stem": "C57BL/6J小鼠属于______动物。",
   "options": {
    "A": "无菌动物",
    "B": "杂交群动物",
@@ -31697,7 +31817,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 27,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31709,13 +31829,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 27
  },
  {
   "id": "labanimal-s028",
   "bank": "labanimal",
   "type": "single",
-  "stem": "ＤＢＡ小鼠属于_________动物。",
+  "stem": "DBA小鼠属于______动物。",
   "options": {
    "A": "普通动物",
    "B": "杂交群动物",
@@ -31729,7 +31849,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 28,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31741,13 +31861,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 28
  },
  {
   "id": "labanimal-s029",
   "bank": "labanimal",
   "type": "single",
-  "stem": "Ｃ３Ｈ小鼠属于______动物。",
+  "stem": "C3H小鼠属于______动物。",
   "options": {
    "A": "清洁动物",
    "B": "近交系动物",
@@ -31761,7 +31881,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 29,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31773,7 +31893,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 29
  },
  {
   "id": "labanimal-s030",
@@ -31793,7 +31913,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 30,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31805,7 +31925,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 30
  },
  {
   "id": "labanimal-s031",
@@ -31825,7 +31945,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 31,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31837,7 +31957,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 31
  },
  {
   "id": "labanimal-s032",
@@ -31848,7 +31968,7 @@ window.QUIZ_DATA = [
    "A": "150-160",
    "B": "250-450",
    "C": "160-180",
-   "D": "18-22"
+   "D": "18-20"
   },
   "answer": [
    "B"
@@ -31857,7 +31977,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 32,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31869,7 +31989,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 32
  },
  {
   "id": "labanimal-s033",
@@ -31889,7 +32009,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 33,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31901,7 +32021,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 33
  },
  {
   "id": "labanimal-s034",
@@ -31921,7 +32041,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 34,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31933,7 +32053,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 34
  },
  {
   "id": "labanimal-s035",
@@ -31953,7 +32073,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 35,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31965,7 +32085,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 35
  },
  {
   "id": "labanimal-s036",
@@ -31985,7 +32105,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 36,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -31997,7 +32117,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 36
  },
  {
   "id": "labanimal-s037",
@@ -32017,7 +32137,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 37,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32029,7 +32149,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 37
  },
  {
   "id": "labanimal-s038",
@@ -32049,7 +32169,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 38,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32061,13 +32181,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 38
  },
  {
   "id": "labanimal-s039",
   "bank": "labanimal",
   "type": "single",
-  "stem": "大鼠的妊娠期为______天 。",
+  "stem": "大鼠的妊娠期平均为______天。",
   "options": {
    "A": "21",
    "B": "25",
@@ -32081,7 +32201,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 39,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32093,13 +32213,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 39
  },
  {
   "id": "labanimal-s040",
   "bank": "labanimal",
   "type": "single",
-  "stem": "大鼠的哺乳期为______天。",
+  "stem": "大鼠的哺乳期平均为______天。",
   "options": {
    "A": "21",
    "B": "25",
@@ -32113,7 +32233,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 40,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32125,7 +32245,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 40
  },
  {
   "id": "labanimal-s041",
@@ -32145,7 +32265,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 41,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32157,7 +32277,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 41
  },
  {
   "id": "labanimal-s042",
@@ -32177,7 +32297,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 42,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32189,7 +32309,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 42
  },
  {
   "id": "labanimal-s043",
@@ -32209,7 +32329,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 43,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32221,7 +32341,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 43
  },
  {
   "id": "labanimal-s044",
@@ -32241,7 +32361,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 44,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32253,13 +32373,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 44
  },
  {
   "id": "labanimal-s045",
   "bank": "labanimal",
   "type": "single",
-  "stem": "一般大鼠的寿命为________年。",
+  "stem": "一般大鼠的寿命为______年。",
   "options": {
    "A": "5",
    "B": "6",
@@ -32273,7 +32393,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 45,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32285,13 +32405,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 45
  },
  {
   "id": "labanimal-s046",
   "bank": "labanimal",
   "type": "single",
-  "stem": "ACI大鼠品系大鼠属于________。",
+  "stem": "ACI大鼠属于______。",
   "options": {
    "A": "普通动物",
    "B": "杂交群动物",
@@ -32305,7 +32425,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 46,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32317,13 +32437,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 46
  },
  {
   "id": "labanimal-s047",
   "bank": "labanimal",
   "type": "single",
-  "stem": "F344大鼠属于________。",
+  "stem": "F344大鼠属于______。",
   "options": {
    "A": "普通动物",
    "B": "杂交群动物",
@@ -32337,7 +32457,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 47,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32349,13 +32469,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 47
  },
  {
   "id": "labanimal-s048",
   "bank": "labanimal",
   "type": "single",
-  "stem": "SHR大鼠属于________。",
+  "stem": "SHR大鼠属于______。",
   "options": {
    "A": "普通动物",
    "B": "近交系动物",
@@ -32369,7 +32489,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 48,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32381,13 +32501,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 48
  },
  {
   "id": "labanimal-s049",
   "bank": "labanimal",
   "type": "single",
-  "stem": "BN 大鼠属于________。",
+  "stem": "BN大鼠属于______。",
   "options": {
    "A": "普通动物",
    "B": "近交系动物",
@@ -32401,7 +32521,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 49,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32413,13 +32533,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 49
  },
  {
   "id": "labanimal-s050",
   "bank": "labanimal",
   "type": "single",
-  "stem": "AGUS 大鼠属于________。",
+  "stem": "AGUS大鼠属于______。",
   "options": {
    "A": "封闭群动物",
    "B": "近交系动物",
@@ -32433,7 +32553,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 50,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32445,13 +32565,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 50
  },
  {
   "id": "labanimal-s051",
   "bank": "labanimal",
   "type": "single",
-  "stem": "SD大鼠属于________。",
+  "stem": "SD大鼠属于______。",
   "options": {
    "A": "普通动物",
    "B": "近交系动物",
@@ -32465,7 +32585,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 51,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32477,13 +32597,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 51
  },
  {
   "id": "labanimal-s052",
   "bank": "labanimal",
   "type": "single",
-  "stem": "Wistar大鼠属于________。",
+  "stem": "Wistar大鼠属于______。",
   "options": {
    "A": "普通动物",
    "B": "近交系动物",
@@ -32497,7 +32617,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 52,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32509,13 +32629,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 52
  },
  {
   "id": "labanimal-s053",
   "bank": "labanimal",
   "type": "single",
-  "stem": "Long-Evans 大鼠属于________。",
+  "stem": "Long-Evans大鼠属于______。",
   "options": {
    "A": "普通动物",
    "B": "近交系动物",
@@ -32529,7 +32649,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 53,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32541,13 +32661,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 53
  },
  {
   "id": "labanimal-s054",
   "bank": "labanimal",
   "type": "single",
-  "stem": "Brown-Norway 大鼠属于________。",
+  "stem": "Brown-Norway大鼠属于______。",
   "options": {
    "A": "普通动物",
    "B": "近交系动物",
@@ -32561,7 +32681,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 54,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32573,13 +32693,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 54
  },
  {
   "id": "labanimal-s055",
   "bank": "labanimal",
   "type": "single",
-  "stem": "大鼠属于________。",
+  "stem": "大鼠属于______。",
   "options": {
    "A": "脊椎动物门",
    "B": "环节动物门",
@@ -32593,7 +32713,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 55,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32605,13 +32725,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 55
  },
  {
   "id": "labanimal-s056",
   "bank": "labanimal",
   "type": "single",
-  "stem": "大鼠属于________动物。",
+  "stem": "大鼠属于______动物。",
   "options": {
    "A": "偶蹄目",
    "B": "啮齿目",
@@ -32625,7 +32745,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 56,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32637,13 +32757,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 56
  },
  {
   "id": "labanimal-s057",
   "bank": "labanimal",
   "type": "single",
-  "stem": "初生大鼠为 ________。",
+  "stem": "初生大鼠为______。",
   "options": {
    "A": "红色",
    "B": "粉红色",
@@ -32657,7 +32777,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 58,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32669,13 +32789,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 58
  },
  {
   "id": "labanimal-s058",
   "bank": "labanimal",
   "type": "single",
-  "stem": "小鼠属于________动物。",
+  "stem": "小鼠属于______动物。",
   "options": {
    "A": "偶蹄目",
    "B": "啮齿目",
@@ -32689,7 +32809,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 59,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32701,7 +32821,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 59
  },
  {
   "id": "labanimal-s059",
@@ -32721,7 +32841,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 60,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32733,13 +32853,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 60
  },
  {
   "id": "labanimal-s060",
   "bank": "labanimal",
   "type": "single",
-  "stem": "小鼠属于________。",
+  "stem": "小鼠属于______。",
   "options": {
    "A": "脊椎动物门",
    "B": "环节动物门",
@@ -32753,7 +32873,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 62,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32765,13 +32885,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 62
  },
  {
   "id": "labanimal-s061",
   "bank": "labanimal",
   "type": "single",
-  "stem": "豚鼠属于________动物。",
+  "stem": "豚鼠属于______动物。",
   "options": {
    "A": "啮齿目",
    "B": "食肉目",
@@ -32785,7 +32905,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 63,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32797,13 +32917,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 63
  },
  {
   "id": "labanimal-s062",
   "bank": "labanimal",
   "type": "single",
-  "stem": "豚鼠属于________。",
+  "stem": "豚鼠属于______。",
   "options": {
    "A": "脊椎动物门",
    "B": "环节动物门",
@@ -32817,7 +32937,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 64,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32829,13 +32949,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 64
  },
  {
   "id": "labanimal-s063",
   "bank": "labanimal",
   "type": "single",
-  "stem": "豚鼠有________对乳腺。",
+  "stem": "豚鼠有______对乳腺。",
   "options": {
    "A": "1",
    "B": "2",
@@ -32849,7 +32969,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 66,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32861,13 +32981,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 66
  },
  {
   "id": "labanimal-s064",
   "bank": "labanimal",
   "type": "single",
-  "stem": "体内缺少VC合成酶的动物为________。",
+  "stem": "体内缺少VC合成酶的动物为______。",
   "options": {
    "A": "豚鼠",
    "B": "小鼠",
@@ -32881,7 +33001,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 67,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32893,13 +33013,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 67
  },
  {
   "id": "labanimal-s065",
   "bank": "labanimal",
   "type": "single",
-  "stem": "豚鼠的妊娠期为________天。",
+  "stem": "豚鼠的妊娠期平均为______天。",
   "options": {
    "A": "30",
    "B": "40",
@@ -32913,7 +33033,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 68,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32925,13 +33045,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 68
  },
  {
   "id": "labanimal-s066",
   "bank": "labanimal",
   "type": "single",
-  "stem": "豚鼠的哺乳期为______天。",
+  "stem": "豚鼠的哺乳期平均为______天。",
   "options": {
    "A": "21",
    "B": "25",
@@ -32945,7 +33065,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 69,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32957,13 +33077,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 69
  },
  {
   "id": "labanimal-s067",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________一出生后就有视力。",
+  "stem": "______一出生后就有视力。",
   "options": {
    "A": "豚鼠",
    "B": "小鼠",
@@ -32977,7 +33097,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 70,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -32989,13 +33109,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 70
  },
  {
   "id": "labanimal-s068",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________无尾巴。",
+  "stem": "______无尾巴。",
   "options": {
    "A": "豚鼠",
    "B": "小鼠",
@@ -33009,7 +33129,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 71,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33021,13 +33141,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 71
  },
  {
   "id": "labanimal-s069",
   "bank": "labanimal",
   "type": "single",
-  "stem": "豚鼠出生时体重为________克。",
+  "stem": "豚鼠出生时体重为______克。",
   "options": {
    "A": "75-100",
    "B": "110-120",
@@ -33041,7 +33161,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 72,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33053,13 +33173,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 72
  },
  {
   "id": "labanimal-s070",
   "bank": "labanimal",
   "type": "single",
-  "stem": "豚鼠的每胎产仔数平均为________只。",
+  "stem": "豚鼠的每胎产仔数平均为______只。",
   "options": {
    "A": "1-2",
    "B": "5-6",
@@ -33073,7 +33193,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 73,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33085,7 +33205,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 73
  },
  {
   "id": "labanimal-s071",
@@ -33105,7 +33225,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 74,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33117,13 +33237,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 74
  },
  {
   "id": "labanimal-s072",
   "bank": "labanimal",
   "type": "single",
-  "stem": "在免疫学研究中________作为首选动物。",
+  "stem": "在免疫学研究中______作为首选动物。",
   "options": {
    "A": "小鼠",
    "B": "地鼠",
@@ -33137,7 +33257,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 75,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33149,13 +33269,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 75
  },
  {
   "id": "labanimal-s073",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________是草食性动物。",
+  "stem": "______是草食性动物。",
   "options": {
    "A": "小鼠",
    "B": "豚鼠",
@@ -33169,7 +33289,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 76,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33181,13 +33301,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 76
  },
  {
   "id": "labanimal-s074",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________是进行维生素C缺乏导致的坏血病研究的重要动物。",
+  "stem": "______是对维生素C缺乏导致的坏血病研究的重要动物。",
   "options": {
    "A": "小鼠",
    "B": "豚鼠",
@@ -33201,7 +33321,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 77,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33213,13 +33333,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 77
  },
  {
   "id": "labanimal-s075",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________是最早获得无菌动物的实验动物。",
+  "stem": "______是最早获得无菌动物的实验动物。",
   "options": {
    "A": "小鼠",
    "B": "地鼠",
@@ -33233,7 +33353,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 78,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33245,13 +33365,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 78
  },
  {
   "id": "labanimal-s076",
   "bank": "labanimal",
   "type": "single",
-  "stem": "地鼠属于________动物。",
+  "stem": "地鼠属于______动物。",
   "options": {
    "A": "啮齿目",
    "B": "食肉目",
@@ -33265,7 +33385,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 79,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33277,13 +33397,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 79
  },
  {
   "id": "labanimal-s077",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________无胆囊。",
+  "stem": "______无胆囊。",
   "options": {
    "A": "小鼠",
    "B": "兔",
@@ -33297,7 +33417,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 81,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33309,13 +33429,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 81
  },
  {
   "id": "labanimal-s078",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________有冬眠现象和假妊娠。",
+  "stem": "下列实验动物中______有冬眠和假妊娠现象。",
   "options": {
    "A": "猫",
    "B": "地鼠",
@@ -33329,7 +33449,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 83,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33341,13 +33461,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 83
  },
  {
   "id": "labanimal-s079",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________在哺乳类动物中妊娠期最短。",
+  "stem": "______在哺乳类动物中妊娠期最短。",
   "options": {
    "A": "猫",
    "B": "兔",
@@ -33361,7 +33481,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 84,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33373,13 +33493,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 84
  },
  {
   "id": "labanimal-s080",
   "bank": "labanimal",
   "type": "single",
-  "stem": "地鼠的哺乳期为________天。",
+  "stem": "地鼠的哺乳期平均为______天。",
   "options": {
    "A": "21",
    "B": "25",
@@ -33393,7 +33513,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 85,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33405,13 +33525,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 85
  },
  {
   "id": "labanimal-s081",
   "bank": "labanimal",
   "type": "single",
-  "stem": "地鼠的妊娠期为________。",
+  "stem": "地鼠的妊娠期平均为______。",
   "options": {
    "A": "21",
    "B": "25",
@@ -33425,7 +33545,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 86,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33437,13 +33557,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 86
  },
  {
   "id": "labanimal-s082",
   "bank": "labanimal",
   "type": "single",
-  "stem": "中国地鼠有________对乳腺。",
+  "stem": "中国地鼠有______对乳腺。",
   "options": {
    "A": "3",
    "B": "4",
@@ -33457,7 +33577,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 87,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33469,13 +33589,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 87
  },
  {
   "id": "labanimal-s083",
   "bank": "labanimal",
   "type": "single",
-  "stem": "______在人工饲养饲养过程中，其牙齿十分尖硬，可咬断细铁丝，兴奋时会发出金属性音响。",
+  "stem": "______在人工饲养饲养过程中，其牙齿十分坚硬，可咬断细铁丝，兴奋时会发出金属性音响。",
   "options": {
    "A": "猫",
    "B": "兔",
@@ -33489,7 +33609,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 88,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33501,13 +33621,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 88
  },
  {
   "id": "labanimal-s084",
   "bank": "labanimal",
   "type": "single",
-  "stem": "金黄地鼠有________对乳腺。",
+  "stem": "金黄地鼠有______对乳腺。",
   "options": {
    "A": "3-4",
    "B": "4-5",
@@ -33521,7 +33641,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 89,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33533,18 +33653,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 89
  },
  {
   "id": "labanimal-s085",
   "bank": "labanimal",
   "type": "single",
-  "stem": "中国地鼠的寿命为________天。",
+  "stem": "中国地鼠的寿命为______年。",
   "options": {
    "A": "4-5",
    "B": "3-4",
    "C": "2-2.5",
-   "D": "4-5"
+   "D": "1.5-2"
   },
   "answer": [
    "C"
@@ -33553,7 +33673,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 90,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33565,13 +33685,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 90
  },
  {
   "id": "labanimal-s086",
   "bank": "labanimal",
   "type": "single",
-  "stem": "地鼠为________。",
+  "stem": "地鼠为______。",
   "options": {
    "A": "全年多发情动物",
    "B": "季节性多发情动物",
@@ -33585,7 +33705,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 91,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33597,13 +33717,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 91
  },
  {
   "id": "labanimal-s087",
   "bank": "labanimal",
   "type": "single",
-  "stem": "啮齿目动物中________具有贮存食物的颊囊。",
+  "stem": "啮齿目动物中______具有贮存食物的颊囊。",
   "options": {
    "A": "大鼠",
    "B": "豚鼠",
@@ -33617,7 +33737,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 92,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33629,13 +33749,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 92
  },
  {
   "id": "labanimal-s088",
   "bank": "labanimal",
   "type": "single",
-  "stem": "家兔属于________动物。",
+  "stem": "家兔属于______动物。",
   "options": {
    "A": "爬行纲",
    "B": "食肉目",
@@ -33649,7 +33769,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 93,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33661,13 +33781,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 93
  },
  {
   "id": "labanimal-s089",
   "bank": "labanimal",
   "type": "single",
-  "stem": "在眼科实验研究中，________是首选动物。",
+  "stem": "在眼科实验研究中，______是首选动物。",
   "options": {
    "A": "大鼠",
    "B": "兔",
@@ -33681,7 +33801,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 94,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33693,13 +33813,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 94
  },
  {
   "id": "labanimal-s090",
   "bank": "labanimal",
   "type": "single",
-  "stem": "圆小囊是________体内特有的解剖结构。",
+  "stem": "圆小囊是______体内特有的解剖结构。",
   "options": {
    "A": "大鼠",
    "B": "兔",
@@ -33713,7 +33833,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 96,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33725,13 +33845,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 96
  },
  {
   "id": "labanimal-s091",
   "bank": "labanimal",
   "type": "single",
-  "stem": "家兔的妊娠期为________天。",
+  "stem": "家兔的妊娠期平均为______天。",
   "options": {
    "A": "32",
    "B": "42",
@@ -33745,7 +33865,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 97,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33757,13 +33877,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 97
  },
  {
   "id": "labanimal-s092",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________的耳大，上面血管清晰便于取血和注射。",
+  "stem": "______的耳大，上面血管清晰便于取血和注射。",
   "options": {
    "A": "猪",
    "B": "兔",
@@ -33777,7 +33897,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 98,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33789,13 +33909,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 98
  },
  {
   "id": "labanimal-s093",
   "bank": "labanimal",
   "type": "single",
-  "stem": "家兔的哺乳期期为________天。",
+  "stem": "家兔的哺乳期平均为______天。",
   "options": {
    "A": "12",
    "B": "42",
@@ -33809,7 +33929,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 99,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33821,7 +33941,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 99
  },
  {
   "id": "labanimal-s094",
@@ -33841,7 +33961,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 100,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33853,13 +33973,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 100
  },
  {
   "id": "labanimal-s095",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________是刺激性排卵动物。",
+  "stem": "______是刺激性排卵动物。",
   "options": {
    "A": "大鼠",
    "B": "兔",
@@ -33873,7 +33993,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 101,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33885,13 +34005,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 101
  },
  {
   "id": "labanimal-s096",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________有季节性换毛现象。",
+  "stem": "______有季节性换毛现象。",
   "options": {
    "A": "大鼠",
    "B": "地鼠",
@@ -33905,7 +34025,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 102,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33917,13 +34037,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 102
  },
  {
   "id": "labanimal-s097",
   "bank": "labanimal",
   "type": "single",
-  "stem": "家兔有________对乳腺。",
+  "stem": "家兔有______对乳腺。",
   "options": {
    "A": "2",
    "B": "6",
@@ -33937,7 +34057,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 103,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33949,7 +34069,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 103
  },
  {
   "id": "labanimal-s098",
@@ -33969,7 +34089,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 104,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -33981,13 +34101,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 104
  },
  {
   "id": "labanimal-s099",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________有假妊娠现象",
+  "stem": "______有假妊娠现象",
   "options": {
    "A": "大鼠",
    "B": "小鼠",
@@ -34001,7 +34121,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 105,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34013,13 +34133,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 105
  },
  {
   "id": "labanimal-s100",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________动物有食粪癖。",
+  "stem": "下列动物中______有食粪癖。",
   "options": {
    "A": "大鼠",
    "B": "猫",
@@ -34033,7 +34153,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 106,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34045,13 +34165,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 106
  },
  {
   "id": "labanimal-s101",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________的胸腔结构与其它动物不同。",
+  "stem": "______的胸腔结构与其它动物不同。",
   "options": {
    "A": "大鼠",
    "B": "地鼠",
@@ -34065,7 +34185,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 107,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34077,13 +34197,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 107
  },
  {
   "id": "labanimal-s102",
   "bank": "labanimal",
   "type": "single",
-  "stem": "家兔对缺________有较强的耐受能力。",
+  "stem": "家兔对缺______有较强的耐受能力。",
   "options": {
    "A": "铁",
    "B": "磷",
@@ -34097,7 +34217,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 108,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34109,7 +34229,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 108
  },
  {
   "id": "labanimal-s103",
@@ -34129,7 +34249,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 110,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34141,13 +34261,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 110
  },
  {
   "id": "labanimal-s104",
   "bank": "labanimal",
   "type": "single",
-  "stem": "犬属于________动物。",
+  "stem": "犬属于______动物。",
   "options": {
    "A": "爬行纲",
    "B": "啮齿目",
@@ -34161,7 +34281,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 111,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34173,13 +34293,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 111
  },
  {
   "id": "labanimal-s105",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________的视力很差且红、绿色盲。",
+  "stem": "______的视力很差且红、绿色盲。",
   "options": {
    "A": "大鼠",
    "B": "地鼠",
@@ -34193,7 +34313,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 113,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34205,13 +34325,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 113
  },
  {
   "id": "labanimal-s106",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________几乎没有汗腺，夏天靠加快呼吸来散热。",
+  "stem": "______几乎没有汗腺，夏天靠加快呼吸来散热。",
   "options": {
    "A": "大鼠",
    "B": "地鼠",
@@ -34225,7 +34345,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 114,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34237,17 +34357,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 114
  },
  {
   "id": "labanimal-s107",
   "bank": "labanimal",
   "type": "single",
-  "stem": "犬的正常体温________ ℃。",
+  "stem": "成年犬的正常体温______℃。",
   "options": {
    "A": "36.8",
-   "B": "38.8",
-   "C": "37.8",
+   "B": "38",
+   "C": "37",
    "D": "39.8"
   },
   "answer": [
@@ -34257,7 +34377,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 115,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34269,13 +34389,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 115
  },
  {
   "id": "labanimal-s108",
   "bank": "labanimal",
   "type": "single",
-  "stem": "犬是________。",
+  "stem": "犬是______。",
   "options": {
    "A": "常年多发情动物",
    "B": "秋季单发情动物",
@@ -34289,7 +34409,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 116,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34301,13 +34421,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 116
  },
  {
   "id": "labanimal-s109",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________属于季节性单发情动物。",
+  "stem": "______属于季节性单发情动物。",
   "options": {
    "A": "大鼠",
    "B": "豚鼠",
@@ -34321,7 +34441,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 117,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34333,13 +34453,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 117
  },
  {
   "id": "labanimal-s110",
   "bank": "labanimal",
   "type": "single",
-  "stem": "犬的妊娠期为________天。",
+  "stem": "犬的妊娠期平均为______天。",
   "options": {
    "A": "30",
    "B": "40",
@@ -34353,7 +34473,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 118,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34365,13 +34485,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 118
  },
  {
   "id": "labanimal-s111",
   "bank": "labanimal",
   "type": "single",
-  "stem": "犬的哺乳期为________天。",
+  "stem": "犬的哺乳期平均为______天。",
   "options": {
    "A": "30",
    "B": "40",
@@ -34385,7 +34505,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 119,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34397,13 +34517,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 119
  },
  {
   "id": "labanimal-s112",
   "bank": "labanimal",
   "type": "single",
-  "stem": "犬的性周期为________ 天。",
+  "stem": "犬的性周期平均为______天。",
   "options": {
    "A": "120",
    "B": "160",
@@ -34417,7 +34537,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 120,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34429,13 +34549,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 120
  },
  {
   "id": "labanimal-s113",
   "bank": "labanimal",
   "type": "single",
-  "stem": "犬对________耐受力强。",
+  "stem": "犬对______耐受力强。",
   "options": {
    "A": "脂肪",
    "B": "粗纤维",
@@ -34449,7 +34569,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 121,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34461,13 +34581,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 121
  },
  {
   "id": "labanimal-s114",
   "bank": "labanimal",
   "type": "single",
-  "stem": "条件反射试验中，常用________。",
+  "stem": "条件反射试验中，常用______。",
   "options": {
    "A": "大鼠",
    "B": "豚鼠",
@@ -34481,7 +34601,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 122,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34493,13 +34613,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 122
  },
  {
   "id": "labanimal-s115",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猫是________。",
+  "stem": "猫是______。",
   "options": {
    "A": "常年多发情动物",
    "B": "季节性单发情动物",
@@ -34513,7 +34633,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 123,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34525,13 +34645,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 123
  },
  {
   "id": "labanimal-s116",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________ 有善攀登和跳跃的特性。",
+  "stem": "______有善攀登和跳跃的特性。",
   "options": {
    "A": "兔",
    "B": "豚鼠",
@@ -34545,7 +34665,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 124,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34557,13 +34677,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 124
  },
  {
   "id": "labanimal-s117",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________属于季节性多发情动物。",
+  "stem": "______属于季节性多发情动物。",
   "options": {
    "A": "大鼠",
    "B": "豚鼠",
@@ -34577,7 +34697,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 125,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34589,13 +34709,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 125
  },
  {
   "id": "labanimal-s118",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________属于刺激性排卵动物。",
+  "stem": "______属于刺激性排卵动物。",
   "options": {
    "A": "大鼠",
    "B": "豚鼠",
@@ -34609,7 +34729,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 126,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34621,13 +34741,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 126
  },
  {
   "id": "labanimal-s119",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________喜爱孤独而自由的生活，很少三五成群在一起栖息。",
+  "stem": "______喜爱孤独而自由的生活，很少三五成群在一起栖息。",
   "options": {
    "A": "大鼠",
    "B": "猫",
@@ -34641,7 +34761,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 127,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34653,13 +34773,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 127
  },
  {
   "id": "labanimal-s120",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猫的哺乳期为________天。",
+  "stem": "猫的哺乳期平均为______天。",
   "options": {
    "A": "30",
    "B": "40",
@@ -34673,7 +34793,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 128,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34685,16 +34805,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 128
  },
  {
   "id": "labanimal-s121",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猫的妊娠期为________ 天。",
+  "stem": "猫的妊娠期平均为______天。",
   "options": {
    "A": "40",
-   "B": "700",
+   "B": "70",
    "C": "50",
    "D": "63"
   },
@@ -34705,7 +34825,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 129,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34717,13 +34837,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 129
  },
  {
   "id": "labanimal-s122",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猫有________对乳头。",
+  "stem": "猫有______对乳头。",
   "options": {
    "A": "4",
    "B": "7",
@@ -34737,7 +34857,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 130,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34749,7 +34869,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 130
  },
  {
   "id": "labanimal-s123",
@@ -34769,7 +34889,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 131,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34781,7 +34901,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 131
  },
  {
   "id": "labanimal-s124",
@@ -34801,7 +34921,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 132,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34813,13 +34933,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 132
  },
  {
   "id": "labanimal-s125",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猫属于______动物 。",
+  "stem": "猫属于______动物。",
   "options": {
    "A": "爬行纲",
    "B": "啮齿目",
@@ -34833,7 +34953,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 133,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34845,13 +34965,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 133
  },
  {
   "id": "labanimal-s126",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猫除________ 外，其余季节均可发情。",
+  "stem": "猫除______外，其余季节均可发情。",
   "options": {
    "A": "春季",
    "B": "秋季",
@@ -34865,7 +34985,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 134,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34877,13 +34997,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 134
  },
  {
   "id": "labanimal-s127",
   "bank": "labanimal",
   "type": "single",
-  "stem": "具有较发达的智力，能用手操纵工具的动物为________。",
+  "stem": "具有较发达的智力，能用手操纵工具的动物为______。",
   "options": {
    "A": "猪",
    "B": "犬",
@@ -34897,7 +35017,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 135,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34909,13 +35029,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 135
  },
  {
   "id": "labanimal-s128",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猫的饲料中应重点补充________。",
+  "stem": "猫的饲料中应重点补充______。",
   "options": {
    "A": "维生素",
    "B": "粗纤维",
@@ -34929,7 +35049,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 136,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34941,13 +35061,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 136
  },
  {
   "id": "labanimal-s129",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猕猴属于________。",
+  "stem": "猕猴属于______。",
   "options": {
    "A": "哺乳纲",
    "B": "偶蹄目",
@@ -34961,7 +35081,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 137,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -34973,13 +35093,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 137
  },
  {
   "id": "labanimal-s130",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猕猴的哺乳期为________个月以上。",
+  "stem": "猕猴的哺乳期为______个月以上。",
   "options": {
    "A": "6",
    "B": "3",
@@ -34993,7 +35113,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 138,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35005,13 +35125,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 138
  },
  {
   "id": "labanimal-s131",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猕猴的妊娠期为________ 天左右。",
+  "stem": "猕猴的妊娠期为______天左右。",
   "options": {
    "A": "140",
    "B": "165",
@@ -35025,7 +35145,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 139,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35037,7 +35157,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 139
  },
  {
   "id": "labanimal-s132",
@@ -35057,7 +35177,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 140,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35069,13 +35189,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 140
  },
  {
   "id": "labanimal-s133",
   "bank": "labanimal",
   "type": "single",
-  "stem": "地鼠与________一样都有贮存食物的颊囊。",
+  "stem": "地鼠与______一样都有贮存食物的颊囊。",
   "options": {
    "A": "猕猴",
    "B": "犬",
@@ -35089,7 +35209,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 141,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35101,7 +35221,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 141
  },
  {
   "id": "labanimal-s134",
@@ -35121,7 +35241,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 142,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35133,17 +35253,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 142
  },
  {
   "id": "labanimal-s135",
   "bank": "labanimal",
   "type": "single",
-  "stem": "猕猴与 ______一样，体内不能合成维生素C。",
+  "stem": "猕猴与______一样，体内不能合成维生素C。",
   "options": {
    "A": "豚鼠",
    "B": "犬",
-   "C": "猕猴",
+   "C": "猫",
    "D": "小鼠"
   },
   "answer": [
@@ -35153,7 +35273,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 143,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35165,13 +35285,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 143
  },
  {
   "id": "labanimal-s136",
   "bank": "labanimal",
   "type": "single",
-  "stem": "在制造和鉴定脊髓灰质炎疫苗时使用________。",
+  "stem": "在制造和鉴定脊髓灰质炎疫苗时使用______。",
   "options": {
    "A": "豚鼠",
    "B": "犬",
@@ -35185,7 +35305,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 144,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35197,13 +35317,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 144
  },
  {
   "id": "labanimal-s137",
   "bank": "labanimal",
   "type": "single",
-  "stem": "_______的主要组织相容性抗原（RHLA）同人的HLA抗原相似，有高度的多态性。",
+  "stem": "______的主要组织相容性抗原(RHLA)同人的HLA抗原相似，有高度的多态性。",
   "options": {
    "A": "豚鼠",
    "B": "犬",
@@ -35217,7 +35337,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 145,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35229,13 +35349,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 145
  },
  {
   "id": "labanimal-s138",
   "bank": "labanimal",
   "type": "single",
-  "stem": "小型猪属于________。",
+  "stem": "小型猪属于______。",
   "options": {
    "A": "哺乳纲",
    "B": "灵长目",
@@ -35249,7 +35369,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 146,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35261,13 +35381,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 146
  },
  {
   "id": "labanimal-s139",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________有到处乱拱的习性。",
+  "stem": "______有到处乱拱的习性。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -35281,7 +35401,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 148,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35293,13 +35413,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 148
  },
  {
   "id": "labanimal-s140",
   "bank": "labanimal",
   "type": "single",
-  "stem": "小型猪是________。",
+  "stem": "小型猪是______。",
   "options": {
    "A": "常年多发情动物",
    "B": "季节性单发情动物",
@@ -35313,7 +35433,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 149,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35325,13 +35445,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 149
  },
  {
   "id": "labanimal-s141",
   "bank": "labanimal",
   "type": "single",
-  "stem": "小型猪的哺乳期为________个月。",
+  "stem": "小型猪的哺乳期平均为______个月。",
   "options": {
    "A": "2",
    "B": "3",
@@ -35345,7 +35465,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 150,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35357,13 +35477,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 150
  },
  {
   "id": "labanimal-s142",
   "bank": "labanimal",
   "type": "single",
-  "stem": "小型猪的妊娠期为________ 天左右。",
+  "stem": "小型猪的妊娠期为______天左右。",
   "options": {
    "A": "104",
    "B": "124",
@@ -35377,7 +35497,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 151,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35389,13 +35509,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 151
  },
  {
   "id": "labanimal-s143",
   "bank": "labanimal",
   "type": "single",
-  "stem": "小型猪的正常体温平均为________摄氏度。",
+  "stem": "小型猪的正常体温平均为______摄氏度。",
   "options": {
    "A": "39",
    "B": "38",
@@ -35409,7 +35529,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 152,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35421,13 +35541,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 152
  },
  {
   "id": "labanimal-s144",
   "bank": "labanimal",
   "type": "single",
-  "stem": "在人的皮肤烧伤实验中________是首选的动物。",
+  "stem": "在人的皮肤烧伤实验中______是首选的动物。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -35441,7 +35561,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 153,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35453,13 +35573,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 153
  },
  {
   "id": "labanimal-s145",
   "bank": "labanimal",
   "type": "single",
-  "stem": "长爪沙鼠属于________。",
+  "stem": "长爪沙鼠属于______。",
   "options": {
    "A": "爬行纲",
    "B": "偶蹄目",
@@ -35473,7 +35593,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 154,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35485,13 +35605,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 154
  },
  {
   "id": "labanimal-s146",
   "bank": "labanimal",
   "type": "single",
-  "stem": "长爪沙鼠的大小界于______之间。",
+  "stem": "长爪沙鼠的大小介于______之间。",
   "options": {
    "A": "大鼠、小鼠",
    "B": "大鼠、地鼠",
@@ -35505,7 +35625,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 156,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35517,13 +35637,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 156
  },
  {
   "id": "labanimal-s147",
   "bank": "labanimal",
   "type": "single",
-  "stem": "长爪沙鼠的成年平均重为________克。",
+  "stem": "成年长爪沙鼠的成年平均重为______克。",
   "options": {
    "A": "89",
    "B": "100",
@@ -35537,7 +35657,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 157,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35549,13 +35669,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 157
  },
  {
   "id": "labanimal-s148",
   "bank": "labanimal",
   "type": "single",
-  "stem": "长爪沙鼠是________。",
+  "stem": "长爪沙鼠是______。",
   "options": {
    "A": "常年多发情动物",
    "B": "季节性单发情动物",
@@ -35569,7 +35689,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 158,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35581,7 +35701,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 158
  },
  {
   "id": "labanimal-s149",
@@ -35601,7 +35721,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 159,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35613,13 +35733,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 159
  },
  {
   "id": "labanimal-s150",
   "bank": "labanimal",
   "type": "single",
-  "stem": "长爪沙鼠的性成熟时间是 ______周龄。",
+  "stem": "长爪沙鼠的性成熟时间是______周龄。",
   "options": {
    "A": "10-12",
    "B": "6-8",
@@ -35633,7 +35753,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 160,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35645,13 +35765,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 160
  },
  {
   "id": "labanimal-s151",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________在应激状态下，肾上腺释放糖皮质激素和黄体酮明显增加。",
+  "stem": "______在应激状态下，肾上腺释放糖皮质激素和黄体酮明显增加。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -35665,7 +35785,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 161,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35677,13 +35797,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 161
  },
  {
   "id": "labanimal-s152",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________动物体形与家兔相似。",
+  "stem": "下列实验动物中______体形与家兔相似。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -35697,7 +35817,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 162,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35709,13 +35829,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 162
  },
  {
   "id": "labanimal-s153",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________具有类似人类的自发性癫痫病发作的特点。",
+  "stem": "______具有类似人类的自发性癫痫病发作的特点。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -35729,7 +35849,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 163,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35741,13 +35861,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 163
  },
  {
   "id": "labanimal-s154",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________具有独特的脑血管解剖特征,很容易利用它建立脑缺血模型",
+  "stem": "______具有独特的脑血管解剖特征，很容易利用它建立脑缺血模型",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -35761,7 +35881,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 164,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35773,13 +35893,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 164
  },
  {
   "id": "labanimal-s155",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________是草食物性动物",
+  "stem": "______是草食物性动物。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -35793,7 +35913,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 165,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35805,16 +35925,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 165
  },
  {
   "id": "labanimal-s156",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________有换毛现象。",
+  "stem": "______有换毛现象。",
   "options": {
    "A": "小型猪",
-   "B": "犬",
+   "B": "大鼠",
    "C": "鼠兔",
    "D": "小鼠"
   },
@@ -35825,7 +35945,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 166,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35837,13 +35957,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 166
  },
  {
   "id": "labanimal-s157",
   "bank": "labanimal",
   "type": "single",
-  "stem": "鼠兔性成熟日龄为______天。",
+  "stem": "鼠兔性成熟日龄为______天左右。",
   "options": {
    "A": "50",
    "B": "60",
@@ -35857,7 +35977,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 167,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35869,13 +35989,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 167
  },
  {
   "id": "labanimal-s158",
   "bank": "labanimal",
   "type": "single",
-  "stem": "鼠兔的哺乳期为______ 天。",
+  "stem": "鼠兔的哺乳期为______天左右。",
   "options": {
    "A": "50",
    "B": "20",
@@ -35889,7 +36009,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 168,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35901,7 +36021,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 168
  },
  {
   "id": "labanimal-s159",
@@ -35921,7 +36041,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 169,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35933,7 +36053,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 169
  },
  {
   "id": "labanimal-s160",
@@ -35953,7 +36073,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 170,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35965,13 +36085,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 170
  },
  {
   "id": "labanimal-s161",
   "bank": "labanimal",
   "type": "single",
-  "stem": "旱獭属于________。",
+  "stem": "旱獭属于______。",
   "options": {
    "A": "爬行纲",
    "B": "偶蹄目",
@@ -35985,7 +36105,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 171,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -35997,13 +36117,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 171
  },
  {
   "id": "labanimal-s162",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________是冬眠动物。",
+  "stem": "______是冬眠动物。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -36017,7 +36137,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 173,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36029,13 +36149,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 173
  },
  {
   "id": "labanimal-s163",
   "bank": "labanimal",
   "type": "single",
-  "stem": "旱獭的冬眠期约为________天。",
+  "stem": "旱獭的冬眠期约为______天。",
   "options": {
    "A": "160",
    "B": "120",
@@ -36049,7 +36169,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 174,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36061,13 +36181,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 174
  },
  {
   "id": "labanimal-s164",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________无汗腺，无膀胱。",
+  "stem": "______无汗腺，无膀胱。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -36081,7 +36201,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 175,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36093,13 +36213,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 175
  },
  {
   "id": "labanimal-s165",
   "bank": "labanimal",
   "type": "single",
-  "stem": "树鼩属于________。",
+  "stem": "树鼩属于______。",
   "options": {
    "A": "灵长目",
    "B": "啮齿目",
@@ -36113,7 +36233,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 176,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36125,13 +36245,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 176
  },
  {
   "id": "labanimal-s166",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________老龄后于尾根部、两后腿外侧、腰臀部出现块状脱毛现象，呈花斑形外貌，类似于人类斑秃。",
+  "stem": "______老龄后于尾根部、两后腿外侧、腰臀部出现块状脱毛现象，呈花斑形外貌，类似于人类斑秃。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -36145,7 +36265,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 177,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36157,7 +36277,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 177
  },
  {
   "id": "labanimal-s167",
@@ -36177,7 +36297,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 178,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36189,13 +36309,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 178
  },
  {
   "id": "labanimal-s168",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________是生物医学研究中最常用的禽类动物。",
+  "stem": "______是生物医学研究中最常用的禽类动物。",
   "options": {
    "A": "鸭",
    "B": "鸡",
@@ -36209,7 +36329,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 179,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36221,7 +36341,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 179
  },
  {
   "id": "labanimal-s169",
@@ -36241,7 +36361,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 180,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36253,7 +36373,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 180
  },
  {
   "id": "labanimal-s170",
@@ -36273,7 +36393,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 181,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36285,7 +36405,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 181
  },
  {
   "id": "labanimal-s171",
@@ -36305,7 +36425,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 182,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36317,7 +36437,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 182
  },
  {
   "id": "labanimal-s172",
@@ -36337,7 +36457,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 184,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36349,13 +36469,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 184
  },
  {
   "id": "labanimal-s173",
   "bank": "labanimal",
   "type": "single",
-  "stem": "鸽与________一样视觉很敏锐。",
+  "stem": "鸽与______一样视觉很敏锐。",
   "options": {
    "A": "猪",
    "B": "猫",
@@ -36369,7 +36489,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 186,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36381,7 +36501,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 186
  },
  {
   "id": "labanimal-s174",
@@ -36401,7 +36521,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 187,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36413,7 +36533,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 187
  },
  {
   "id": "labanimal-s175",
@@ -36433,7 +36553,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 188,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36445,13 +36565,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 188
  },
  {
   "id": "labanimal-s176",
   "bank": "labanimal",
   "type": "single",
-  "stem": "鱼在水中主要靠________来呼吸。",
+  "stem": "鱼在水中主要靠______来呼吸。",
   "options": {
    "A": "皮肤",
    "B": "鳃",
@@ -36465,7 +36585,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 189,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36477,13 +36597,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 189
  },
  {
   "id": "labanimal-s177",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________的繁殖行为多样，有卵生的，也有胎生的。",
+  "stem": "______的繁殖行为多样，有卵生的，也有卵胎生的。",
   "options": {
    "A": "大鼠",
    "B": "小鼠",
@@ -36497,7 +36617,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 190,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36509,13 +36629,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 190
  },
  {
   "id": "labanimal-s178",
   "bank": "labanimal",
   "type": "single",
-  "stem": "鱼的饲料必须提供________，缺乏它会引起鱼代谢紊乱，营养障碍，生长停滞，体弱多病。",
+  "stem": "鱼的饲料必须提供______，缺乏它会引起鱼代谢紊乱，营养障碍，生长停滞，体弱多病。",
   "options": {
    "A": "脂肪酸",
    "B": "维生素",
@@ -36529,7 +36649,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 191,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36541,7 +36661,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 191
  },
  {
   "id": "labanimal-s179",
@@ -36561,7 +36681,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 192,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36573,7 +36693,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 192
  },
  {
   "id": "labanimal-s180",
@@ -36593,7 +36713,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 193,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36605,7 +36725,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 193
  },
  {
   "id": "labanimal-s181",
@@ -36625,7 +36745,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 194,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36637,7 +36757,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 194
  },
  {
   "id": "labanimal-s182",
@@ -36657,7 +36777,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 195,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36669,7 +36789,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 195
  },
  {
   "id": "labanimal-s183",
@@ -36689,7 +36809,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 196,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36701,7 +36821,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 196
  },
  {
   "id": "labanimal-s184",
@@ -36721,7 +36841,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 197,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36733,7 +36853,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 197
  },
  {
   "id": "labanimal-s185",
@@ -36753,7 +36873,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 198,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36765,13 +36885,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 198
  },
  {
   "id": "labanimal-s186",
   "bank": "labanimal",
   "type": "single",
-  "stem": "马属于_   _____。",
+  "stem": "马属于______。",
   "options": {
    "A": "哺乳纲",
    "B": "偶蹄目",
@@ -36785,7 +36905,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 199,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36797,7 +36917,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 199
  },
  {
   "id": "labanimal-s187",
@@ -36817,7 +36937,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 201,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36829,7 +36949,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 201
  },
  {
   "id": "labanimal-s188",
@@ -36849,7 +36969,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 203,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36861,13 +36981,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 203
  },
  {
   "id": "labanimal-s189",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________属于哺乳纲、奇蹄目 。",
+  "stem": "______属于哺乳纲、奇蹄目。",
   "options": {
    "A": "牛",
    "B": "马",
@@ -36881,7 +37001,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 213,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36893,13 +37013,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 213
  },
  {
   "id": "labanimal-s190",
   "bank": "labanimal",
   "type": "single",
-  "stem": "牛是多胃动物，它有________个胃。",
+  "stem": "牛是多胃动物，它有______个胃。",
   "options": {
    "A": "2",
    "B": "4",
@@ -36913,7 +37033,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 206,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36925,13 +37045,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 206
  },
  {
   "id": "labanimal-s191",
   "bank": "labanimal",
   "type": "single",
-  "stem": "绵羊是多胃动物，它有________个胃 。",
+  "stem": "绵羊是多胃动物，它有______个胃。",
   "options": {
    "A": "2",
    "B": "4",
@@ -36945,7 +37065,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 207,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36957,13 +37077,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 207
  },
  {
   "id": "labanimal-s192",
   "bank": "labanimal",
   "type": "single",
-  "stem": "羊的妊娠期为________天。",
+  "stem": "羊的妊娠期平均为______天。",
   "options": {
    "A": "120",
    "B": "140",
@@ -36977,7 +37097,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 208,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -36989,13 +37109,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 208
  },
  {
   "id": "labanimal-s193",
   "bank": "labanimal",
   "type": "single",
-  "stem": "羊的哺乳期为________天。",
+  "stem": "羊的哺乳期平均为______天。",
   "options": {
    "A": "160",
    "B": "140",
@@ -37009,7 +37129,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 209,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -37021,13 +37141,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 209
  },
  {
   "id": "labanimal-s194",
   "bank": "labanimal",
   "type": "single",
-  "stem": "山羊一般在________发情。",
+  "stem": "山羊一般在______发情。",
   "options": {
    "A": "春季",
    "B": "冬季",
@@ -37041,7 +37161,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 210,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -37053,7 +37173,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 210
  },
  {
   "id": "labanimal-s195",
@@ -37073,7 +37193,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 211,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -37085,13 +37205,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 211
  },
  {
   "id": "labanimal-s196",
   "bank": "labanimal",
   "type": "single",
-  "stem": "________是草食动物，多属于神经兴奋的类型，易受惊吓，具有较好的记忆能力。",
+  "stem": "______是草食动物，多属于神经兴奋的类型，易受惊吓，具有较好的记忆能力。",
   "options": {
    "A": "猫",
    "B": "犬",
@@ -37105,7 +37225,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 212,
    "file": "单选题A.docx"
   },
   "quality": {
@@ -37117,13 +37237,15341 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 212
+ },
+ {
+  "id": "labanimal-s197",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "病毒是自然界已知的______的微生物。",
+  "options": {
+   "A": "最小",
+   "B": "中等",
+   "C": "最大",
+   "D": "大小难测"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 214,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 214
+ },
+ {
+  "id": "labanimal-s198",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "病毒对干燥的抵抗力与______及干燥的方法有关。",
+  "options": {
+   "A": "病毒的分布",
+   "B": "病毒的大小",
+   "C": "病毒的种类",
+   "D": "病毒的形状"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 215,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 215
+ },
+ {
+  "id": "labanimal-s199",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "病毒在pH值为______时都比较稳定。",
+  "options": {
+   "A": "7",
+   "B": "3",
+   "C": "10",
+   "D": "5"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 216,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 216
+ },
+ {
+  "id": "labanimal-s200",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大多数病毒能保存于______甘油中。",
+  "options": {
+   "A": "30%",
+   "B": "50%",
+   "C": "75%",
+   "D": "100%"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 217,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 217
+ },
+ {
+  "id": "labanimal-s201",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "确诊病毒的存在可以通过检查______、接种动物和鸡胚以及细胞、应用荧光抗体技术或免疫电镜技术、血清学等方法来确定。",
+  "options": {
+   "A": "细胞",
+   "B": "组织",
+   "C": "包涵体",
+   "D": "器官"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 218,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 218
+ },
+ {
+  "id": "labanimal-s202",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "确定实验动物病毒性疾病，除了确诊病毒的存在，还可以通过检查______。",
+  "options": {
+   "A": "有无特异的流行病学存在",
+   "B": "有无特异的临床症状存在",
+   "C": "有无特异的病毒抗体存在",
+   "D": "有无特异的发生与分布"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 219,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 219
+ },
+ {
+  "id": "labanimal-s203",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "细菌是一种单细胞的微生物，一般要在______下才能看见。",
+  "options": {
+   "A": "放大镜",
+   "B": "显微镜",
+   "C": "望远镜",
+   "D": "电镜"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 220,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 220
+ },
+ {
+  "id": "labanimal-s204",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "细菌的外部形态较简单，仅有3种基本类型，即球状、杆状和______。",
+  "options": {
+   "A": "扁平状",
+   "B": "螺旋状",
+   "C": "柱状",
+   "D": "锥形"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 221,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 221
+ },
+ {
+  "id": "labanimal-s205",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "细菌有______、细胞膜、细胞浆、及细胞核等基本构造。",
+  "options": {
+   "A": "细胞壁",
+   "B": "细胞连接",
+   "C": "细胞纤维",
+   "D": "细胞孔"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 222,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 222
+ },
+ {
+  "id": "labanimal-s206",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "细菌的化学组成中，______占主要成分。",
+  "options": {
+   "A": "蛋白",
+   "B": "水",
+   "C": "脂肪",
+   "D": "碳水化合物"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 223,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 223
+ },
+ {
+  "id": "labanimal-s207",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "细菌的化学组成中固形物质由C、H、O、N四大元素构成，占菌体总重量的______。",
+  "options": {
+   "A": "30%–35%",
+   "B": "10%–15%",
+   "C": "50%–65%",
+   "D": "75%–80%"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 224,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 224
+ },
+ {
+  "id": "labanimal-s208",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "不同生长期的细菌比重不同，一般均大于______。",
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "2",
+   "D": "1"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 225,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 225
+ },
+ {
+  "id": "labanimal-s209",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "细菌的细胞壁和细胞浆均参与______的调节。",
+  "options": {
+   "A": "大气压",
+   "B": "比重",
+   "C": "渗透压",
+   "D": "舒张压"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 226,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 226
+ },
+ {
+  "id": "labanimal-s210",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "任何细菌生长繁殖均需要合适的营养条件、______、气体、pH值和渗透压。",
+  "options": {
+   "A": "适宜的空间",
+   "B": "适宜的环境温度",
+   "C": "适宜的容器",
+   "D": "适宜的实验室"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 227,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 227
+ },
+ {
+  "id": "labanimal-s211",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "理化因素对细菌的化学成分和______影响极大，因此可以用它来达到杀菌或抑菌的目的。",
+  "options": {
+   "A": "新陈代谢",
+   "B": "比重",
+   "C": "渗透压",
+   "D": "形态和大小"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 228,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 228
+ },
+ {
+  "id": "labanimal-s212",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "对细菌影响较大的理化因素有温度、______、光线、声波、渗透压、消毒剂、pH值等。",
+  "options": {
+   "A": "噪音",
+   "B": "湿度",
+   "C": "换气",
+   "D": "气流速度"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 229,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 229
+ },
+ {
+  "id": "labanimal-s213",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "______对细菌有明显的致死作用，是最有效的灭菌方法。",
+  "options": {
+   "A": "高湿",
+   "B": "高温",
+   "C": "低温",
+   "D": "低湿"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 230,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 230
+ },
+ {
+  "id": "labanimal-s214",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "pH值影响细菌的______，可以减弱或抑制细菌的生长，甚至引起细菌的死亡。",
+  "options": {
+   "A": "分布",
+   "B": "流行",
+   "C": "诊断方法",
+   "D": "营养代谢活动"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 232,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 232
+ },
+ {
+  "id": "labanimal-s215",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "传染病是指由病原微生物引起，具有一定的______和临床表现，并具有传染性的一类疾病。",
+  "options": {
+   "A": "潜伏期",
+   "B": "前驱期",
+   "C": "明显期",
+   "D": "转归期"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 233,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 233
+ },
+ {
+  "id": "labanimal-s216",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物传染病的发展过程包括______。",
+  "options": {
+   "A": "前驱期、明显期(发病期)和转归期3个阶段",
+   "B": "潜伏期、前驱期、明显期(发病期)和转归期4个阶段",
+   "C": "潜伏期、前驱期、和转归3个阶段",
+   "D": "明显期(发病期)和转归期2个阶段"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 234,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 234
+ },
+ {
+  "id": "labanimal-s217",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物传染病的基本特征是能在实验动物之间______地通过媒介物（生物或非生物的传播媒介）相互传播，构成流行。",
+  "options": {
+   "A": "水平",
+   "B": "直接或间接",
+   "C": "垂直",
+   "D": "被动"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 236,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 236
+ },
+ {
+  "id": "labanimal-s218",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "对传染性疾病的______和控制是保证实验动物质量和动物实验结果准确必要的条件。",
+  "options": {
+   "A": "预防",
+   "B": "消毒",
+   "C": "治疗",
+   "D": "灭菌"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 237,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 237
+ },
+ {
+  "id": "labanimal-s219",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "______、传播途径及对传染病易感的动物，称为传染锁链。",
+  "options": {
+   "A": "传染源",
+   "B": "空气",
+   "C": "饮水",
+   "D": "饲料"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 238,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 238
+ },
+ {
+  "id": "labanimal-s220",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "病原体由传染源排出后，经一定的方式再侵入到其他______所经的途径称为传播途径。",
+  "options": {
+   "A": "器具",
+   "B": "节肢动物",
+   "C": "易感动物",
+   "D": "传播媒介"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 239,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 239
+ },
+ {
+  "id": "labanimal-s221",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物的分泌物及排泄物污染的设施、饲料、饮水、垫料、空气和用具均可成为病原体的______。",
+  "options": {
+   "A": "传播媒介",
+   "B": "易感动物",
+   "C": "传染源",
+   "D": "水平传播"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 240,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 240
+ },
+ {
+  "id": "labanimal-s222",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物对某一病原体易感性的高低不仅与病原体的种类和毒力强弱有关，而且与实验动物特异的______有关。",
+  "options": {
+   "A": "品种品系",
+   "B": "免疫状态",
+   "C": "体形大小",
+   "D": "饲养密度"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 241,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 241
+ },
+ {
+  "id": "labanimal-s223",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物传染病的流行范围、传播速度、发病率的高低以及______称为流行强度。",
+  "options": {
+   "A": "临床症状",
+   "B": "动物发病时间",
+   "C": "传播方式",
+   "D": "病例间的联系程度"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 242,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 242
+ },
+ {
+  "id": "labanimal-s224",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "散发性是指传染性疾病在一定时间内呈______出现，而且各个病例在时间和空间上没有明显联系的现象。",
+  "options": {
+   "A": "局限性传播",
+   "B": "散在性发生或零星",
+   "C": "一定地区或动物群",
+   "D": "面积传播"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 243,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 243
+ },
+ {
+  "id": "labanimal-s225",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大流行性是指某些疾病具有来势猛、传播快、______、波及面广的流行现象。",
+  "options": {
+   "A": "对实验干扰大",
+   "B": "受害动物比例大",
+   "C": "对饲养和实验人员威胁大",
+   "D": "对大动物影响更大"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 244,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 244
+ },
+ {
+  "id": "labanimal-s226",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物应用疫苗或治疗制剂可能干扰实验结果，而使实验无效。如使用抗生素或磺胺类药物可使动物的______等脏器组织产生毒性损伤，影响实验结果。",
+  "options": {
+   "A": "肝、胆、肾",
+   "B": "胃肠道",
+   "C": "生殖系统",
+   "D": "肺"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 245,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 245
+ },
+ {
+  "id": "labanimal-s227",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "经过治疗或免疫的动物，外表虽然健康，但______，成为潜在的传染源。",
+  "options": {
+   "A": "对疾病的抵抗力差",
+   "B": "仍带菌或带毒",
+   "C": "生殖能力差",
+   "D": "好打架斗殴"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 246,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 246
+ },
+ {
+  "id": "labanimal-s228",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "注意卫生，加强消毒，______，是搞好预防工作的根本措施。",
+  "options": {
+   "A": "消灭节肢动物",
+   "B": "消灭野生动物",
+   "C": "消灭蚊蝇",
+   "D": "消灭病原体"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 247,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 247
+ },
+ {
+  "id": "labanimal-s229",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "饲养人员应严格按照不同等级实验动物的______要求进行规范操作，认真做好各种记录，发现情况，及时上报。",
+  "options": {
+   "A": "饲养条件",
+   "B": "饲养管理和卫生防疫",
+   "C": "微生物控制",
+   "D": "营养要求"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 248,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 248
+ },
+ {
+  "id": "labanimal-s230",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "各类实验动物应______，以防交叉感染。",
+  "options": {
+   "A": "分室饲养",
+   "B": "分笼饲养",
+   "C": "分盒饲养",
+   "D": "分楼饲养"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 249,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 249
+ },
+ {
+  "id": "labanimal-s231",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "饲料和垫料库房应保持______、通风、无虫、无鼠，饲料应达到相应的国家标准。",
+  "options": {
+   "A": "干燥",
+   "B": "湿润",
+   "C": "高温",
+   "D": "高湿"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 250,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 250
+ },
+ {
+  "id": "labanimal-s232",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "饲养人员和兽医技术人员应______进行健康检查，患有传染病的人员不应从事实验动物工作。",
+  "options": {
+   "A": "每月",
+   "B": "每年",
+   "C": "每季度",
+   "D": "每三年"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 251,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 251
+ },
+ {
+  "id": "labanimal-s233",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "若发生危害性大的疫病，如鼠痘、流行性出血热等应采取______综合性措施，淘汰、焚烧全部动物，对场地进行彻底消毒、空厩后，方可解除隔离封锁。",
+  "options": {
+   "A": "封锁消息等",
+   "B": "隔离封锁等",
+   "C": "淘汰患病动物等",
+   "D": "检查饲养和实验人员职责等"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 252,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 252
+ },
+ {
+  "id": "labanimal-s234",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物的隔离措施主要用于______、患病和可疑感染的大动物。",
+  "options": {
+   "A": "新出生的动物",
+   "B": "将要死亡的动物",
+   "C": "新引入的动物",
+   "D": "淘汰的动物"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 253,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 253
+ },
+ {
+  "id": "labanimal-s235",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "隔离是为了控制______，防止传染病的发生或蔓延。",
+  "options": {
+   "A": "野生动物",
+   "B": "传染源",
+   "C": "节肢动物",
+   "D": "买卖动物"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 254,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 254
+ },
+ {
+  "id": "labanimal-s236",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "隔离场所应离开______，小动物最好隔离在不锈钢隔离器中，大动物的隔离区应在生产区外的独立房舍中。",
+  "options": {
+   "A": "居民生活区",
+   "B": "闹市繁华区",
+   "C": "动物饲养繁殖区",
+   "D": "工业污染区"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 255,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 255
+ },
+ {
+  "id": "labanimal-s237",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "在大型实验动物饲养场，为了防止由于引种带入新的病原菌，多采用______的方式引种。",
+  "options": {
+   "A": "引入新出生的动物",
+   "B": "引入即将可以配种的动物",
+   "C": "引入冷冻胚胎",
+   "D": "引入剖腹产动物"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 256,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 256
+ },
+ {
+  "id": "labanimal-s238",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "检疫就是利用各种动物传染病的诊断方法，对______进行疫病检查，检疫步骤与时间视各动物设施的需求而定。",
+  "options": {
+   "A": "实验动物脏器",
+   "B": "实验动物脑组织",
+   "C": "实验动物及其产品",
+   "D": "实验动物的血液"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 257,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 257
+ },
+ {
+  "id": "labanimal-s239",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "检疫的目的是确定有无______存在，避免新引进动物造成本设施内已经饲养的健康动物群感染疾病。",
+  "options": {
+   "A": "潜在性疾病",
+   "B": "体外寄生虫",
+   "C": "血液寄生虫",
+   "D": "病毒"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 258,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 258
+ },
+ {
+  "id": "labanimal-s240",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "新引进的啮齿类动物应该有供应商的实验动物______，最新健康检测报告，检查运输的包装，注意运输途中是否被病原污染。",
+  "options": {
+   "A": "质量合格证书",
+   "B": "生产动物规模",
+   "C": "质量自检记录",
+   "D": "购买的动物规格记录"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 259,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 259
+ },
+ {
+  "id": "labanimal-s241",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "新引进的灵长类动物要避免人畜共患病，特别要防止______与结核病。",
+  "options": {
+   "A": "狂犬病",
+   "B": "出血热",
+   "C": "沙门氏菌",
+   "D": "B型疱疹病毒"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 260,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 260
+ },
+ {
+  "id": "labanimal-s242",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "新引进的犬应该有供应商提供的最新健康报告，必须有______、传染性肝炎、犬细小病毒等免疫证明，无体外寄生虫、弓形体等。",
+  "options": {
+   "A": "B型疱疹病毒",
+   "B": "犬瘟热",
+   "C": "布氏杆菌病",
+   "D": "巴氏杆菌病"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 261,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 261
+ },
+ {
+  "id": "labanimal-s243",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "主要的灭菌方法有热灭菌法、冷灭菌法和______。",
+  "options": {
+   "A": "X射线",
+   "B": "γ射线",
+   "C": "紫外线",
+   "D": "Co60辐照灭菌法"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 262,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 262
+ },
+ {
+  "id": "labanimal-s244",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "消毒比灭菌范围狭窄，它不能杀死细菌的______。",
+  "options": {
+   "A": "鞭毛",
+   "B": "芽胞",
+   "C": "纤毛",
+   "D": "DNA"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 263,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 263
+ },
+ {
+  "id": "labanimal-s245",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "湿热高压灭菌法121℃时需要保持时间______分钟。",
+  "options": {
+   "A": "25",
+   "B": "15",
+   "C": "10",
+   "D": "3"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 264,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 264
+ },
+ {
+  "id": "labanimal-s246",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "干热高压灭菌法160℃时需要保持______分钟。",
+  "options": {
+   "A": "45",
+   "B": "18",
+   "C": "7.5",
+   "D": "5"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 265,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 265
+ },
+ {
+  "id": "labanimal-s247",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "预真空高压灭菌法121℃需要保持______分钟。",
+  "options": {
+   "A": "3",
+   "B": "30",
+   "C": "15",
+   "D": "10"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 266,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 266
+ },
+ {
+  "id": "labanimal-s248",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "低压蒸汽加甲醛灭菌法70-80℃需要保持______。",
+  "options": {
+   "A": "30min",
+   "B": "15min",
+   "C": "2h",
+   "D": "5h"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 267,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 267
+ },
+ {
+  "id": "labanimal-s249",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物的饲养室和实验室熏蒸消毒方法是______。",
+  "options": {
+   "A": "15ml/m³福尔马林加7.5克高锰酸钾",
+   "B": "0.05%–0.2%的新洁而灭",
+   "C": "3%–5%的来苏儿",
+   "D": "0.1%–1%漂白粉"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 268,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 268
+ },
+ {
+  "id": "labanimal-s250",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "______热消毒药水清洗是良好的消毒方法。",
+  "options": {
+   "A": "370℃",
+   "B": "80℃",
+   "C": "50℃",
+   "D": "70℃"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 269,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 269
+ },
+ {
+  "id": "labanimal-s251",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物的饲养室和实验室进行熏蒸消毒时，室温应保持在______左右。",
+  "options": {
+   "A": "37℃",
+   "B": "50℃",
+   "C": "25℃",
+   "D": "80℃"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 270,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 270
+ },
+ {
+  "id": "labanimal-s252",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "用15ml/m³福尔马林加7.5克高锰酸钾对实验动物的饲养室和实验室进行熏蒸消毒，熏蒸后静置______。",
+  "options": {
+   "A": "24-48 h",
+   "B": "48-72 h",
+   "C": "24-48 d",
+   "D": "2-4 h"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 271,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 271
+ },
+ {
+  "id": "labanimal-s253",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "用______洗刷墙壁、门窗、天花板和地面，必要时可以用2%的热烧碱水洗涤，再用高压水冲洗干燥。",
+  "options": {
+   "A": "强酸",
+   "B": "中性洗涤液",
+   "C": "强碱",
+   "D": "自然水"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 272,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 272
+ },
+ {
+  "id": "labanimal-s254",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物的饲养室和实验室进行喷雾消毒，喷雾后关闭门窗，保持______。",
+  "options": {
+   "A": "2-3h",
+   "B": "2-3d",
+   "C": "2-3min",
+   "D": "20-30min"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 273,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 273
+ },
+ {
+  "id": "labanimal-s255",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "鼠痘是实验小鼠的一种烈性传染病，临床表现有四肢、尾和头部肿胀、溃烂、脚趾脱落，故又称______",
+  "options": {
+   "A": "肿胀病",
+   "B": "烂脚病",
+   "C": "烂尾病",
+   "D": "脱脚病"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 275,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 275
+ },
+ {
+  "id": "labanimal-s256",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "鼠痘病毒可经______侵入机体，也可经呼吸道和消化道感染。",
+  "options": {
+   "A": "皮肤伤口",
+   "B": "肛门",
+   "C": "口腔",
+   "D": "鼻腔"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 276,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 276
+ },
+ {
+  "id": "labanimal-s257",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "感染鼠痘后康复的小鼠可以通过粪便______，成为传播感染的主要传染源。",
+  "options": {
+   "A": "长期排毒",
+   "B": "定期排毒",
+   "C": "短期排毒",
+   "D": "偶尔排毒"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 277,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 277
+ },
+ {
+  "id": "labanimal-s258",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "感染鼠痘小鼠解剖观察可见明显______的肿大。",
+  "options": {
+   "A": "肺",
+   "B": "肝、脾",
+   "C": "心脏",
+   "D": "肾脏"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 278,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 278
+ },
+ {
+  "id": "labanimal-s259",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验小鼠感染鼠痘不仅会大批死亡，实验中断，而且______使病毒广泛传播，严重影响科研工作。",
+  "options": {
+   "A": "污染环境",
+   "B": "影响饲养人员健康",
+   "C": "影响实验人员健康",
+   "D": "肢体不全"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 279,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 279
+ },
+ {
+  "id": "labanimal-s260",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "预防控制鼠痘，严格建立检疫制度，防止______进入实验动物设施是最根本的预防措施。",
+  "options": {
+   "A": "所有动物",
+   "B": "隐性带毒鼠",
+   "C": "不同品种动物",
+   "D": "鼠痘病毒"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 280,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 280
+ },
+ {
+  "id": "labanimal-s261",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "淋巴细胞性脉络丛脑膜炎是一种人和多种动物共患的疾病，但只有持续感染的小鼠和急性感染的______才能传播病毒。",
+  "options": {
+   "A": "大鼠",
+   "B": "蒙古沙鼠",
+   "C": "金黄仓鼠",
+   "D": "猴"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 282,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 282
+ },
+ {
+  "id": "labanimal-s262",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "感染淋巴细胞性脉络丛脑膜炎康复后的小鼠的所有器官中，终生含有高滴度的病毒，可经唾液、鼻分泌物和______向外排毒。",
+  "options": {
+   "A": "皮肤",
+   "B": "尿液",
+   "C": "呼吸",
+   "D": "汗腺"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 283,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 283
+ },
+ {
+  "id": "labanimal-s263",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "感染淋巴细胞性脉络丛脑膜炎康复后的小鼠，成为无症状的带毒者，并通过子宫和乳汁传给后代，其后代可成为______。",
+  "options": {
+   "A": "短期带毒者",
+   "B": "终生带毒者",
+   "C": "少年期带毒",
+   "D": "老年期带毒者"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 284,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 284
+ },
+ {
+  "id": "labanimal-s264",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "感染淋巴细胞性脉络丛脑膜炎的小鼠，大脑型特征性的表现是抓着尾巴倒提时，小鼠头部震颤，肢体阵挛性惊厥，最终表现为______。",
+  "options": {
+   "A": "后肢强直性伸展",
+   "B": "立即死亡",
+   "C": "肢体旋转",
+   "D": "尾巴脱落"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 285,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 285
+ },
+ {
+  "id": "labanimal-s265",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "仙台病毒感染动物解剖时，可见鼠肺呈______，切开时有泡沫状血性液体",
+  "options": {
+   "A": "血红色",
+   "B": "灰白色",
+   "C": "杨梅色",
+   "D": "猪肝色"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 286,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 286
+ },
+ {
+  "id": "labanimal-s266",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "动物感染仙台病毒5～10天后，______病变愈加明显，偶尔有肺脓肿，恢复期的病灶为灰白色。",
+  "options": {
+   "A": "肝脏",
+   "B": "肺部",
+   "C": "脾",
+   "D": "心脏"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 287,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 287
+ },
+ {
+  "id": "labanimal-s267",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "动物感染仙台病毒后小鼠的体液免疫和______功能普遍下降，幼鼠发育不良。",
+  "options": {
+   "A": "组织免疫",
+   "B": "器官免疫",
+   "C": "细胞免疫",
+   "D": "动物免疫"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 288,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 288
+ },
+ {
+  "id": "labanimal-s268",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "诊断小鼠仙台病毒主要采用______，补体结合反应、放射免疫试验和酶免疫测定法都是常用的诊断手段，其中以酶联免疫吸附试验法最为敏感。",
+  "options": {
+   "A": "免疫学方法",
+   "B": "血清学方法",
+   "C": "动物接种",
+   "D": "生化反应"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 289,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 289
+ },
+ {
+  "id": "labanimal-s269",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "仙台病毒感染后遗留的组织学改变易与______相混淆；对实验性化学致癌作用具有较强的影响，能抑制诱发肺癌",
+  "options": {
+   "A": "中毒性肠炎",
+   "B": "浸润性肺癌",
+   "C": "肝炎",
+   "D": "肺炎"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 290,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 290
+ },
+ {
+  "id": "labanimal-s270",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "仙台病毒感染妊娠大鼠后，其生殖繁育也会被严重干扰，易造成胚胎______。",
+  "options": {
+   "A": "畸形",
+   "B": "过大",
+   "C": "死亡",
+   "D": "过小"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 291,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 291
+ },
+ {
+  "id": "labanimal-s271",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "仙台病毒感染是最难以控制的疾病。美国杰克逊实验室采用过滤帽笼盒和______的方法可保持动物免受感染。",
+  "options": {
+   "A": "层流架",
+   "B": "隔离器",
+   "C": "胚胎移植",
+   "D": "剖宫产"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 292,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 292
+ },
+ {
+  "id": "labanimal-s272",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "鼠肝炎多数情况下呈______或隐性感染，但在某些应激因素作用下而使机体抵抗力下降时容易引起急性发病和死亡。",
+  "options": {
+   "A": "急性",
+   "B": "亚临床感染",
+   "C": "慢性",
+   "D": "流行性"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 293,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 293
+ },
+ {
+  "id": "labanimal-s273",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "肝炎病毒感染的一般临床症状为抑郁倦怠，营养不良，体重减轻，______。",
+  "options": {
+   "A": "尿液减少",
+   "B": "尿液增加",
+   "C": "尿色变浅",
+   "D": "尿色变深"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 294,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 294
+ },
+ {
+  "id": "labanimal-s274",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "嗜神经型肝炎病毒常引起______坏死，导致后肢松弛麻痹，也可见到惊厥和旋转以及结膜炎。",
+  "options": {
+   "A": "中枢神经系统",
+   "B": "周围神经系统",
+   "C": "脊神经",
+   "D": "坐骨神经"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 295,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 295
+ },
+ {
+  "id": "labanimal-s275",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "血清学方法是确诊鼠肝炎病毒感染的重要手段，酶联免疫实验法和______检测法比较敏感，可以作为特异性诊断。",
+  "options": {
+   "A": "间接血凝",
+   "B": "免疫荧光",
+   "C": "血凝抑制",
+   "D": "免疫组化"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 296,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 296
+ },
+ {
+  "id": "labanimal-s276",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "鼠肝炎病毒可改变各种免疫______。",
+  "options": {
+   "A": "细胞大小",
+   "B": "应答参数",
+   "C": "细胞数量",
+   "D": "组织器官"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 297,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 297
+ },
+ {
+  "id": "labanimal-s277",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "流行性出血热病毒的自然宿主主要是______，可传染给人，人类主要是由于接触带病毒的宿主动物及其排泄物而受感染。",
+  "options": {
+   "A": "小型啮齿类动物",
+   "B": "猴",
+   "C": "家犬",
+   "D": "家兔"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 298,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 298
+ },
+ {
+  "id": "labanimal-s278",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "流行病学观察表明，污染尘埃飞沫物形成______吸入感染被认为是流行性出血热最主要的传播途径。",
+  "options": {
+   "A": "气溶胶",
+   "B": "落下菌",
+   "C": "灰尘",
+   "D": "菌落"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 299,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 299
+ },
+ {
+  "id": "labanimal-s279",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "兔病毒性出血热在自然条件下，______是主要的传播方式，各种途径接种的人工感染均可引起发病。",
+  "options": {
+   "A": "垂直传播",
+   "B": "节肢动物传播",
+   "C": "空气传播",
+   "D": "消化道传播"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 300,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 300
+ },
+ {
+  "id": "labanimal-s280",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "目前有效的预防兔病毒性出血热的措施是______。",
+  "options": {
+   "A": "定期注射组织灭活疫苗",
+   "B": "动物剖腹产",
+   "C": "自繁动物",
+   "D": "定期外购动物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 301,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 301
+ },
+ {
+  "id": "labanimal-s281",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬瘟热感染的动物从鼻液、唾液、眼分泌物和尿中排毒，从而污染饲料、水和器具，通过______传染。",
+  "options": {
+   "A": "消化道",
+   "B": "皮肤",
+   "C": "呼吸道",
+   "D": "产道"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 302,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 302
+ },
+ {
+  "id": "labanimal-s282",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬瘟热除了从消化道传播，也可由含毒的飞沫、空气经______传染。",
+  "options": {
+   "A": "眼",
+   "B": "呼吸道",
+   "C": "皮肤伤口",
+   "D": "饲料、用具"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 303,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 303
+ },
+ {
+  "id": "labanimal-s283",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬瘟热早期表现双相热型，即体温升高到39.5～41℃，持续2天左右，此时出现病毒血症，然后体温下降至______，约维持二三天后，体温再次升高到41℃以上。",
+  "options": {
+   "A": "略高于正常体温",
+   "B": "略低于正常体温",
+   "C": "正常体温",
+   "D": "严重低于正常体温"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 304,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 304
+ },
+ {
+  "id": "labanimal-s284",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "预防犬瘟热的合理措施是免疫接种。目前我国广泛使用的是______，经多年使用表明其安全有效，且可用于紧急接种",
+  "options": {
+   "A": "自身灭活疫苗",
+   "B": "自身弱毒疫苗",
+   "C": "鸡胚细胞培养弱毒疫苗",
+   "D": "肾细胞培养弱毒疫苗"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 305,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 305
+ },
+ {
+  "id": "labanimal-s285",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬细小病毒感染临床表现以急性出血性肠炎和______为特征。",
+  "options": {
+   "A": "非化脓性心肌炎",
+   "B": "化脓性心肌炎",
+   "C": "非化脓性肺炎",
+   "D": "化脓性肺炎"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 306,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 306
+ },
+ {
+  "id": "labanimal-s286",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬细小病毒传播途径主要经直接接触或通过______传染。",
+  "options": {
+   "A": "空气由呼吸道",
+   "B": "污染饲料由消化道",
+   "C": "产道垂直",
+   "D": "子宫垂直"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 307,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 307
+ },
+ {
+  "id": "labanimal-s287",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "天气寒冷，气温骤变、______或有并发感染等均可加重犬细小病毒病情和提高死亡率。",
+  "options": {
+   "A": "饲养密度过小",
+   "B": "喂养次数过频",
+   "C": "饲料过硬",
+   "D": "饲养密度过高"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 308,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 308
+ },
+ {
+  "id": "labanimal-s288",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬细小病毒感染在临床上表现各异，与年龄和免疫状态有密切关系。3～4周龄仔犬多呈急性心肌炎症状，病死率达______。",
+  "options": {
+   "A": "30%～50%",
+   "B": "50%～60%",
+   "C": "60%～80%",
+   "D": "80%～100%"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 309,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 309
+ },
+ {
+  "id": "labanimal-s289",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "肠炎型犬细小病毒感染，犬腹泻，粪便呈______，最后由于心力衰竭和酸中毒而死亡。",
+  "options": {
+   "A": "灰黄色半固体",
+   "B": "杨梅色液体",
+   "C": "灰黄色液体",
+   "D": "绿色液体"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 310,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 310
+ },
+ {
+  "id": "labanimal-s290",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "狂犬病流行的______特别明显，以一个接着一个的顺序呈散发形式出现。",
+  "options": {
+   "A": "连锁性",
+   "B": "爆发性",
+   "C": "地方性",
+   "D": "季节性"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 311,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 311
+ },
+ {
+  "id": "labanimal-s291",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "狂犬病终因局部或全身______而死亡。",
+  "options": {
+   "A": "酸中毒",
+   "B": "麻痹",
+   "C": "心力衰竭",
+   "D": "呼吸困难"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 312,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 312
+ },
+ {
+  "id": "labanimal-s292",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "狂犬病是一种人畜共患的烈性传染病，一旦发病，实验研究需立即中止，并向有关部门报告疫情，______，房舍和周围环境彻底消毒，避免疫情扩散。",
+  "options": {
+   "A": "扑杀发病动物",
+   "B": "隔离发病动物",
+   "C": "检查发病动物",
+   "D": "治疗发病动物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 313,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 313
+ },
+ {
+  "id": "labanimal-s293",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬病毒性肝炎传染的方式有多种，但不能通过______",
+  "options": {
+   "A": "消化道感染",
+   "B": "外寄生虫",
+   "C": "呼吸道感染",
+   "D": "直接接触"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 314,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 314
+ },
+ {
+  "id": "labanimal-s294",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "猫泛白细胞减少症根据流行病学、双相热型、临床症状、______和病理组织学变化，可以做出初步诊断。",
+  "options": {
+   "A": "精神极度沉郁，被毛粗乱，呕吐频繁",
+   "B": "蹲伏不动，严重脱水，极度虚弱",
+   "C": "食欲减退",
+   "D": "特征性的白细胞减少"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 315,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 315
+ },
+ {
+  "id": "labanimal-s295",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "______是B病毒的自然宿主，感染率可达10%-60%。",
+  "options": {
+   "A": "恒河猴",
+   "B": "大鼠",
+   "C": "豚鼠",
+   "D": "家犬"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 316,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 316
+ },
+ {
+  "id": "labanimal-s296",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "恒河猴的幼仔被感染猴B病毒病后，可能由于______保护而呈现亚临床症状。",
+  "options": {
+   "A": "母源抗体免疫",
+   "B": "药物",
+   "C": "人工疫苗",
+   "D": "自身免疫系统不全"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 317,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 317
+ },
+ {
+  "id": "labanimal-s297",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "B病毒对实验人员和饲养人员有严重威胁，它会引起人的______，造成不可挽回的损失。",
+  "options": {
+   "A": "致死性肾感染",
+   "B": "致死性心感染",
+   "C": "致死性脑感染",
+   "D": "致死性脾感染"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 318,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 318
+ },
+ {
+  "id": "labanimal-s298",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "许多种类实验动物均可感染沙门氏菌，在实验动物中最常见的是鼠伤寒和______。",
+  "options": {
+   "A": "肺炎沙门氏菌",
+   "B": "肠炎沙门氏菌",
+   "C": "肝炎沙门氏菌",
+   "D": "肾炎沙门氏菌"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 319,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 319
+ },
+ {
+  "id": "labanimal-s299",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "沙门氏菌病是______。",
+  "options": {
+   "A": "人畜共患病",
+   "B": "啮齿动物性疾病",
+   "C": "非人灵长类疾病",
+   "D": "幼年实验动物性疾病"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 320,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 320
+ },
+ {
+  "id": "labanimal-s300",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "患病实验动物和______是沙门氏菌病的主要传染源。",
+  "options": {
+   "A": "霉变的饲料",
+   "B": "不洁的饮水",
+   "C": "各种应激",
+   "D": "带菌者"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 321,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 321
+ },
+ {
+  "id": "labanimal-s301",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物中的小鼠、______、仓鼠、兔、猫和猕猴等均可患泰泽氏病。",
+  "options": {
+   "A": "豚鼠",
+   "B": "大鼠",
+   "C": "地鼠",
+   "D": "犬"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 322,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 322
+ },
+ {
+  "id": "labanimal-s302",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "泰泽氏病多发生于______季节，与气候、青饲料等因素及饲养管理和卫生条件不良有关。",
+  "options": {
+   "A": "春末至夏春",
+   "B": "夏末至秋春",
+   "C": "秋末至初春",
+   "D": "冬末至初春"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 323,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 323
+ },
+ {
+  "id": "labanimal-s303",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "泰泽氏病所致疾病有肠型和肝型两种。肠型患病动物临床表现，剧烈腹泻，粪便呈褐色糊状乃至水样，肛门周围、尾巴及后肢污秽，又称______。",
+  "options": {
+   "A": "“湿尾病”",
+   "B": "“环尾病”",
+   "C": "“脱尾病”",
+   "D": "“无尾病”"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 324,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 324
+ },
+ {
+  "id": "labanimal-s304",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "泰泽氏病诊断根据流行病学、临床症状可做出初步诊断。肝脏的冰冻切片，坏死灶内找到______可确诊。",
+  "options": {
+   "A": "螺旋菌",
+   "B": "毛样芽胞菌",
+   "C": "球杆菌或短杆菌",
+   "D": "毛样小孢子菌"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 325,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 325
+ },
+ {
+  "id": "labanimal-s305",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "布氏杆菌病对生殖实验研究会带来影响，由于______，而导致实验的中断。",
+  "options": {
+   "A": "动物死亡",
+   "B": "动物胚胎畸形",
+   "C": "动物难产",
+   "D": "动物的流产"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 326,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 326
+ },
+ {
+  "id": "labanimal-s306",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "预防布氏杆菌病，对狗群应在雌犬动情前数周用______进行普查，发现可疑病例，再用其他诊断方法进行确诊。",
+  "options": {
+   "A": "生化反应",
+   "B": "ELISA",
+   "C": "玻片凝集试验",
+   "D": "免疫荧光反应"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 327,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 327
+ },
+ {
+  "id": "labanimal-s307",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "多杀性巴氏杆菌可使动物发生______，造成动物大批死亡。",
+  "options": {
+   "A": "鼻炎",
+   "B": "出血性败血症",
+   "C": "中耳炎",
+   "D": "生殖道疾病"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 328,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 328
+ },
+ {
+  "id": "labanimal-s308",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "______的大、小鼠最容易感染支原体。",
+  "options": {
+   "A": "中年",
+   "B": "幼龄",
+   "C": "青年",
+   "D": "老年"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 329,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 329
+ },
+ {
+  "id": "labanimal-s309",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "支原体常定居于动物呼吸道和______粘膜，对动物致病力不强。",
+  "options": {
+   "A": "生殖道",
+   "B": "消化道",
+   "C": "口腔",
+   "D": "鼻腔"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 330,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 330
+ },
+ {
+  "id": "labanimal-s310",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "环境中______浓度过高可促进支原体的生长，继而促进肺炎和中耳炎的发生。",
+  "options": {
+   "A": "氨",
+   "B": "氧",
+   "C": "二氧化碳",
+   "D": "二氧化硫"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 331,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 331
+ },
+ {
+  "id": "labanimal-s311",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "志贺氏菌属各菌型对人均有致病性，可引起______，有的菌型可引起急性胃肠炎。",
+  "options": {
+   "A": "颈部淋巴结肿大",
+   "B": "腹膜炎",
+   "C": "细菌性痢疾",
+   "D": "多发性关节炎"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 332,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 332
+ },
+ {
+  "id": "labanimal-s312",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "志贺氏菌在实验动物中主要危害______，是引起该种动物发病和死亡的重要病原。",
+  "options": {
+   "A": "小鼠",
+   "B": "猕猴群",
+   "C": "实验犬",
+   "D": "家兔"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 333,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 333
+ },
+ {
+  "id": "labanimal-s313",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "______是一种人畜共患的慢性传染病，病理特征是在多种组织器官形成结核性肉芽肿（结核结节），继而结节中心干酪样坏死或钙化。",
+  "options": {
+   "A": "志贺氏菌病",
+   "B": "伪结核耶氏菌病",
+   "C": "沙门氏菌病",
+   "D": "结核病"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 334,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 334
+ },
+ {
+  "id": "labanimal-s314",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验小鼠、______似乎对自然感染支气管败血波氏杆菌有相当的抵抗力",
+  "options": {
+   "A": "仓鼠",
+   "B": "大鼠",
+   "C": "地鼠",
+   "D": "豚鼠"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 335,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 335
+ },
+ {
+  "id": "labanimal-s315",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "家兔感染支气管败血波氏杆菌特征是______长期不愈，鼻腔流出粘液脓性分泌物。",
+  "options": {
+   "A": "肠炎",
+   "B": "鼻炎",
+   "C": "肝炎",
+   "D": "心肌炎"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 336,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 336
+ },
+ {
+  "id": "labanimal-s316",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "棒状杆菌病是由棒状杆菌引起的，一般呈隐性感染，当受到应激因素刺激时可呈急性爆发、造成______。",
+  "options": {
+   "A": "肺炎",
+   "B": "伪结核病",
+   "C": "肢体肿大",
+   "D": "肠道充血"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 337,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 337
+ },
+ {
+  "id": "labanimal-s317",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "温度和湿度对于真菌的生长繁殖是必要的，一般而言，适合于真菌生长的最适温度是______。",
+  "options": {
+   "A": "0℃",
+   "B": "37℃",
+   "C": "42℃",
+   "D": "100℃"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 338,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 338
+ },
+ {
+  "id": "labanimal-s318",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "不同的寄生虫对宿主是有选择性的，如人的体虱只寄生于人，这一类型的寄生虫，则把它归属于______。",
+  "options": {
+   "A": "多宿主寄生虫",
+   "B": "体外寄生虫",
+   "C": "单宿主寄生虫",
+   "D": "永久寄生虫"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 339,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 339
+ },
+ {
+  "id": "labanimal-s319",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "寄生虫的成虫和幼虫往往寄生于不同的宿主，我们把成虫寄生的宿主称作______。",
+  "options": {
+   "A": "第一宿主",
+   "B": "中间宿主",
+   "C": "终末宿主",
+   "D": "带虫宿主"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 340,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 340
+ },
+ {
+  "id": "labanimal-s320",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "此时动物对寄生虫保持着一定的免疫力，同时也保持着一定量的虫体感染，我们把这种现象称作为____。",
+  "options": {
+   "A": "带虫现象",
+   "B": "带虫宿主",
+   "C": "带虫免疫",
+   "D": "隐性感染现象"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 341,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 341
+ },
+ {
+  "id": "labanimal-s321",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物皮肤真菌感染的传播方式主要为____，另外，动物体外寄生虫也可传播此病菌。",
+  "options": {
+   "A": "经皮肤感染",
+   "B": "接触感染",
+   "C": "经消化道感染",
+   "D": "经呼吸道感染"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 342,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 342
+ },
+ {
+  "id": "labanimal-s322",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物感染皮肤真菌后，常用的处理方法是____。",
+  "options": {
+   "A": "继续使用",
+   "B": "治疗后使用",
+   "C": "全群淘汰，对所有的用具和房间进行彻底的熏蒸消毒",
+   "D": "淘汰患病动物"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 343,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 343
+ },
+ {
+  "id": "labanimal-s323",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "检查血液内的原虫多采用____，制作血片标本，经染色、镜检来发现血浆或细胞内的虫体。",
+  "options": {
+   "A": "动脉采血",
+   "B": "静脉采血",
+   "C": "刮去皮屑检查",
+   "D": "病理剖检"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 344,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 344
+ },
+ {
+  "id": "labanimal-s324",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "刚第弓形虫的终末宿主是____，还有一系列的中间宿主。其中，小鼠是主要的中间宿主。",
+  "options": {
+   "A": "狗",
+   "B": "猫",
+   "C": "大鼠",
+   "D": "兔"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 345,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 345
+ },
+ {
+  "id": "labanimal-s325",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "弓形虫感染后通常没有明显的临床症状。人感染后多数是无症状的隐性感染。实验动物感染弓形虫后，少数有被毛疏松不整，淋巴结肿大，出现____现象。",
+  "options": {
+   "A": "贫血现象",
+   "B": "腹泻症状",
+   "C": "组织脓肿",
+   "D": "流产或死胎"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 346,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 346
+ },
+ {
+  "id": "labanimal-s326",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "预防弓形虫主要是着眼于防止实验动物的饲料、饮水被猫粪便污染，消灭野鼠。为避免人体感染，接触实验动物后要清洗消毒，儿童不要与猫狗玩耍，孕妇更不要与猫接触。治疗可用磺胺类药物和____合用，效果较好。",
+  "options": {
+   "A": "抗菌增效剂",
+   "B": "广谱抗生素",
+   "C": "喹诺酮类药物",
+   "D": "甲硝唑"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 347,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 347
+ },
+ {
+  "id": "labanimal-s327",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物中易受感染球虫的主要有兔、小鼠、豚鼠和猴，另外也可感染人，感染人的一种叫作____。",
+  "options": {
+   "A": "隐孢球虫",
+   "B": "等孢子球虫",
+   "C": "小袋虫",
+   "D": "阿米巴虫"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 348,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 348
+ },
+ {
+  "id": "labanimal-s328",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____的家兔最易感染球虫病。",
+  "options": {
+   "A": "初生兔",
+   "B": "1月龄",
+   "C": "3月龄",
+   "D": "6月龄"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 350,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 350
+ },
+ {
+  "id": "labanimal-s329",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "螨病的诊断方法可以根据流行病学、临床症状，结合____，如发现大量螨虫虫体可确诊。",
+  "options": {
+   "A": "病变部位皮肤刮取皮屑检查虫体",
+   "B": "内脏虫体检查",
+   "C": "脏器病理学检查",
+   "D": "肉眼检查"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 351,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 351
+ },
+ {
+  "id": "labanimal-s330",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "常用的治疗实验动物螨病的药物主要有阿维菌素、灭虫丁注射液等，并采取____的方法。",
+  "options": {
+   "A": "体内给药",
+   "B": "体外给药",
+   "C": "内外结合给药",
+   "D": "直接淘汰"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 352,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 352
+ },
+ {
+  "id": "labanimal-s331",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "血液寄生虫病主要通过____作为中间媒介物来传播。",
+  "options": {
+   "A": "饲料",
+   "B": "节肢动物",
+   "C": "饮水",
+   "D": "工作人员"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 353,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 353
+ },
+ {
+  "id": "labanimal-s332",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "寄生虫感染动物机体后，常常会使血液中的____数量增多，干扰血液学指标的现象，而影响实验研究。",
+  "options": {
+   "A": "淋巴细胞",
+   "B": "嗜碱性粒细胞",
+   "C": "嗜酸性粒细胞",
+   "D": "红细胞"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 354,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 354
+ },
+ {
+  "id": "labanimal-s333",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "在实验动物寄生虫病的控制过程中，一定要加强卫生防疫管理，对所有的患病动物进行隔离或淘汰，另外，____也是行之有效的寄生虫病的防治方法。",
+  "options": {
+   "A": "对所有实验动物进行免疫",
+   "B": "切断传播途径，加强对易感动物的卫生管理",
+   "C": "对所有患病动物进行药物治疗",
+   "D": "只需加强对患病动物和带虫宿主的卫生管理即可"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 355,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 355
+ },
+ {
+  "id": "labanimal-s334",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "国际实验动物科学协会的简称是____。",
+  "options": {
+   "A": "ICLAS",
+   "B": "CIOMS",
+   "C": "IUBS",
+   "D": "WHO"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 356,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 356
+ },
+ {
+  "id": "labanimal-s335",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "澳大利亚实验动物管理的主要法规是____。",
+  "options": {
+   "A": "《防止虐待动物法》",
+   "B": "《动物保护法》",
+   "C": "《研究用动物法》",
+   "D": "《实验动物管理与使用法》"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 357,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 357
+ },
+ {
+  "id": "labanimal-s336",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "我国《实验动物质量管理办法》是国家科技部和国家技术监督局于____联合制发的。",
+  "options": {
+   "A": "1993年12月",
+   "B": "1997年12月",
+   "C": "2000年12月",
+   "D": "2004年12月"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 358,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 358
+ },
+ {
+  "id": "labanimal-s337",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "国家实验动物质量检测中心（环境、病理）挂靠在____。",
+  "options": {
+   "A": "中国药品生物制品检定所",
+   "B": "上海生物制品研究所",
+   "C": "中国医学科学院实验动物研究所",
+   "D": "中国农业科学院上海寄生虫研究所"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 359,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 359
+ },
+ {
+  "id": "labanimal-s338",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "我国已建立了哪一类实验动物的种子中心____。",
+  "options": {
+   "A": "啮齿类实验动物中心",
+   "B": "实验兔种子中心",
+   "C": "Beagle犬种子中心",
+   "D": "小型猪种子中心"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 360,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 360
+ },
+ {
+  "id": "labanimal-s339",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "关于实验动物种子的管理，下列哪一项是错误的____。",
+  "options": {
+   "A": "国家实验动物种子中心是一个网络体系，由各具体品种或品系的实验动物中心共同组成",
+   "B": "国家实验动物种子中心统一负责实验动物的国外引种和为用户提供实验动物种子",
+   "C": "其他单位如有必要，可直接向国外引进国内没有的实验动物品种、品系作为实验动物种子向用户提供",
+   "D": "国家实验动物种子中心，可以是依托于高校科研院所的相对独立实体，也可以是独立法人"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 361,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 361
+ },
+ {
+  "id": "labanimal-s340",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列叙述中，违背《实验动物管理条例》精神的是____。",
+  "options": {
+   "A": "实验动物繁育室和动物实验室应设在同一区域，按同样的要求进行管理",
+   "B": "对不同等级的实验动物，应当按照相应的微生物控制标准进行管理",
+   "C": "实验动物的保种、饲育应采用国内或国外公认的品种、品系",
+   "D": "应用实验动物应当根据不同的实验目的，选用相应的合格实验动物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 362,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 362
+ },
+ {
+  "id": "labanimal-s341",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "关于实验动物许可证的管理，下列哪一项是错误的____。",
+  "options": {
+   "A": "省级实验动物检测机构，负责检测实验动物生产和使用单位的实验动物质量及相关条件为许可证的管理提供技术保证",
+   "B": "省、自治区、直辖市科技厅（科委、局）负责受理许可证申请，并进行考核和审批",
+   "C": "许可证的有效期没有规定，获得后将长期有效",
+   "D": "许可证实行年检管理制度，年检不合格的单位，由本省（自治区、直辖市）科技厅（科委、局）吊销其许可证"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 363,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 363
+ },
+ {
+  "id": "labanimal-s342",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "关于实验动物检测机构的管理，下列哪一项是错误的____。",
+  "options": {
+   "A": "实验动物检测机构必须是实际从事检测活动的相对独立实体，不能从事实验动物的商业性活动",
+   "B": "实验动物检测机构应取得实验室资质认可，并遵守有关规定",
+   "C": "省级实验动物质量检测机构主要从事实验动物质量的检测服务，受省科技主管部门的领导",
+   "D": "省级实验动物质量检测机构需有检测所需要的仪器设备，但不必有专用场所"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 364,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 364
+ },
+ {
+  "id": "labanimal-s343",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "关于实验动物工作人员的管理，下列哪一项是不正确的____。",
+  "options": {
+   "A": "专业从事实验工作的单位，应当根据需要配备适当比例的高、中和初级科技人员和饲育人员",
+   "B": "各类实验动物工作人员必须取得从业人员上岗证，并持证上岗",
+   "C": "各类实验动物工作人员必须遵守实验动物管理法规、制度，熟练掌握操作规程",
+   "D": "实验动物工作人员必须具备大专以上学历"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 365,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 365
+ },
+ {
+  "id": "labanimal-s344",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "专用于新药临床前安全性评价的法规是____。",
+  "options": {
+   "A": "动物福利法",
+   "B": "良好实验室操作规范",
+   "C": "实验动物管理和使用指南",
+   "D": "研究用动物法"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 366,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 366
+ },
+ {
+  "id": "labanimal-s345",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关申请实验动物生产许可证，错误的是____。",
+  "options": {
+   "A": "实验动物种子必须来源于国家实验动物保种中心或国家认可的种源单位",
+   "B": "具有健全有效的质量管理制度，具有保证实验动物及相关产品质量的饲养、生产环境设施及检测手段",
+   "C": "使用的实验动物饲料、垫料及饮水等符合一般卫生要求",
+   "D": "生产的实验动物质量符合国家标准"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 367,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 367
+ },
+ {
+  "id": "labanimal-s346",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关申请实验动物使用许可证，错误的是____。",
+  "options": {
+   "A": "使用的实验动物及相关产品必须来自有实验动物生产许可证的单位",
+   "B": "对实验动物饲养和实验人员无特殊要求",
+   "C": "实验动物饲育环境及设施符合国家标准",
+   "D": "具有健全有效的质量管理制度"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 368,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 368
+ },
+ {
+  "id": "labanimal-s347",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关实验动物生产、使用许可证的申请、审批、发放，错误的是____。",
+  "options": {
+   "A": "向所在省（自治区、直辖市）科技厅（科委、局）提交申请书",
+   "B": "所在省（自治区、直辖市）科技厅（科委、局）受理申请后，组织专家组进行评审，出具专家组验收报告",
+   "C": "合格者由省（自治区、直辖市）科技厅（科委、局）发放许可证",
+   "D": "也可以向所在省质量技术监督部门申请许可证"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 369,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 369
+ },
+ {
+  "id": "labanimal-s348",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物生产许可证，有效期为____。",
+  "options": {
+   "A": "2年",
+   "B": "3年",
+   "C": "5年",
+   "D": "无时间限制"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 370,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 370
+ },
+ {
+  "id": "labanimal-s349",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关实验动物许可证的监督和管理，错误的是____。",
+  "options": {
+   "A": "出售实验动物时，应提供实验动物质量合格证",
+   "B": "在同一单位内，如高等院校，实验动物许可证各部门可共用",
+   "C": "许可证实行年检管理制度",
+   "D": "许可证有效期满，需重新申请并重新审查发证"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 371,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 371
+ },
+ {
+  "id": "labanimal-s350",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物从业从员上岗需持有什么证书____。",
+  "options": {
+   "A": "实验动物从业人员岗位证书",
+   "B": "实验动物生产许可证",
+   "C": "实验动物使用许可证",
+   "D": "以上3个证书均需要"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 372,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 372
+ },
+ {
+  "id": "labanimal-s351",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "关于实验动物质量检测机构的管理，错误的是____。",
+  "options": {
+   "A": "分国家和省两级管理",
+   "B": "国家级以国家标准（GB/T15481）\"校准和检验实验室能力的通用要求\"为基本条件",
+   "C": "省级与国家级的标准不同",
+   "D": "中级以上技术职称人员不得低于全部技术人员的50%"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 373,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 373
+ },
+ {
+  "id": "labanimal-s352",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "国家实验动物质量检测机构的主要任务不包括____。",
+  "options": {
+   "A": "开展实验动物及相关条件的检测方法检测技术研究",
+   "B": "研究实验动物保种新技术",
+   "C": "培养实验动物质量检测人员",
+   "D": "提供实验动物质量检测和仲裁检验服务"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 374,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 374
+ },
+ {
+  "id": "labanimal-s353",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "省级实验动物质量检测机构的主要任务，不包括____。",
+  "options": {
+   "A": "引进、收集和保存实验动物品种、品系",
+   "B": "承担实验动物及其相关产品的生产和使用单位所申请的质量检测",
+   "C": "承担对本省实验动物许可证年检的技术检测和实验动物质量的不定期检测",
+   "D": "按上级管理部门的要求提供检测统计报表及有关资料"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 375,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 375
+ },
+ {
+  "id": "labanimal-s354",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "国家实验动物种子中心的主要任务，不包括____。",
+  "options": {
+   "A": "引进、收集和保存实验动物品种、品系",
+   "B": "研究实验动物保种新技术",
+   "C": "负责实验动物质量检测",
+   "D": "培育实验动物新品种、品系"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 376,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 376
+ },
+ {
+  "id": "labanimal-s355",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关国家实验动物种子中心下列描述错误的是____。",
+  "options": {
+   "A": "统一负责实验动物的国外引种和为用户提供实验动物种子",
+   "B": "国际交流与技术合作需报国家科技部审批",
+   "C": "其他单位，如有必要，可直接向国外引进国内没有的实验动物品种、品系，供本单位做动物实验",
+   "D": "其他单位，直接向国外引进的国内没有的实验动物品种、品系，也可作为实验动物种子向用户提供"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 377,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 377
+ },
+ {
+  "id": "labanimal-s356",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关动物麻醉的描述，错误的是____。",
+  "options": {
+   "A": "麻醉深度要适度",
+   "B": "麻醉过深，正常反应受到抑制",
+   "C": "麻醉过浅，疼痛刺激使一些功能发生改变",
+   "D": "麻醉深浅的改变，对实验结果影响不大"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 378,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 378
+ },
+ {
+  "id": "labanimal-s357",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "抓取家兔时错误的是____。",
+  "options": {
+   "A": "先抓住兔颈部的毛皮",
+   "B": "抓住双耳拎起",
+   "C": "不要抓腹部",
+   "D": "用手托其臀部或腹部"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 379,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 379
+ },
+ {
+  "id": "labanimal-s358",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____不属于实验环境方面影响动物实验结果的因素。",
+  "options": {
+   "A": "实验对照",
+   "B": "气流、清洁度",
+   "C": "动物营养",
+   "D": "环境微生物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 380,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 380
+ },
+ {
+  "id": "labanimal-s359",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____不属于实验动物自身影响动物实验结果的因素。",
+  "options": {
+   "A": "种属",
+   "B": "动物饲养密度",
+   "C": "健康状态",
+   "D": "性别、年龄及体重"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 381,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 381
+ },
+ {
+  "id": "labanimal-s360",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "不适宜染色标记法的染液是____。",
+  "options": {
+   "A": "3%—5%苦味酸溶液",
+   "B": "2%的硝酸银溶液",
+   "C": "墨汁",
+   "D": "0.5%的中性品红溶液"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 382,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 382
+ },
+ {
+  "id": "labanimal-s361",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "染色标记法编号的方法通常是____。",
+  "options": {
+   "A": "不分左右，上下不拘",
+   "B": "先左后右，先上后下",
+   "C": "先右后左，先下后上",
+   "D": "先左后右，先下后上"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 383,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 383
+ },
+ {
+  "id": "labanimal-s362",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "烙印标记法，用的染液为____。",
+  "options": {
+   "A": "溶于酒精的黑墨",
+   "B": "3%—5%苦味酸",
+   "C": "0.5%中性品红溶液",
+   "D": "2%的硝酸银溶液"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 384,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 384
+ },
+ {
+  "id": "labanimal-s363",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "关于吸入麻醉，下列描述错误的是____。",
+  "options": {
+   "A": "采用乙醚、氯仿",
+   "B": "乙醚易引起上呼吸道分泌物增多，可先用阿托品预防",
+   "C": "动物的角膜反射消失，瞳孔突然放大，应立即停止麻醉",
+   "D": "如呼吸停止，放弃抢救，停止实验"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 385,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 385
+ },
+ {
+  "id": "labanimal-s364",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关腹腔和静脉给药麻醉方法，描述错误的是____。",
+  "options": {
+   "A": "大鼠、小鼠、豚鼠常用腹腔给药麻醉",
+   "B": "麻醉过程平稳，麻醉深度、使用剂量较易掌握和控制",
+   "C": "操作简便，是常用方法",
+   "D": "兔、犬、猴多用静脉给药麻醉"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 386,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 386
+ },
+ {
+  "id": "labanimal-s365",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "局部麻醉中使用最多的是____。",
+  "options": {
+   "A": "浸润麻醉",
+   "B": "表面麻醉",
+   "C": "阻断麻醉",
+   "D": "全身麻醉"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 387,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 387
+ },
+ {
+  "id": "labanimal-s366",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列描述错误的是____。",
+  "options": {
+   "A": "经口给药分灌胃法和口服法",
+   "B": "口服给药和灌胃给药没有什么区别",
+   "C": "灌胃法比口服法给药剂量准确",
+   "D": "给兔犬等灌胃时，应检查胃管一端有无气泡排出，以确定胃管插入胃中"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 388,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 388
+ },
+ {
+  "id": "labanimal-s367",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "小鼠与大鼠尾静脉注射时，不恰当的方法是____。",
+  "options": {
+   "A": "尾部用70~80℃的热水浸润几分钟使血管扩张",
+   "B": "用75%酒精棉球反复擦拭，使血管充盈",
+   "C": "针头尽量采取与尾部平行的角度进针",
+   "D": "要从尾末端处刺入"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 389,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 389
+ },
+ {
+  "id": "labanimal-s368",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "家兔静脉注射常用____。",
+  "options": {
+   "A": "皮下头静脉",
+   "B": "耳缘静脉",
+   "C": "小隐静脉",
+   "D": "尾静脉"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 390,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 390
+ },
+ {
+  "id": "labanimal-s369",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "猴静脉注射常用____。",
+  "options": {
+   "A": "小隐静脉",
+   "B": "股静脉",
+   "C": "皮下头静脉",
+   "D": "以上都是"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 391,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 391
+ },
+ {
+  "id": "labanimal-s370",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "猫、犬皮下注射部位是____。",
+  "options": {
+   "A": "大腿外侧",
+   "B": "后背部",
+   "C": "腹部",
+   "D": "颈背部"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 392,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 392
+ },
+ {
+  "id": "labanimal-s371",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "皮内注射错误的是____。",
+  "options": {
+   "A": "注射部位脱毛、消毒",
+   "B": "左手拇指、食指轻轻提起皮肤",
+   "C": "针头紧贴表层不同程度皮内",
+   "D": "皮肤表面出现白色桔皮样隆起"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 393,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 393
+ },
+ {
+  "id": "labanimal-s372",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大鼠、小鼠、豚鼠肌肉注射部位____。",
+  "options": {
+   "A": "臀部肌肉",
+   "B": "股部",
+   "C": "大腿外侧肌肉",
+   "D": "以上都是"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 394,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 394
+ },
+ {
+  "id": "labanimal-s373",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬、猴等大型动物肌肉注射部位____。",
+  "options": {
+   "A": "股部肌肉",
+   "B": "臀部肌肉",
+   "C": "腰椎旁肌肉",
+   "D": "大腿外侧肌肉"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 395,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 395
+ },
+ {
+  "id": "labanimal-s374",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大鼠、小鼠腹腔注射时，不应____。",
+  "options": {
+   "A": "腹部热敷",
+   "B": "回抽无回血或尿液，注入药液",
+   "C": "从下腹两侧向头方刺入进针",
+   "D": "腹部朝上"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 396,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 396
+ },
+ {
+  "id": "labanimal-s375",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "家兔腹腔注射的部位____。",
+  "options": {
+   "A": "上腹部近腹白线左右",
+   "B": "下腹部近腹白线左右两侧1cm处",
+   "C": "下腹部两侧",
+   "D": "上腹部两侧"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 397,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 397
+ },
+ {
+  "id": "labanimal-s376",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬腹腔注射的部位____。",
+  "options": {
+   "A": "脐前腹白线两侧边1-2cm处",
+   "B": "脐后腹白线两侧边1-2cm处",
+   "C": "下腹部两侧",
+   "D": "上腹部两侧"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 398,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 398
+ },
+ {
+  "id": "labanimal-s377",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关给药容量错误的是____。",
+  "options": {
+   "A": "不同种类实验动物一次给药时能耐受的最大容量不同",
+   "B": "灌胃太多时易导致胃扩张",
+   "C": "按动物体重估计，一般为10%",
+   "D": "静脉给药容量过多易导致心力衰竭和肺水肿"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 399,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 399
+ },
+ {
+  "id": "labanimal-s378",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "20克体重小鼠灌胃一次给药耐受的最大容量____。",
+  "options": {
+   "A": "0.8ml",
+   "B": "0.4ml",
+   "C": "1.5ml",
+   "D": "2.5ml"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 400,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 400
+ },
+ {
+  "id": "labanimal-s379",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "小鼠腹腔注射一次给药最大容量____。",
+  "options": {
+   "A": "0.5ml",
+   "B": "1.0ml",
+   "C": "1.5ml",
+   "D": "2.5ml"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 401,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 401
+ },
+ {
+  "id": "labanimal-s380",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "20克体重小鼠静脉注射一次给药量为____。",
+  "options": {
+   "A": "0.4ml",
+   "B": "0.8ml",
+   "C": "1.5ml",
+   "D": "2.5ml"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 402,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 402
+ },
+ {
+  "id": "labanimal-s381",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大鼠灌胃一次给药最大容量____。",
+  "options": {
+   "A": "5ml",
+   "B": "2ml",
+   "C": "1ml",
+   "D": "8ml"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 403,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 403
+ },
+ {
+  "id": "labanimal-s382",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大鼠腹腔注射一次给药最大容量____。",
+  "options": {
+   "A": "1ml",
+   "B": "4ml",
+   "C": "8ml",
+   "D": "10ml"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 404,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 404
+ },
+ {
+  "id": "labanimal-s383",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大鼠静脉注射一次给药最大容量____。",
+  "options": {
+   "A": "1ml",
+   "B": "4ml",
+   "C": "8ml",
+   "D": "10ml"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 405,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 405
+ },
+ {
+  "id": "labanimal-s384",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "兔、猫静脉注射一次给药最大容量____。",
+  "options": {
+   "A": "20ml",
+   "B": "10ml",
+   "C": "5ml",
+   "D": "1ml"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 406,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 406
+ },
+ {
+  "id": "labanimal-s385",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "猴静脉注射一次给药最大容量____。",
+  "options": {
+   "A": "10ml",
+   "B": "20ml",
+   "C": "50ml",
+   "D": "100ml"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 407,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 407
+ },
+ {
+  "id": "labanimal-s386",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "猴肌肉注射一次给药最大容量____。",
+  "options": {
+   "A": "1ml",
+   "B": "3ml",
+   "C": "8ml",
+   "D": "15ml"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 408,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 408
+ },
+ {
+  "id": "labanimal-s387",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬肌肉注射一次给药最大容量____。",
+  "options": {
+   "A": "1ml",
+   "B": "4ml",
+   "C": "8ml",
+   "D": "15ml"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 409,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 409
+ },
+ {
+  "id": "labanimal-s388",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬静脉注射一次给药最大容量____。",
+  "options": {
+   "A": "100ml",
+   "B": "50ml",
+   "C": "20ml",
+   "D": "10ml"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 410,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 410
+ },
+ {
+  "id": "labanimal-s389",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "小鼠、大鼠大量取血常用____。",
+  "options": {
+   "A": "剪尾采血",
+   "B": "眼眶后静脉丛采血",
+   "C": "断头取血",
+   "D": "股动脉采血"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 411,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 411
+ },
+ {
+  "id": "labanimal-s390",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关家兔采血法，描述错误的是____。",
+  "options": {
+   "A": "家兔采血法有耳缘静脉采血",
+   "B": "耳缘静脉采血一次可采血5-10ml",
+   "C": "心脏采血一次可采血20-25ml",
+   "D": "心脏采血穿刺部位为第3肋间胸骨左缘3mm处"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 412,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 412
+ },
+ {
+  "id": "labanimal-s391",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬大量连续采血时，常采用____。",
+  "options": {
+   "A": "颈静脉采血",
+   "B": "皮下头静脉采血",
+   "C": "小隐静脉采血",
+   "D": "心脏采血"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 413,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 413
+ },
+ {
+  "id": "labanimal-s392",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "小鼠和大鼠的尿液采集适宜采用____。",
+  "options": {
+   "A": "导尿法",
+   "B": "代谢笼法",
+   "C": "压迫膀胱法",
+   "D": "穿刺法"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 414,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 414
+ },
+ {
+  "id": "labanimal-s393",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "采集未污染尿液的方法____。",
+  "options": {
+   "A": "代谢笼法",
+   "B": "导尿法",
+   "C": "压迫膀胱法",
+   "D": "以上都不是"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 415,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 415
+ },
+ {
+  "id": "labanimal-s394",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "化学药物致死法，使用药物最好为____。",
+  "options": {
+   "A": "三氯甲烷",
+   "B": "乙醚",
+   "C": "二氧化碳、氯化钾",
+   "D": "一氧化碳"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 416,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 416
+ },
+ {
+  "id": "labanimal-s395",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "家兔处死常用____。",
+  "options": {
+   "A": "断髓法",
+   "B": "击打法",
+   "C": "空气栓塞法",
+   "D": "乙醚麻醉法"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 417,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 417
+ },
+ {
+  "id": "labanimal-s396",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "急性实验中去除小动物的被毛，下列哪种方法比较常用？____",
+  "options": {
+   "A": "拔毛法",
+   "B": "剪毛法",
+   "C": "剃毛法",
+   "D": "先麻醉后除毛"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 418,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 418
+ },
+ {
+  "id": "labanimal-s397",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大动物手术常用的去除动物被毛的方法是____。",
+  "options": {
+   "A": "剪毛法",
+   "B": "拔毛法",
+   "C": "剃毛法",
+   "D": "先麻醉后除毛"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 419,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 419
+ },
+ {
+  "id": "labanimal-s398",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "吸入麻醉最常用麻醉剂是____。",
+  "options": {
+   "A": "水合氯醛",
+   "B": "氨基甲酸乙酯",
+   "C": "硫喷妥钠",
+   "D": "乙醚"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 420,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 420
+ },
+ {
+  "id": "labanimal-s399",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "操作简便，麻醉过程较平稳，常用的麻醉方法是____。",
+  "options": {
+   "A": "吸入法",
+   "B": "腹腔和静脉给药法",
+   "C": "皮下注射法",
+   "D": "肌肉注射"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 421,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 421
+ },
+ {
+  "id": "labanimal-s400",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列标记法中，最简单、适用于小动物短期实验的是____。",
+  "options": {
+   "A": "染色法",
+   "B": "耳缘剪孔法",
+   "C": "烙印法",
+   "D": "挂牌法"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 422,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 422
+ },
+ {
+  "id": "labanimal-s401",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实施全身麻醉，猫、犬、猪或非人灵长类大动物禁食不能少于____。",
+  "options": {
+   "A": "2h",
+   "B": "8h",
+   "C": "12h",
+   "D": "24h"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 423,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 423
+ },
+ {
+  "id": "labanimal-s402",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "经口给药方法中，既简单方便，又能较好保证剂量准确的是____。",
+  "options": {
+   "A": "灌胃法",
+   "B": "口服法",
+   "C": "喂服法",
+   "D": "注射法"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 424,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 424
+ },
+ {
+  "id": "labanimal-s403",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "兔少量多次的采血途径是____。",
+  "options": {
+   "A": "断头",
+   "B": "耳静脉",
+   "C": "心脏",
+   "D": "眼眶静脉丛"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 425,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 425
+ },
+ {
+  "id": "labanimal-s404",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "自发性动物模型的缺点是____。",
+  "options": {
+   "A": "与人类相应疾病相似性不高",
+   "B": "受人为因素的影响",
+   "C": "应用价值一般",
+   "D": "来源困难，种类有限"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 426,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 426
+ },
+ {
+  "id": "labanimal-s405",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "特定的疾病不会在某种动物身上发生，这种动物可以成为哪种动物模型____。",
+  "options": {
+   "A": "自发性动物模型",
+   "B": "诱发性动物模型",
+   "C": "抗疾病型动物模型",
+   "D": "系统疾病动物模型"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 427,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 427
+ },
+ {
+  "id": "labanimal-s406",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "兔胸腔的特殊结构用于胸外科手术研究比较方便，此动物模型属于____。",
+  "options": {
+   "A": "生物医学模型",
+   "B": "抗疾病性模型",
+   "C": "诱发性模型",
+   "D": "自发性模型"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 428,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 428
+ },
+ {
+  "id": "labanimal-s407",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "属于按照中医症候分类的动物模型是____。",
+  "options": {
+   "A": "解表药动物模型",
+   "B": "理气药动物模型",
+   "C": "厥脱症动物模型",
+   "D": "平喘药动物模型"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 429,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 429
+ },
+ {
+  "id": "labanimal-s408",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "属于按照中药理论分类的动物模型是____。",
+  "options": {
+   "A": "气虚动物模型",
+   "B": "温里药动物模型",
+   "C": "血虚动物模型",
+   "D": "阴虚动物模型"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 430,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 430
+ },
+ {
+  "id": "labanimal-s409",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "先天性T淋巴细胞功能缺陷动物是____。",
+  "options": {
+   "A": "裸鼠",
+   "B": "大鼠",
+   "C": "新西兰兔",
+   "D": "Beagle犬"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 431,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 431
+ },
+ {
+  "id": "labanimal-s410",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "先天性B淋巴细胞功能缺陷动物是____。",
+  "options": {
+   "A": "裸小鼠",
+   "B": "BALB/CIH鼠",
+   "C": "CBA/N小鼠",
+   "D": "NIH小鼠"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 432,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 432
+ },
+ {
+  "id": "labanimal-s411",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "先天性NK细胞功能缺陷动物是____。",
+  "options": {
+   "A": "KM小鼠",
+   "B": "CBA/N小鼠",
+   "C": "裸小鼠",
+   "D": "Beige小鼠"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 433,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 433
+ },
+ {
+  "id": "labanimal-s412",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "常用于人体肿瘤移植研究的动物是____。",
+  "options": {
+   "A": "裸大鼠",
+   "B": "SCID小鼠",
+   "C": "豚鼠",
+   "D": "犬"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 434,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 434
+ },
+ {
+  "id": "labanimal-s413",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "最适合筛选抗高血压药物的大鼠是____。",
+  "options": {
+   "A": "SD大鼠",
+   "B": "Wistar大鼠",
+   "C": "ACI大鼠",
+   "D": "SHR大鼠"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 435,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 435
+ },
+ {
+  "id": "labanimal-s414",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "哪个不是通常认为的模式动物____。",
+  "options": {
+   "A": "果蝇",
+   "B": "斑马鱼",
+   "C": "大鼠",
+   "D": "小鼠"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 436,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 436
+ },
+ {
+  "id": "labanimal-s415",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "研究人类基因功能最理想的模式动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "豚鼠",
+   "D": "犬"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 437,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 437
+ },
+ {
+  "id": "labanimal-s416",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "转基因动物模型属于下列哪类动物模型____。",
+  "options": {
+   "A": "自发性动物模型",
+   "B": "诱发性动物模型",
+   "C": "抗疾病动物模型",
+   "D": "生物医学动物模型"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 438,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 438
+ },
+ {
+  "id": "labanimal-s417",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "获得遗传工程动物模型的基本技术手段是____。",
+  "options": {
+   "A": "显微注射转基因",
+   "B": "基因化学和放射性诱变",
+   "C": "基因定位突变",
+   "D": "以上都是"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 439,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 439
+ },
+ {
+  "id": "labanimal-s418",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "研究最多、最深入的基因敲除动物模型的动物是____。",
+  "options": {
+   "A": "基因敲除小鼠",
+   "B": "基因敲除大鼠",
+   "C": "基因敲除豚鼠",
+   "D": "基因敲除兔"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 440,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 440
+ },
+ {
+  "id": "labanimal-s419",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "显微注射法培育转基因动物时，将外源目的基因注射的正确方法是____。",
+  "options": {
+   "A": "注射到成熟卵母细胞的细胞核内",
+   "B": "注射到受精卵的细胞质内",
+   "C": "注射到受精卵的雄性原核内",
+   "D": "注射到受精卵的雌性原核内"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 441,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 441
+ },
+ {
+  "id": "labanimal-s420",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "将外源目的基因随机插入到小鼠染色体基因组便可得到____。",
+  "options": {
+   "A": "转基因小鼠",
+   "B": "基因敲除小鼠",
+   "C": "基因剔除小鼠",
+   "D": "基因替换小鼠"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 442,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 442
+ },
+ {
+  "id": "labanimal-s421",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "动物实验时对实验动物的基本要求是____。",
+  "options": {
+   "A": "个体间的均一性",
+   "B": "容易获得",
+   "C": "遗传的稳定性",
+   "D": "三者均要求"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 443,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 443
+ },
+ {
+  "id": "labanimal-s422",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "慢性实验周期较长，一般应选择____。",
+  "options": {
+   "A": "幼龄动物",
+   "B": "成年动物",
+   "C": "老龄动物",
+   "D": "幼龄动物与老龄动物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 444,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 444
+ },
+ {
+  "id": "labanimal-s423",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "年龄是实验动物选择时一个重要的生物量，较敏感的动物年龄是____。",
+  "options": {
+   "A": "幼龄动物",
+   "B": "老龄动物",
+   "C": "成年动物",
+   "D": "生病的动物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 445,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 445
+ },
+ {
+  "id": "labanimal-s424",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "动物实验结果的外推结论应在____情况下作出。",
+  "options": {
+   "A": "使用多种动物",
+   "B": "多次、反复试验",
+   "C": "科学地分析",
+   "D": "结合以上3点"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 446,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 446
+ },
+ {
+  "id": "labanimal-s425",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是目前国内科研标准实验动物，适用于大多数科研实验。",
+  "options": {
+   "A": "普通动物",
+   "B": "SPF动物",
+   "C": "清洁动物",
+   "D": "无菌动物"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 447,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 447
+ },
+ {
+  "id": "labanimal-s426",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "国际公认的标准实验动物是____。",
+  "options": {
+   "A": "普通动物",
+   "B": "SPF动物",
+   "C": "清洁动物",
+   "D": "无菌动物"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 448,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 448
+ },
+ {
+  "id": "labanimal-s427",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "一般来说，淡水中生活的动物尿液是____。",
+  "options": {
+   "A": "低渗",
+   "B": "等渗",
+   "C": "高渗",
+   "D": "测不出渗透压"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 449,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 449
+ },
+ {
+  "id": "labanimal-s428",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "一般来说，海水中生活的动物尿液是____。",
+  "options": {
+   "A": "低渗",
+   "B": "等渗",
+   "C": "高渗",
+   "D": "测不出渗透压"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 450,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 450
+ },
+ {
+  "id": "labanimal-s429",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "一般来说，陆地上生活的动物尿液是____。",
+  "options": {
+   "A": "低渗",
+   "B": "等渗",
+   "C": "高渗",
+   "D": "测不出渗透压"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 451,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 451
+ },
+ {
+  "id": "labanimal-s430",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "适宜选做烧伤实验的动物____。",
+  "options": {
+   "A": "豚鼠",
+   "B": "猪",
+   "C": "狗",
+   "D": "兔"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 452,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 452
+ },
+ {
+  "id": "labanimal-s431",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "适宜实验外科学研究的实验动物____。",
+  "options": {
+   "A": "兔",
+   "B": "猴",
+   "C": "犬",
+   "D": "大鼠"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 453,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 453
+ },
+ {
+  "id": "labanimal-s432",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "食用高胆固醇食物很容易出现动脉粥样硬化典型病灶的实验动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "兔",
+   "C": "猪",
+   "D": "犬"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 454,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 454
+ },
+ {
+  "id": "labanimal-s433",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "适合观察药物对循环系统的作用机制分析的实验动物____。",
+  "options": {
+   "A": "小鼠",
+   "B": "豚鼠",
+   "C": "猫",
+   "D": "兔"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 455,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 455
+ },
+ {
+  "id": "labanimal-s434",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "因为是红绿色盲，不能以红绿色作为条件刺激物，进行条件反射实验的动物是____。",
+  "options": {
+   "A": "大鼠",
+   "B": "豚鼠",
+   "C": "兔",
+   "D": "犬"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 456,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 456
+ },
+ {
+  "id": "labanimal-s435",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "适宜于观察减压神经对心脏影响试验的动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "豚鼠",
+   "D": "兔"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 457,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 457
+ },
+ {
+  "id": "labanimal-s436",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "适于作发热和检查致热原研究的动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "豚鼠",
+   "D": "兔"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 458,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 458
+ },
+ {
+  "id": "labanimal-s437",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "无胆囊，不能选作胆囊功能研究的动物是____。",
+  "options": {
+   "A": "犬",
+   "B": "大鼠",
+   "C": "猫",
+   "D": "兔"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 459,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 459
+ },
+ {
+  "id": "labanimal-s438",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "适合作胆管插管收集胆汁，进行消化功能研究的动物是____。",
+  "options": {
+   "A": "犬",
+   "B": "大鼠",
+   "C": "豚鼠",
+   "D": "兔"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 460,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 460
+ },
+ {
+  "id": "labanimal-s439",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "易产生真性糖尿病，胰岛退化，适于糖尿病研究的动物是____。",
+  "options": {
+   "A": "猫",
+   "B": "犬",
+   "C": "中国地鼠",
+   "D": "兔"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 461,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 461
+ },
+ {
+  "id": "labanimal-s440",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "何种动物不能合成维生素C？____",
+  "options": {
+   "A": "小鼠、大鼠",
+   "B": "豚鼠、猕猴",
+   "C": "兔、犬",
+   "D": "猫、猪"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 462,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 462
+ },
+ {
+  "id": "labanimal-s441",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "对人型结核杆菌高度易感，病变与人类相似，作为结核病诊断及病理研究首选实验动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "豚鼠",
+   "D": "兔"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 463,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 463
+ },
+ {
+  "id": "labanimal-s442",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "解热药研究首选动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "家兔",
+   "C": "犬",
+   "D": "豚鼠"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 465,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 465
+ },
+ {
+  "id": "labanimal-s443",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "做神经节传导阻滞影响的药物试验时，首选____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "猫",
+   "D": "兔"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 466,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 466
+ },
+ {
+  "id": "labanimal-s444",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "镇咳药筛选试验的首选动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "兔",
+   "D": "豚鼠"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 467,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 467
+ },
+ {
+  "id": "labanimal-s445",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "对化学刺激或电刺激不敏感，故很少用于筛选试验镇咳药的动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "兔",
+   "C": "豚鼠",
+   "D": "犬"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 468,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 468
+ },
+ {
+  "id": "labanimal-s446",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "因气管平滑肌对致痉剂和药物的反应最敏感，而作为支气管扩张药物研究最常用的动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "豚鼠",
+   "D": "兔"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 469,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 469
+ },
+ {
+  "id": "labanimal-s447",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "常用实验动物中，有呕吐反射的动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "豚鼠",
+   "D": "犬"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 470,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 470
+ },
+ {
+  "id": "labanimal-s448",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "常用实验动物，无呕吐反射的动物是____。",
+  "options": {
+   "A": "兔",
+   "B": "猫",
+   "C": "犬",
+   "D": "猴"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 471,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 471
+ },
+ {
+  "id": "labanimal-s449",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关利尿药物或抗利尿药物研究的动物，选择错误的是____。",
+  "options": {
+   "A": "雄性大鼠",
+   "B": "犬",
+   "C": "家兔",
+   "D": "小鼠"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 472,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 472
+ },
+ {
+  "id": "labanimal-s450",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "常用于制备免疫血清的动物是____。",
+  "options": {
+   "A": "犬",
+   "B": "兔",
+   "C": "鼠",
+   "D": "猴"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 473,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 473
+ },
+ {
+  "id": "labanimal-s451",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "皮肤结构与人相似，常用于人烧伤后的敷盖物的动物皮肤是____。",
+  "options": {
+   "A": "猪",
+   "B": "兔",
+   "C": "犬",
+   "D": "鼠"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 474,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 474
+ },
+ {
+  "id": "labanimal-s452",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "适合用于药物对循环系统作用机制的分析的动物是____。",
+  "options": {
+   "A": "猫",
+   "B": "小鼠",
+   "C": "兔",
+   "D": "豚鼠"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 475,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 475
+ },
+ {
+  "id": "labanimal-s453",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "药物LD50常选用的动物是____。",
+  "options": {
+   "A": "犬",
+   "B": "封闭群大小鼠",
+   "C": "豚鼠",
+   "D": "兔"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 476,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 476
+ },
+ {
+  "id": "labanimal-s454",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "不麻醉能耐受手术切割皮肤、肌肉等组织引起的疼痛的动物是____。",
+  "options": {
+   "A": "兔",
+   "B": "猪",
+   "C": "树鼩",
+   "D": "豚鼠"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 477,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 477
+ },
+ {
+  "id": "labanimal-s455",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "适合于各类唇裂、腭裂的研究动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "犬",
+   "D": "兔"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 478,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 478
+ },
+ {
+  "id": "labanimal-s456",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "长期毒性试验啮齿类动物常用____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "豚鼠",
+   "D": "中国地鼠"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 479,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 479
+ },
+ {
+  "id": "labanimal-s457",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "长期毒性试验大动物一般选____。",
+  "options": {
+   "A": "猴",
+   "B": "猪",
+   "C": "兔",
+   "D": "Beagle犬"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 480,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 480
+ },
+ {
+  "id": "labanimal-s458",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "皮肤病学中____是常选用动物。",
+  "options": {
+   "A": "青蛙",
+   "B": "狗",
+   "C": "小型猪",
+   "D": "兔"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 481,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 481
+ },
+ {
+  "id": "labanimal-s459",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "胸腔由纵隔分成互不相通的左右两部分的实验动物是____。",
+  "options": {
+   "A": "豚鼠",
+   "B": "兔",
+   "C": "犬",
+   "D": "猪"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 482,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 482
+ },
+ {
+  "id": "labanimal-s460",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "减压神经独立分支，交感神经与迷走神经合并为迷走交感干的实验动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "兔",
+   "C": "大鼠",
+   "D": "猪"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 483,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 483
+ },
+ {
+  "id": "labanimal-s461",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列器官或组织，大鼠没有的是____。",
+  "options": {
+   "A": "胆囊",
+   "B": "胸腺",
+   "C": "汗腺",
+   "D": "胰腺"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 484,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 484
+ },
+ {
+  "id": "labanimal-s462",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "食用高胆固醇、高脂肪饲料后易形成动脉粥样硬化与高脂血症模型的动物是____。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "豚鼠",
+   "D": "兔"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 485,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 485
+ },
+ {
+  "id": "labanimal-s463",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "压迫膀胱法集尿适用于____。",
+  "options": {
+   "A": "犬",
+   "B": "小鼠",
+   "C": "大鼠",
+   "D": "豚鼠"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 486,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 486
+ },
+ {
+  "id": "labanimal-s464",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "一般动物实验应选择多大年龄的动物____。",
+  "options": {
+   "A": "幼龄动物",
+   "B": "成年动物",
+   "C": "老龄动物",
+   "D": "成年和老龄动物"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 487,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 487
+ },
+ {
+  "id": "labanimal-s465",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "做简单的反射弧实验，宜选用的动物是____。",
+  "options": {
+   "A": "鼠",
+   "B": "兔",
+   "C": "犬",
+   "D": "蛙和蟾蜍"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 488,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 488
+ },
+ {
+  "id": "labanimal-s466",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "哪种动物易于调教，通过短期训练即可较好地配合实验，故非常适合进行慢性实验研究____。",
+  "options": {
+   "A": "小鼠",
+   "B": "兔",
+   "C": "犬",
+   "D": "豚鼠"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 489,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 489
+ },
+ {
+  "id": "labanimal-s467",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "心血管病研究较好的动物模型，通常是____。",
+  "options": {
+   "A": "大鼠",
+   "B": "犬",
+   "C": "兔",
+   "D": "小鼠"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 490,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 490
+ },
+ {
+  "id": "labanimal-s468",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "选用金黄地鼠观察微循环的优点是____。",
+  "options": {
+   "A": "颊囊壁组织薄而颜色淡，透光性好，微血管清晰",
+   "B": "颊囊的伸缩性很大，一般较大的刺激对微循环影响不大",
+   "C": "颊囊是双侧对称，可在同一动物身上进行自身对照",
+   "D": "以上都是"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 491,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 491
+ },
+ {
+  "id": "labanimal-s469",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "在近交系动物管理实践中，由于其他品系动物与本品系动物发生交配所致的实验动物管理事故是____。",
+  "options": {
+   "A": "遗传污染",
+   "B": "遗传漂变",
+   "C": "突变",
+   "D": "遗传改变"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 492,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 492
+ },
+ {
+  "id": "labanimal-s470",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "在近交系动物管理实践中，一个品系动物基因型在饲养过程中可能发生的随机改变，这种改变多由于近交系动物残留杂合基因分离，造成了亚系的形成，这是____。",
+  "options": {
+   "A": "遗传污染",
+   "B": "遗传漂变",
+   "C": "突变",
+   "D": "遗传改变"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 493,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 493
+ },
+ {
+  "id": "labanimal-s471",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "在近交系动物管理实践中，由于动物基因组中某个核苷酸碱基的置换、缺失或插入，引起一个等位基因的改变，这是____。",
+  "options": {
+   "A": "遗传污染",
+   "B": "遗传漂变",
+   "C": "突变",
+   "D": "遗传改变"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 494,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 494
+ },
+ {
+  "id": "labanimal-s472",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物在繁殖过程中，产生与自己相似的个体，以保证物种世代延续。这种子代在形态、生理、生化等方面的特征与亲代的一致性，称为____。",
+  "options": {
+   "A": "遗传",
+   "B": "变异",
+   "C": "延续",
+   "D": "繁殖"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 495,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 495
+ },
+ {
+  "id": "labanimal-s473",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "控制性状的一对基因不论在纯合或杂交状态时，每个基因都保持各自的独立性，在形成性细胞时，基因分离各自分配到各个性细胞中，这是孟德尔遗传的哪种基本定律____。",
+  "options": {
+   "A": "分离定律",
+   "B": "自由组合定律",
+   "C": "独立定律",
+   "D": "随机定律"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 496,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 496
+ },
+ {
+  "id": "labanimal-s474",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "两对（或多对）相对性状遗传，形成性细胞时，每对性状基因的分离与其他性状的基因分离无关，不同性状的基因组合在一个性细胞中完全是随机的；两性细胞结合成合子，基因型的组合也是随机的，这是孟德尔遗传的____。",
+  "options": {
+   "A": "分离定律",
+   "B": "自由组合定律",
+   "C": "独立定律",
+   "D": "随机定律"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 497,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 497
+ },
+ {
+  "id": "labanimal-s475",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "一种生物的基因数目远远多于染色体的数目，因而一条染色体上存在多个基因，很多基因存在于同一条染色体上，称为____。",
+  "options": {
+   "A": "基因连锁",
+   "B": "基因同体",
+   "C": "基因同株",
+   "D": "染色体同体"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 498,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 498
+ },
+ {
+  "id": "labanimal-s476",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "用圆头表示着丝点、黑线表示按细胞学长度比例染色的相对遗传长度，说明小鼠各染色体上基因之间位置关系及其距离的图谱称为____。",
+  "options": {
+   "A": "小鼠基因连锁图",
+   "B": "小鼠基因同体图",
+   "C": "小鼠基因同株图",
+   "D": "小鼠染色体同体图"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 499,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 499
+ },
+ {
+  "id": "labanimal-s477",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "对于群体，我们假定一个大群体实行随机交配，则某一后代在亲代中随机取得一对同源等位基因的概率，它还表示动物近交程度的一个指数，这就是这一个体的____。",
+  "options": {
+   "A": "近交系数",
+   "B": "近交指数",
+   "C": "近交概率",
+   "D": "近交频率"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 500,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 500
+ },
+ {
+  "id": "labanimal-s478",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "至少连续20代的全同胞兄妹交配培育而成，品系内所有个体都可追溯到起源于第20代或以后代数的一对共同祖先，是指____。",
+  "options": {
+   "A": "近交系",
+   "B": "封闭群",
+   "C": "杂交群",
+   "D": "重组系"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 501,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 501
+ },
+ {
+  "id": "labanimal-s479",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "由两个近交系动物杂交后，F2代经连续20代以上兄妹交配育成的近交系，为____。",
+  "options": {
+   "A": "重组近交系",
+   "B": "同源突变系",
+   "C": "同源导入近交系",
+   "D": "转基因动物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 502,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 502
+ },
+ {
+  "id": "labanimal-s480",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "两个近交系，除了在一个指明位点等位基因不同外，其他遗传基因全部相同，简称为____。",
+  "options": {
+   "A": "重组近交系",
+   "B": "同源突变系",
+   "C": "同源导入近交系",
+   "D": "转基因动物"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 503,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 503
+ },
+ {
+  "id": "labanimal-s481",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "通过杂交-互交或回交等方式将一个基因导入到近交系中，由此形成的一个新的近交系与原来的近交系只是在一个很小的染色体片段上的基因不同，称为____。",
+  "options": {
+   "A": "重组近交系",
+   "B": "同源突变系",
+   "C": "同源导入近交系",
+   "D": "转基因动物"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 504,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 504
+ },
+ {
+  "id": "labanimal-s482",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "通过实验手段将新的遗传物质导入到动物胚细胞中，并能稳定遗传，由此获得的动物称为____。",
+  "options": {
+   "A": "重组近交系",
+   "B": "同源突变系",
+   "C": "同源导入近交系",
+   "D": "转基因动物"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 505,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 505
+ },
+ {
+  "id": "labanimal-s483",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列属于近交系命名的是____。",
+  "options": {
+   "A": "A（F87）",
+   "B": "N:NIH",
+   "C": "B6D2F1",
+   "D": "（NMRI X LAC）F2"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 506,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 506
+ },
+ {
+  "id": "labanimal-s484",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列属于封闭群命名的是____。",
+  "options": {
+   "A": "A（F87）",
+   "B": "N:NIH",
+   "C": "B6D2F1",
+   "D": "CXB1"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 507,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 507
+ },
+ {
+  "id": "labanimal-s485",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列属于杂交群命名的是____。",
+  "options": {
+   "A": "A（F87）",
+   "B": "N:NIH",
+   "C": "B6D2F1",
+   "D": "CXB1"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 508,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 508
+ },
+ {
+  "id": "labanimal-s486",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列属于重组近交系命名的是____。",
+  "options": {
+   "A": "CXB1",
+   "B": "A/Fa-+/c",
+   "C": "B10.129-H-12b",
+   "D": "C57BL/6J-TgN(CD8Ge)23Jwg"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 509,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 509
+ },
+ {
+  "id": "labanimal-s487",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列属于同源突变近交系命名的是____。",
+  "options": {
+   "A": "CXB1",
+   "B": "A/Fa-+/c",
+   "C": "B10.129-H-12b",
+   "D": "C57BL/6J-TgN(CD8Ge)23Jwg"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 510,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 510
+ },
+ {
+  "id": "labanimal-s488",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列属于同源导入近交系命名的是____。",
+  "options": {
+   "A": "CXB1",
+   "B": "A/Fa-+/c",
+   "C": "B10.129-H-12b",
+   "D": "C57BL/6J-TgN(CD8Ge)23Jwg"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 511,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 511
+ },
+ {
+  "id": "labanimal-s489",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列属于转基因动物命名的是____。",
+  "options": {
+   "A": "CXB1",
+   "B": "A/Fa-+/c",
+   "C": "B10.129-H-12b",
+   "D": "C57BL/6J-TgN(CD8Ge)23Jwg"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 512,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 512
+ },
+ {
+  "id": "labanimal-s490",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列哪个选项表示该同源导入近交系的遗传背景为C57BL/10sn(=B10)，导入B10的基因为H-12b，基因提供者为129/J近交系。____",
+  "options": {
+   "A": "B10.129-H-12b",
+   "B": "B10-H-12b.129",
+   "C": "129-H-12b.B10",
+   "D": "B10-H-12b"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 513,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 513
+ },
+ {
+  "id": "labanimal-s491",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列哪个选项表示来源于美国杰克逊研究所（J）的C57BL/6品系小鼠被转入了的CD8基因组（Ge）；转基因工作在Jon W.Gordon(Jwg)实验室完成，这个小鼠是该实验室通过一系列显微注射后得到的序号为23的小鼠。____",
+  "options": {
+   "A": "C57BL/6J-TgN(CD8Ge)23Jwg",
+   "B": "JwgC57BL/6J-TgN(CD8Ge)23",
+   "C": "C57BL/6J-TgN23(CD8Ge)Jwg",
+   "D": "TgN(CD8Ge)23Jwg-C57BL/6J"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 514,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 514
+ },
+ {
+  "id": "labanimal-s492",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "以非近亲交配方式进行繁殖生产的一个实验动物种群，在不从其外部引入新个体的条件下，至少连续繁殖4代以上，称为____。",
+  "options": {
+   "A": "近交系",
+   "B": "封闭群",
+   "C": "杂交群",
+   "D": "重组系"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 516,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 516
+ },
+ {
+  "id": "labanimal-s493",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "由不同品系或种群之间杂交产生的后代，称为____。",
+  "options": {
+   "A": "近交系",
+   "B": "封闭群",
+   "C": "杂交群",
+   "D": "重组系"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 517,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 517
+ },
+ {
+  "id": "labanimal-s494",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "皮肤移植法是指每个品系随机抽取至少4只相同性别的成年动物，进行____。",
+  "options": {
+   "A": "同系同体皮肤移植",
+   "B": "异系同体皮肤移植",
+   "C": "同系异体皮肤移植",
+   "D": "异系异体皮肤移植"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 521,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 521
+ },
+ {
+  "id": "labanimal-s495",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "不携带所规定的人兽共患病病原和动物烈性传染病的病原的动物是____。",
+  "options": {
+   "A": "普通级动物",
+   "B": "清洁动物",
+   "C": "无特定病原体动物",
+   "D": "无菌动物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 522,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 522
+ },
+ {
+  "id": "labanimal-s496",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "除普通动物应排除的病原外，不携带对动物危害大和对科学研究干扰大的病原的动物是____。",
+  "options": {
+   "A": "普通级动物",
+   "B": "清洁动物",
+   "C": "无特定病原体动物",
+   "D": "无菌动物"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 523,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 523
+ },
+ {
+  "id": "labanimal-s497",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "除清洁动物应排除的病原外，不携带主要潜在感染或条件致病和对科学实验干扰大的病原的动物是____。",
+  "options": {
+   "A": "普通级动物",
+   "B": "清洁动物",
+   "C": "无特定病原体动物",
+   "D": "无菌动物"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 524,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 524
+ },
+ {
+  "id": "labanimal-s498",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "无可检出的一切生命体的动物是____。",
+  "options": {
+   "A": "普通级动物",
+   "B": "清洁动物",
+   "C": "无特定病原体动物",
+   "D": "无菌动物"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 525,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 525
+ },
+ {
+  "id": "labanimal-s499",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "普通级实验兔需排除的病毒为____。",
+  "options": {
+   "A": "淋巴细胞脉络丛脑膜炎病毒",
+   "B": "兔出血症病毒",
+   "C": "仙台病毒",
+   "D": "汉坦病毒"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 526,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 526
+ },
+ {
+  "id": "labanimal-s500",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "普通级实验豚鼠需要排除的病毒是____。",
+  "options": {
+   "A": "淋巴细胞脉络丛脑膜炎病毒",
+   "B": "仙台病毒",
+   "C": "汉坦病毒",
+   "D": "呼肠孤病毒Ⅲ型"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 527,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 527
+ },
+ {
+  "id": "labanimal-s501",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "普通级实验猴需要排除的病毒是____。",
+  "options": {
+   "A": "淋巴细胞脉络丛脑膜炎病毒",
+   "B": "仙台病毒",
+   "C": "猴B病毒",
+   "D": "汉坦病毒"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 528,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 528
+ },
+ {
+  "id": "labanimal-s502",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是在隔离系统内饲育的，经检测其体内外仅有经人工计划接种的已知的微生物或寄生虫的动物。该类动物是向无菌动物接种一种或几种已知菌而获得的。",
+  "options": {
+   "A": "悉生动物",
+   "B": "SPF级动物",
+   "C": "清洁动物",
+   "D": "普通动物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 529,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 529
+ },
+ {
+  "id": "labanimal-s503",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "普通级实验动物微生物和寄生虫的检测频率要求是____。",
+  "options": {
+   "A": "每一年至少检测动物一次",
+   "B": "每六个月至少检测动物一次",
+   "C": "每三个月至少检测动物一次",
+   "D": "每一个月至少检测动物一次"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 530,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 530
+ },
+ {
+  "id": "labanimal-s504",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "清洁级实验动物微生物和寄生虫的检测频率要求是____。",
+  "options": {
+   "A": "每一年至少检测动物一次",
+   "B": "每六个月至少检测动物一次",
+   "C": "每三个月至少检测动物一次",
+   "D": "每一个月至少检测动物一次"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 531,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 531
+ },
+ {
+  "id": "labanimal-s505",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "SPF级实验动物微生物和寄生虫的检测频率要求是____。",
+  "options": {
+   "A": "每一年至少检测动物一次",
+   "B": "每六个月至少检测动物一次",
+   "C": "每三个月至少检测动物一次",
+   "D": "每一个月至少检测动物一次"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 532,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 532
+ },
+ {
+  "id": "labanimal-s506",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "无菌动物微生物和寄生虫的检测频率要求是____。",
+  "options": {
+   "A": "每一年至少检测动物一次",
+   "B": "每六个月至少检测动物一次",
+   "C": "每三个月至少检测动物一次",
+   "D": "每一个月至少检测动物一次"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 533,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 533
+ },
+ {
+  "id": "labanimal-s507",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物微生物和寄生虫的检测取样要求是____。",
+  "options": {
+   "A": "选择幼年动物用于检测",
+   "B": "选择成年动物用于检测",
+   "C": "选择老年动物用于检测",
+   "D": "选择刚出生动物用于检测"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 534,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 534
+ },
+ {
+  "id": "labanimal-s508",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物微生物和寄生虫的检测取样数量：每个小鼠、大鼠、地鼠、豚鼠和兔生产繁殖单元以及每个犬、猴生产繁殖群体，根据动物多少，取样数量也不同，群体大小<100时，取样数量为____。",
+  "options": {
+   "A": ">5只",
+   "B": ">10只",
+   "C": ">20只",
+   "D": ">50只"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 535,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 535
+ },
+ {
+  "id": "labanimal-s509",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物微生物和寄生虫的检测取样数量：每个隔离器检测取样____。",
+  "options": {
+   "A": "1只",
+   "B": "2只",
+   "C": "5只",
+   "D": "10只"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 538,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 538
+ },
+ {
+  "id": "labanimal-s510",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "鼠癣螨的宿主是____。",
+  "options": {
+   "A": "大鼠",
+   "B": "小鼠",
+   "C": "豚鼠",
+   "D": "地鼠"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 539,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 539
+ },
+ {
+  "id": "labanimal-s511",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "鼠肉螨的宿主是____。",
+  "options": {
+   "A": "大鼠",
+   "B": "小鼠",
+   "C": "豚鼠",
+   "D": "地鼠"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 540,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 540
+ },
+ {
+  "id": "labanimal-s512",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "动物实验是对演出型施加一定的处理，为求得动物对处理结果的可重复性，就要求演出型的稳定。动物对实验处理的反应可用以下公式表示：R＝(A+B+C)×D+E，其中D代表____。",
+  "options": {
+   "A": "动物种的共同反应",
+   "B": "品种及品系特有的反应",
+   "C": "个体反应（个体差异）",
+   "D": "环境影响"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 541,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 541
+ },
+ {
+  "id": "labanimal-s513",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "对动物的生殖系统是一个强烈的刺激因素，起定时器作用的环境因素是____。",
+  "options": {
+   "A": "温度",
+   "B": "光照",
+   "C": "换气次数",
+   "D": "湿度"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 542,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 542
+ },
+ {
+  "id": "labanimal-s514",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物设施中的空调系统集中冷源（冷机、水泵）系统，并将全部空气处理设备（风机、空气表冷器、加湿器、过滤器、加热器等）都集中在同一机房内，将处理过的空气通过风道（管）、风口送至实验动物屏障设施区域内。这是____。",
+  "options": {
+   "A": "集中式空调系统",
+   "B": "半集中式空调系统",
+   "C": "局部式空调系统",
+   "D": "半局部式空调系统"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 543,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 543
+ },
+ {
+  "id": "labanimal-s515",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是利用稀释作用，使室内尘源产生的灰尘均匀扩散而被\"冲淡\"，满足工艺和人的卫生要求，避免涡流把工作区外的灰尘卷入工作区，以减少产品的污染机会。一般采用上送下回的形式，使气流自上而下，与尘粒重力沉降方向一致。",
+  "options": {
+   "A": "空气乱流",
+   "B": "空气层流",
+   "C": "空气矢流",
+   "D": "空气逆流"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 544,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 544
+ },
+ {
+  "id": "labanimal-s516",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "流向单一、具有一定的、均匀的断面速度的气流组织方式，送入房间的气流充满整个洁净室断面，把室内随时产生的灰尘压至下风侧，再把灰尘排至室外。这称为____。",
+  "options": {
+   "A": "空气乱流",
+   "B": "空气层流",
+   "C": "空气矢流",
+   "D": "空气逆流"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 545,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 545
+ },
+ {
+  "id": "labanimal-s517",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "采用弧形送风口送风，于侧上角送风，对侧下角回风。它是一种新型的气流组织方式，其净化功能是靠流线不交叉的气流的推动作用，将室内污染物排出室外。这称为____。",
+  "options": {
+   "A": "空气乱流",
+   "B": "空气层流",
+   "C": "空气矢流",
+   "D": "空气逆流"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 546,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 546
+ },
+ {
+  "id": "labanimal-s518",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____设置在新风口。一般采用易于清洗和更换的粗、中孔泡沫塑料或其它滤料用于新风过滤，过滤对象是大于10μm的尘粒。",
+  "options": {
+   "A": "粗效空气过滤器",
+   "B": "中效空气过滤器",
+   "C": "高效空气过滤器",
+   "D": "超效空气过滤器"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 547,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 547
+ },
+ {
+  "id": "labanimal-s519",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____设置在设施系统的正压处。一般采用中、细孔泡沫塑料或其它纤维，滤料的过滤器，用于过滤新风及回风，延长高效空气过滤器使用年限，过滤对象是1-10μm的尘粒。",
+  "options": {
+   "A": "粗效空气过滤器",
+   "B": "中效空气过滤器",
+   "C": "高效空气过滤器",
+   "D": "超效空气过滤器"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 548,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 548
+ },
+ {
+  "id": "labanimal-s520",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____设置在设施系统的末端。一般采用玻璃纤维滤纸，石棉纤维滤纸和合成纤维滤纸等三类滤料的滤器，主要用于过滤小于1μm的尘粒。",
+  "options": {
+   "A": "粗效空气过滤器",
+   "B": "中效空气过滤器",
+   "C": "高效空气过滤器",
+   "D": "超效空气过滤器"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 549,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 549
+ },
+ {
+  "id": "labanimal-s521",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "一种进行活病原微生物研究的动物实验设施，该设施重点要求具备防止危险有害因素向设施外传播和扩散的结构和功能。通常的防护主要靠物理学隔离原理，采用负压通风达到防止有害气溶胶扩散的目的。它是____。",
+  "options": {
+   "A": "生物安全柜",
+   "B": "生物安全度",
+   "C": "病原危害",
+   "D": "病原危害度"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 550,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 550
+ },
+ {
+  "id": "labanimal-s522",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "在生物医学研究中，为防止传染病源或其一部分通过直接传染或环境的间接传播对健康人体、动物或植物存在确实或潜在的危害，必须在____中进行。",
+  "options": {
+   "A": "感染性动物实验设施",
+   "B": "病原性动物实验设施",
+   "C": "负压动物实验设施",
+   "D": "控制性动物实验设施"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 551,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 551
+ },
+ {
+  "id": "labanimal-s523",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "设施符合动物居住的基本要求，不能完全控制传染因子，适用于饲育教学等用途的普通级实验动物，该环境是____。",
+  "options": {
+   "A": "普通环境",
+   "B": "屏障环境",
+   "C": "隔离环境",
+   "D": "半屏障环境"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 552,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 552
+ },
+ {
+  "id": "labanimal-s524",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "环境设施适用于饲育清洁级实验动物及SPF实验动物，该环境严格控制人员、物品和环境空气的进出，该环境是____。",
+  "options": {
+   "A": "普通环境",
+   "B": "屏障环境",
+   "C": "隔离环境",
+   "D": "半屏障环境"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 553,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 553
+ },
+ {
+  "id": "labanimal-s525",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "环境设施采用无菌隔离装置以保存无菌或无外来污染动物，该环境是____。",
+  "options": {
+   "A": "普通环境",
+   "B": "屏障环境",
+   "C": "隔离环境",
+   "D": "半屏障环境"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 554,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 554
+ },
+ {
+  "id": "labanimal-s526",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "饲育、实验均在普通环境中的是哪级动物？____。",
+  "options": {
+   "A": "普通级动物",
+   "B": "清洁级动物",
+   "C": "SPF级动物",
+   "D": "无菌级动物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 555,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 555
+ },
+ {
+  "id": "labanimal-s527",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "饲育、实验均在隔离环境中的是哪级动物？____。",
+  "options": {
+   "A": "普通级动物",
+   "B": "清洁级动物",
+   "C": "SPF级动物",
+   "D": "无菌级动物"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 556,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 556
+ },
+ {
+  "id": "labanimal-s528",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物环境指标中，只有动态监测特性的指标是____。",
+  "options": {
+   "A": "换气次数",
+   "B": "氨气浓度",
+   "C": "空气洁净度",
+   "D": "微生物落下菌"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 557,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 557
+ },
+ {
+  "id": "labanimal-s529",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物笼器具产品检测时的检样，塑料笼箱，饮水瓶的最少数量是____。",
+  "options": {
+   "A": "3-5只/次/批",
+   "B": "5-10只/次/批",
+   "C": "10-15只/次/批",
+   "D": "15-20只/次/批"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 573,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 573
+ },
+ {
+  "id": "labanimal-s530",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物笼器具产品检测时的检样，网盖，笼架取样的最少数量是____。",
+  "options": {
+   "A": "3-5只/次/批",
+   "B": "5-10只/次/批",
+   "C": "10-15只/次/批",
+   "D": "15-20只/次/批"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 574,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 574
+ },
+ {
+  "id": "labanimal-s531",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "不带有强制性空气净化装置的笼器具，它包括笼箱、笼架和饮水瓶，这一种笼器具是指____。",
+  "options": {
+   "A": "普通笼器具",
+   "B": "净化笼器具",
+   "C": "隔离笼器具",
+   "D": "屏障笼器具"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 575,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 575
+ },
+ {
+  "id": "labanimal-s532",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "带有空气净化装置的特殊笼器具，包括层流架、隔离器、带空气过滤帽的塑料笼等，这一种笼器具是指____。",
+  "options": {
+   "A": "普通笼器具",
+   "B": "净化笼器",
+   "C": "隔离笼器具",
+   "D": "屏障笼器具"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 576,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 576
+ },
+ {
+  "id": "labanimal-s533",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "灵长类动物或豚鼠，因缺乏L－谷氨酸氧化酶，必须人工添加____。",
+  "options": {
+   "A": "维生素A",
+   "B": "维生素B族",
+   "C": "维生素C",
+   "D": "维生素D"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 577,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 577
+ },
+ {
+  "id": "labanimal-s534",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是指含粗纤维18%以上，每千克干物质的消化能不超过10467kJ的饲料。如农作物在籽实成熟后，收获籽实所剩余的副产品。",
+  "options": {
+   "A": "粗饲料",
+   "B": "青绿饲料",
+   "C": "青贮饲料",
+   "D": "能量饲料"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 578,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 578
+ },
+ {
+  "id": "labanimal-s535",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是指富含叶绿素的植物性饲料，包括牧草、蔬菜类饲料、作物的茎叶、枝叶饲料及水生植物饲料等。",
+  "options": {
+   "A": "粗饲料",
+   "B": "青绿饲料",
+   "C": "青贮饲料",
+   "D": "能量饲料"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 579,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 579
+ },
+ {
+  "id": "labanimal-s536",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是指利用青贮技术，使青饲料处于厌氧条件下，利用乳酸菌发酵产生乳酸，使青饲料处于pH3.8～4.2的环境中，从而较好地保存原有营养价值的青饲料。",
+  "options": {
+   "A": "粗饲料",
+   "B": "青绿饲料",
+   "C": "青贮饲料",
+   "D": "能量饲料"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 580,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 580
+ },
+ {
+  "id": "labanimal-s537",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是指粗纤维含量不足18%，或每千克饲料干物质中含消化能10467kJ以上的饲料。主要有谷类籽实、块根、块茎类饲料及其加工副产品。",
+  "options": {
+   "A": "粗饲料",
+   "B": "青绿饲料",
+   "C": "青贮饲料",
+   "D": "能量饲料"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 581,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 581
+ },
+ {
+  "id": "labanimal-s538",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是指根据饲养动物的营养需要，将多种饲料原料按饲料配方经工业化生产的均匀混合物。",
+  "options": {
+   "A": "配合饲料",
+   "B": "浓缩饲料",
+   "C": "添加剂预混料",
+   "D": "代乳饲料"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 582,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 582
+ },
+ {
+  "id": "labanimal-s539",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是以蛋白质饲料为主，混以矿物质和添加剂预混料配比而成。不能直接饲喂动物，须按说明与能量饲料或粗饲料混合后才可使用。",
+  "options": {
+   "A": "配合饲料",
+   "B": "浓缩饲料",
+   "C": "添加剂预混料",
+   "D": "代乳饲料"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 583,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 583
+ },
+ {
+  "id": "labanimal-s540",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "由营养物质添加剂（如各种氨基酸和维生素等）和非营养物质添加剂（如促生长剂、黏合剂和防霉剂等），按各种饲料配方需要加上必要的载体配制成各种添加剂预混料，分别包装，在配料时按比例加入。这是____。",
+  "options": {
+   "A": "配合饲料",
+   "B": "浓缩饲料",
+   "C": "添加剂预混料",
+   "D": "代乳饲料"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 584,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 584
+ },
+ {
+  "id": "labanimal-s541",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "能够替代自然乳的全价配合饲料是____。",
+  "options": {
+   "A": "配合饲料",
+   "B": "浓缩饲料",
+   "C": "添加剂预混料",
+   "D": "代乳饲料"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 585,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 585
+ },
+ {
+  "id": "labanimal-s542",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大鼠、小鼠、兔目前最常用的饲喂饲料是____。",
+  "options": {
+   "A": "粉状饲料",
+   "B": "颗粒饲料",
+   "C": "膨化饲料",
+   "D": "液体饲料"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 586,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 586
+ },
+ {
+  "id": "labanimal-s543",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "在实验动物饲料灭菌中有一种方式，能有效地摧毁微生物，也不会在饲料中留下残留量，并且对营养成分破坏极小。它也是饲料灭菌的最佳选择，这种方式是____。",
+  "options": {
+   "A": "高压",
+   "B": "熏蒸",
+   "C": "辐照",
+   "D": "日照"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 587,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 587
+ },
+ {
+  "id": "labanimal-s544",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "水分太多的实验动物饲料易霉变。贮存的颗粒饲料含水率应低于____。",
+  "options": {
+   "A": "8%",
+   "B": "11%",
+   "C": "16%",
+   "D": "18%"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 588,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 588
+ },
+ {
+  "id": "labanimal-s545",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物饲料中蛋白质由氨基酸组成，饲料中的蛋白质必须分解成氨基酸，才能被吸收。动物体内不能合成或合成速度及数量不能满足正常生长需要，必须由饲料供给氨基酸，它是____。",
+  "options": {
+   "A": "必需氨基酸",
+   "B": "非必需氨基酸",
+   "C": "植物性氨基酸",
+   "D": "动物性氨基酸"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 589,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 589
+ },
+ {
+  "id": "labanimal-s546",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____作为能量的主要来源在植物性饲料中含量丰富，约占全部营养物质的70%，是构成机体组织及生命物质的重要成分，也可变为脂肪贮存在体内。",
+  "options": {
+   "A": "碳水化合物",
+   "B": "蛋白质",
+   "C": "氨基酸",
+   "D": "脂肪"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 591,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 591
+ },
+ {
+  "id": "labanimal-s547",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "碳水化合物可分为两类，一种对实验动物肠粘膜有刺激作用，可促进胃肠蠕动和粪便的排泄，在反刍动物的瘤胃和兔的盲肠内，经微生物的发酵作用，一部分变为脂肪酸为动物利用。它是____。",
+  "options": {
+   "A": "粗纤维",
+   "B": "细纤维",
+   "C": "无氮浸出物",
+   "D": "含氮浸出物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 592,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 592
+ },
+ {
+  "id": "labanimal-s548",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "碳水化合物可分为两类，一类是提供热能及转化成脂肪的重要物质。它是____。",
+  "options": {
+   "A": "粗纤维",
+   "B": "细纤维",
+   "C": "无氮浸出物",
+   "D": "含氮浸出物"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 593,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 593
+ },
+ {
+  "id": "labanimal-s549",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物饲料中的脂肪可分成两大类。其中由脂肪酸与甘油结合而成的是____。",
+  "options": {
+   "A": "真脂肪",
+   "B": "类脂肪",
+   "C": "次脂肪",
+   "D": "混脂肪"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 594,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 594
+ },
+ {
+  "id": "labanimal-s550",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "缺乏下列哪些微量元素，会表现有异嗜，食欲不振，生产力和繁殖力降低；骨骼病变，如佝偻病，骨端、关节变大，骨骼变形，脊柱和胸骨弯曲，骨软症，骨骼变得多孔而脆弱，易骨折等？____。",
+  "options": {
+   "A": "铁、铜",
+   "B": "钠、氯",
+   "C": "钙、磷",
+   "D": "碘"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 596,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 596
+ },
+ {
+  "id": "labanimal-s551",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物饲料产品检测时抽样：大小鼠、兔、豚鼠饲料抽样的数量为____。",
+  "options": {
+   "A": "0.5kg/次/批",
+   "B": "1kg/次/批",
+   "C": "1.5kg/次/批",
+   "D": "2kg/次/批"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 597,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 597
+ },
+ {
+  "id": "labanimal-s552",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是细胞生长增殖、维持上皮组织的正常形态和视网膜功能的重要物质。缺乏它实验动物会生长不良，易感染疾病，神经系统、上皮退化，四肢麻痹，眼疾，胃肠活动失常，丧失生殖能力。",
+  "options": {
+   "A": "维生素A",
+   "B": "维生素D",
+   "C": "维生素E",
+   "D": "维生素B族"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 598,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 598
+ },
+ {
+  "id": "labanimal-s553",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是参与调节钙、磷代谢，促进骨的生长和骨组织的矿质化。缺乏它将降低对钙、磷的吸收及利用能力，发生佝偻病、软骨病等。",
+  "options": {
+   "A": "维生素A",
+   "B": "维生素D",
+   "C": "维生素E",
+   "D": "维生素B族"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 599,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 599
+ },
+ {
+  "id": "labanimal-s554",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____和生殖、泌乳有关，缺乏后可引起动物不育症。鲜草和其他青绿饲料、干草以及种子的胚芽中含量丰富。",
+  "options": {
+   "A": "维生素A",
+   "B": "维生素D",
+   "C": "维生素E",
+   "D": "维生素B族"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 600,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 600
+ },
+ {
+  "id": "labanimal-s555",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "清洁级大、小鼠配合饲料中维持饲料常规营养成分为____。",
+  "options": {
+   "A": "水份≤10 蛋白质≥18 粗脂肪≥4 粗纤维≤5 粗灰分≤8",
+   "B": "水份≤11 蛋白质≥14 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "C": "水份≤11 蛋白质≥17 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "D": "水份≤11 蛋白质≥20 粗脂肪≥4.5 粗纤维≤3 粗灰分≤9"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 601,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 601
+ },
+ {
+  "id": "labanimal-s556",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "普通级兔配合饲料中维持饲料常规营养成分为____。",
+  "options": {
+   "A": "水份≤10 蛋白质≥18 粗脂肪≥4 粗纤维≤5 粗灰分≤8",
+   "B": "水份≤11 蛋白质≥14 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "C": "水份≤11 蛋白质≥17 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "D": "水份≤11 蛋白质≥20 粗脂肪≥4.5 粗纤维≤3 粗灰分≤9"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 602,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 602
+ },
+ {
+  "id": "labanimal-s557",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "普通级豚鼠配合饲料中维持饲料常规营养成分为____。",
+  "options": {
+   "A": "水份≤10 蛋白质≥18 粗脂肪≥4 粗纤维≤5 粗灰分≤8",
+   "B": "水份≤11 蛋白质≥14 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "C": "水份≤11 蛋白质≥17 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "D": "水份≤11 蛋白质≥20 粗脂肪≥4.5 粗纤维≤3 粗灰分≤9"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 603,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 603
+ },
+ {
+  "id": "labanimal-s558",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "普通级犬配合饲料中维持饲料常规营养成分为____。",
+  "options": {
+   "A": "水份≤10 蛋白质≥18 粗脂肪≥4 粗纤维≤5 粗灰分≤8",
+   "B": "水份≤11 蛋白质≥14 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "C": "水份≤11 蛋白质≥17 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "D": "水份≤11 蛋白质≥20 粗脂肪≥4.5 粗纤维≤3 粗灰分≤9"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 604,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 604
+ },
+ {
+  "id": "labanimal-s559",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "清洁级大、小鼠配合饲料中生产、繁殖饲料常规营养成分为____。",
+  "options": {
+   "A": "水份≤10 蛋白质≥20 粗脂肪≥4 粗纤维≤5 粗灰分≤8",
+   "B": "水份≤11 蛋白质≥17 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "C": "水份≤11 蛋白质≥20 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "D": "水份≤11 蛋白质≥24 粗脂肪≥6.5 粗纤维≤3 粗灰分≤9"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 605,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 605
+ },
+ {
+  "id": "labanimal-s560",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "普通级兔配合饲料中生产、繁殖饲料常规营养成分为____。",
+  "options": {
+   "A": "水份≤10 蛋白质≥20 粗脂肪≥4 粗纤维≤5 粗灰分≤8",
+   "B": "水份≤11 蛋白质≥17 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "C": "水份≤11 蛋白质≥20 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "D": "水份≤11 蛋白质≥20 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 606,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 606
+ },
+ {
+  "id": "labanimal-s561",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "普通级豚鼠配合饲料中生产、繁殖饲料常规营养成分为____。",
+  "options": {
+   "A": "水份≤10 蛋白质≥20 粗脂肪≥4 粗纤维≤5 粗灰分≤8",
+   "B": "水份≤11 蛋白质≥17 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "C": "水份≤11 蛋白质≥20 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "D": "水份≤11 蛋白质≥24 粗脂肪≥6.5 粗纤维≤3 粗灰分≤9"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 607,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 607
+ },
+ {
+  "id": "labanimal-s562",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "普通级犬配合饲料中生产、繁殖饲料常规营养成分为____。",
+  "options": {
+   "A": "水份≤10 蛋白质≥20 粗脂肪≥4 粗纤维≤5 粗灰分≤8",
+   "B": "水份≤11 蛋白质≥17 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "C": "水份≤11 蛋白质≥20 粗脂肪≥3 粗纤维≤10-15 粗灰分≤9",
+   "D": "水份≤11 蛋白质≥24 粗脂肪≥6.5 粗纤维≤3 粗灰分≤9"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 608,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 608
+ },
+ {
+  "id": "labanimal-s563",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "动物实验适宜的环境温度为____。",
+  "options": {
+   "A": "大于30℃",
+   "B": "21－27℃",
+   "C": "27℃－30℃",
+   "D": "小于18℃"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 611,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 611
+ },
+ {
+  "id": "labanimal-s564",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "动物实验适宜的环境湿度为____。",
+  "options": {
+   "A": "40%—70%",
+   "B": "小于40%",
+   "C": "70%—80%",
+   "D": "30%—40%"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 612,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 612
+ },
+ {
+  "id": "labanimal-s565",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "光照对动物的影响，叙述错误的是____。",
+  "options": {
+   "A": "光照长短与动物的性周期有密切关系",
+   "B": "对动物的影响不大",
+   "C": "啮齿类动物应避免强的光照",
+   "D": "国家标准对实验动物设施的工作照度，动物照度均有规定"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 613,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 613
+ },
+ {
+  "id": "labanimal-s566",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列叙述错误的是____。",
+  "options": {
+   "A": "动物也需要有一定的活动空间",
+   "B": "不同种类的动物对空间的要求是不同的",
+   "C": "根据不同的营养要求满足动物各自的营养要求",
+   "D": "为保证营养，可随时调整饲料配方"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 614,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 614
+ },
+ {
+  "id": "labanimal-s567",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "家兔放射敏感性降低的季节____。",
+  "options": {
+   "A": "秋冬",
+   "B": "春夏",
+   "C": "冬夏",
+   "D": "秋春"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 615,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 615
+ },
+ {
+  "id": "labanimal-s568",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物哪些指标有昼夜规律性波动____。",
+  "options": {
+   "A": "内分泌，血糖",
+   "B": "体温",
+   "C": "基础代谢率",
+   "D": "以上都是"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 616,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 616
+ },
+ {
+  "id": "labanimal-s569",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "可影响小鼠生殖的环境因素是____。",
+  "options": {
+   "A": "温度、湿度",
+   "B": "噪声",
+   "C": "光照",
+   "D": "以上都是"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 617,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 617
+ },
+ {
+  "id": "labanimal-s570",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "国家标准规定的实验动物饲养室湿度，是指____。",
+  "options": {
+   "A": "绝对湿度",
+   "B": "相对湿度",
+   "C": "饱和湿度",
+   "D": "不饱和湿度"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 618,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 618
+ },
+ {
+  "id": "labanimal-s571",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "国家标准规定实验动物饲养室的氨浓度不超过____。",
+  "options": {
+   "A": "14mg/m³",
+   "B": "14ppm",
+   "C": "24mg/m³",
+   "D": "4mg/m³"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 619,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 619
+ },
+ {
+  "id": "labanimal-s572",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "国家标准规定实验动物室的噪声不得高于____。",
+  "options": {
+   "A": "30db",
+   "B": "60db",
+   "C": "80db",
+   "D": "10db"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 620,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 620
+ },
+ {
+  "id": "labanimal-s573",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "对实验动物散热有主要影响作用的环境因素是____。",
+  "options": {
+   "A": "温度",
+   "B": "湿度",
+   "C": "光照",
+   "D": "噪声"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 621,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 621
+ },
+ {
+  "id": "labanimal-s574",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "有关实验动物的进出口管理，错误的是____。",
+  "options": {
+   "A": "从国外进口实验动物原种，必须向国家科技部指定的保种、育种和质量监测单位登记",
+   "B": "从国外进口作为原种的实验动物，只需附有饲育单位负责人签发的品系和亚系名称资料",
+   "C": "出口实验动物，必须报国家科技部审批",
+   "D": "进、出口实验动物的检疫工作，按《中华人民共和国进出口动植物检疫条例》的规定办理"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 622,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 622
+ },
+ {
+  "id": "labanimal-s575",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "世界最大的实验大、小鼠商品化生产、销售公司是____。",
+  "options": {
+   "A": "美国查士利华实验室",
+   "B": "北京维能利华实验动物技术有限公司",
+   "C": "杰克逊实验室",
+   "D": "实验动物研究所"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 623,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 623
+ },
+ {
+  "id": "labanimal-s576",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "国际实验动物科学协会的网站是____。",
+  "options": {
+   "A": "http://www.iclas.org",
+   "B": "http://www.aalac.org",
+   "C": "http://www.aalas.org",
+   "D": "http://www.Jax.org"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 624,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 624
+ },
+ {
+  "id": "labanimal-s577",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "中国实验动物信息网，网站是____。",
+  "options": {
+   "A": "http://www.nicpbp.org.cn",
+   "B": "http://www.lascn.net",
+   "C": "http://www.labanimals.com",
+   "D": "http://www.cnjax.org"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 625,
+   "file": "实验动物学单选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 625
+ },
+ {
+  "id": "labanimal-s578",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大鼠属于______动物。",
+  "options": {
+   "A": "偶蹄目",
+   "B": "哺乳纲",
+   "C": "爬行纲",
+   "D": "食肉目"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 57,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 57
+ },
+ {
+  "id": "labanimal-s579",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "小鼠属于______动物。",
+  "options": {
+   "A": "哺乳纲",
+   "B": "偶蹄目",
+   "C": "爬行纲",
+   "D": "食肉目"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 61,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 61
+ },
+ {
+  "id": "labanimal-s580",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "豚鼠属于______动物。",
+  "options": {
+   "A": "哺乳纲",
+   "B": "食肉目",
+   "C": "爬行纲",
+   "D": "偶蹄目"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 65,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 65
+ },
+ {
+  "id": "labanimal-s581",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "地鼠属于______动物。",
+  "options": {
+   "A": "哺乳纲",
+   "B": "食肉目",
+   "C": "爬行纲",
+   "D": "偶蹄目"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 80,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 80
+ },
+ {
+  "id": "labanimal-s582",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "______无胆囊。",
+  "options": {
+   "A": "猫",
+   "B": "中国地鼠",
+   "C": "小鼠",
+   "D": "兔"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 82,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 82
+ },
+ {
+  "id": "labanimal-s583",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "家兔属于______动物。",
+  "options": {
+   "A": "爬行纲",
+   "B": "食肉目",
+   "C": "哺乳纲",
+   "D": "偶蹄目"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 95,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 95
+ },
+ {
+  "id": "labanimal-s584",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "______是草食性动物。",
+  "options": {
+   "A": "大鼠",
+   "B": "地鼠",
+   "C": "兔",
+   "D": "小鼠"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 109,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 109
+ },
+ {
+  "id": "labanimal-s585",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬属于______动物。",
+  "options": {
+   "A": "爬行纲",
+   "B": "食肉目",
+   "C": "哺乳纲",
+   "D": "偶蹄目"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 112,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 112
+ },
+ {
+  "id": "labanimal-s586",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "小型猪属于______。",
+  "options": {
+   "A": "灵长目",
+   "B": "偶蹄目",
+   "C": "爬行纲",
+   "D": "食肉目"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 147,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 147
+ },
+ {
+  "id": "labanimal-s587",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "长爪沙鼠属于______。",
+  "options": {
+   "A": "灵长目",
+   "B": "啮齿目",
+   "C": "爬行纲",
+   "D": "食肉目"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 155,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 155
+ },
+ {
+  "id": "labanimal-s588",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "旱獭属于______。",
+  "options": {
+   "A": "灵长目",
+   "B": "啮齿目",
+   "C": "爬行纲",
+   "D": "食肉目"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 172,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 172
+ },
+ {
+  "id": "labanimal-s589",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "鸡属于______。",
+  "options": {
+   "A": "哺乳纲",
+   "B": "鸡形目",
+   "C": "爬行纲",
+   "D": "食肉目"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 183,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 183
+ },
+ {
+  "id": "labanimal-s590",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "鸽属于______。",
+  "options": {
+   "A": "哺乳纲",
+   "B": "鸡形目",
+   "C": "鸟纲",
+   "D": "食肉目"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 185,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 185
+ },
+ {
+  "id": "labanimal-s591",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "马属于______。",
+  "options": {
+   "A": "爬行纲",
+   "B": "偶蹄目",
+   "C": "奇蹄目",
+   "D": "食肉目"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 200,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 200
+ },
+ {
+  "id": "labanimal-s592",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "牛属于______。",
+  "options": {
+   "A": "爬行纲",
+   "B": "奇蹄目",
+   "C": "偶蹄目",
+   "D": "食肉目"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 202,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 202
+ },
+ {
+  "id": "labanimal-s593",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "羊属于______。",
+  "options": {
+   "A": "爬行纲",
+   "B": "偶蹄目",
+   "C": "奇蹄目",
+   "D": "食肉目"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 204,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 204
+ },
+ {
+  "id": "labanimal-s594",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "______属于哺乳纲、奇蹄目。",
+  "options": {
+   "A": "牛",
+   "B": "马",
+   "C": "羊",
+   "D": "猪"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 205,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 205
+ },
+ {
+  "id": "labanimal-s595",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "日光是最有效的天然杀菌因子，起杀菌作用的主要是______。",
+  "options": {
+   "A": "红外线",
+   "B": "复合光",
+   "C": "紫外线",
+   "D": "蓝光"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 231,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 231
+ },
+ {
+  "id": "labanimal-s596",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物传染病的流行过程，就是从实验动物个体感染发病发展到群体发病的过程，也就是传染病在实验动物群体中______的过程。",
+  "options": {
+   "A": "出现临床症状",
+   "B": "发生和发展",
+   "C": "潜伏期到前驱期",
+   "D": "逐渐减少"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 235,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 235
+ },
+ {
+  "id": "labanimal-s597",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "用15ml/m³福尔马林加7.5克高锰酸钾对实验动物的饲养室和实验室进行熏蒸消毒，熏蒸后静置24–48h，然后通风换气______，并将熏蒸容器移出。",
+  "options": {
+   "A": "2-3h",
+   "B": "2-3d",
+   "C": "20-30d",
+   "D": "20-30min"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 274,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 274
+ },
+ {
+  "id": "labanimal-s598",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "人类感染淋巴细胞性脉络丛脑膜炎主要表现为流感样症状和______。",
+  "options": {
+   "A": "心脏病",
+   "B": "脑膜炎",
+   "C": "肾炎",
+   "D": "肺炎"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 281,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 281
+ },
+ {
+  "id": "labanimal-s599",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "兔球虫病是家兔的一种重要的寄生虫病，死亡率极高。主要以____的方式来传播病原，动物食入被虫卵污染的饲料而感染。",
+  "options": {
+   "A": "呼吸道传播",
+   "B": "接触传播",
+   "C": "垂直传播",
+   "D": "肠道传播"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 349,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 349
+ },
+ {
+  "id": "labanimal-s600",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "典型的刺激性排卵动物是____。",
+  "options": {
+   "A": "兔、猫",
+   "B": "小鼠、大鼠",
+   "C": "犬、猪",
+   "D": "豚鼠、地鼠"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 464,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 464
+ },
+ {
+  "id": "labanimal-s601",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "在两个近交系杂交生育杂种一代后，杂种一代互交生育杂种二代，从杂种二代中随机选择个体配对，连续进行20代以上的兄妹交配，可培育出____。",
+  "options": {
+   "A": "同源导入近交系动物",
+   "B": "重组近交系动物",
+   "C": "同源突变近交系动物",
+   "D": "封闭群"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 515,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 515
+ },
+ {
+  "id": "labanimal-s602",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "为保持封闭群动物的遗传异质性及基因多态性，引种动物数量要足够多，小型啮齿类封闭群动物引种数目一般不能少于____。",
+  "options": {
+   "A": "10对",
+   "B": "15对",
+   "C": "20对",
+   "D": "25对"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 518,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 518
+ },
+ {
+  "id": "labanimal-s603",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "生化标记基因检测法是近交系动物遗传纯度常规检测中的常规方法。近交系小鼠选择哪些作为遗传检测的生化标记？____",
+  "options": {
+   "A": "位于10个染色体上的13个生化位点",
+   "B": "位于13个染色体上的15个生化位点",
+   "C": "位于9个染色体上的13个生化位点",
+   "D": "位于9个染色体上的15个生化位点"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 519,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 519
+ },
+ {
+  "id": "labanimal-s604",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "生化标记基因检测法是近交系动物遗传纯度常规检测中的常规方法。近交系大鼠选择多少个生化位点作为遗传检测的生化标记？____",
+  "options": {
+   "A": "9个",
+   "B": "10个",
+   "C": "13个",
+   "D": "15个"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 520,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 520
+ },
+ {
+  "id": "labanimal-s605",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物微生物和寄生虫的检测取样数量：每个小鼠、大鼠、地鼠、豚鼠和兔生产繁殖单元以及每个犬、猴生产繁殖群体，根据动物多少，取样数量也不同，群体数在100－500时，取样数量为____。",
+  "options": {
+   "A": ">5只",
+   "B": ">10只",
+   "C": ">20只",
+   "D": ">50只"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 536,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 536
+ },
+ {
+  "id": "labanimal-s606",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物微生物和寄生虫的检测取样数量：每个小鼠、大鼠、地鼠、豚鼠和兔生产繁殖单元以及每个犬、猴生产繁殖群体，根据动物多少，取样数量也不同，群体数>500时，取样数量为____。",
+  "options": {
+   "A": ">5只",
+   "B": ">10只",
+   "C": ">20只",
+   "D": ">50只"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 537,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 537
+ },
+ {
+  "id": "labanimal-s607",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，小鼠、大鼠繁育、生产设施（生产型）屏障环境指标中（静态）温湿度是____。",
+  "options": {
+   "A": "温度18～26℃、相对湿度40-70%",
+   "B": "温度20～26℃、相对湿度50-60%",
+   "C": "温度20～26℃、相对湿度40-70%",
+   "D": "温度18～26℃、相对湿度50-60%"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 558,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 558
+ },
+ {
+  "id": "labanimal-s608",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，小鼠、大鼠繁育、生产设施（生产型）屏障环境指标中（静态）换气次数和气流速度是____。",
+  "options": {
+   "A": "8～10次/h，0.1～0.2m/s",
+   "B": "10～20次/h，0.1～0.2m/s",
+   "C": "8～10次/h，0.2～0.3m/s",
+   "D": "10～20次/h，0.2～0.3m/s"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 559,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 559
+ },
+ {
+  "id": "labanimal-s609",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，小鼠、大鼠繁育、生产设施（生产型）屏障环境指标中（静态）压强梯度是____。",
+  "options": {
+   "A": "0～20Pa",
+   "B": "20～50Pa",
+   "C": "50～100Pa",
+   "D": "100～150Pa"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 560,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 560
+ },
+ {
+  "id": "labanimal-s610",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，屏障环境空气洁净度指标是____。",
+  "options": {
+   "A": "100级",
+   "B": "1000级",
+   "C": "1万级",
+   "D": "10万级"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 561,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 561
+ },
+ {
+  "id": "labanimal-s611",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，小鼠、大鼠繁育、生产设施（生产型）环境指标（静态）工作照度和动物照度是____。",
+  "options": {
+   "A": "100～200 lx，15～20 lx",
+   "B": "150～300 lx，100～200 lx",
+   "C": "100～300 lx，150～200 lx",
+   "D": "150～300 lx，15～20 lx"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 562,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 562
+ },
+ {
+  "id": "labanimal-s612",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，小鼠、大鼠动物实验设施（使用型）屏障环境指标中（静态）温湿度是____。",
+  "options": {
+   "A": "温度18～26℃、相对湿度40-70%",
+   "B": "温度20～25℃、相对湿度50-60%",
+   "C": "温度20～25℃、相对湿度40-70%",
+   "D": "温度18～26℃、相对湿度50-60%"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 563,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 563
+ },
+ {
+  "id": "labanimal-s613",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，小鼠、大鼠动物实验设施（使用型）屏障环境指标中（静态）换气次数和气流速度是____。",
+  "options": {
+   "A": "8～10次/h，0.1～0.2m/s",
+   "B": "10～20次/h，0.1～0.2m/s",
+   "C": "8～10次/h，0.2～0.3m/s",
+   "D": "10～20次/h，0.2～0.3m/s"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 564,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 564
+ },
+ {
+  "id": "labanimal-s614",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，小鼠、大鼠动物实验设施（使用型）屏障环境指标中（静态）压强梯度是____。",
+  "options": {
+   "A": "0～20Pa",
+   "B": "20～50Pa",
+   "C": "50～100Pa",
+   "D": "100～150Pa"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 565,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 565
+ },
+ {
+  "id": "labanimal-s615",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，小鼠、大鼠动物实验设施（使用型）环境指标（静态）工作照度和动物照度是____。",
+  "options": {
+   "A": "100～200 lx，15～20 lx",
+   "B": "150～300 lx，100～200 lx",
+   "C": "100～300 lx，150～200 lx",
+   "D": "150～300 lx，15～20 lx"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 566,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 566
+ },
+ {
+  "id": "labanimal-s616",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，犬、兔繁育、生产设施（生产型）普通环境指标中，（静态）温湿度是____。",
+  "options": {
+   "A": "温度16～28℃、相对湿度40-70%",
+   "B": "温度16～28℃、相对湿度50-60%",
+   "C": "温度20～26℃、相对湿度40-70%",
+   "D": "温度20～26℃、相对湿度50-60%"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 567,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 567
+ },
+ {
+  "id": "labanimal-s617",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，犬、兔繁育、生产设施（生产型）普通环境指标中，（静态）换气次数和气流速度是____。",
+  "options": {
+   "A": "8～10次/h，0.1～0.2m/s",
+   "B": "10～20次/h，0.1～0.2m/s",
+   "C": "8～10次/h，0.2～0.3m/s",
+   "D": "10～20次/h，0.2～0.3m/s"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 568,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 568
+ },
+ {
+  "id": "labanimal-s618",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，犬、兔动物繁育、生产设施（生产型）环境指标（静态）工作照度和动物照度是____。",
+  "options": {
+   "A": "100～200 lx，15～20 lx",
+   "B": "150～300 lx，100～200 lx",
+   "C": "100～300 lx，150～200 lx",
+   "D": "150～300 lx，15～20 lx"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 569,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 569
+ },
+ {
+  "id": "labanimal-s619",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，犬、兔动物实验设施（使用型）普通环境指标中，（静态）温湿度是____。",
+  "options": {
+   "A": "温度16～26℃、相对湿度40-70%",
+   "B": "温度16～26℃、相对湿度50-60%",
+   "C": "温度18～22℃、相对湿度40-70%",
+   "D": "温度18～22℃、相对湿度50-60%"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 570,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 570
+ },
+ {
+  "id": "labanimal-s620",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，犬、兔动物实验实施（使用型）普通环境指标中，（静态）换气次数和气流速度是____。",
+  "options": {
+   "A": "8～10次/h，0.1～0.2m/s",
+   "B": "10～20次/h，0.1～0.2m/s",
+   "C": "8～10次/h，0.2～0.3m/s",
+   "D": "10～20次/h，0.2～0.3m/s"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 571,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 571
+ },
+ {
+  "id": "labanimal-s621",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "根据我国国家技术监督局发布的实验动物环境设施监测标准，犬、兔动物实验实施（使用型）环境指标（静态）工作照度和动物照度是____。",
+  "options": {
+   "A": "100～200 lx，15～20 lx",
+   "B": "150～300 lx，100～200 lx",
+   "C": "100～300 lx，150～200 lx",
+   "D": "150～300 lx，15～20 lx"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 572,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 572
+ },
+ {
+  "id": "labanimal-s622",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物饲料中蛋白质由氨基酸组成，饲料中的蛋白质必须分解成氨基酸，才能被吸收。体内能合成，不需要由饲料中供给的氨基酸，它是____。",
+  "options": {
+   "A": "必需氨基酸",
+   "B": "非必需氨基酸",
+   "C": "植物性氨基酸",
+   "D": "动物性氨基酸"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 590,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 590
+ },
+ {
+  "id": "labanimal-s623",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物饲料中的脂肪可分成两大类。其中由脂肪酸、甘油及其他含氮物质如磷脂、糖脂等结合而成的是____。",
+  "options": {
+   "A": "真脂肪",
+   "B": "类脂肪",
+   "C": "次脂肪",
+   "D": "混脂肪"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 595,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 595
+ },
+ {
+  "id": "labanimal-s624",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列描述错误的是____。",
+  "options": {
+   "A": "动物的解剖生理特征和反应随年龄增加而有明显变化",
+   "B": "一般情况幼年动物比成年动物敏感",
+   "C": "幼年动物较成年动物反应性稳定",
+   "D": "年龄与体重成一定的正比关系"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 609,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 609
+ },
+ {
+  "id": "labanimal-s625",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列描述正确的是____。",
+  "options": {
+   "A": "动物潜在感染，对实验结果没有影响",
+   "B": "健康动物对应激反应的耐受性与有病动物相差不大",
+   "C": "健康动物都可进行动物实验",
+   "D": "健康动物对药物的耐受量比有病动物要大得多"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 610,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 610
+ },
+ {
+  "id": "labanimal-s626",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "当前国外实验动物的\"3R\"运动不包括动物实验的____。",
+  "options": {
+   "A": "减少",
+   "B": "替代",
+   "C": "废止",
+   "D": "优化"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 626,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 626
+ },
+ {
+  "id": "labanimal-s627",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下列哪些行为不符合\"3R\"____。",
+  "options": {
+   "A": "重视动物的生活与实验环境",
+   "B": "分批购买实验动物用于同一动物实验",
+   "C": "采用麻醉镇静、镇痛、安乐死等手段",
+   "D": "给予手术动物良好的术后护理"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 627,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 627
+ },
+ {
+  "id": "labanimal-s628",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物质量的不标准，不会导致____。",
+  "options": {
+   "A": "科研论文的科学性及可行性降低，科研成果得不到公认",
+   "B": "动物实验的敏感性、重复性差，致使动物浪费严重",
+   "C": "实验动物的大批死亡",
+   "D": "生物制剂、药品的安全性、有效性评价试验得不到承认，影响出口"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 628,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 628
+ },
+ {
+  "id": "labanimal-s629",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "国家《实验动物质量管理办法》规定中没有下面哪一项____。",
+  "options": {
+   "A": "国家实验动物生产繁育单位的实验动物种子必须由国家种子中心统一引进",
+   "B": "实验动物的生产和使用实行统一的许可证管理制度",
+   "C": "实验动物的质量由科技部直接进行监督管理",
+   "D": "实验动物的质量由国家和省两级监督管理"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 629,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 629
+ },
+ {
+  "id": "labanimal-s630",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物从业人员上岗考试的内容不包括____。",
+  "options": {
+   "A": "实验动物基本概念、动物福利、保护、政策法规",
+   "B": "实验动物质量控制",
+   "C": "实验动物室的设计和建设",
+   "D": "动物实验基础和动物模型"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 630,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 630
+ },
+ {
+  "id": "labanimal-s631",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "猫不在____发情。",
+  "options": {
+   "A": "春季",
+   "B": "冬季",
+   "C": "夏季",
+   "D": "秋季"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 631,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 631
+ },
+ {
+  "id": "labanimal-s632",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "病毒没有下面哪种抵抗力____。",
+  "options": {
+   "A": "病毒对低温的抵抗力强",
+   "B": "所有病毒对电磁辐射都敏感",
+   "C": "大多数病毒能保存于50%甘油中",
+   "D": "酸碱的抵抗力差异不大"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 632,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 632
+ },
+ {
+  "id": "labanimal-s633",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "主要的灭菌方法不包括____。",
+  "options": {
+   "A": "热灭菌法",
+   "B": "冷灭菌法",
+   "C": "消毒灵",
+   "D": "Co⁶⁰辐照灭菌法"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 633,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 633
+ },
+ {
+  "id": "labanimal-s634",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "关于染色标记法，正确的是____。",
+  "options": {
+   "A": "单一颜色可标记1－10号",
+   "B": "两种颜色只可编到20号",
+   "C": "三种颜色只可编到30号",
+   "D": "四种颜色可编到40号"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 634,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 634
+ },
+ {
+  "id": "labanimal-s635",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下面不是实验动物常用编号的方法是____。",
+  "options": {
+   "A": "染色法",
+   "B": "耳缘剪孔法",
+   "C": "拔毛法",
+   "D": "烙印法"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 635,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 635
+ },
+ {
+  "id": "labanimal-s636",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "去除动物被毛不可以用____方法。",
+  "options": {
+   "A": "烙印法",
+   "B": "拔毛法",
+   "C": "剃毛法",
+   "D": "脱毛法"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 636,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 636
+ },
+ {
+  "id": "labanimal-s637",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "动物实验人员不需要掌握____。",
+  "options": {
+   "A": "实验动物生物学特性",
+   "B": "实验动物解剖生理特点",
+   "C": "动物实验的操作技能",
+   "D": "实验动物驯服技能"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 637,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 637
+ },
+ {
+  "id": "labanimal-s638",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____因其与人类的基因组序列、发育、生化代谢及生理特点相似性而成为研究人类基因功能的最为理想的模式化生物学体系中的模式动物。",
+  "options": {
+   "A": "小鼠",
+   "B": "大鼠",
+   "C": "猴",
+   "D": "猩猩"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 638,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 638
+ },
+ {
+  "id": "labanimal-s639",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是继人之后第二个开始并完成基因组测序工程的哺乳类动物。",
+  "options": {
+   "A": "猩猩",
+   "B": "豚鼠",
+   "C": "犬",
+   "D": "小鼠"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 639,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 639
+ },
+ {
+  "id": "labanimal-s640",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____年，ICLA与世界卫生组织（WHO）合作，并于1979年改名为国际实验动物科学协会（ICLAS）。",
+  "options": {
+   "A": "1958",
+   "B": "1955",
+   "C": "1961",
+   "D": "1966"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 640,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 640
+ },
+ {
+  "id": "labanimal-s641",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "《实验动物管理条例》是____年经国务院批准，由国家科技部颁布的第2号令，这是我国政府颁布的一部实验动物管理法规，是全国实验动物工作的法律依据和管理准则。",
+  "options": {
+   "A": "1984",
+   "B": "1986",
+   "C": "1988",
+   "D": "1990"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 641,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 641
+ },
+ {
+  "id": "labanimal-s642",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下面哪些实验动物方面的因素不会影响动物实验的结果？",
+  "options": {
+   "A": "种属",
+   "B": "品种、品系",
+   "C": "年龄、体重及性别",
+   "D": "外形，被毛等"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 642,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 642
+ },
+ {
+  "id": "labanimal-s643",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "急性实验中最常用去除被毛的方法是____。",
+  "options": {
+   "A": "拔毛法",
+   "B": "剪毛法",
+   "C": "脱毛法",
+   "D": "剃毛法"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 643,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 643
+ },
+ {
+  "id": "labanimal-s644",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下面哪种药剂是吸入式麻醉用到的____。",
+  "options": {
+   "A": "戊巴比妥钠",
+   "B": "硫喷妥钠",
+   "C": "1%盐酸普鲁卡因",
+   "D": "氯仿"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 644,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 644
+ },
+ {
+  "id": "labanimal-s645",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____冠状动脉循环，在解剖学、血液动力学上与人类相似。对高胆固醇物的反应与人一样，很容易出现动脉粥样硬化典型病灶。",
+  "options": {
+   "A": "大鼠",
+   "B": "猪",
+   "C": "犬",
+   "D": "猴"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 645,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 645
+ },
+ {
+  "id": "labanimal-s646",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____很适合于做开胸和心脏实验。",
+  "options": {
+   "A": "家兔",
+   "B": "大鼠",
+   "C": "猪",
+   "D": "犬"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 646,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 646
+ },
+ {
+  "id": "labanimal-s647",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____是结核病诊断及病理研究的首选实验动物。",
+  "options": {
+   "A": "家兔",
+   "B": "豚鼠",
+   "C": "犬",
+   "D": "大鼠"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 647,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 647
+ },
+ {
+  "id": "labanimal-s648",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下面____不是裸鼠的特征。",
+  "options": {
+   "A": "全身无毛",
+   "B": "先天性无胸腺",
+   "C": "对异体移植物几乎无免疫排斥反应",
+   "D": "寿命极短"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 648,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 648
+ },
+ {
+  "id": "labanimal-s649",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____常用于制备免疫血清。",
+  "options": {
+   "A": "兔",
+   "B": "犬",
+   "C": "豚鼠",
+   "D": "绵羊"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 649,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 649
+ },
+ {
+  "id": "labanimal-s650",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "实验动物许可证有效期为____。",
+  "options": {
+   "A": "3年",
+   "B": "4年",
+   "C": "5年",
+   "D": "6年"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 650,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 650
+ },
+ {
+  "id": "labanimal-s651",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "近交系是指至少连续____代的同胞兄妹交配培育而成，品系内所有个体都可追溯到起源于第____代或后代代数的一对共同祖先。",
+  "options": {
+   "A": "10",
+   "B": "15",
+   "C": "20",
+   "D": "25"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 651,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 651
+ },
+ {
+  "id": "labanimal-s652",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下面不属于近交系小鼠发生遗传漂移的原因是____。",
+  "options": {
+   "A": "外来基因组杂交进一个近交系。",
+   "B": "近交系的基因在某些位点上仍存在杂合性。",
+   "C": "DNA序列突变导致遗传突变。",
+   "D": "饲养环境的突然改变"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 652,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 652
+ },
+ {
+  "id": "labanimal-s653",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "清洁级小鼠无需控制的病原菌和病毒是____。",
+  "options": {
+   "A": "沙门菌",
+   "B": "假结核耶尔森菌",
+   "C": "皮肤病原真菌",
+   "D": "小鼠细小病毒"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 653,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 653
+ },
+ {
+  "id": "labanimal-s654",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "清洁级大鼠无需控制的病原菌和病毒是____。",
+  "options": {
+   "A": "沙门菌",
+   "B": "假结核耶尔森菌",
+   "C": "皮肤病原真菌",
+   "D": "鼠痘病毒"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 654,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 654
+ },
+ {
+  "id": "labanimal-s655",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下面不属于无菌动物特征的是____。",
+  "options": {
+   "A": "与普通动物相比，无菌动物早期生长较慢、性成熟较晚、产仔数量少但成活率高、寿命较长",
+   "B": "无菌动物消化功能较普通动物差，肝脏重量下降、解毒能力差，心肾器官变小",
+   "C": "无菌动物盲肠较小",
+   "D": "无菌动物由于缺乏微生物的刺激，免疫系统发育不良，血清中IgM、IgG水平低，免疫功能能处于原始状态"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 655,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 655
+ },
+ {
+  "id": "labanimal-s656",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "气流方向应从高洁净区向低洁净区，下面表述正确的是____。",
+  "options": {
+   "A": "气压梯度遵守洁净走廊>洁净准备室>动物生产区（实验区）>污物走廊>非洁净区",
+   "B": "压梯度遵守洁净走廊>动物生产区（实验区）>动物生产区（实验区）洁净准备室>污物走廊>非洁净区",
+   "C": "气压梯度遵守洁净准备室>洁净走廊>动物生产区（实验区）>污物走廊>非洁净区",
+   "D": "气压梯度遵守动物生产区（实验区）>洁净准备室>洁净走廊>污物走廊>非洁净区"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 656,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 656
+ },
+ {
+  "id": "labanimal-s657",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "雌性小鼠的乳腺有____对。",
+  "options": {
+   "A": "4",
+   "B": "5",
+   "C": "6",
+   "D": "7"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 657,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 657
+ },
+ {
+  "id": "labanimal-s658",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "小鼠的寿命一般为____年。",
+  "options": {
+   "A": "1-1.5",
+   "B": "1.5-2",
+   "C": "2-2.5",
+   "D": "2.5-3"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 658,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 658
+ },
+ {
+  "id": "labanimal-s659",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "正常情况下小鼠的体温为____度。",
+  "options": {
+   "A": "35.5",
+   "B": "36.5",
+   "C": "37.5",
+   "D": "38.5"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 659,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 659
+ },
+ {
+  "id": "labanimal-s660",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "大鼠的正常体温为____度。",
+  "options": {
+   "A": "35.5",
+   "B": "36.5",
+   "C": "37.5",
+   "D": "38.5"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 660,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 660
+ },
+ {
+  "id": "labanimal-s661",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "豚鼠的寿命一般为____年。",
+  "options": {
+   "A": "5",
+   "B": "6",
+   "C": "7",
+   "D": "8"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 661,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 661
+ },
+ {
+  "id": "labanimal-s662",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "正常情况下家兔直肠的平均温度为____℃。",
+  "options": {
+   "A": "37.2",
+   "B": "38.2",
+   "C": "39.2",
+   "D": "40.2"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 662,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 662
+ },
+ {
+  "id": "labanimal-s663",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "犬的正常体温是____度。",
+  "options": {
+   "A": "37.8",
+   "B": "38.8",
+   "C": "39.8",
+   "D": "40.8"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 663,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 663
+ },
+ {
+  "id": "labanimal-s664",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____年，美国、日本、法国、荷兰、前联邦德国、英国、加拿大等国先后成立了实验动物学会或类似组织。",
+  "options": {
+   "A": "19世界20年代",
+   "B": "19世纪40年代",
+   "C": "20世纪20年代",
+   "D": "20世纪40年代"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 664,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 664
+ },
+ {
+  "id": "labanimal-s665",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "《实验动物管理条例》是____年经国务院批准，由国家科技部颁布的第2号令，这是我国政府颁布的一部实验动物管理法规，是全国实验动物工作的法律依据和管理准则。",
+  "options": {
+   "A": "1981年",
+   "B": "1983年",
+   "C": "1986年",
+   "D": "1988年"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 665,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 665
+ },
+ {
+  "id": "labanimal-s666",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "以下哪个不是属于国家实验动物种子中心的主要任务____。",
+  "options": {
+   "A": "引进、收集和保存实验动物品种、品系",
+   "B": "研究实验动物繁殖新技术",
+   "C": "为国内外用户提供标准的实验动物种子",
+   "D": "培育实验动物新品种、品系"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 666,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 666
+ },
+ {
+  "id": "labanimal-s667",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下面不属于非生物性传播媒介的是____。",
+  "options": {
+   "A": "空气、飞沫、尘埃",
+   "B": "饲料和垫料",
+   "C": "饮水和水瓶以及笼具等其他器具",
+   "D": "苍蝇蚊子"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 667,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 667
+ },
+ {
+  "id": "labanimal-s668",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "为保持封闭群动物的遗传异质性及基因多态性，引种动物数量要足够多，小型啮齿类封闭群动物引种数目一般不能少于____对。",
+  "options": {
+   "A": "15",
+   "B": "20",
+   "C": "25",
+   "D": "30"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 668,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 668
+ },
+ {
+  "id": "labanimal-s669",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "以下哪种不是封闭群动物具有较强的繁殖力和生活力的表现____。",
+  "options": {
+   "A": "食欲强",
+   "B": "每胎产仔多",
+   "C": "对疾病抵抗力强",
+   "D": "生长快"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 669,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 669
+ },
+ {
+  "id": "labanimal-s670",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "近交系小鼠选择位于10个染色体上的13个生化位点，近交系大鼠选择____个生化位点，作为遗传检测的生化标记。",
+  "options": {
+   "A": "7",
+   "B": "8",
+   "C": "9",
+   "D": "10"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 670,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 670
+ },
+ {
+  "id": "labanimal-s671",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "____年Russell和Bruch曾提出，动物的基因型（Denotypoe）承受发育环境的影响而决定其表现型(Phenotype)，此表现型又受动物的周围环境的影响出现不同的演出型(Dramatype)。",
+  "options": {
+   "A": "1955年",
+   "B": "1959年",
+   "C": "1961年",
+   "D": "1963年"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 671,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 671
+ },
+ {
+  "id": "labanimal-s672",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "光照对动物的角膜有影响，强光照出现视网膜退行性变化，白色大鼠在540～980lx照度下，持续____天，其角膜完全变性。",
+  "options": {
+   "A": "55天",
+   "B": "60天",
+   "C": "65天",
+   "D": "70天"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 672,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 672
+ },
+ {
+  "id": "labanimal-s673",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "下面不是饲料灭菌方法的是____。",
+  "options": {
+   "A": "高压",
+   "B": "熏蒸",
+   "C": "辐照",
+   "D": "湿热"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 673,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 673
+ },
+ {
+  "id": "labanimal-s674",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "生物洁净技术设施对通风系统有如下特性和要求，以下哪个叙述是不正确的____。",
+  "options": {
+   "A": "用于感染性研究洁净设施，如传染性病毒细菌动物实验研究的设施的排风口应设置病毒、细菌等传染病菌吸附处理装置。",
+   "B": "室外进风口、排出口为了防止雨，风沙等倒灌以及鸟类飞进，应设有百叶格，风帽或铝板网。",
+   "C": "排风管口不应装有回阀或防风过滤机组，以防室外不洁净空气流入洁净设施内。",
+   "D": "应有效排除洁净设施内的气味和气体，且具有舒适性。一般生物洁净技术设施内通风系统设置为顶送，底部对称侧排，不提倡顶送顶排。"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 674,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 674
+ },
+ {
+  "id": "labanimal-s675",
+  "bank": "labanimal",
+  "type": "single",
+  "stem": "空调系统按空气处理设备的设置情况不同可分为三种形式，哪个不属于这三种形式____。",
+  "options": {
+   "A": "局部式",
+   "B": "半局部式",
+   "C": "集中式",
+   "D": "半集中式"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "单项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 675,
+   "file": "实验动物学单项选择（书页转写 1-675）"
+  },
+  "quality": {
+   "ocr": "md",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 675
  },
  {
   "id": "labanimal-m001",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "国际实验动物科学协会（ICLAS）的主要工作目标   ______ 。",
+  "stem": "国际实验动物科学协会（ICLAS）的主要工作目标____。",
   "options": {
    "A": "提倡全球范围内实验动物与生物研究资源的进步",
    "B": "促进全球范围内实验动物科学知识与资源的合作共享",
@@ -37140,7 +52588,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 1,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37152,13 +52600,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 1
  },
  {
   "id": "labanimal-m002",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物科学的研究范围包括 ______   。",
+  "stem": "实验动物科学的研究范围包括____。",
   "options": {
    "A": "实验动物饲育学",
    "B": "实验动物医学",
@@ -37175,7 +52623,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 2,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37187,13 +52635,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 2
  },
  {
   "id": "labanimal-m003",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物医学研究内容包括 ______  。",
+  "stem": "实验动物医学研究内容包括____。",
   "options": {
    "A": "实验动物的各种疾病的病因、症状、病理特征、疾病发生与发展规律、诊断及防治措施等",
    "B": "实验动物微生物质量的等级分类标准、检测方法、控制措施",
@@ -37210,7 +52658,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 3,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37222,13 +52670,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 3
  },
  {
   "id": "labanimal-m004",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "比较医学是以实验动物为替身研究人类，通过建立人类疾病的动物模型及模型系统，来研究 ______的变化规律，从而战胜人类疾病。",
+  "stem": "比较医学是以实验动物为替身研究人类，通过建立人类疾病的动物模型及模型系统，来研究____的变化规律，从而战胜人类疾病。",
   "options": {
    "A": "人类相应疾病的发生发展规律和诊断、预防、治疗",
    "B": "宿主抗力机制",
@@ -37245,7 +52693,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 4,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37257,13 +52705,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 4
  },
  {
   "id": "labanimal-m005",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验用动物包括 _________ 。",
+  "stem": "实验用动物包括____。",
   "options": {
    "A": "实验动物",
    "B": "野生动物",
@@ -37280,7 +52728,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 5,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37292,7 +52740,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 5
  },
  {
   "id": "labanimal-m006",
@@ -37333,10 +52781,10 @@ window.QUIZ_DATA = [
   "id": "labanimal-m007",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______实验动物保种单位保存品系在2000种以上，已基本被国际实验动物界所公认。",
+  "stem": "____实验动物保种单位保存品系在 2000 种以上，已基本被国际实验动物界所公认。",
   "options": {
    "A": "Jackson 实验室",
-   "B": "英国BK公司",
+   "B": "英国 BK 公司",
    "C": "美国查士利华公司",
    "D": "美国国立卫生研究院（NIH）"
   },
@@ -37348,7 +52796,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 7,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37360,13 +52808,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 7
  },
  {
   "id": "labanimal-m008",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "21世纪实验动物生产更趋向于的发展道路。",
+  "stem": "21 世纪实验动物生产更趋向于____的发展道路。",
   "options": {
    "A": "专业化",
    "B": "商品化",
@@ -37383,7 +52831,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 8,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37395,13 +52843,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 8
  },
  {
   "id": "labanimal-m009",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "21世纪动物实验将形成的服务网络。",
+  "stem": "21 世纪动物实验将形成____样的服务网络。",
   "options": {
    "A": "专建专用",
    "B": "开放性",
@@ -37416,7 +52864,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 9,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37428,13 +52876,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 9
  },
  {
   "id": "labanimal-m010",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "功能基因组学将会解决储存在基因组中的遗传语言， ______。",
+  "stem": "功能基因组学将会解决储存在基因组中的遗传语言，____。",
   "options": {
    "A": "揭示基因之间相互作用和关系",
    "B": "大规模、系统的研究基因功能及其在生理和病理过程中的作用",
@@ -37451,7 +52899,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 10,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37463,13 +52911,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 10
  },
  {
   "id": "labanimal-m011",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "当前国外实验动物的“3R”运动指的是动物实验的 ______ 。",
+  "stem": "当前国外实验动物的\"3R\"运动指的是动物实验的____。",
   "options": {
    "A": "减少",
    "B": "替代",
@@ -37485,7 +52933,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 11,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37497,16 +52945,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 11
  },
  {
   "id": "labanimal-m012",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "反对或不允许用动物作实验是愚昧的，这是因为 ______。",
+  "stem": "反对或不允许用动物作实验是愚昧的，这是因为____。",
   "options": {
    "A": "在对人的各种生理现象和病理机制及疾病的防治研究中，实验动物是人的替代者",
-   "B": "实验动物是“活的精密仪器”",
+   "B": "实验动物是\"活的精密仪器\"",
    "C": "实验动物是医药工业上生产疫苗、诊断用血清、某些诊断用抗原、免疫血清等的重要材料",
    "D": "实验动物是检验生物医药质量的天平，制药和化工产品如不用实验动物进行安全评价，应用于人类将会造成十分严重的恶果"
   },
@@ -37520,7 +52968,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 12,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37532,13 +52980,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 12
  },
  {
   "id": "labanimal-m013",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列哪些行为符合“3R ” ______",
+  "stem": "下列哪些行为符合\"3R\"____",
   "options": {
    "A": "重视动物的生活与实验环境",
    "B": "分批购买实验动物用于同一动物实验",
@@ -37554,7 +53002,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 13,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37566,13 +53014,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 13
  },
  {
   "id": "labanimal-m014",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物质量的不标准，会导致 ______",
+  "stem": "实验动物质量的不标准，会导致____",
   "options": {
    "A": "科研论文的科学性及可行性降低，科研成果得不到公认",
    "B": "动物实验的敏感性、重复性差，致使动物浪费严重",
@@ -37588,7 +53036,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 14,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37600,13 +53048,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 14
  },
  {
   "id": "labanimal-m015",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列说法属于实验动物特定含义的是 ______     。",
+  "stem": "下列说法属于实验动物特定含义的是____。",
   "options": {
    "A": "经人工培育，遗传背景明确，来源清楚",
    "B": "人工饲养的动物",
@@ -37622,7 +53070,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 15,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37634,13 +53082,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 15
  },
  {
   "id": "labanimal-m016",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列哪些是动物福利应包括的内容 ______    。",
+  "stem": "下列哪些是动物福利应包括的内容____。",
   "options": {
    "A": "让动物有适当的居所",
    "B": "减少动物的伤病",
@@ -37657,7 +53105,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 16,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37669,13 +53117,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 16
  },
  {
   "id": "labanimal-m017",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "动物福利除了生理福利，还应有哪些要素组成 ______   。",
+  "stem": "动物福利除了生理福利，还应有哪些要素组成____。",
   "options": {
    "A": "环境福利",
    "B": "卫生福利",
@@ -37692,7 +53140,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 17,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37704,13 +53152,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 17
  },
  {
   "id": "labanimal-m018",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "国家《实验动物质量管理办法》规定  ______ 。",
+  "stem": "国家《实验动物质量管理办法》规定____。",
   "options": {
    "A": "国家实验动物生产繁育单位的实验动物种子必须由国家种子中心统一引进",
    "B": "实验动物的生产和使用实行统一的许可证管理制度",
@@ -37726,7 +53174,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 18,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37738,13 +53186,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 18
  },
  {
   "id": "labanimal-m019",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "我国实验动物质量保证体系由  ______组成。",
+  "stem": "我国实验动物质量保证体系由____组成。",
   "options": {
    "A": "动物生产管理中心",
    "B": "国家和地方实验动物质量检测中心",
@@ -37760,7 +53208,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 19,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37772,17 +53220,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 19
  },
  {
   "id": "labanimal-m020",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "我国已建立的实验动物种子中心有  ______。",
+  "stem": "我国已建立的实验动物种子中心有____。",
   "options": {
    "A": "国家啮齿类实验动物种子中心北京中心",
    "B": "国家啮齿类实验动物种子中心上海分中心",
-   "C": "Beagle犬国家种子中心",
+   "C": "Beagle 犬国家种子中心",
    "D": "实验兔国家种子中心"
   },
   "answer": [
@@ -37793,7 +53241,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 20,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37805,13 +53253,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 20
  },
  {
   "id": "labanimal-m021",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物许可证包括 ______ 。",
+  "stem": "实验动物许可证包括____。",
   "options": {
    "A": "实验动物管理许可证",
    "B": "实验动物生产许可证",
@@ -37826,7 +53274,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 21,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37838,13 +53286,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 21
  },
  {
   "id": "labanimal-m022",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "需要“实验动物从业人员岗位证书”的人员是  ______。",
+  "stem": "需要\"实验动物从业人员岗位证书\"的人员是____。",
   "options": {
    "A": "从事实验动物和动物实验的科技人员",
    "B": "从事实验动物和动物实验的专业管理人员",
@@ -37861,7 +53309,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 22,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37873,7 +53321,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 22
  },
  {
   "id": "labanimal-m023",
@@ -37913,7 +53361,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-m024",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "国家实验动物种子中心必须具备下列条件 ______。",
+  "stem": "国家实验动物种子中心必须具备下列条件____。",
   "options": {
    "A": "长期从事实验动物保种工作",
    "B": "有较强的实验动物研究技术力量和基础条件",
@@ -37930,7 +53378,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 24,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37942,13 +53390,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 24
  },
  {
   "id": "labanimal-m025",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "从事动物实验人员应 ______。",
+  "stem": "从事动物实验人员应____。",
   "options": {
    "A": "熟练掌握动物实验基本操作技能",
    "B": "了解有关实验动物和动物实验的管理法规和制度",
@@ -37964,7 +53412,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 25,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -37976,13 +53424,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 25
  },
  {
   "id": "labanimal-m026",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列动物属于啮齿类的为______。",
+  "stem": "下列动物属于啮齿类的为____。",
   "options": {
    "A": "大鼠",
    "B": "小鼠",
@@ -37997,7 +53445,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 26,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38009,18 +53457,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 26
  },
  {
   "id": "labanimal-m027",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物按遗传学控制的原理，可分为______。",
+  "stem": "实验动物按遗传学控制的原理，可分为____。",
   "options": {
    "A": "近交系动物",
    "B": "杂交群动物",
    "C": "封闭群动物",
-   "D": "SPF动物"
+   "D": "SPF 动物"
   },
   "answer": [
    "A",
@@ -38031,7 +53479,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 27,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38043,13 +53491,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 27
  },
  {
   "id": "labanimal-m028",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物按微生物学控制的原理，可分为______。",
+  "stem": "实验动物按微生物学控制的原理，可分为____。",
   "options": {
    "A": "无菌动物",
    "B": "清洁动物",
@@ -38065,7 +53513,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 28,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38077,18 +53525,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 28
  },
  {
   "id": "labanimal-m029",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列属于近交品系小鼠主要有______。",
+  "stem": "下列小鼠属于近交品系主要有____。",
   "options": {
-   "A": "BALB／ｃ",
+   "A": "BALB/c",
    "B": "DBA",
-   "C": "C57BL／6J",
-   "D": "Ｃ3Ｈ"
+   "C": "C57BL/6J",
+   "D": "C3H"
   },
   "answer": [
    "A",
@@ -38100,7 +53548,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 30,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38112,13 +53560,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 30
  },
  {
   "id": "labanimal-m030",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "小鼠属于______。",
+  "stem": "小鼠属于____。",
   "options": {
    "A": "哺乳纲",
    "B": "啮齿目",
@@ -38133,7 +53581,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 31,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38145,13 +53593,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 31
  },
  {
   "id": "labanimal-m031",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列属于封闭群小鼠主要有______。",
+  "stem": "下列小鼠属于封闭群的主要有____。",
   "options": {
    "A": "ICR",
    "B": "KM",
@@ -38168,7 +53616,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 32,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38180,13 +53628,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 32
  },
  {
   "id": "labanimal-m032",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "小鼠在生命科学研究中主要应用于______方面。",
+  "stem": "小鼠在生命科学研究中主要应用于____方面。",
   "options": {
    "A": "安全和毒性试验",
    "B": "生物效应和药物效价测定",
@@ -38203,7 +53651,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 33,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38215,13 +53663,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 33
  },
  {
   "id": "labanimal-m033",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "通过______方法可以判断雌性大鼠已经交配过。",
+  "stem": "通过____方法可以判断雌性大鼠已经交配过。",
   "options": {
    "A": "阴道涂片",
    "B": "阴道栓检查",
@@ -38236,7 +53684,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 34,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38248,13 +53696,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 34
  },
  {
   "id": "labanimal-m034",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "雌性大鼠处于______可以接受雄行动物的交配。",
+  "stem": "雌性大鼠处于____可以接受雄行动物的交配。",
   "options": {
    "A": "发情前期",
    "B": "发情期",
@@ -38269,7 +53717,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 35,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38281,13 +53729,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 35
  },
  {
   "id": "labanimal-m035",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常见小鼠的毛色有______。",
+  "stem": "常见小鼠的毛色有____。",
   "options": {
    "A": "白色",
    "B": "鼠灰色",
@@ -38304,7 +53752,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 36,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38316,13 +53764,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 36
  },
  {
   "id": "labanimal-m036",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列属于近交品系大鼠主要有______。",
+  "stem": "下列大鼠属于近交品系的主要有____。",
   "options": {
    "A": "ACI",
    "B": "SHR",
@@ -38339,7 +53787,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 37,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38351,18 +53799,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 37
  },
  {
   "id": "labanimal-m037",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列属于封闭群大鼠主要有______。",
+  "stem": "下列大鼠属于封闭群的主要有____。",
   "options": {
    "A": "Wistar",
    "B": "SD",
    "C": "Long-Evans",
-   "D": "Brown-Nor way"
+   "D": "Brown-Norway"
   },
   "answer": [
    "A",
@@ -38374,7 +53822,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 38,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38386,13 +53834,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 38
  },
  {
   "id": "labanimal-m038",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "大鼠在生物医学研究中的应用价值有______。",
+  "stem": "大鼠在生物医学研究中的应用价值有____。",
   "options": {
    "A": "生理学研究",
    "B": "营养学研究",
@@ -38409,7 +53857,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 39,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38421,13 +53869,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 39
  },
  {
   "id": "labanimal-m039",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "大鼠的常见毛色有______。",
+  "stem": "大鼠的常见毛色有____。",
   "options": {
    "A": "白色",
    "B": "棕色",
@@ -38444,7 +53892,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 40,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38456,13 +53904,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 40
  },
  {
   "id": "labanimal-m040",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "大鼠属于______动物。",
+  "stem": "大鼠属于____动物。",
   "options": {
    "A": "哺乳纲",
    "B": "啮齿目",
@@ -38477,7 +53925,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 41,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38489,13 +53937,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 41
  },
  {
   "id": "labanimal-m041",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "豚鼠属于______动物。",
+  "stem": "豚鼠属于____动物。",
   "options": {
    "A": "哺乳纲",
    "B": "啮齿目",
@@ -38510,7 +53958,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 42,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38522,13 +53970,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 42
  },
  {
   "id": "labanimal-m042",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "豚鼠的外貌特性有______。",
+  "stem": "豚鼠的外貌特性有____。",
   "options": {
    "A": "头大",
    "B": "无尾",
@@ -38545,7 +53993,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 43,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38557,13 +54005,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 43
  },
  {
   "id": "labanimal-m043",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "体内不能合成维生素C的动物为______。",
+  "stem": "体内不能合成维生素 C 的动物为____。",
   "options": {
    "A": "豚鼠",
    "B": "小鼠",
@@ -38578,7 +54026,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 44,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38590,13 +54038,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 44
  },
  {
   "id": "labanimal-m044",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "豚鼠常见的毛色有______等。",
+  "stem": "豚鼠常见的毛色有____等。",
   "options": {
    "A": "白花",
    "B": "黑花",
@@ -38613,7 +54061,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 45,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38625,18 +54073,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 45
  },
  {
   "id": "labanimal-m045",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "豚鼠的饲养管理过程中应注意______ 。",
+  "stem": "豚鼠的饲养管理过程中应注意____。",
   "options": {
-   "A": "需从外界完全补给VC",
+   "A": "需从外界完全补给维生素 C",
    "B": "尽可能减少温度的波动",
    "C": "环境清洁、干燥，经常更换垫料",
-   "D": "饲料新鲜，少更换饲料。"
+   "D": "饲料新鲜，少更换饲料"
   },
   "answer": [
    "A",
@@ -38648,7 +54096,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 46,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38660,13 +54108,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 46
  },
  {
   "id": "labanimal-m046",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "豚鼠在______ 研究等方面有应用价值。",
+  "stem": "豚鼠在____等方面有应用价值。",
   "options": {
    "A": "免疫学研究",
    "B": "血清学诊断",
@@ -38683,7 +54131,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 47,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38695,7 +54143,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 47
  },
  {
   "id": "labanimal-m047",
@@ -38769,7 +54217,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-m049",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "地鼠常见的颜色有______等颜色 。",
+  "stem": "地鼠常见的颜色有____等颜色。",
   "options": {
    "A": "野生色",
    "B": "白色",
@@ -38786,7 +54234,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 50,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38798,13 +54246,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 50
  },
  {
   "id": "labanimal-m050",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______为全年多发情动物。",
+  "stem": "下列动物中，____为全年多发情动物。",
   "options": {
    "A": "地鼠",
    "B": "大鼠",
@@ -38821,7 +54269,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 52,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38833,18 +54281,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 52
  },
  {
   "id": "labanimal-m051",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "中国地鼠现已培育出的近交系有______。",
+  "stem": "中国地鼠现已培育出的近交系有____。",
   "options": {
-   "A": "A/GY系F42",
-   "B": "C/GY系F17",
-   "C": "8Aa/GY系",
-   "D": "B/GY系F39"
+   "A": "A/GY 系 F42",
+   "B": "C/GY 系 F17",
+   "C": "8Aa/GY 系",
+   "D": "B/GY 系 F39"
   },
   "answer": [
    "A",
@@ -38856,7 +54304,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 53,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38868,13 +54316,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 53
  },
  {
   "id": "labanimal-m052",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "金黄地鼠在______等研究方面有应用价值。",
+  "stem": "金黄地鼠在生物医学研究方面有____等应用价值。",
   "options": {
    "A": "肿瘤研究",
    "B": "糖尿病的研究",
@@ -38883,7 +54331,6 @@ window.QUIZ_DATA = [
   },
   "answer": [
    "A",
-   "B",
    "C",
    "D"
   ],
@@ -38891,7 +54338,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 54,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38903,13 +54350,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 54
  },
  {
   "id": "labanimal-m053",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "家兔属于______动物。",
+  "stem": "家兔属于____动物。",
   "options": {
    "A": "哺乳纲",
    "B": "啮齿目",
@@ -38924,7 +54371,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 55,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38936,18 +54383,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 55
  },
  {
   "id": "labanimal-m054",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "家兔生活特性有______。",
+  "stem": "家兔生活特性有____。",
   "options": {
    "A": "是草食性动物",
    "B": "喜居安静、清洁、干燥、凉爽、空气新鲜的环境",
    "C": "耐冷不耐热，有良好的卫生习惯",
-   "D": "有食癖"
+   "D": "有食粪癖"
   },
   "answer": [
    "A",
@@ -38959,7 +54406,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 56,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -38971,13 +54418,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 56
  },
  {
   "id": "labanimal-m055",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______属于刺激性排卵动物。",
+  "stem": "____属于刺激性排卵动物。",
   "options": {
    "A": "地鼠",
    "B": "大鼠",
@@ -38992,7 +54439,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 57,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39004,13 +54451,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 57
  },
  {
   "id": "labanimal-m056",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______有换毛现象。",
+  "stem": "____有换毛现象。",
   "options": {
    "A": "地鼠",
    "B": "大鼠",
@@ -39025,7 +54472,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 58,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39037,13 +54484,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 58
  },
  {
   "id": "labanimal-m057",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______有假妊娠现象。",
+  "stem": "____有假妊娠现象。",
   "options": {
    "A": "地鼠",
    "B": "大鼠",
@@ -39058,7 +54505,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 59,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39070,13 +54517,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 59
  },
  {
   "id": "labanimal-m058",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______昼伏夜出。",
+  "stem": "____昼伏夜出。",
   "options": {
    "A": "地鼠",
    "B": "大鼠",
@@ -39093,7 +54540,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 60,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39105,13 +54552,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 60
  },
  {
   "id": "labanimal-m059",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "兔的颜色有______。",
+  "stem": "兔的颜色有____。",
   "options": {
    "A": "白色",
    "B": "灰色",
@@ -39128,7 +54575,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 61,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39140,13 +54587,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 61
  },
  {
   "id": "labanimal-m060",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______是草食性动物。",
+  "stem": "下列实验动物中____是草食性动物。",
   "options": {
    "A": "大鼠",
    "B": "地鼠",
@@ -39161,7 +54608,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 62,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39173,13 +54620,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 62
  },
  {
   "id": "labanimal-m061",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "兔是靠______来散热的。",
+  "stem": "兔是靠____来散热的。",
   "options": {
    "A": "耳",
    "B": "呼吸",
@@ -39194,7 +54641,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 63,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39206,13 +54653,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 63
  },
  {
   "id": "labanimal-m062",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "动物实验中常用的兔的品种有______。",
+  "stem": "动物实验中常用的兔的品种有____。",
   "options": {
    "A": "大耳白兔",
    "B": "新西兰兔",
@@ -39229,7 +54676,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 64,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39241,13 +54688,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 64
  },
  {
   "id": "labanimal-m063",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "家兔在医学生物学的应用有______。",
+  "stem": "家兔在医学生物学的应用有____。",
   "options": {
    "A": "免疫学、急性动物实验",
    "B": "药品、生物制品的检定",
@@ -39264,7 +54711,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 65,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39276,13 +54723,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 65
  },
  {
   "id": "labanimal-m064",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬属于______动物。",
+  "stem": "犬属于____动物。",
   "options": {
    "A": "爬行纲",
    "B": "食肉目",
@@ -39297,7 +54744,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 66,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39309,13 +54756,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 66
  },
  {
   "id": "labanimal-m065",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬的生物学特性有______。",
+  "stem": "犬的生物学特性有____。",
   "options": {
    "A": "反应灵敏，适应性强",
    "B": "视力差",
@@ -39332,7 +54779,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 67,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39344,13 +54791,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 67
  },
  {
   "id": "labanimal-m066",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬有______神经类型。",
+  "stem": "犬有____神经类型。",
   "options": {
    "A": "多血质（活泼型）——均衡的灵活型",
    "B": "粘液质（安静型）——均衡的迟钝型",
@@ -39367,7 +54814,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 68,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39379,13 +54826,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 68
  },
  {
   "id": "labanimal-m067",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬是______。",
+  "stem": "犬是____。",
   "options": {
    "A": "季节性发情动物",
    "B": "夏季单发情动物",
@@ -39400,7 +54847,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 69,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39412,13 +54859,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 69
  },
  {
   "id": "labanimal-m068",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列动物中，______属于季节性发情动物。",
+  "stem": "下列动物中，____属于季节性发情动物。",
   "options": {
    "A": "大鼠",
    "B": "猫",
@@ -39433,7 +54880,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 70,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39445,13 +54892,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 70
  },
  {
   "id": "labanimal-m069",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬的发情期分为______。",
+  "stem": "犬的发情期分为____。",
   "options": {
    "A": "发情前期",
    "B": "发情期",
@@ -39466,7 +54913,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 71,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39478,13 +54925,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 71
  },
  {
   "id": "labanimal-m070",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬的饲养管理应注意______。",
+  "stem": "犬的饲养管理应注意____。",
   "options": {
    "A": "需要有运动场地，排除吠声对周围环境的干扰",
    "B": "注意各种营养成分的配合",
@@ -39501,7 +54948,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 72,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39513,13 +54960,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 72
  },
  {
   "id": "labanimal-m071",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "Beagle犬有______特性。",
+  "stem": "Beagle 犬有____特性。",
   "options": {
    "A": "体形小，毛短",
    "B": "温驯易捕，亲近人",
@@ -39536,7 +54983,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 73,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39548,13 +54995,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 73
  },
  {
   "id": "labanimal-m072",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "Beagle犬在______等研究方面有应用价值。",
+  "stem": "Beagle 犬有____等应用价值。",
   "options": {
    "A": "药理、毒理学实验",
    "B": "实验外科学",
@@ -39571,7 +55018,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 74,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39583,13 +55030,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 74
  },
  {
   "id": "labanimal-m073",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬的发情季节一般在______。",
+  "stem": "犬的发情季节一般在____。",
   "options": {
    "A": "春季",
    "B": "冬季",
@@ -39604,7 +55051,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 75,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39616,13 +55063,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 75
  },
  {
   "id": "labanimal-m074",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猫的生活特性有______。",
+  "stem": "猫的生活特性有____。",
   "options": {
    "A": "孤独而自由的生活",
    "B": "牙齿和爪十分尖锐，善捕捉、攀登",
@@ -39639,7 +55086,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 77,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39651,13 +55098,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 77
  },
  {
   "id": "labanimal-m075",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猫的发情季节在______。",
+  "stem": "猫的发情季节在____。",
   "options": {
    "A": "春季",
    "B": "冬季",
@@ -39673,7 +55120,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 78,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39685,13 +55132,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 78
  },
  {
   "id": "labanimal-m076",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猫有哪些应用价值______。",
+  "stem": "猫的应用价值有____。",
   "options": {
    "A": "生理学研究",
    "B": "药理学研究",
@@ -39708,7 +55155,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 79,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39720,13 +55167,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 79
  },
  {
   "id": "labanimal-m077",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猫的饲养管理应注意______。",
+  "stem": "猫的饲养管理应注意____。",
   "options": {
    "A": "补充维生素",
    "B": "有活动场地",
@@ -39743,7 +55190,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 80,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39755,13 +55202,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 80
  },
  {
   "id": "labanimal-m078",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猕猴属于______。",
+  "stem": "猕猴属于____。",
   "options": {
    "A": "哺乳纲",
    "B": "灵长目",
@@ -39776,7 +55223,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 81,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39788,13 +55235,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 81
  },
  {
   "id": "labanimal-m079",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "通过______可以判断猕猴是否怀孕。",
+  "stem": "通过____可以判断猕猴是否怀孕。",
   "options": {
    "A": "雌猴的体征",
    "B": "月经",
@@ -39811,7 +55258,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 82,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39823,13 +55270,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 82
  },
  {
   "id": "labanimal-m080",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______具有颊囊。",
+  "stem": "____具有颊囊。",
   "options": {
    "A": "猕猴",
    "B": "豚鼠",
@@ -39844,7 +55291,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 83,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39856,7 +55303,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 83
  },
  {
   "id": "labanimal-m081",
@@ -39897,7 +55344,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-m082",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "小型猪属于______。",
+  "stem": "小型猪属于____。",
   "options": {
    "A": "哺乳纲",
    "B": "偶蹄目",
@@ -39912,7 +55359,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 85,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39924,13 +55371,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 85
  },
  {
   "id": "labanimal-m083",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "小型猪的生物学特性有______。",
+  "stem": "小型猪的生物学特性有____。",
   "options": {
    "A": "性格温驯，易于调教",
    "B": "喜群居，嗅觉灵敏",
@@ -39947,7 +55394,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 86,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39959,13 +55406,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 86
  },
  {
   "id": "labanimal-m084",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "小型猪的饲养管理应注意______。",
+  "stem": "小型猪的饲养管理应注意____。",
   "options": {
    "A": "防止过肥，过重",
    "B": "饲喂要定时定量",
@@ -39982,7 +55429,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 87,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -39994,13 +55441,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 87
  },
  {
   "id": "labanimal-m085",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "目前国内小型猪常用的品系有______。",
+  "stem": "目前国内小型猪常用的品系有____。",
   "options": {
    "A": "西双版纳近交系小耳猪",
    "B": "贵州小型香猪",
@@ -40017,7 +55464,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 88,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40029,13 +55476,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 88
  },
  {
   "id": "labanimal-m086",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "目前国外小型猪常用的品系有______。",
+  "stem": "目前国外小型猪常用的品系有____。",
   "options": {
    "A": "埃塞克斯（Essen）小型猪",
    "B": "科西嘉（Corsica）小型猪",
@@ -40052,7 +55499,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 89,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40064,13 +55511,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 89
  },
  {
   "id": "labanimal-m087",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "长爪沙鼠又名______。",
+  "stem": "长爪沙鼠又名____。",
   "options": {
    "A": "长爪沙土鼠",
    "B": "黄耗子",
@@ -40087,7 +55534,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 90,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40099,13 +55546,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 90
  },
  {
   "id": "labanimal-m088",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "长爪沙鼠属于______。",
+  "stem": "长爪沙鼠属于____。",
   "options": {
    "A": "哺乳纲",
    "B": "啮齿目",
@@ -40121,7 +55568,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 91,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40133,13 +55580,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 91
  },
  {
   "id": "labanimal-m089",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "长爪沙鼠的特性有______特点。",
+  "stem": "长爪沙鼠的特性有____特点。",
   "options": {
    "A": "小型草食动物",
    "B": "全年多发情动物",
@@ -40156,7 +55603,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 92,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40168,13 +55615,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 92
  },
  {
   "id": "labanimal-m090",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "长爪沙鼠在______等方面有应用价值。",
+  "stem": "长爪沙鼠在____等方面有应用价值。",
   "options": {
    "A": "细菌学、病毒学、寄生虫研究",
    "B": "脑神经病、肿瘤的研究",
@@ -40191,7 +55638,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 93,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40203,13 +55650,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 93
  },
  {
   "id": "labanimal-m091",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______是常年多发情动物。",
+  "stem": "____是常年多发情动物。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -40224,7 +55671,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 94,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40236,13 +55683,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 94
  },
  {
   "id": "labanimal-m092",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "鼠兔的换毛季节一般在______。",
+  "stem": "鼠兔的换毛季节一般在____。",
   "options": {
    "A": "春季",
    "B": "冬季",
@@ -40257,7 +55704,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 97,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40269,13 +55716,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 97
  },
  {
   "id": "labanimal-m093",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "旱獭属于______。",
+  "stem": "旱獭属于____。",
   "options": {
    "A": "哺乳纲",
    "B": "啮齿目",
@@ -40291,7 +55738,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 98,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40303,17 +55750,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 98
  },
  {
   "id": "labanimal-m094",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______是冬眠动物。",
+  "stem": "____是冬眠动物。",
   "options": {
    "A": "小型猪",
    "B": "犬",
-   "C": "地 鼠",
+   "C": "地鼠",
    "D": "旱獭"
   },
   "answer": [
@@ -40324,7 +55771,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 99,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40336,13 +55783,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 99
  },
  {
   "id": "labanimal-m095",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______散热是靠呼吸而不是靠出汗。",
+  "stem": "____散热是靠呼吸而不是靠出汗。",
   "options": {
    "A": "小型猪",
    "B": "犬",
@@ -40357,7 +55804,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 100,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40369,13 +55816,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 100
  },
  {
   "id": "labanimal-m096",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "鸡的饲养管理应注意______。",
+  "stem": "鸡的饲养管理应注意____。",
   "options": {
    "A": "环境温度",
    "B": "营养要求",
@@ -40392,7 +55839,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 102,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40404,13 +55851,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 102
  },
  {
   "id": "labanimal-m097",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______的视觉很敏锐。",
+  "stem": "____的视觉很敏锐。",
   "options": {
    "A": "猪",
    "B": "猫",
@@ -40425,7 +55872,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 104,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40437,13 +55884,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 104
  },
  {
   "id": "labanimal-m098",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "鱼在水中的气体交换可以通过______来进行。",
+  "stem": "鱼在水中的气体交换可以通过____来进行。",
   "options": {
    "A": "皮肤",
    "B": "鳃",
@@ -40459,7 +55906,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 105,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40471,7 +55918,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 105
  },
  {
   "id": "labanimal-m099",
@@ -40512,7 +55959,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-m100",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "青蛙、蟾蜍在饲养过程中应注意_____。",
+  "stem": "青蛙、蟾蜍在饲养过程中应注意____。",
   "options": {
    "A": "蛇害",
    "B": "环境温度",
@@ -40529,7 +55976,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 108,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40541,13 +55988,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 108
  },
  {
   "id": "labanimal-m101",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______在生长过程有变态现象。",
+  "stem": "____在生长过程有变态现象。",
   "options": {
    "A": "地鼠",
    "B": "蟾蜍",
@@ -40562,7 +56009,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 109,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40574,13 +56021,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 109
  },
  {
   "id": "labanimal-m102",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "牛是______。",
+  "stem": "牛是____。",
   "options": {
    "A": "多胃动物",
    "B": "单胃动物",
@@ -40595,7 +56042,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 110,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40607,13 +56054,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 110
  },
  {
   "id": "labanimal-m103",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "马是______。",
+  "stem": "马是____。",
   "options": {
    "A": "多胃动物",
    "B": "单胃动物",
@@ -40628,7 +56075,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 111,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40640,13 +56087,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 111
  },
  {
   "id": "labanimal-m104",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______是单胃草食物性动物。",
+  "stem": "____是单胃草食物性动物。",
   "options": {
    "A": "牛",
    "B": "马",
@@ -40661,7 +56108,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 113,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40673,13 +56120,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 113
  },
  {
   "id": "labanimal-m105",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______属于哺乳纲、偶蹄目。",
+  "stem": "____属于哺乳纲、偶蹄目。",
   "options": {
    "A": "牛",
    "B": "马",
@@ -40695,7 +56142,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 116,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40707,18 +56154,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 116
  },
  {
   "id": "labanimal-m106",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "牛有______特性。",
+  "stem": "牛有____特性。",
   "options": {
-   "A": "反刍动物，采食量大",
-   "B": "牛的睡眠时间很短",
+   "A": "反刍，采食量大",
+   "B": "睡眠时间很短",
    "C": "比较耐寒，不耐热",
-   "D": "有补偿性生长特性"
+   "D": "有补偿性生长"
   },
   "answer": [
    "A",
@@ -40730,7 +56177,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 117,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40742,15 +56189,15 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 117
  },
  {
   "id": "labanimal-m107",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "马有______特性。",
+  "stem": "马有____特性。",
   "options": {
-   "A": "性情急噪",
+   "A": "性情急躁",
    "B": "具有较好的记忆能力",
    "C": "对抗原物质的反应比较敏感",
    "D": "有特殊的消化系统"
@@ -40765,7 +56212,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 118,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40777,16 +56224,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 118
  },
  {
   "id": "labanimal-m108",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "绵羊有______特性。",
+  "stem": "绵羊有____特性。",
   "options": {
-   "A": "绵羊温顺",
-   "B": "喜欢干燥、清洁环境",
+   "A": "温顺",
+   "B": "喜欢干燥、清洁的环境",
    "C": "怕热、不怕冷",
    "D": "反刍动物"
   },
@@ -40800,7 +56247,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 120,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40812,13 +56259,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 120
  },
  {
   "id": "labanimal-m109",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______是多胃反刍动物。",
+  "stem": "____是多胃反刍动物。",
   "options": {
    "A": "牛",
    "B": "马",
@@ -40833,7 +56280,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 121,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40845,13 +56292,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 121
  },
  {
   "id": "labanimal-m110",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "爬行类的食性可分______。",
+  "stem": "爬行类的食性可分____。",
   "options": {
    "A": "草食性",
    "B": "肉食性",
@@ -40868,7 +56315,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 122,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40880,13 +56327,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 122
  },
  {
   "id": "labanimal-m111",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______属于变温动物。",
+  "stem": "____属于变温动物。",
   "options": {
    "A": "大鼠",
    "B": "小鼠",
@@ -40901,7 +56348,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 123,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40913,13 +56360,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 123
  },
  {
   "id": "labanimal-m112",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "______属于哺乳纲。",
+  "stem": "____属于哺乳纲。",
   "options": {
    "A": "牛",
    "B": "马",
@@ -40936,7 +56383,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 124,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40948,18 +56395,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 124
  },
  {
   "id": "labanimal-m113",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "病毒的微生物学特征有______。",
+  "stem": "病毒的微生物学特征有____。",
   "options": {
-   "A": "只含有一种核酸，DNA或RN",
+   "A": "只含有一种核酸，DNA 或 RNA，为单股或双股",
    "B": "严格的细胞内寄生，没有完整的酶系统，不能独立的进行生长和繁殖",
    "C": "对一般的抗生素和作用于微生物代谢途径的药物敏感",
-   "D": "没有核糖体和转运RN"
+   "D": "没有核糖体和转运 RNA，无合成蛋白质所必须的酶"
   },
   "answer": [
    "A",
@@ -40970,7 +56417,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 125,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -40982,7 +56429,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 125
  },
  {
   "id": "labanimal-m114",
@@ -41022,7 +56469,7 @@ window.QUIZ_DATA = [
   "id": "labanimal-m115",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物病毒可分成______类型。",
+  "stem": "实验动物病毒可分成____类型。",
   "options": {
    "A": "人畜共患病原体",
    "B": "烈性传染病病原体",
@@ -41039,7 +56486,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 127,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41051,18 +56498,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 127
  },
  {
   "id": "labanimal-m116",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "确诊病毒的存在的微生物学诊断方法______。",
+  "stem": "确诊病毒的存在的微生物学诊断方法有____。",
   "options": {
    "A": "检查包涵体",
    "B": "接种动物、鸡胚以及细胞",
    "C": "应用荧光抗体技术或免疫电镜技术",
-   "D": "血清学等方法"
+   "D": "血清学方法"
   },
   "answer": [
    "A",
@@ -41074,7 +56521,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 128,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41086,13 +56533,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 128
  },
  {
   "id": "labanimal-m117",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "细菌分为______。",
+  "stem": "细菌分为____。",
   "options": {
    "A": "霉菌",
    "B": "螺旋菌",
@@ -41108,7 +56555,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 129,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41120,13 +56567,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 129
  },
  {
   "id": "labanimal-m118",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "细菌在生长繁殖过程中，对气体也有要求，其中主要是需要______。",
+  "stem": "细菌在生长繁殖过程中，对气体也有要求，其中主要是需要____。",
   "options": {
    "A": "氢气",
    "B": "氧气",
@@ -41141,7 +56588,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 130,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41153,13 +56600,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 130
  },
  {
   "id": "labanimal-m119",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "传染性疾病对实验动物生产和使用带来哪些危害______。",
+  "stem": "传染性疾病对实验动物生产和使用带来的危害有____。",
   "options": {
    "A": "携带人畜共患病原体，直接危害人类和动物的健康",
    "B": "影响动物的生产，烈性传染病可导致整个动物群的毁灭",
@@ -41176,7 +56623,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 131,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41188,18 +56635,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 131
  },
  {
   "id": "labanimal-m120",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物传染病流行的基本环节是______。",
+  "stem": "实验动物传染病流行的基本环节是____。",
   "options": {
    "A": "传染锁链",
    "B": "传染源",
    "C": "传播途径",
-   "D": "传染病易感的动物"
+   "D": "对传染病易感的动物"
   },
   "answer": [
    "B",
@@ -41210,7 +56657,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 132,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41222,17 +56669,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 132
  },
  {
   "id": "labanimal-m121",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "以下哪些属于传染源______。",
+  "stem": "以下属于传染源的是____。",
   "options": {
    "A": "患病动物",
    "B": "污染的垫料、饲料",
-   "C": "外表健康的带菌动",
+   "C": "外表健康的带菌动物",
    "D": "空气"
   },
   "answer": [
@@ -41243,7 +56690,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 133,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41255,13 +56702,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 133
  },
  {
   "id": "labanimal-m122",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物传染病的流行强度除大流行外，还有______等流行形式。",
+  "stem": "实验动物传染病的流行强度除大流行，还有____等形式。",
   "options": {
    "A": "散发性",
    "B": "地方流行性",
@@ -41278,7 +56725,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 134,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41290,13 +56737,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 134
  },
  {
   "id": "labanimal-m123",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "垂直传播方式有______。",
+  "stem": "垂直传播方式有____。",
   "options": {
    "A": "交配、舔咬等",
    "B": "经胎盘传播",
@@ -41312,7 +56759,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 135,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41324,13 +56771,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 135
  },
  {
   "id": "labanimal-m124",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物不采用疫苗接种和药物防治疾病原因______。",
+  "stem": "实验动物不采用疫苗接种和药物防治疾病的原因是____。",
   "options": {
    "A": "干扰实验结果，而使实验无效",
    "B": "成为潜在的传染源",
@@ -41346,7 +56793,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 136,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41358,18 +56805,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 136
  },
  {
   "id": "labanimal-m125",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "主要的灭菌方法有______。",
+  "stem": "主要的灭菌方法有____。",
   "options": {
    "A": "热灭菌法",
    "B": "冷灭菌法",
    "C": "消毒灵",
-   "D": "Co60辐照灭菌法"
+   "D": "Co⁶⁰辐照灭菌法"
   },
   "answer": [
    "A",
@@ -41380,7 +56827,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 137,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41392,13 +56839,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 137
  },
  {
   "id": "labanimal-m126",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "主要的消毒方法有______。",
+  "stem": "主要的消毒方法有____。",
   "options": {
    "A": "化学药液浸泡法",
    "B": "清洗",
@@ -41415,7 +56862,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 138,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41427,13 +56874,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 138
  },
  {
   "id": "labanimal-m127",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "鼠痘的流行病学的特点是______。",
+  "stem": "鼠痘的流行病学的特点是____。",
   "options": {
    "A": "传染源主要是病鼠和隐性带毒鼠",
    "B": "皮肤病灶和粪尿向外排毒，污染周围环境",
@@ -41450,7 +56897,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 139,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41462,13 +56909,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 139
  },
  {
   "id": "labanimal-m128",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "鼠痘的主要临床症状有______。",
+  "stem": "鼠痘的主要临床症状有____。",
   "options": {
    "A": "急性病例，小鼠突然死亡",
    "B": "一侧或两侧眼睛流泪，角膜溃疡穿孔",
@@ -41485,7 +56932,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 140,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41497,13 +56944,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 140
  },
  {
   "id": "labanimal-m129",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "鼠痘给实验研究带来哪些影响______。",
+  "stem": "鼠痘给实验研究带来的影响有____。",
   "options": {
    "A": "突然死亡，实验中断",
    "B": "慢性病例，出现全身症状，使实验结果混乱",
@@ -41520,7 +56967,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 141,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41532,18 +56979,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 141
  },
  {
   "id": "labanimal-m130",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "淋巴细胞性脉络丛脑膜炎主要临床症状有______。",
+  "stem": "小鼠淋巴细胞性脉络丛脑膜炎主要临床症状有____。",
   "options": {
    "A": "皮肤型",
    "B": "大脑型",
    "C": "内脏型",
-   "D": "迟发型疾病"
+   "D": "迟发型"
   },
   "answer": [
    "B",
@@ -41554,7 +57001,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 142,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41566,13 +57013,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 142
  },
  {
   "id": "labanimal-m131",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "淋巴细胞性脉络丛脑膜炎给实验研究带来哪些影响______。",
+  "stem": "小鼠淋巴细胞性脉络丛脑膜炎给实验研究带来的影响有____。",
   "options": {
    "A": "人类感染该疾病可引起流感样症状和脑膜炎",
    "B": "对机体免疫系统有影响",
@@ -41589,7 +57036,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 143,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41601,13 +57048,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 143
  },
  {
   "id": "labanimal-m132",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "鼠肝炎的主要临床症状有哪些______。",
+  "stem": "鼠肝炎的主要临床症状有____。",
   "options": {
    "A": "嗜神经型肝炎病毒常引起中枢神经系统坏死",
    "B": "嗜肠型肝炎病毒常引起肠内壁损伤",
@@ -41623,7 +57070,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 144,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41635,13 +57082,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 144
  },
  {
   "id": "labanimal-m133",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "流行性出血热的流行病学的特点______。",
+  "stem": "流行性出血热的流行病学的特点是____。",
   "options": {
    "A": "自然宿主主要是小型啮齿类动物",
    "B": "大、小鼠多表现为隐性感染，并长期向外排毒",
@@ -41658,7 +57105,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 145,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41670,17 +57117,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 145
  },
  {
   "id": "labanimal-m134",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "兔病毒性出血热主要临床症状有哪些______。",
+  "stem": "兔病毒性出血热主要临床症状有____。",
   "options": {
    "A": "超急性型无任何前兆或稍有呆滞而突然死亡",
-   "B": "急性型精神很差体温高达41℃以上，死前突然兴奋挣扎",
-   "C": "慢性型多见于3月龄小兔，多数病兔可耐受而逐渐康复",
+   "B": "急性型精神很差，体温高达 41℃以上，死前突然兴奋挣扎",
+   "C": "慢性型多见于 3 月龄小兔，多数病兔可耐受而逐渐康复",
    "D": "病兔突然死亡，临死前兴奋、挣扎、抽搐、惨叫"
   },
   "answer": [
@@ -41693,7 +57140,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 146,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41705,18 +57152,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 146
  },
  {
   "id": "labanimal-m135",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬瘟热常用的血清学诊断方法有______。",
+  "stem": "犬瘟热常用的血清学诊断方法有____。",
   "options": {
    "A": "中和试验",
    "B": "补体结合试验",
    "C": "荧光抗体法",
-   "D": "ELISA试验"
+   "D": "ELISA 试验"
   },
   "answer": [
    "A",
@@ -41728,7 +57175,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 147,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41740,13 +57187,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 147
  },
  {
   "id": "labanimal-m136",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬瘟热常采用免疫接种的部位______。",
+  "stem": "犬瘟热常采用的免疫接种的部位是____。",
   "options": {
    "A": "脑内注射",
    "B": "皮下注射",
@@ -41761,7 +57208,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 148,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41773,16 +57220,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 148
  },
  {
   "id": "labanimal-m137",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬细小病毒主要临床症状有______。",
+  "stem": "犬细小病毒主要临床症状有____。",
   "options": {
-   "A": "3～4周龄仔犬多呈急性心肌炎症状，病死率达80%～100%",
-   "B": "5～6周龄幼犬发病初期出现肠炎症状，剧烈腹泻，继而有心肌炎症状",
+   "A": "3～4 周龄仔犬多呈急性心肌炎症状，病死率达 80%～100%",
+   "B": "5～6 周龄幼犬发病初期出现肠炎症状，剧烈腹泻，继而有心肌炎症状",
    "C": "青年犬多数先发生呕吐，继而腹泻",
    "D": "老龄犬很少呈显性感染"
   },
@@ -41796,7 +57243,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 149,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41808,13 +57255,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 149
  },
  {
   "id": "labanimal-m138",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验室诊断犬细小病毒感染的方法有______。",
+  "stem": "实验室诊断犬细小病毒感染的方法有____。",
   "options": {
    "A": "电镜与免疫电境观察病毒",
    "B": "临床症状",
@@ -41829,7 +57276,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 150,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41841,13 +57288,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 150
  },
  {
   "id": "labanimal-m139",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "狂犬病临床表现有______。",
+  "stem": "狂犬病的临床表现有____。",
   "options": {
    "A": "极度兴奋、狂躁、意识丧失",
    "B": "极度喜饮水",
@@ -41863,7 +57310,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 151,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41875,13 +57322,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 151
  },
  {
   "id": "labanimal-m140",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "预防控制狂犬病的措施有______。",
+  "stem": "预防控制狂犬病的措施有____。",
   "options": {
    "A": "实验用犬进行疫苗接种",
    "B": "一旦发病，立即向有关部门报告疫情和扑杀发病动物，彻底消毒环境",
@@ -41896,7 +57343,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 152,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41908,13 +57355,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 152
  },
  {
   "id": "labanimal-m141",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬病毒性肝炎可分为______。",
+  "stem": "犬病毒性肝炎可分为____。",
   "options": {
    "A": "犬肺炎型",
    "B": "犬神经型",
@@ -41929,7 +57376,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 153,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41941,13 +57388,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 153
  },
  {
   "id": "labanimal-m142",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬病毒性肝炎传播的途径有______。",
+  "stem": "犬病毒性肝炎传播的途径有____。",
   "options": {
    "A": "产道",
    "B": "消化道感染",
@@ -41962,7 +57409,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 154,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -41974,16 +57421,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 154
  },
  {
   "id": "labanimal-m143",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬病毒性肝炎主要临床症状有______。",
+  "stem": "犬病毒性肝炎主要临床症状有____。",
   "options": {
    "A": "精神不振，食欲稍差",
-   "B": "体温升高至40~41℃",
+   "B": "体温升高至 40~41℃",
    "C": "右腹部有压痛，扁桃体发炎",
    "D": "白细胞总数显著减少，血液凝固时间延长"
   },
@@ -41997,7 +57444,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 155,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42009,13 +57456,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 155
  },
  {
   "id": "labanimal-m144",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "检测血清中犬病毒性肝炎病毒的抗体的方法有_____。",
+  "stem": "检测血清中犬病毒性肝炎病毒抗体的方法有____。",
   "options": {
    "A": "补体结合反应",
    "B": "ELISA",
@@ -42031,7 +57478,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 156,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42043,13 +57490,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 156
  },
  {
   "id": "labanimal-m145",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬病毒性肝炎给实验研究带来影响有______。",
+  "stem": "犬病毒性肝炎给实验研究带来的影响有____。",
   "options": {
    "A": "犬发病和死亡，造成实验中断",
    "B": "改变机体的酶系统和免疫反应性，影响实验研究的正常进行",
@@ -42064,7 +57511,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 157,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42076,13 +57523,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 157
  },
  {
   "id": "labanimal-m146",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猫泛白细胞减少症临床表现为______。",
+  "stem": "猫泛白细胞减少症临床表现为____。",
   "options": {
    "A": "以高热、呕吐、精神萎顿",
    "B": "高死亡率",
@@ -42099,7 +57546,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 158,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42111,13 +57558,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 158
  },
  {
   "id": "labanimal-m147",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猫泛白细胞减少症传染途径有______。",
+  "stem": "猫泛白细胞减少症传染途径有____。",
   "options": {
    "A": "直接接触",
    "B": "经消化道",
@@ -42134,7 +57581,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 159,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42146,18 +57593,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 159
  },
  {
   "id": "labanimal-m148",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猴B病毒病流行病学的特点是______。",
+  "stem": "猴 B 病毒病流行病学的特点是____。",
   "options": {
-   "A": "野生猴B病毒抗体阳性率远高于自繁猴",
-   "B": "不同年龄、性别的猴均可感染B病毒",
-   "C": "不同性别的猴可感染B病毒有差异",
-   "D": "随年龄增长，B病毒抗体阳性率呈上升趋势"
+   "A": "野生猴 B 病毒抗体阳性率远高于自繁猴",
+   "B": "不同年龄、性别的猴均可感染 B 病毒",
+   "C": "不同性别的猴感染 B 病毒有差异",
+   "D": "随年龄增长，B 病毒抗体阳性率呈上升趋势"
   },
   "answer": [
    "A",
@@ -42168,7 +57615,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 160,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42180,13 +57627,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 160
  },
  {
   "id": "labanimal-m149",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猴B病毒病主要临床症状有______。",
+  "stem": "猴 B 病毒病主要临床症状有____。",
   "options": {
    "A": "口腔病变，表现为水泡性溃疡或局部淋巴结肿大",
    "B": "皮肤也易出现水泡和溃疡",
@@ -42202,7 +57649,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 161,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42214,17 +57661,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 161
  },
  {
   "id": "labanimal-m150",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猴B病毒病预防控制的措施有______。",
+  "stem": "猴 B 病毒病预防控制的措施有____。",
   "options": {
    "A": "单笼饲养",
-   "B": "定期检疫，淘汰阳性猴，逐步建立无B病毒感染猴群",
-   "C": "以自繁猴进行实验为主",
+   "B": "定期检疫，淘汰阳性猴，逐步建立无 B 病毒感染猴群",
+   "C": "使用自繁猴进行实验",
    "D": "对野外捕获的野生猴，严格进行隔离检疫"
   },
   "answer": [
@@ -42237,7 +57684,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 162,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42249,13 +57696,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 162
  },
  {
   "id": "labanimal-m151",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "沙门氏菌病流行病学的特点是______。",
+  "stem": "沙门氏菌病的流行病学特点是____。",
   "options": {
    "A": "各种年龄的实验动物均可感染，但幼年实验动物更易感",
    "B": "患病实验动物和带菌者是本病的主要传染源",
@@ -42272,7 +57719,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 163,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42284,13 +57731,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 163
  },
  {
   "id": "labanimal-m152",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "沙门氏菌病主要临床症状有______。",
+  "stem": "沙门氏菌病的主要临床症状有____。",
   "options": {
    "A": "急性型多呈爆发性流行，发病急，死亡快",
    "B": "亚急性型动物被毛蓬松，食欲不振、腹泻、呆滞，呈肠炎症状",
@@ -42307,7 +57754,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 164,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42319,13 +57766,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 164
  },
  {
   "id": "labanimal-m153",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "泰泽氏病的流行病学的特点是______。",
+  "stem": "泰泽氏病的流行病学的特点是____。",
   "options": {
    "A": "与气候、饲料等因素及饲养管理和卫生条件无关",
    "B": "幼龄实验动物特别是初断乳的实验动物感染较严重，而且死亡率很高",
@@ -42341,7 +57788,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 165,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42353,13 +57800,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 165
  },
  {
   "id": "labanimal-m154",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "布氏杆菌病的流行病学的特点是______。",
+  "stem": "布氏杆菌病的流行病学的特点是____。",
   "options": {
    "A": "传染源是发病动物",
    "B": "主要传播途径是消化道",
@@ -42376,7 +57823,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 166,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42388,13 +57835,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 166
  },
  {
   "id": "labanimal-m155",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "巴氏杆菌病主要临床症状有______。",
+  "stem": "巴氏杆菌病主要临床症状有____。",
   "options": {
    "A": "严重的鼻腔炎、副鼻腔炎",
    "B": "动物肺炎",
@@ -42410,7 +57857,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 167,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42422,13 +57869,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 167
  },
  {
   "id": "labanimal-m156",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "支原体病原体特征有______。",
+  "stem": "支原体病病原体的特征有____。",
   "options": {
    "A": "能够独立生活的较小的微生物",
    "B": "可以通过细胞滤器",
@@ -42444,7 +57891,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 168,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42456,13 +57903,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 168
  },
  {
   "id": "labanimal-m157",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "支原体病原体流行病学的特点是______。",
+  "stem": "支原体病病原体流行病学的特点是____。",
   "options": {
    "A": "各种年龄的大、小鼠均易感，幼龄鼠更易感",
    "B": "患病动物和带菌动物是主要传染源",
@@ -42479,7 +57926,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 169,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42491,13 +57938,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 169
  },
  {
   "id": "labanimal-m158",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "支原体感染动物给实验研究带来影响主要有______。",
+  "stem": "支原体感染动物给实验研究带来的影响主要有____。",
   "options": {
    "A": "动物大量死亡，实验中断",
    "B": "影响生殖产科学方面的研究",
@@ -42513,7 +57960,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 170,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42525,18 +57972,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 170
  },
  {
   "id": "labanimal-m159",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "肺炎克雷伯杆菌病的流行病学的特点是______。",
+  "stem": "肺炎克雷伯杆菌病的流行病学的特点是____。",
   "options": {
    "A": "人不可感染",
    "B": "本病多呈散发或地方性流行，春秋季节发病",
    "C": "克雷伯杆菌存在于土壤、水及农产品中",
-   "D": "动物主要是经呼吸道感染，也有经肠道感"
+   "D": "动物主要是经呼吸道感染，也有经肠道感染"
   },
   "answer": [
    "B",
@@ -42547,7 +57994,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 171,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42559,13 +58006,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 171
  },
  {
   "id": "labanimal-m160",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "肺炎克雷氏杆菌病主要临床症状有______",
+  "stem": "肺炎克雷氏杆菌病的主要临床症状有____",
   "options": {
    "A": "慢性经过性",
    "B": "呼吸道感染为常见",
@@ -42582,7 +58029,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 172,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42594,13 +58041,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 172
  },
  {
   "id": "labanimal-m161",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "志贺氏菌病的流行病学的特点是______。",
+  "stem": "志贺氏菌病的流行病学的特点是____。",
   "options": {
    "A": "对人有致病性",
    "B": "是经消化道感染",
@@ -42616,7 +58063,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 173,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42628,16 +58075,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 173
  },
  {
   "id": "labanimal-m162",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "预防控制结核病的措施有______。",
+  "stem": "预防控制结核病的措施有____。",
   "options": {
    "A": "加强检疫、隔离，防止疾病传入",
-   "B": "每年进行2～4次预防性消毒",
+   "B": "每年进行 2～4 次预防性消毒",
    "C": "定期用结核菌素进行全群检疫",
    "D": "饲喂犬、猫的肉制品应充分煮沸、消毒，牛乳必须巴氏消毒"
   },
@@ -42651,7 +58098,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 174,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42663,18 +58110,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 174
  },
  {
   "id": "labanimal-m163",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "支气管败血波氏杆菌病的致病病原菌包括______。",
+  "stem": "支气管败波氏杆菌病的致病病原菌包括____。",
   "options": {
-   "A": "支气管波氏杆菌病",
+   "A": "支气管波氏杆菌",
    "B": "百日咳波氏杆菌",
    "C": "副百日咳波氏杆菌",
-   "D": "支气管败血波氏杆病"
+   "D": "支气管败血波氏杆菌"
   },
   "answer": [
    "B",
@@ -42685,7 +58132,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 175,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42697,15 +58144,15 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 175
  },
  {
   "id": "labanimal-m164",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "支气管败血波氏杆菌病主要临床症状有______。",
+  "stem": "支气管败血波氏杆菌病的主要临床症状有____。",
   "options": {
-   "A": "豚鼠拒食，伴有进行性体重下降和呼吸团难，导致虚脱和死亡，肺炎",
+   "A": "豚鼠拒食，伴有进行性体重下降和呼吸困难，导致虚脱和死亡，肺炎",
    "B": "非人灵长类患病动物从鼻腔排出粘液性或粘液脓性鼻漏",
    "C": "患病家兔分别为鼻炎型和支气管肺炎型",
    "D": "鼻炎长期不愈，鼻腔流出粘液脓性分泌物"
@@ -42720,7 +58167,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 176,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42732,13 +58179,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 176
  },
  {
   "id": "labanimal-m165",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "支气管败血波氏杆菌病预防控制措施有______。",
+  "stem": "支气管败血波氏杆菌病的预防控制措施有____。",
   "options": {
    "A": "良好的饲养管理",
    "B": "定期进行健康检查",
@@ -42755,7 +58202,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 177,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42767,18 +58214,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 177
  },
  {
   "id": "labanimal-m166",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "棒状杆菌病的流行病学的特点是______。",
+  "stem": "棒状杆菌病的流行病学的特点是____。",
   "options": {
    "A": "呈隐性感染",
    "B": "机体免疫功能降低时，会呈急性爆发",
    "C": "专性感染大、小鼠，不分年龄、性别和品系",
-   "D": "各品种间无的差异"
+   "D": "各品种间无差异"
   },
   "answer": [
    "A",
@@ -42789,7 +58236,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 178,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42801,13 +58248,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 178
  },
  {
   "id": "labanimal-m167",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "棒状杆菌病主要临床症状有______。",
+  "stem": "棒状杆菌病主要临床症状有____。",
   "options": {
    "A": "厌食、衰弱、消瘦、体重减轻",
    "B": "眼和鼻腔流出分泌物、呼吸困难",
@@ -42824,7 +58271,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 179,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42836,13 +58283,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 179
  },
  {
   "id": "labanimal-m168",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "如何预防控制棒状杆菌病______。",
+  "stem": "预防控制棒状杆菌病的措施有____。",
   "options": {
    "A": "对动物进行定期预防治疗",
    "B": "控制动物饲养和实验的环境",
@@ -42858,7 +58305,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 180,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42870,13 +58317,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 180
  },
  {
   "id": "labanimal-m169",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "根据真菌的形态学特点，可将真菌分为两大类，分别是______。",
+  "stem": "根据真菌的形态学特点，可将真菌分为两大类，分别是____。",
   "options": {
    "A": "酵母样真菌",
    "B": "丝状真菌（霉菌）",
@@ -42891,7 +58338,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 181,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42903,13 +58350,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 181
  },
  {
   "id": "labanimal-m170",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物中常见的病原真菌除了条件致病性真菌外，______也是最常见的两类致病性真菌。",
+  "stem": "实验动物中常见的病原真菌除了条件致病性真菌外，____也是最常见的两类致病性真菌。",
   "options": {
    "A": "浅部真菌",
    "B": "酵母样真菌",
@@ -42924,7 +58371,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 182,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42936,13 +58383,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 182
  },
  {
   "id": "labanimal-m171",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "真菌毒素对机体的影响主要是通过______途径实现的。",
+  "stem": "真菌毒素对机体的影响主要是通过____途径实现的。",
   "options": {
    "A": "直接影响",
    "B": "通过污染食物和饲料的间接影响",
@@ -42957,7 +58404,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 183,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -42969,13 +58416,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 183
  },
  {
   "id": "labanimal-m172",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "按照寄生虫对宿主的选择性可以划分为______。",
+  "stem": "按照寄生虫对宿主的选择性可以划分为____。",
   "options": {
    "A": "暂时寄生虫",
    "B": "单宿主寄生虫",
@@ -42990,7 +58437,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 184,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43002,13 +58449,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 184
  },
  {
   "id": "labanimal-m173",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "按照寄生虫对寄生宿主及部位的适应性划分为______。",
+  "stem": "按照寄生虫对寄生宿主及部位的适应性可以划分为____。",
   "options": {
    "A": "固需寄生虫",
    "B": "单宿主寄生虫",
@@ -43023,7 +58470,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 185,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43035,13 +58482,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 185
  },
  {
   "id": "labanimal-m174",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "按照寄生虫寄生时间的长短可以划分为______。",
+  "stem": "按照寄生虫寄生时间的长短可以划分为____。",
   "options": {
    "A": "固需寄生虫",
    "B": "暂时寄生虫",
@@ -43056,7 +58503,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 186,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43068,13 +58515,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 186
  },
  {
   "id": "labanimal-m175",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "按照寄生虫在宿主身体上的寄生部位不同而划分为______。",
+  "stem": "按照寄生虫在宿主身体上的寄生部位不同而划分为____。",
   "options": {
    "A": "体内寄生虫",
    "B": "暂时寄生虫",
@@ -43089,7 +58536,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 187,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43101,13 +58548,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 187
  },
  {
   "id": "labanimal-m176",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "寄生虫的发育过程通常比较复杂，不同的发育阶段寄生于不同的宿主。如果寄生虫的成虫和幼虫分别寄生于不同的宿主，那么我们常常把宿主分为两类______。",
+  "stem": "寄生虫的发育过程通常比较复杂，不同的发育阶段寄生于不同的宿主。如果寄生虫的成虫和幼虫分别寄生于不同的宿主，那么我们常常把宿主分为____。",
   "options": {
    "A": "第一宿主",
    "B": "第二宿主",
@@ -43122,7 +58569,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 188,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43134,13 +58581,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 188
  },
  {
   "id": "labanimal-m177",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物寄生虫感染的来源主要有3个，即中间宿主、______",
+  "stem": "实验动物寄生虫感染的来源主要有 3 个，即中间宿主、____",
   "options": {
    "A": "终末宿主",
    "B": "垫料、水和饲料",
@@ -43155,7 +58602,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 189,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43167,13 +58614,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 189
  },
  {
   "id": "labanimal-m178",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "在实验动物的饲养过程中，对寄生虫的综合防治是极其重要的，其措施主要包括以下三个方面：驱虫以及______。",
+  "stem": "在实验动物的饲养过程中，对寄生虫的综合防治是极其重要的，其措施主要包括以下三个方面：驱虫以及____。",
   "options": {
    "A": "环境卫生",
    "B": "动物饲养方式",
@@ -43188,7 +58635,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 190,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43200,13 +58647,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 190
  },
  {
   "id": "labanimal-m179",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物真菌性疾病主要有两大类______。",
+  "stem": "实验动物真菌性疾病主要有两大类____。",
   "options": {
    "A": "消化道真菌感染",
    "B": "皮肤真菌感染",
@@ -43221,7 +58668,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 191,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43233,13 +58680,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 191
  },
  {
   "id": "labanimal-m180",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物中大鼠、小鼠、豚鼠、兔、沙鼠和灵长类动物感染的真菌主要有______。",
+  "stem": "实验动物中大鼠、小鼠、豚鼠、兔、沙鼠和灵长类动物感染的真菌主要有____。",
   "options": {
    "A": "须发癣",
    "B": "小孢子菌",
@@ -43254,7 +58701,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 192,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43266,13 +58713,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 192
  },
  {
   "id": "labanimal-m181",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "在实验动物组织胞浆菌的诊断中，实验室确诊主要有以下两种方法______。",
+  "stem": "在实验动物组织胞浆菌的诊断中，实验室确诊的方法主要有____。",
   "options": {
    "A": "刮取动物皮屑进行实验室诊断",
    "B": "以临床症状判断",
@@ -43287,7 +58734,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 193,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43299,13 +58746,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 193
  },
  {
   "id": "labanimal-m182",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "啮齿类动物易感寄生虫较多，而且啮齿类动物尤其是______可以作为中间宿主，从而成为传播病原体的主要媒介。",
+  "stem": "啮齿类动物易感寄生虫较多，而且啮齿类动物尤其是____可以作为中间宿主，从而成为传播病原体的主要媒介。",
   "options": {
    "A": "大鼠",
    "B": "兔",
@@ -43320,7 +58767,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 194,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43332,13 +58779,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 194
  },
  {
   "id": "labanimal-m183",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "蠕虫病的诊断手段主要有______。",
+  "stem": "蠕虫病的诊断手段主要有____。",
   "options": {
    "A": "临床症状",
    "B": "生前诊断",
@@ -43353,7 +58800,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 195,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43365,13 +58812,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 195
  },
  {
   "id": "labanimal-m184",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "蠕虫病的诊断主要有生前诊断和死后诊断两大部分，死后诊断主要是通过对动物进行死亡诊断，收集寄生于动物体的蠕虫的数量并观察虫体对宿主寄生部位造成的病理变化，主要手段就是______",
+  "stem": "蠕虫病的诊断主要有生前诊断和死后诊断两大部分，死后诊断主要是通过对动物进行死亡诊断，收集寄生于动物体的蠕虫的数量并观察虫体对宿主寄生部位造成的病理变化，主要手段就是____",
   "options": {
    "A": "虫卵的检查",
    "B": "成虫的检查",
@@ -43386,7 +58833,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 196,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43398,13 +58845,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 196
  },
  {
   "id": "labanimal-m185",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物血液内的寄生性原虫主要有伊氏锥虫以及______。",
+  "stem": "实验动物血液内的寄生性原虫主要有伊氏锥虫以及____。",
   "options": {
    "A": "焦虫",
    "B": "住白细胞虫",
@@ -43419,7 +58866,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 197,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43431,13 +58878,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 197
  },
  {
   "id": "labanimal-m186",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物粪便内的原虫的病原学检查，主要是对______的检查。",
+  "stem": "实验动物粪便内的原虫的病原学检查，主要是对____的检查。",
   "options": {
    "A": "卡氏肺囊虫",
    "B": "球虫卵囊",
@@ -43452,7 +58899,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 198,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43464,13 +58911,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 198
  },
  {
   "id": "labanimal-m187",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "弓形虫病的传染源主要有______。",
+  "stem": "弓形虫病的传染源主要有____。",
   "options": {
    "A": "患病动物",
    "B": "正常动物",
@@ -43485,7 +58932,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 199,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43497,13 +58944,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 199
  },
  {
   "id": "labanimal-m188",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物中以______对弓形虫最为敏感，豚鼠、兔也能人工感染。此病主要经口、胎盘、皮肤、粘膜感染。秋冬季和早春此病易发。",
+  "stem": "实验动物中以____对弓形虫最为敏感，豚鼠、兔也能人工感染。此病主要经口、胎盘、皮肤、粘膜感染。秋冬季和早春此病易发。",
   "options": {
    "A": "小鼠",
    "B": "大鼠",
@@ -43518,7 +58965,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 200,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43530,13 +58977,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 200
  },
  {
   "id": "labanimal-m189",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "弓形虫病的诊断方法主要有______。",
+  "stem": "弓形虫病的诊断方法主要有____。",
   "options": {
    "A": "临床症状诊断",
    "B": "流行病学诊断",
@@ -43551,7 +58998,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 201,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43563,13 +59010,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 201
  },
  {
   "id": "labanimal-m190",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "弓形虫病的预防主要是着眼于防止实验动物的饲料、饮水被猫粪便污染，消灭野鼠。为避免人体感染，接触实验动物后要清洗消毒，儿童不要与猫狗玩耍，孕妇更不要与猫接触。治疗可用______合用，效果较好。",
+  "stem": "弓形虫病的预防主要是着眼于防止实验动物的饲料、饮水被猫粪便污染，消灭野鼠。为避免人体感染，接触实验动物后要清洗消毒，儿童不要与猫狗玩耍，孕妇更不要与猫接触。治疗可用____合用，效果较好。",
   "options": {
    "A": "广谱抗生素",
    "B": "磺胺类药物",
@@ -43584,7 +59031,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 202,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43596,13 +59043,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 202
  },
  {
   "id": "labanimal-m191",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "根据兔球虫病的临床症状，可将球虫病分为两大类型______",
+  "stem": "根据兔球虫病的临床症状，可将球虫病分为两大类型____",
   "options": {
    "A": "肠球虫病",
    "B": "肺球虫病",
@@ -43617,7 +59064,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 203,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43629,13 +59076,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 203
  },
  {
   "id": "labanimal-m192",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常见的体外寄生虫主要包括螨、______等几大类型。",
+  "stem": "常见的体外寄生虫主要包括螨、____等几大类型。",
   "options": {
    "A": "焦虫",
    "B": "蚤",
@@ -43650,7 +59097,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 204,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43662,13 +59109,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 204
  },
  {
   "id": "labanimal-m193",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物感染体外寄生虫后，常常会引起实验动物皮炎、脱毛、剧痒、囊肿、瘦弱、______。",
+  "stem": "实验动物感染体外寄生虫后，常常会引起实验动物皮炎、脱毛、剧痒、囊肿、瘦弱、____。",
   "options": {
    "A": "贫血",
    "B": "死亡",
@@ -43683,7 +59130,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 205,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43695,13 +59142,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 205
  },
  {
   "id": "labanimal-m194",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物螨病主要发生在冬季和秋末夏初，健康动物可通过______而感染，饲养员也可起到传播作用。",
+  "stem": "实验动物螨病主要发生在冬季和秋末夏初，健康动物可通过____而感染，饲养员也可起到传播作用。",
   "options": {
    "A": "接触正常动物",
    "B": "接触患病动物",
@@ -43716,7 +59163,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 206,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43728,13 +59175,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 206
  },
  {
   "id": "labanimal-m195",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "疥螨寄生于______。",
+  "stem": "疥螨寄生于____。",
   "options": {
    "A": "皮下",
    "B": "皮肤表面",
@@ -43749,7 +59196,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 207,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43761,13 +59208,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 207
  },
  {
   "id": "labanimal-m196",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "痒螨寄生于______。",
+  "stem": "痒螨寄生于____。",
   "options": {
    "A": "皮下",
    "B": "皮肤表面",
@@ -43782,7 +59229,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 208,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43794,13 +59241,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 208
  },
  {
   "id": "labanimal-m197",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物感染螨病的特征性症状主要有皮肤发炎以及______。",
+  "stem": "实验动物感染螨病的特征性症状主要有皮肤发炎以及____。",
   "options": {
    "A": "体重骤降",
    "B": "剧痒",
@@ -43815,7 +59262,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 209,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43827,13 +59274,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 209
  },
  {
   "id": "labanimal-m198",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "血液寄生虫的易感动物主要有______。",
+  "stem": "血液寄生虫的易感动物主要有____。",
   "options": {
    "A": "犬",
    "B": "啮齿类动物",
@@ -43848,7 +59295,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 210,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43860,13 +59307,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 210
  },
  {
   "id": "labanimal-m199",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常见的实验动物血液寄生虫病主要有______。",
+  "stem": "常见的实验动物血液寄生虫病主要有____。",
   "options": {
    "A": "蛲虫病",
    "B": "钩口线虫病",
@@ -43881,7 +59328,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 211,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43893,13 +59340,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 211
  },
  {
   "id": "labanimal-m200",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物寄生虫的控制重在预防，加强日常卫生管理水平，______等都是行之有效的方法。",
+  "stem": "实验动物寄生虫的控制重在预防，加强日常卫生管理水平，____等都是行之有效的方法。",
   "options": {
    "A": "消除传染源",
    "B": "对所有动物进行免疫",
@@ -43914,7 +59361,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 212,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43926,18 +59373,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 212
  },
  {
   "id": "labanimal-m201",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "关于染色标记法，错误的是 ______。",
+  "stem": "关于染色标记法，错误的是____。",
   "options": {
-   "A": "单一颜色可标记1－10号",
-   "B": "两种颜色只可编到20号",
-   "C": "三种颜色只可编到30号",
-   "D": "四种颜色可编到40号"
+   "A": "单一颜色可标记 1－10 号",
+   "B": "两种颜色只可编到 20 号",
+   "C": "三种颜色只可编到 30 号",
+   "D": "四种颜色可编到 40 号"
   },
   "answer": [
    "B",
@@ -43948,7 +59395,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 213,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43960,13 +59407,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 213
  },
  {
   "id": "labanimal-m202",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物常用编号方法 ______。",
+  "stem": "实验动物常用编号方法____。",
   "options": {
    "A": "染色法",
    "B": "耳缘剪孔法",
@@ -43982,7 +59429,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 214,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -43994,13 +59441,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 214
  },
  {
   "id": "labanimal-m203",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "去除动物被毛的方法有 ______。",
+  "stem": "去除动物被毛的方法有____。",
   "options": {
    "A": "烙印法",
    "B": "拔毛法",
@@ -44016,7 +59463,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 215,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44028,18 +59475,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 215
  },
  {
   "id": "labanimal-m204",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "有关动物被毛的去除正确的是 ______。",
+  "stem": "有关动物被毛的去除正确的是____。",
   "options": {
    "A": "拔毛法用于慢性实验",
    "B": "大动物慢性手术时常用剃毛法",
    "C": "剪毛法是急性实验中常用的方法",
-   "D": "脱毛法所用的脱毛剂是0.9%氯化钠"
+   "D": "脱毛法所用的脱毛剂是 0.9%氯化钠"
   },
   "answer": [
    "B",
@@ -44049,7 +59496,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 216,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44061,13 +59508,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 216
  },
  {
   "id": "labanimal-m205",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "腹腔和静脉给药麻醉法常用麻醉药是 ______。",
+  "stem": "腹腔和静脉给药麻醉法常用麻醉药是____。",
   "options": {
    "A": "戊巴比妥钠、硫喷妥钠",
    "B": "安定",
@@ -44083,7 +59530,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 217,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44095,13 +59542,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 217
  },
  {
   "id": "labanimal-m206",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "有关口服给药法正确的是 ______。",
+  "stem": "有关口服给药法正确的是____。",
   "options": {
    "A": "药物混入饲料或饮水中让动物自由摄取",
    "B": "可以采用将药物掺入肉里给犬口服",
@@ -44116,7 +59563,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 218,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44128,13 +59575,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 218
  },
  {
   "id": "labanimal-m207",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常采用前肢皮下头静脉或后肢外侧小隐静脉注射的动物 ______。",
+  "stem": "常采用前肢皮下头静脉或后肢外侧小隐静脉注射的动物____。",
   "options": {
    "A": "豚鼠",
    "B": "大鼠",
@@ -44149,7 +59596,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 219,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44161,13 +59608,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 219
  },
  {
   "id": "labanimal-m208",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "豚鼠的静脉注射一般采用部位 ______。",
+  "stem": "豚鼠的静脉注射一般采用部位____。",
   "options": {
    "A": "尾静脉",
    "B": "耳缘静脉",
@@ -44183,7 +59630,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 220,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44195,13 +59642,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 220
  },
  {
   "id": "labanimal-m209",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猪的静脉注射常采用 ______。",
+  "stem": "猪的静脉注射常采用____。",
   "options": {
    "A": "耳静脉注射",
    "B": "颈静脉注射",
@@ -44216,7 +59663,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 221,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44228,13 +59675,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 221
  },
  {
   "id": "labanimal-m210",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "动物实验中，采用的注射方法有 ______。",
+  "stem": "动物实验中，采用的注射方法有____。",
   "options": {
    "A": "皮内、皮下注射",
    "B": "肌肉静脉注射",
@@ -44251,7 +59698,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 222,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44263,13 +59710,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 222
  },
  {
   "id": "labanimal-m211",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "大鼠、小鼠和豚鼠皮下注射部位 ______。",
+  "stem": "大鼠、小鼠和豚鼠皮下注射部位____。",
   "options": {
    "A": "耳根部",
    "B": "颈后肩胛间",
@@ -44284,7 +59731,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 223,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44296,13 +59743,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 223
  },
  {
   "id": "labanimal-m212",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "家兔皮下注射部位通常为 ______。",
+  "stem": "家兔皮下注射部位通常为____。",
   "options": {
    "A": "背部",
    "B": "大腿外侧",
@@ -44317,7 +59764,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 224,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44329,13 +59776,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 224
  },
  {
   "id": "labanimal-m213",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "皮内注射应 ______。",
+  "stem": "皮内注射应____。",
   "options": {
    "A": "注射部位脱毛、消毒",
    "B": "用左手拇指轻轻提起动物皮肤",
@@ -44350,7 +59797,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 225,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44362,13 +59809,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 225
  },
  {
   "id": "labanimal-m214",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "家兔肌肉注射部位 ______。",
+  "stem": "家兔肌肉注射部位____。",
   "options": {
    "A": "臀部肌肉",
    "B": "腰椎旁肌肉",
@@ -44384,7 +59831,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 226,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44396,13 +59843,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 226
  },
  {
   "id": "labanimal-m215",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "小鼠和大鼠采血方法 ______。",
+  "stem": "小鼠和大鼠采血方法____。",
   "options": {
    "A": "剪尾采血",
    "B": "眼眶后静脉丛采血",
@@ -44419,7 +59866,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 227,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44431,18 +59878,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 227
  },
  {
   "id": "labanimal-m216",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "剪尾采血描述正确的 ______。",
+  "stem": "剪尾采血描述正确的____。",
   "options": {
-   "A": "小鼠剪去尾尖1－2mm",
-   "B": "小鼠每次可取血0.1ml",
-   "C": "大鼠剪去尾尖3－5mm",
-   "D": "大鼠每次可取血2ml"
+   "A": "小鼠剪去尾尖 1－2mm",
+   "B": "小鼠每次可取血 0.1ml",
+   "C": "大鼠剪去尾尖 3－5mm",
+   "D": "大鼠每次可取血 2ml"
   },
   "answer": [
    "A",
@@ -44453,7 +59900,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 228,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44465,18 +59912,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 228
  },
  {
   "id": "labanimal-m217",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "眼眶后静脉丛采血 ______。",
+  "stem": "眼眶后静脉丛采血____。",
   "options": {
-   "A": "小鼠一次可采血0.2－0.3ml",
+   "A": "小鼠一次可采血 0.2—0.3ml",
    "B": "垂直从内眼角刺入",
    "C": "短期内可重复采血",
-   "D": "大鼠一次可采血0.5ml"
+   "D": "大鼠一次可采血 0.5ml"
   },
   "answer": [
    "A",
@@ -44487,7 +59934,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 229,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44499,13 +59946,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 229
  },
  {
   "id": "labanimal-m218",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "犬最常用的采血法是 ______。",
+  "stem": "犬最常用的采血法是____。",
   "options": {
    "A": "心脏采血",
    "B": "颈静脉采血",
@@ -44520,7 +59967,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 230,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44532,13 +59979,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 230
  },
  {
   "id": "labanimal-m219",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "猴采血可以 ______。",
+  "stem": "猴采血可以____。",
   "options": {
    "A": "毛细血管采血、静脉采血",
    "B": "毛细血管采血可在猴拇指、足跟等处",
@@ -44555,7 +60002,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 231,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44567,13 +60014,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 231
  },
  {
   "id": "labanimal-m220",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常用实验动物集尿法有 ______。",
+  "stem": "常用实验动物集尿法有____。",
   "options": {
    "A": "膀胱穿刺法",
    "B": "代谢笼法",
@@ -44589,7 +60036,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 232,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44601,13 +60048,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 232
  },
  {
   "id": "labanimal-m221",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "动物安乐死的原则有 ______。",
+  "stem": "动物安乐死的原则有____。",
   "options": {
    "A": "尽量减少动物痛苦",
    "B": "方法容易操作",
@@ -44624,7 +60071,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 233,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44636,13 +60083,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 233
  },
  {
   "id": "labanimal-m222",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "处死实验动物的常用方法有 ______。",
+  "stem": "处死实验动物的常用方法有____。",
   "options": {
    "A": "化学药物致死法",
    "B": "断头法",
@@ -44658,7 +60105,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 234,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44670,13 +60117,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 234
  },
  {
   "id": "labanimal-m223",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "肿瘤研究动物品系的选择应注意哪几点？ ______",
+  "stem": "肿瘤研究动物品系的选择应注意哪几点？____",
   "options": {
    "A": "高癌系",
    "B": "低癌系",
@@ -44692,7 +60139,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 235,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44704,29 +60151,30 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 235
  },
  {
   "id": "labanimal-m224",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物的哪些指标会发生昼夜节律性变化 ______。",
+  "stem": "实验动物的哪些指标会发生昼夜节律性变化____。",
   "options": {
    "A": "体温",
    "B": "血糖",
    "C": "基础代谢率",
-   "D": "光照"
+   "D": "激素的分泌"
   },
   "answer": [
    "A",
    "B",
-   "C"
+   "C",
+   "D"
   ],
   "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 236,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44738,13 +60186,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 236
  },
  {
   "id": "labanimal-m225",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "动物实验用药的影响因素 ______。",
+  "stem": "动物实验用药的影响因素____。",
   "options": {
    "A": "给药途径",
    "B": "制剂",
@@ -44761,7 +60209,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 237,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44773,13 +60221,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 237
  },
  {
   "id": "labanimal-m226",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "动物实验中，对照的方法有 ______。",
+  "stem": "动物实验中，对照的方法有____。",
   "options": {
    "A": "空白对照、实验对照",
    "B": "标准对照、配对对照",
@@ -44796,7 +60244,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 238,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44808,13 +60256,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 238
  },
  {
   "id": "labanimal-m227",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列影响动物实验结果的因素哪些属于实验技术方面的因素 ______。",
+  "stem": "下列影响动物实验结果的因素哪些属于实验技术方面的因素____。",
   "options": {
    "A": "温、湿度",
    "B": "动物选择",
@@ -44830,7 +60278,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 239,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44842,13 +60290,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 239
  },
  {
   "id": "labanimal-m228",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "如无特殊要求，选择动物应剔除 ______。",
+  "stem": "如无特殊要求，选择动物应剔除____。",
   "options": {
    "A": "怀孕",
    "B": "哺乳",
@@ -44864,7 +60312,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 240,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44876,13 +60324,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 240
  },
  {
   "id": "labanimal-m229",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "会影响实验结果的环境条件 ______。",
+  "stem": "会影响实验结果的环境条件____。",
   "options": {
    "A": "寒冷、炎热",
    "B": "光照",
@@ -44899,7 +60347,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 241,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44911,13 +60359,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 241
  },
  {
   "id": "labanimal-m230",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "尿液是高渗的动物生活在 ______。",
+  "stem": "尿液是高渗的动物生活在____。",
   "options": {
    "A": "淡水中",
    "B": "海水中",
@@ -44932,7 +60380,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 242,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44944,13 +60392,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 242
  },
  {
   "id": "labanimal-m231",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "草食类动物尿液 ______。",
+  "stem": "草食类动物尿液____。",
   "options": {
    "A": "酸性",
    "B": "特殊的臭味",
@@ -44965,7 +60413,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 243,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -44977,13 +60425,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 243
  },
  {
   "id": "labanimal-m232",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "肉食类动物尿液 ______。",
+  "stem": "肉食类动物尿液____。",
   "options": {
    "A": "酸性",
    "B": "特殊的臭味",
@@ -44998,7 +60446,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 244,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45010,13 +60458,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 244
  },
  {
   "id": "labanimal-m233",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列哪些实验适宜用犬 ______。",
+  "stem": "下列哪些实验适宜用犬____。",
   "options": {
    "A": "条件反射实验",
    "B": "眼和血管刺激试验",
@@ -45032,7 +60480,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 245,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45044,13 +60492,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 245
  },
  {
   "id": "labanimal-m234",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "适宜进行外周微循环观察的实验动物及部位是 ______。",
+  "stem": "适宜进行外周微循环观察的实验动物及部位是____。",
   "options": {
    "A": "小鼠耳廓",
    "B": "金黄地鼠颊囊",
@@ -45066,7 +60514,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 246,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45078,13 +60526,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 246
  },
  {
   "id": "labanimal-m235",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "有关小鼠的描述正确的是 ______。",
+  "stem": "有关小鼠的描述正确的是____。",
   "options": {
    "A": "体型小",
    "B": "易激怒",
@@ -45100,7 +60548,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 247,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45112,13 +60560,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 247
  },
  {
   "id": "labanimal-m236",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "自身不能合成维生素C的实验动物是 ______。",
+  "stem": "自身不能合成维生素 C 的实验动物是____。",
   "options": {
    "A": "兔",
    "B": "豚鼠",
@@ -45133,7 +60581,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 248,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45145,13 +60593,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 248
  },
  {
   "id": "labanimal-m237",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列描述正确的是 ______。",
+  "stem": "下列描述正确的是____。",
   "options": {
    "A": "豚鼠对人型结核杆菌高度易感",
    "B": "豚鼠的腹腔是一个天然滤器，有很强的抗微生物感染能力",
@@ -45167,7 +60615,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 249,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45179,13 +60627,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 249
  },
  {
   "id": "labanimal-m238",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "典型的刺激性排卵动物是 ______。",
+  "stem": "典型的刺激性排卵动物是____。",
   "options": {
    "A": "鼠",
    "B": "犬",
@@ -45200,7 +60648,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 250,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45212,13 +60660,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 250
  },
  {
   "id": "labanimal-m239",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "对吗啡产生中枢抑制的动物是 ______。",
+  "stem": "对吗啡产生中枢抑制的动物是____。",
   "options": {
    "A": "家犬",
    "B": "兔",
@@ -45235,7 +60683,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 251,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45247,13 +60695,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 251
  },
  {
   "id": "labanimal-m240",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "对吗啡产生中枢兴奋的动物是 ______。",
+  "stem": "对吗啡产生中枢兴奋的动物是____。",
   "options": {
    "A": "猫",
    "B": "兔",
@@ -45268,7 +60716,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 252,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45280,13 +60728,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 252
  },
  {
   "id": "labanimal-m241",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "适宜选用封闭群动物的实验是 ______。",
+  "stem": "适宜选用封闭群动物的实验是____。",
   "options": {
    "A": "人类遗传研究",
    "B": "药物筛选",
@@ -45302,7 +60750,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 253,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45314,13 +60762,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 253
  },
  {
   "id": "labanimal-m242",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "科学研究中选用近交系大鼠和小鼠是由于 ______。",
+  "stem": "科学研究中选用近交系大鼠和小鼠是由于____。",
   "options": {
    "A": "实验结果的准确性",
    "B": "实验结果的重复性",
@@ -45336,7 +60784,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 254,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45348,16 +60796,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 254
  },
  {
   "id": "labanimal-m243",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "裸鼠的特征有 ______。",
+  "stem": "裸鼠的特征有____。",
   "options": {
    "A": "全身无毛",
-   "B": "先天性无胸腺、T淋巴细胞缺失",
+   "B": "先天性无胸腺、T 淋巴细胞缺失",
    "C": "细胞免疫机能缺陷",
    "D": "对异体移植物几乎无免疫排斥反应"
   },
@@ -45371,7 +60819,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 255,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45383,13 +60831,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 255
  },
  {
   "id": "labanimal-m244",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "作药物动力学参数测定时选用动物是 ______。",
+  "stem": "作药物动力学参数测定时选用动物是____。",
   "options": {
    "A": "小鼠",
    "B": "大鼠",
@@ -45404,7 +60852,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 256,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45416,13 +60864,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 256
  },
  {
   "id": "labanimal-m245",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "作药物分布实验时，选用 ______较好。",
+  "stem": "作药物分布实验时，选用____较好。",
   "options": {
    "A": "小鼠",
    "B": "大鼠",
@@ -45437,7 +60885,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 257,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45449,13 +60897,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 257
  },
  {
   "id": "labanimal-m246",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "一般药理研究常选用的动物是 ______。",
+  "stem": "一般药理研究常选用的动物是____。",
   "options": {
    "A": "小鼠",
    "B": "大鼠",
@@ -45472,7 +60920,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 258,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45484,13 +60932,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 258
  },
  {
   "id": "labanimal-m247",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "一般药理实验，观察循环和呼吸系统指标时常用 ______。",
+  "stem": "一般药理实验，观察循环和呼吸系统指标时常用____。",
   "options": {
    "A": "犬",
    "B": "大鼠",
@@ -45505,7 +60953,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 259,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45517,13 +60965,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 259
  },
  {
   "id": "labanimal-m248",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "一般药理实验，观察循环和呼吸系统时一般不宜用 ______。",
+  "stem": "一般药理实验，观察循环和呼吸系统时一般不宜用____。",
   "options": {
    "A": "犬",
    "B": "大鼠",
@@ -45538,7 +60986,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 260,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45550,13 +60998,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 260
  },
  {
   "id": "labanimal-m249",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "促智药研究一般使用动物是 ______。",
+  "stem": "促智药研究一般使用动物是____",
   "options": {
    "A": "健康成年小鼠",
    "B": "健康成年大鼠",
@@ -45571,7 +61019,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 261,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45583,13 +61031,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 261
  },
  {
   "id": "labanimal-m250",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "镇痛药研究一般选用 ______。",
+  "stem": "镇痛药研究一般选用____。",
   "options": {
    "A": "雌性",
    "B": "健康成年雄性小鼠",
@@ -45604,7 +61052,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 262,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45616,13 +61064,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 262
  },
  {
   "id": "labanimal-m251",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "镇咳药筛选的动物首选豚鼠，理由是 ______。",
+  "stem": "镇咳药筛选的动物首选豚鼠，理由是____。",
   "options": {
    "A": "对化学刺激很敏感",
    "B": "对机械刺激很敏感",
@@ -45638,7 +61086,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 263,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45650,13 +61098,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 263
  },
  {
   "id": "labanimal-m252",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常用实验动物中，有呕吐反射的是 ______。",
+  "stem": "常用实验动物中，有呕吐反射的是____。",
   "options": {
    "A": "犬",
    "B": "猴",
@@ -45672,7 +61120,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 264,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45684,13 +61132,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 264
  },
  {
   "id": "labanimal-m253",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常用实验动物中，无呕吐反射的是 ______。",
+  "stem": "常用实验动物中，无呕吐反射的是____。",
   "options": {
    "A": "兔",
    "B": "豚鼠",
@@ -45706,7 +61154,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 265,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45718,13 +61166,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 265
  },
  {
   "id": "labanimal-m254",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "利尿药物或抗利尿药物的研究一般选用动物是 ______。",
+  "stem": "利尿药物或抗利尿药物的研究一般选用动物是____。",
   "options": {
    "A": "小鼠",
    "B": "大鼠",
@@ -45739,7 +61187,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 266,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45751,13 +61199,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 266
  },
  {
   "id": "labanimal-m255",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "适合用于药物对循环系统作用机制分析的动物是 ______。",
+  "stem": "适合用于药物对循环系统作用机制分析的动物是____。",
   "options": {
    "A": "兔",
    "B": "猫",
@@ -45772,7 +61220,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 267,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45784,18 +61232,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 267
  },
  {
   "id": "labanimal-m256",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "对封闭群大小鼠而言，正确的是 ______。",
+  "stem": "对封闭群大小鼠而言，正确的是____。",
   "options": {
    "A": "就整体而言，遗传特性保持相对稳定性",
    "B": "群内个体具有一定杂合性",
    "C": "动物实验中接近自然种属的反应特点",
-   "D": "一般不选做药物的LD50实验"
+   "D": "一般不选做药物的 LD50 实验"
   },
   "answer": [
    "A",
@@ -45806,7 +61254,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 268,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45818,13 +61266,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 268
  },
  {
   "id": "labanimal-m257",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "不行使麻醉的状态下，切割树鼩的皮肤、肌肉、硬脑膜时的表现 _____。",
+  "stem": "不行使麻醉的状态下，切割树鼩的皮肤、肌肉、硬脑膜时的表现____。",
   "options": {
    "A": "不耐受疼痛",
    "B": "大量流涎",
@@ -45840,7 +61288,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 269,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45852,13 +61300,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 269
  },
  {
   "id": "labanimal-m258",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "生殖毒性试验包括 ______。",
+  "stem": "生殖毒性试验包括____。",
   "options": {
    "A": "一般生殖毒性试验",
    "B": "致畸敏感期毒性试验",
@@ -45874,7 +61322,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 270,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45886,13 +61334,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 270
  },
  {
   "id": "labanimal-m259",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "一般生殖毒性试验的观察内容有 ______。",
+  "stem": "一般生殖毒性试验的观察内容有____",
   "options": {
    "A": "雄性的特征和生育力",
    "B": "雌性的交配力及受孕率",
@@ -45909,7 +61357,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 271,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45921,13 +61369,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 271
  },
  {
   "id": "labanimal-m260",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "致畸敏感期毒性试验主要观察 ______。",
+  "stem": "致畸敏感期毒性试验主要观察____。",
   "options": {
    "A": "雌性的交配能力",
    "B": "黄体数、吸收胎数",
@@ -45943,7 +61391,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 272,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45955,13 +61403,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 272
  },
  {
   "id": "labanimal-m261",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "围产期毒性试验的主要目的是观察 ______。",
+  "stem": "围产期毒性试验的主要目的是观察____。",
   "options": {
    "A": "分娩期的长短",
    "B": "子代的生存、生长、发育及行为",
@@ -45977,7 +61425,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 273,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -45989,13 +61437,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 273
  },
  {
   "id": "labanimal-m262",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "长期毒性试验的目的是 ______。",
+  "stem": "长期毒性试验的目的是____。",
   "options": {
    "A": "观察由于蓄积对机体产生的毒性反应及严重程度",
    "B": "提供毒性反应的靶器官及其损害是否可逆",
@@ -46012,7 +61460,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 274,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46024,13 +61472,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 274
  },
  {
   "id": "labanimal-m263",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物选择的基本原则是 ______。",
+  "stem": "实验动物选择的基本原则是____。",
   "options": {
    "A": "尽量选择研究对象的功能、代谢、结构及疾病性质与人类相似的动物",
    "B": "选用解剖、生理特点符合实验目的要求的实验动物",
@@ -46047,7 +61495,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 275,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46059,13 +61507,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 275
  },
  {
   "id": "labanimal-m264",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "皮肤病学研究中适宜选用的实验动物 ______。",
+  "stem": "皮肤病学研究中适宜选用的实验动物____。",
   "options": {
    "A": "裸鼠",
    "B": "近交系小鼠",
@@ -46081,7 +61529,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 276,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46093,13 +61541,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 276
  },
  {
   "id": "labanimal-m265",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "建立人类疾病动物模型主要作用和意义 ______。",
+  "stem": "建立人类疾病动物模型主要作用和意义____。",
   "options": {
    "A": "避免人体实验造成的伤害",
    "B": "应用动物模型可研究平时不易见到的疾病",
@@ -46116,7 +61564,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 277,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46128,13 +61576,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 277
  },
  {
   "id": "labanimal-m266",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "动物模型设计应遵循的基本原则：_____  。",
+  "stem": "动物模型设计应遵循的基本原则：____。",
   "options": {
    "A": "相似性、重复性",
    "B": "可靠性",
@@ -46151,7 +61599,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 278,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46163,13 +61611,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 278
  },
  {
   "id": "labanimal-m267",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "保证人类疾病动物模型重复性的措施 ______。",
+  "stem": "保证人类疾病动物模型重复性的措施____。",
   "options": {
    "A": "尽量选用标准化实验动物",
    "B": "在标准化动物实验设施内完成动物模型复制工作",
@@ -46185,7 +61633,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 279,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46197,13 +61645,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 279
  },
  {
   "id": "labanimal-m268",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "属于按产生原因分类的动物模型是 ______。",
+  "stem": "属于按产生原因分类的动物模型是____。",
   "options": {
    "A": "诱发性动物模型",
    "B": "自发性动物模型",
@@ -46219,7 +61667,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 280,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46231,13 +61679,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 280
  },
  {
   "id": "labanimal-m269",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "属诱发性动物模型的是 ______。",
+  "stem": "属诱发性动物模型的是____。",
   "options": {
    "A": "物理因素诱发动物模型",
    "B": "化学因素诱发动物模型",
@@ -46254,7 +61702,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 281,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46266,13 +61714,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 281
  },
  {
   "id": "labanimal-m270",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "诱发性动物模型的优点 ______。",
+  "stem": "诱发性动物模型的优点____。",
   "options": {
    "A": "简单、方便",
    "B": "有些人类疾病不能用人工方法诱发动物疾病模型",
@@ -46288,7 +61736,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 282,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46300,13 +61748,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 282
  },
  {
   "id": "labanimal-m271",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "自发性动物模型的优点 ______。",
+  "stem": "自发性动物模型的优点____。",
   "options": {
    "A": "种类多",
    "B": "疾病的发生排除了人为的因素",
@@ -46322,7 +61770,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 283,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46334,13 +61782,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 283
  },
  {
   "id": "labanimal-m272",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "影响动物模型质量的因素有 ______。",
+  "stem": "影响动物模型质量的因素有____。",
   "options": {
    "A": "致模因素",
    "B": "动物因素",
@@ -46357,7 +61805,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 284,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46369,13 +61817,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 284
  },
  {
   "id": "labanimal-m273",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "根据中医症候分类动物模型有 ______。",
+  "stem": "根据中医症候分类动物模型有____。",
   "options": {
    "A": "阴虚动物模型",
    "B": "血虚动物模型",
@@ -46391,7 +61839,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 285,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46403,13 +61851,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 285
  },
  {
   "id": "labanimal-m274",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "属于中药理论分类的动物模型 ______。",
+  "stem": "属于中药理论分类的动物模型____。",
   "options": {
    "A": "血虚动物模型",
    "B": "泻下药动物模型",
@@ -46425,7 +61873,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 286,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46437,17 +61885,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 286
  },
  {
   "id": "labanimal-m275",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "属于T淋巴细胞功能缺陷动物是 ______。",
+  "stem": "属于 T 淋巴细胞功能缺陷动物是____。",
   "options": {
    "A": "裸小鼠",
-   "B": "Beige小鼠",
-   "C": "Beagle犬",
+   "B": "Beige 小鼠",
+   "C": "Beagle 犬",
    "D": "裸大鼠"
   },
   "answer": [
@@ -46458,7 +61906,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 287,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46470,18 +61918,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 287
  },
  {
   "id": "labanimal-m276",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "先天性免疫缺陷动物包括 ______。",
+  "stem": "先天性免疫缺陷动物包括____。",
   "options": {
    "A": "裸鼠",
-   "B": "CBA/N小鼠",
-   "C": "AIDS小鼠",
-   "D": "SCID小鼠"
+   "B": "CBA/N 小鼠",
+   "C": "AIDS 小鼠",
+   "D": "SCID 小鼠"
   },
   "answer": [
    "A",
@@ -46492,7 +61940,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 288,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46504,18 +61952,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 288
  },
  {
   "id": "labanimal-m277",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "属于联合免疫缺陷动物的是 ______。",
+  "stem": "属于联合免疫缺陷动物的是____。",
   "options": {
-   "A": "SCID小鼠",
-   "B": "T.NK细胞缺陷小鼠",
-   "C": "CBA/N小鼠",
-   "D": "T."
+   "A": "SCID 小鼠",
+   "B": "T.NK 细胞缺陷小鼠",
+   "C": "CBA/N 小鼠",
+   "D": "T.B.NK 三联免疫缺陷小鼠"
   },
   "answer": [
    "A",
@@ -46526,7 +61974,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 289,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46538,13 +61986,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 289
  },
  {
   "id": "labanimal-m278",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "相对裸小鼠而言，用裸大鼠用于人体肿瘤的移植的研究，是因为 ______。",
+  "stem": "相对裸小鼠而言，用裸大鼠用于人体肿瘤的移植的研究，是因为____。",
   "options": {
    "A": "体形大",
    "B": "提供足够的血样",
@@ -46561,7 +62009,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 290,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46573,13 +62021,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 290
  },
  {
   "id": "labanimal-m279",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "诱发性动物肿瘤的诱发方式有 ______。",
+  "stem": "诱发性动物肿瘤的诱发方式有____。",
   "options": {
    "A": "物理性诱发",
    "B": "原位诱发",
@@ -46594,7 +62042,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 291,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46606,13 +62054,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 291
  },
  {
   "id": "labanimal-m280",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列叙述正确的是 ______。",
+  "stem": "下列叙述正确的是____。",
   "options": {
    "A": "自发性肿瘤更接近人发病情况",
    "B": "大部分自发性肿瘤动物模型通过人为定向培养而成",
@@ -46628,7 +62076,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 292,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46640,13 +62088,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 292
  },
  {
   "id": "labanimal-m281",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "被公认为的模式动物有 ______。",
+  "stem": "被公认的模式动物有____。",
   "options": {
    "A": "兔",
    "B": "果蝇",
@@ -46662,7 +62110,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 293,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46674,13 +62122,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 293
  },
  {
   "id": "labanimal-m282",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "获得遗传工程动物模型的基本技术手段 ______。",
+  "stem": "获得遗传工程动物模型的基本技术手段____。",
   "options": {
    "A": "显微注射转基因技术",
    "B": "基因定位突变技术",
@@ -46690,13 +62138,14 @@ window.QUIZ_DATA = [
   "answer": [
    "A",
    "B",
-   "C"
+   "C",
+   "D"
   ],
   "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 294,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46708,13 +62157,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 294
  },
  {
   "id": "labanimal-m283",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "转基因动物在医学研究中主要有哪些方面的应用 ______。",
+  "stem": "转基因动物在医学研究中主要有哪些方面的应用____。",
   "options": {
    "A": "在免疫学研究中的应用",
    "B": "在病毒性疾病研究中的应用",
@@ -46731,7 +62180,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 295,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46743,13 +62192,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 295
  },
  {
   "id": "labanimal-m284",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物科学的重要性可概括 为_。",
+  "stem": "实验动物科学的重要性可概括为____。",
   "options": {
    "A": "是现代科学技术的重要组成部分",
    "B": "是生命科学的基础和条件",
@@ -46766,7 +62215,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 296,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46778,13 +62227,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 296
  },
  {
   "id": "labanimal-m286",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列哪些是由国家科技部颁布的有关实验动物管理的政策法规",
+  "stem": "下列哪些是由国家科技部颁布的有关实验动物管理的政策法规____。",
   "options": {
    "A": "《实验动物管理条例》",
    "B": "《实验动物质量管理办法》",
@@ -46800,7 +62249,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 298,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46812,13 +62261,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 298
  },
  {
   "id": "labanimal-m287",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "目前，我国己设立的国家实验动物质量检测中心 有_。",
+  "stem": "目前，我国已设立的国家实验动物质量检测中心有____。",
   "options": {
    "A": "中国药品生物制品检定所",
    "B": "中国医学科学院实验动物研究所",
@@ -46835,7 +62284,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 299,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46847,13 +62296,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 299
  },
  {
   "id": "labanimal-m288",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "国家实验动物种子中心的主要任务 是_。",
+  "stem": "国家实验动物种子中心的主要任务是____。",
   "options": {
    "A": "引进、收集和保存实验动物品种、品系",
    "B": "研究实验动物保种新技术",
@@ -46870,7 +62319,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 300,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46882,18 +62331,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 300
  },
  {
   "id": "labanimal-m289",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "国内在实验动物学领域有哪些重要的网 站_。",
+  "stem": "国内在实验动物学领域有哪些重要的网站____。",
   "options": {
    "A": "http://www.Lascn.net",
    "B": "www.sydw.com",
    "C": "www.slaccas.com",
-   "D": "www.isdw.org"
+   "D": "www.jsdw.org"
   },
   "answer": [
    "A",
@@ -46905,7 +62354,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 301,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46917,13 +62366,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 301
  },
  {
   "id": "labanimal-m290",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "国家实验动物控制标准有哪 些_。",
+  "stem": "国家实验动物控制标准有哪些____。",
   "options": {
    "A": "实验动物微生物学等级及监测",
    "B": "实验动物寄生虫学等级及监测",
@@ -46940,7 +62389,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 302,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46952,13 +62401,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 302
  },
  {
   "id": "labanimal-m291",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "亚系的命名方法是在原品系的名称后加一道斜线，斜线后标明亚系的符号。亚系的符号可以是_。",
+  "stem": "亚系的命名方法是在原品系的名称后加一道斜线，斜线后标明亚系的符号。亚系的符号可以是：____。",
   "options": {
    "A": "数字",
    "B": "培育或产生亚系单位或人的缩写英文名称",
@@ -46974,7 +62423,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 303,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -46986,13 +62435,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 303
  },
  {
   "id": "labanimal-m292",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列亚系实验动物命名正确的是 _。",
+  "stem": "下列亚系实验动物命名正确的是：____。",
   "options": {
    "A": "DBA/1",
    "B": "A/HE",
@@ -47008,7 +62457,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 304,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47020,13 +62469,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 304
  },
  {
   "id": "labanimal-m293",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "杂交群动物主要特性 _。",
+  "stem": "杂交群动物主要特性：____。",
   "options": {
    "A": "具有杂交优势，生命力强，适应性和抗病力强，繁殖旺盛",
    "B": "很大的程度上可以克服因近交繁殖所引起的近交衰退现象",
@@ -47042,7 +62491,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 305,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47054,17 +62503,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 305
  },
  {
   "id": "labanimal-m294",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "近交系小鼠发生遗传漂移的原因有 _。",
+  "stem": "近交系小鼠发生遗传漂移的原因有：____。",
   "options": {
    "A": "外来基因组杂交进一个近交系",
    "B": "近交系的基因在某些位点上仍存在杂合性",
-   "C": "DNA序列突变导致遗传突变",
+   "C": "DNA 序列突变导致遗传突变",
    "D": "以上说法都不正确"
   },
   "answer": [
@@ -47076,7 +62525,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 306,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47088,13 +62537,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 306
  },
  {
   "id": "labanimal-m295",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "对实验动物进行微生物学、寄生虫学质量控制是因为 _。",
+  "stem": "对实验动物进行微生物学、寄生虫学质量控制是因为：____。",
   "options": {
    "A": "携带人畜共患病病原体，直接威胁人类和动物的健康",
    "B": "烈性传染病可导致整个动物群毁灭",
@@ -47111,7 +62560,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 307,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47123,13 +62572,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 307
  },
  {
   "id": "labanimal-m296",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "与普通动物相比，无菌动物有哪些特征 _。",
+  "stem": "与普通动物相比，无菌动物有哪些特征：____。",
   "options": {
    "A": "无菌动物早期生长较慢、性成熟较晚、产仔数量少但成活率高、寿命较长",
    "B": "无菌动物消化功能较普通动物差，肝脏重量下降、解毒能力差，心肾器官变小",
@@ -47146,7 +62595,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 308,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47158,13 +62607,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 308
  },
  {
   "id": "labanimal-m297",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列哪些是实验动物寄生虫引起人畜共患的疾病 _。",
+  "stem": "下列哪些是实验动物寄生虫引起人畜共患的疾病：____。",
   "options": {
    "A": "弓形虫病",
    "B": "囊虫病",
@@ -47181,7 +62630,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 309,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47193,18 +62642,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 309
  },
  {
   "id": "labanimal-m298",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物寄生虫学检测方法主要有 _。",
+  "stem": "实验动物寄生虫学检测方法主要有：____。",
   "options": {
    "A": "用肉眼观察或借助于放大镜对动物进行仔细观察",
    "B": "透明胶带粘取法",
    "C": "被毛检查法",
-   "D": "皮肩刮取法"
+   "D": "皮屑刮取法"
   },
   "answer": [
    "A",
@@ -47216,7 +62665,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 310,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47228,18 +62677,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 310
  },
  {
   "id": "labanimal-m299",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常用的啮齿类实验动物有_。",
+  "stem": "常用的啮齿类实验动物有：____。",
   "options": {
    "A": "小鼠、兔",
-   "B": "膝鼠、地鼠",
+   "B": "豚鼠、地鼠",
    "C": "小鼠、大鼠",
-   "D": "沙鼠、旱獺"
+   "D": "沙鼠、旱獭"
   },
   "answer": [
    "B",
@@ -47250,7 +62699,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 311,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47262,13 +62711,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 311
  },
  {
   "id": "labanimal-m300",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "小鼠是一种产后发情的动物，在性周期的哪些阶段可接受雄性动物的交配 _",
+  "stem": "小鼠是一种产后发情的动物，在性周期的哪些阶段可接受雄性动物的交配：____。",
   "options": {
    "A": "发情期",
    "B": "发情后期",
@@ -47283,7 +62732,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 312,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47295,16 +62744,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 312
  },
  {
   "id": "labanimal-m301",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列说法正确的是   。",
+  "stem": "下列说法正确的是：____。",
   "options": {
    "A": "雌鼠生殖器与肛门之间的距离较短且中间连线无毛",
-   "B": "雌鼠生菹器与肛门之间的距离较长且中间连线无毛",
+   "B": "雌鼠生殖器与肛门之间的距离较长且中间连线无毛",
    "C": "雄鼠生殖器与肛门之间的距离较短且中间连线有毛",
    "D": "雄鼠生殖器与肛门之间的距离较长且中间连线有毛"
   },
@@ -47316,7 +62765,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 313,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47328,13 +62777,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 313
  },
  {
   "id": "labanimal-m303",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "在生活习性上，下列哪些动物群居性较好",
+  "stem": "在生活习性上，下列哪些动物群居性较好：____。",
   "options": {
    "A": "兔",
    "B": "小鼠",
@@ -47350,7 +62799,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 315,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47362,17 +62811,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 315
  },
  {
   "id": "labanimal-m304",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "在生物学研究中使用量由高到低排列正确的是 。",
+  "stem": "在生物学研究中使用量由高到低排列正确的是：____。",
   "options": {
    "A": "小鼠、大鼠，兔",
    "B": "小鼠、大鼠，豚鼠",
-   "C": "藤鼠、兔、犬",
+   "C": "豚鼠、兔、犬",
    "D": "兔、豚鼠、犬"
   },
   "answer": [
@@ -47384,7 +62833,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 316,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47396,13 +62845,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 316
  },
  {
   "id": "labanimal-m305",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "—般情况下，妊娠期约60天的有 _。",
+  "stem": "一般情况下，妊娠期约 60 天的有：____。",
   "options": {
    "A": "小鼠",
    "B": "兔",
@@ -47417,7 +62866,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 317,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47429,13 +62878,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 317
  },
  {
   "id": "labanimal-m306",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "在分类学上属于哺乳纲、食肉目的有 。",
+  "stem": "在分类学上属于哺乳纲、食肉目的有：____。",
   "options": {
    "A": "猫",
    "B": "犬",
@@ -47450,7 +62899,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 318,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47462,13 +62911,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 318
  },
  {
   "id": "labanimal-m307",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "在分类学上属于哺乳纲、偶蹄目的_。",
+  "stem": "在分类学上属于哺乳纲、偶蹄目的：____。",
   "options": {
    "A": "小型猪",
    "B": "马",
@@ -47484,7 +62933,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 319,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47496,13 +62945,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 319
  },
  {
   "id": "labanimal-m308",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "在生物学上属于杂食性的动物_。",
+  "stem": "在生物学上属于杂食性的动物：____。",
   "options": {
    "A": "小型猪",
    "B": "猕猴",
@@ -47517,7 +62966,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 320,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47529,13 +62978,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 320
  },
  {
   "id": "labanimal-m309",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "树駒在生物医学研究中有哪些应用 。",
+  "stem": "树鼩在生物医学研究中有哪些应用：____。",
   "options": {
    "A": "甲型肝炎的研究",
    "B": "乙型肝炎的研究",
@@ -47552,7 +63001,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 321,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47564,13 +63013,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 321
  },
  {
   "id": "labanimal-m310",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列有关实验动物妊娠期长短，说法正确的是_。",
+  "stem": "下列有关实验动物妊娠期长短，说法正确的是：____。",
   "options": {
    "A": "小鼠妊娠期时间比豚鼠长",
    "B": "小鼠妊娠期时间比地鼠长",
@@ -47585,7 +63034,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 322,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47597,13 +63046,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 322
  },
  {
   "id": "labanimal-m311",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "有关犬在实验研究中的作用，下列说法不正确的是 。",
+  "stem": "有关犬在实验研究中的作用，下列说法不正确的是：____。",
   "options": {
    "A": "犬的皮肤汗腺发达，是散热的主要器官",
    "B": "犬的神经、血液循环系统发达，适用于失血性休克、条件反射等实验研究",
@@ -47619,7 +63068,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 324,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47631,13 +63080,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 324
  },
  {
   "id": "labanimal-m312",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "树駒属于_动物.",
+  "stem": "树鼩属于____动物。",
   "options": {
    "A": "爬行纲",
    "B": "啮齿目",
@@ -47652,7 +63101,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 325,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47664,13 +63113,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 325
  },
  {
   "id": "labanimal-m313",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物传染病的传播途径可分为水平传播和垂直传播，其中水平传播的方式包括_。",
+  "stem": "实验动物传染病的传播途径可分为水平传播和垂直传播，其中水平传播的方式包括：____。",
   "options": {
    "A": "空气飞沫传播",
    "B": "水、食物、垫料传播",
@@ -47687,7 +63136,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 326,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47699,13 +63148,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 326
  },
  {
   "id": "labanimal-m314",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "以下可经胎盘传播的包括 _。",
+  "stem": "以下可经胎盘传播的包括：____。",
   "options": {
    "A": "支原体",
    "B": "淋巴细胞性脉络丛脑膜炎病毒",
@@ -47720,7 +63169,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 327,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47732,13 +63181,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 327
  },
  {
   "id": "labanimal-m315",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列疾病的传播属于垂直传播的有 _。",
+  "stem": "下列疾病的传播属于垂直传播的有____。",
   "options": {
    "A": "支原体",
    "B": "淋巴细胞性脉络丛脑膜炎病毒",
@@ -47755,7 +63204,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 328,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47767,13 +63216,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 328
  },
  {
   "id": "labanimal-m316",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物传染病具有一定的流行强度，它包括哪几种形式 _。",
+  "stem": "实验动物传染病具有一定的流行强度，它包括哪几种形式：____。",
   "options": {
    "A": "流行范围",
    "B": "传播速度",
@@ -47790,7 +63239,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 329,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47802,15 +63251,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 329
  },
  {
   "id": "labanimal-m317",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "人类感染淋巴细胞性脉络丛脑膜炎的主要症状 _。",
+  "stem": "人类感染淋巴细胞性脉络丛脑膜炎的主要症状：____。",
   "options": {
-   "A": "大脑型 B_内脏型",
+   "A": "大脑型",
+   "B": "内脏型",
    "C": "流感样症状",
    "D": "脑膜炎"
   },
@@ -47822,7 +63272,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 330,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47834,13 +63284,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 330
  },
  {
   "id": "labanimal-m318",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "许多实验动物可感染沙门菌，最常见的是_。",
+  "stem": "许多实验动物可感染沙门菌，最常见的是：____。",
   "options": {
    "A": "鼠伤寒",
    "B": "肠炎沙门菌",
@@ -47855,7 +63305,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 331,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47867,13 +63317,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 331
  },
  {
   "id": "labanimal-m320",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "哺乳期约21天的实验动物有_。",
+  "stem": "哺乳期约 21 天的实验动物有：____。",
   "options": {
    "A": "小鼠",
    "B": "大鼠",
@@ -47890,7 +63340,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 333,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47902,13 +63352,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 333
  },
  {
   "id": "labanimal-m321",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "有冬眠现象的哺乳动物",
+  "stem": "有冬眠现象的哺乳动物____。",
   "options": {
    "A": "青蛙",
    "B": "蟾蜍",
@@ -47916,7 +63366,6 @@ window.QUIZ_DATA = [
    "D": "地鼠"
   },
   "answer": [
-   "B",
    "C",
    "D"
   ],
@@ -47924,7 +63373,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 334,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47936,13 +63385,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 334
  },
  {
   "id": "labanimal-m322",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "--属于变温动物，可根据外界环境来调节体温。",
+  "stem": "____属于变温动物，可根据外界环境来调节体温。",
   "options": {
    "A": "大鼠",
    "B": "鱼",
@@ -47957,7 +63406,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 335,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -47969,13 +63418,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 335
  },
  {
   "id": "labanimal-m323",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物应用疫苗或治疗剂可能干扰实验结果，而使实验无效如使用抗生素或磺胺类药物可使动物的  _等脏器产生毒性损伤，影响实验结果。",
+  "stem": "实验动物应用疫苗或治疗剂可能干扰实验结果，而使实验无效如使用抗生素或磺胺类药物可使动物的____等脏器产生毒性损伤，影响实验结果。",
   "options": {
    "A": "肝",
    "B": "胆",
@@ -47991,7 +63440,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 336,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48003,13 +63452,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 336
  },
  {
   "id": "labanimal-m324",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物对某一病原体的易感性高低与病原体的种类和毒理强弱有关，但实验动物特异的免疫状态也是决定状态。一般可采用疫苗的有_。",
+  "stem": "实验动物对某一病原体的易感性高低与病原体的种类和毒理强弱有关，但实验动物特异的免疫状态也是决定状态。一般可采用疫苗的有____。",
   "options": {
    "A": "大鼠",
    "B": "犬",
@@ -48025,7 +63474,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 337,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48037,13 +63486,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 337
  },
  {
   "id": "labanimal-m325",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "实验动物的隔离措施主要用于 _。",
+  "stem": "实验动物的隔离措施主要用于：____。",
   "options": {
    "A": "新引入的动物",
    "B": "患病动物",
@@ -48059,7 +63508,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 338,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48071,18 +63520,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 338
  },
  {
   "id": "labanimal-m326",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "标准体重的实验动物给药量，下列说法正确的 有_。",
+  "stem": "标准体重的实验动物给药量，下列说法正确的有____。",
   "options": {
-   "A": "小鼠腹腔注射给药量应该不超过1.0ml",
-   "B": "大鼠腹腔注射给药量应该不超过2.0ml",
-   "C": "猫腹腔注射给药量应该不超过5.0ml",
-   "D": "兔子腹腔注射给药量应该不超过5.0ml"
+   "A": "小鼠腹腔注射给药量应该不超过 1.0ml",
+   "B": "大鼠腹腔注射给药量应该不超过 2.0ml",
+   "C": "猫腹腔注射给药量应该不超过 5.0ml",
+   "D": "兔子腹腔注射给药量应该不超过 5.0ml"
   },
   "answer": [
    "A",
@@ -48094,7 +63543,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 339,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48106,13 +63555,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 339
  },
  {
   "id": "labanimal-m327",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列做法中，不符合《实验动物管理条例》的是_。",
+  "stem": "下列做法中，不符合《实验动物管理条例》的是：____。",
   "options": {
    "A": "实验动物的保种、饲育不一定要采用国内或国外公认的品种、品系",
    "B": "应用实验动物应当根据不同的实验目的，选用相应的合格实验动物",
@@ -48128,7 +63577,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 340,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48140,13 +63589,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 340
  },
  {
   "id": "labanimal-m328",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "关于实验动物工作人员的管理，下列说法正确 的_。",
+  "stem": "关于实验动物工作人员的管理，下列说法正确的____。",
   "options": {
    "A": "专业从事实验工作的单位，应当根据需要配备适当比例的高、中和初级科技人员和饲育人员",
    "B": "各类实验动物工作人员必须取得从业人员上岗证，并持证上岗",
@@ -48162,7 +63611,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 341,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48174,13 +63623,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 341
  },
  {
   "id": "labanimal-m329",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "有关实验动物许可证的监督和管理，错误的是_。",
+  "stem": "有关实验动物许可证的监督和管理，错误的是____。",
   "options": {
    "A": "出售实验动物时，可不提供实验动物质量合格证",
    "B": "在同一单位内，如高等院校，实验动物许可证各部门可共用",
@@ -48196,7 +63645,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 342,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48208,19 +63657,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 342
  },
  {
   "id": "labanimal-m330",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列小鼠命名与其表示的意义相符的是_。",
+  "stem": "下列小鼠命名与其表示的意义相符的是：____。",
   "options": {
-   "A": "CBA/J表示CBA近交系的亚系",
-   "B": "(C57BL/6XDBA/2)",
-   "C": "CXB1可表示由BALB/c与C57BL两个近交系杂交育成的重组近交系",
-   "D": "B10.129—\" —12'表示该同源导入近交系的遗传背景为129/J,导入B10的基因为\"一12*,基因提供者为近交系B10",
-   "F": "表示由C57BL/6和DBA/2杂交的子一代动物"
+   "A": "CBA/J 表示 CBA 近交系的亚系",
+   "B": "(C57BL/6XDBA/2)F1 表示由 C57BL/6 和 DBA/2 杂交的子一代动物",
+   "C": "CXB1 可表示由 BALB/c 与 C57BL 两个近交系杂交育成的重组近交系",
+   "D": "B10.129－H－12b，表示该同源导入近交系的遗传背景为 129/J，导入 B10 的基因为 H－12b，基因提供者为近交系 B10"
   },
   "answer": [
    "A",
@@ -48231,7 +63679,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 343,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48243,13 +63691,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 343
  },
  {
   "id": "labanimal-m331",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "肯定一个实验结果最好采用两种以上的动物进行比较观察，常用的实验序列是。",
+  "stem": "肯定一个实验结果最好采用两种以上的动物进行比较观察，常用的实验序列是：____。",
   "options": {
    "A": "小鼠、大鼠、犬、猴",
    "B": "小鼠、大鼠、犬、小型猪",
@@ -48264,7 +63712,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 344,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48276,18 +63724,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 344
  },
  {
   "id": "labanimal-m332",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "动物对实验处理的反应可以用以下公式表示：R=(A+B+C)*D+E,对此公式的意义的解释正确的是_。",
+  "stem": "动物对实验处理的反应可以用以下公式表示：R=(A+B+C)*D+E，对此公式的意义的解释正确的是：____。",
   "options": {
-   "A": "A表示品种品系特有的反应",
-   "B": "B表示动物种的共同反应",
-   "C": "(A+B+C)可总括为动物的遗传因素",
-   "D": "D表示环境因素"
+   "A": "A 表示品种品系特有的反应",
+   "B": "B 表示动物种的共同反应",
+   "C": "(A+B+C) 可总括为动物的遗传因素",
+   "D": "D 表示环境因素"
   },
   "answer": [
    "C",
@@ -48297,7 +63745,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 345,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48309,13 +63757,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 345
  },
  {
   "id": "labanimal-m333",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "影响实验动物的环境因素有多种，其中属于生物因素的是 _。",
+  "stem": "影响实验动物的环境因素有多种，其中属于生物因素的是：____。",
   "options": {
    "A": "温度",
    "B": "饲养密度",
@@ -48331,7 +63779,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 346,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48343,18 +63791,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 346
  },
  {
   "id": "labanimal-m334",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "感染性动物实验设施管理的SOP主要有 _。",
+  "stem": "感染性动物实验设施管理的 SOP 主要有：____。",
   "options": {
-   "A": "—般管理SOP",
-   "B": "特殊管理SOP",
-   "C": "安全设备SOP",
-   "D": "动物实验SOP"
+   "A": "一般管理 SOP",
+   "B": "特殊管理 SOP",
+   "C": "安全设备 SOP",
+   "D": "动物实验 SOP"
   },
   "answer": [
    "A",
@@ -48366,7 +63814,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 347,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48378,13 +63826,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 347
  },
  {
   "id": "labanimal-m335",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "解决动物保护与利用动物的矛盾的叙述正确的是 _。",
+  "stem": "解决动物保护与利用动物的矛盾的叙述正确的是：____。",
   "options": {
    "A": "不再允许使用实验动物进行科学实验",
    "B": "寻求动物的替代物或替代方法（技术）",
@@ -48399,7 +63847,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 348,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48411,13 +63859,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 348
  },
  {
   "id": "labanimal-m336",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "关于动物实验的说法正确的 有_。",
+  "stem": "关于动物实验的说法正确的有____。",
   "options": {
    "A": "动物实验是人类有目的地探索未知世界的一种行为",
    "B": "动物实验是探索生命奥秘的必经之路",
@@ -48433,7 +63881,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 349,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48445,13 +63893,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 349
  },
  {
   "id": "labanimal-m337",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常见的麻醉剂_有_。",
+  "stem": "常见的麻醉剂有____。",
   "options": {
    "A": "戊四氮",
    "B": "美解眠",
@@ -48466,7 +63914,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 350,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48478,15 +63926,15 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 350
  },
  {
   "id": "labanimal-m339",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列动物中可以用作人类脱发研究的动物有_。",
+  "stem": "下列动物中可以用作人类脱发研究的动物有____。",
   "options": {
-   "A": "树駒",
+   "A": "树鼩",
    "B": "长毛兔",
    "C": "比格犬",
    "D": "稀毛小鼠",
@@ -48501,7 +63949,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 353,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48513,13 +63961,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 353
  },
  {
   "id": "labanimal-m340",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常见的复苏与抢救用药有_",
+  "stem": "常见的复苏与抢救用药有____。",
   "options": {
    "A": "碳酸氢钠",
    "B": "肾上腺素",
@@ -48534,7 +63982,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 354,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48546,15 +63994,48 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 354
+ },
+ {
+  "id": "labanimal-m341",
+  "bank": "labanimal",
+  "type": "multiple",
+  "stem": "关于是实验动物鸡，下列说法正确的有____。",
+  "options": {
+   "A": "鸡的凝血机制很好，红细胞呈椭圆形，具有细胞核，所以从其全血中提取 DNA 比较难",
+   "B": "现代家鸡是由原鸡长期驯化而来的，仍然保留了鸟类的某些特征，具有一定的飞翔能力，习惯四处觅食，不停地活动",
+   "C": "鸡视力敏锐，听力灵敏，具有神经质的特点，极易惊恐。巨大的声响和阴影会使其受惊，互相挤压",
+   "D": "气压的改变也会引发鸡歇斯底里，因此，SPF 鸡及无菌鸡在屏障系统中饲养时或在隔离器中饲养时，应引起足够的重视"
+  },
+  "answer": [
+   "B",
+   "D"
+  ],
+  "topic": "多项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 355,
+   "file": "实验动物学 多选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 355
  },
  {
   "id": "labanimal-m342",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "关于实验动物鸡，下列说法正确的有_。",
+  "stem": "关于实验动物鸡，下列说法正确的有____。",
   "options": {
-   "A": "鸡的正常体温是41.5‘C",
+   "A": "鸡的正常体温是 41.5℃",
    "B": "鸡耐寒怕热，没有汗腺",
    "C": "鸡没有膀胱",
    "D": "鸡散热主要靠伸展双翅，流涎"
@@ -48568,7 +64049,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 356,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48580,13 +64061,48 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 356
+ },
+ {
+  "id": "labanimal-m343",
+  "bank": "labanimal",
+  "type": "multiple",
+  "stem": "对于从事实验动物人员的要求有____。",
+  "options": {
+   "A": "拥有科技主管部门颁发的上岗资格证书和卫生部门颁发的健康证书",
+   "B": "了解国家、省、市及所在单位实验动物机构有关实验动物和动物实验的管理法规和制度，并能够切实遵照执行",
+   "C": "掌握实验动物科学的基本知识，熟悉各种实验动物的生物学特性和解剖生理特点",
+   "D": "熟练掌握动物实验基本操作技能"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "topic": "多项选择题",
+  "tags": [],
+  "source": {
+   "page": null,
+   "no": 357,
+   "file": "实验动物学 多选题.docx"
+  },
+  "quality": {
+   "ocr": "docx",
+   "reviewed": false,
+   "needs_review": false,
+   "incomplete": false
+  },
+  "explanation": null,
+  "version": 2,
+  "page": null,
+  "no": 357
  },
  {
   "id": "labanimal-m344",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "鸡胚能生产的生物疫苗有_。",
+  "stem": "鸡胚能生产的生物疫苗有____。",
   "options": {
    "A": "小儿麻疹疫苗",
    "B": "黄热病疫苗",
@@ -48602,7 +64118,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 359,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48614,16 +64130,16 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 359
  },
  {
   "id": "labanimal-m345",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "鸡胚能生产的疫苗有_。",
+  "stem": "鸡胚能生产的疫苗有____。",
   "options": {
    "A": "狂犬病疫苗",
-   "B": "鸡新城疫I系苗",
+   "B": "鸡新城疫 I 系苗",
    "C": "马立克氏疫苗",
    "D": "山羊传染性胸膜肺炎浓缩苗"
   },
@@ -48637,7 +64153,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 360,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48649,13 +64165,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 360
  },
  {
   "id": "labanimal-m346",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "下列说法正确的 有_。",
+  "stem": "下列说法正确的有____。",
   "options": {
    "A": "鸡的红细胞呈椭圆形，核大，染色后胞浆呈红色，核为深紫色，在炎症吞噬反应试验中，可以用鸡红细胞作为炎性渗出液内白细胞的吞噬异物，观察吞噬功能和过程",
    "B": "鸡马立克氏病是由疱疹病毒引起的肿瘤病",
@@ -48672,7 +64188,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 362,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48684,13 +64200,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 362
  },
  {
   "id": "labanimal-m348",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "订购实验动物需要加强计划性，主要原因 有_o",
+  "stem": "订购实验动物需要加强计划性，主要原因有____。",
   "options": {
    "A": "实验动物可供使用的时间短",
    "B": "供应使用量的峰谷落差很大，使用的规格要求千变万化",
@@ -48706,7 +64222,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 364,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48718,13 +64234,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 364
  },
  {
   "id": "labanimal-m349",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "鸡可用于感染性疫病的研究，如支原体感染引起 的_。",
+  "stem": "鸡可用于感染性疫病的研究，如支原体感染引起的____。",
   "options": {
    "A": "肺炎",
    "B": "关节炎",
@@ -48741,7 +64257,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 366,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48753,17 +64269,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 366
  },
  {
   "id": "labanimal-m350",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "在营养学研究中，鸡可以用 于_的研究。",
+  "stem": "在营养学研究中，鸡可以用于____的研究。",
   "options": {
-   "A": "B族维生素缺乏症",
+   "A": "B 族维生素缺乏症",
    "B": "碘缺乏症",
-   "C": "维生素D缺乏症",
+   "C": "维生素 D 缺乏症",
    "D": "钙磷代谢的调节"
   },
   "answer": [
@@ -48776,7 +64292,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 367,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48788,15 +64304,15 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 367
  },
  {
   "id": "labanimal-m351",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "关于鸽在生物医学研究中应用，下列说法正确的 有_。",
+  "stem": "关于鸽在生物医学研究中应用，下列说法正确的有____。",
   "options": {
-   "A": "鸽的听觉和视觉非常发达，对于姿势的平衡反应也很敏锐。故在生理学实验中常用鸦观察迷路与姿势的关系",
+   "A": "鸽的听觉和视觉非常发达，对于姿势的平衡反应也很敏锐。故在生理学实验中常用鸽观察迷路与姿势的关系",
    "B": "当破坏鸽子一侧半规管后，其肌紧张协调发生障碍，运动时会失去正常的姿势，但静止时不会",
    "C": "可用切除鸽大脑半球的方法来观察其大脑半球的一般功能",
    "D": "单纯切除鸽大脑皮层对其正常生活影响不大"
@@ -48810,7 +64326,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 369,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48822,17 +64338,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 369
  },
  {
   "id": "labanimal-m352",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "关于负的生物学特性，下列说法正确的有_。",
+  "stem": "关于鱼的生物学特性，下列说法正确的有____。",
   "options": {
    "A": "鱼类属于变温动物",
-   "B": "现已被开发利用做动物实验的鱼类达100种，极少数(如黄鱼等)己能在实验条件下人工饲养繁菹，但多数实验用鱼，均为从市场上购买或直接从水中捕捞",
-   "C": "金的皮肤具有很强的气体交换功能",
+   "B": "现已被开发利用做动物实验的鱼类达 100 种，极少数(如黄鱼等)已能在实验条件下人工饲养繁殖，但多数实验用鱼，均为从市场上购买或直接从水中捕捞",
+   "C": "鱼的皮肤具有很强的气体交换功能",
    "D": "鱼真皮内含有色素细胞，因而鱼的皮肤具有各种颜色"
   },
   "answer": [
@@ -48844,7 +64360,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 370,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48856,13 +64372,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 370
  },
  {
   "id": "labanimal-m353",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "动物实验需要做好的准备工作有_。",
+  "stem": "动物实验需要做好的准备工作有____。",
   "options": {
    "A": "实验场所",
    "B": "仪器、药品、试剂",
@@ -48878,7 +64394,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 371,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48890,17 +64406,17 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 371
  },
  {
   "id": "labanimal-m354",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "关于鱼的生物学特性下列说法正确的有_。",
+  "stem": "关于鱼的生物学特性下列说法正确的有____。",
   "options": {
    "A": "消化系统比哺乳类简单得多，具有哺乳类大多数内分泌腺及特定的内分泌组织，有脑垂体、松果体、肾上腺等",
    "B": "鱼泌尿系统比较完善，终端为尿生殖孔，且其繁殖行为多样，有卵生的，也有胎生的",
-   "C": "鱼的肾脏不仅有排泄功能.还是一个重要的造血器官",
+   "C": "鱼的肾脏不仅有排泄功能，还是一个重要的造血器官",
    "D": "鱼的心脏为两腔，心房心室各一个"
   },
   "answer": [
@@ -48913,7 +64429,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 372,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48925,19 +64441,19 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 372
  },
  {
   "id": "labanimal-m355",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "维生素分为脂溶性维生素和水溶性维生素两大类，下列属于脂溶性维生素的有。",
+  "stem": "维生素分为脂溶性维生素和水溶性维生素两大类，下列属于脂溶性维生素的有____。",
   "options": {
-   "A": "维生素A",
-   "B": "维生素D",
-   "C": "维生素E",
-   "D": "维生素K",
-   "E": "维生素B6"
+   "A": "维生素 A",
+   "B": "维生素 D",
+   "C": "维生素 E",
+   "D": "维生素 K",
+   "E": "维生素 B6"
   },
   "answer": [
    "A",
@@ -48949,7 +64465,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 374,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48961,15 +64477,15 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 374
  },
  {
   "id": "labanimal-m357",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "常见的麻醉剂 有_。",
+  "stem": "常见的麻醉剂有____。",
   "options": {
-   "A": "水合氣醛",
+   "A": "水合氯醛",
    "B": "1%盐酸普鲁卡因",
    "C": "可拉明",
    "D": "尼可刹米"
@@ -48982,7 +64498,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 376,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -48994,15 +64510,15 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 376
  },
  {
   "id": "labanimal-m358",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "魚在肿瘤学方面的研究，说法正确的有_。",
+  "stem": "鱼在肿瘤学方面的研究，说法正确的有____。",
   "options": {
-   "A": "fe体很多组织都可发生肿瘤病变，无论自发性或诱发性肿瘤都较多，是理想的肿瘤研究的动物模型",
+   "A": "鱼体很多组织都可发生肿瘤病变，无论自发性或诱发性肿瘤都较多，是理想的肿瘤研究的动物模型",
    "B": "罗非鱼的肝脏、腮、眼、肾等组织器官易发生肿瘤",
    "C": "二乙基亚硝胺易致金鱼肝癌",
    "D": "鱼类是肿瘤研究的新资源，而且肿瘤有生物学特性与人类肿瘤相似"
@@ -49017,7 +64533,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 377,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -49029,13 +64545,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 377
  },
  {
   "id": "labanimal-m359",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "影响动物实验结果的动物因素 有_。",
+  "stem": "影响动物实验结果的动物因素有____。",
   "options": {
    "A": "动物的种属",
    "B": "动物的品种和品系",
@@ -49052,7 +64568,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 378,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -49064,18 +64580,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 378
  },
  {
   "id": "labanimal-m360",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "蛙在生物医学研究中的应用_有_。",
+  "stem": "蛙在生物医学研究中的应用有____。",
   "options": {
    "A": "离体蛙心能维持收缩相当长的时间，利用这一特点，可以研究心脏的生理功能和药物对心脏的作用",
    "B": "蛙类的腓肠肌和坐骨神经是研究外周神经功能和药物对周围神经、神经终板作用理想材料",
    "C": "用青蛙的腹直肌，可以鉴定胆碱能药物，蛙类后肢血管清晰明显，用灌注法可以观察肾上腺素药和乙酰胆碱对血管的作用",
-   "D": "用于脊髓休克、脊髄反射和观察反射弧分布的实验研究，还可用于比较发育学、移植免疫学、肢体再生、致畸药物筛选、激素测定及肿瘤学方面的研究"
+   "D": "用于脊髓休克、脊髓反射和观察反射弧分布的实验研究，还可用于比较发育学、移植免疫学、肢体再生、致畸药物筛选、激素测定及肿瘤学方面的研究"
   },
   "answer": [
    "A",
@@ -49087,7 +64603,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 379,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -49099,13 +64615,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 379
  },
  {
   "id": "labanimal-m361",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "马可以用 于_等方面的研究。",
+  "stem": "马可以用于____等方面的研究。",
   "options": {
    "A": "抗银环蛇毒马血清",
    "B": "胎儿甲种球蛋白血清",
@@ -49122,7 +64638,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 380,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -49134,13 +64650,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 380
  },
  {
   "id": "labanimal-m362",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "马能用 于_等遗传疾病方面的研究。",
+  "stem": "马能用于____等遗传疾病方面的研究。",
   "options": {
    "A": "无虹膜症",
    "B": "小脑退化症",
@@ -49156,7 +64672,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 381,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -49168,13 +64684,13 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 381
  },
  {
   "id": "labanimal-m363",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "有哪些实验环境方面的因素会影响动物实验的结 果_。",
+  "stem": "有哪些实验环境方面的因素会影响动物实验的结果____。",
   "options": {
    "A": "温度和湿度",
    "B": "光照",
@@ -49191,7 +64707,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 382,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -49203,18 +64719,18 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 382
  },
  {
   "id": "labanimal-m364",
   "bank": "labanimal",
   "type": "multiple",
-  "stem": "染色法编号常用染液 有_。",
+  "stem": "染色法编号常用染液有____。",
   "options": {
    "A": "3%~5%苦味酸溶液",
    "B": "0.5%的中性品红溶液",
    "C": "2%的硝酸银溶液",
-   "D": "10%的氨基黑溶液"
+   "D": "10%的氨基黑溶液- 本批 32 张图片已全部转写，题号 1–383 连续（第 325 题原书误印为 323，已更正并加注）。- 多选题与单项选择题（341–675）为书中两套独立编号，题号存在交叠，未强行统一。- 第 353、374 题含 E 选项，已按原书保留。- 跨页断开的题干/选项（如 1、12、21、34、53、118、156、165、174、202、218、250、268、279、293、324、344、362、377 等）已按相邻页拼接。- 原书答案与通行说法不一致处（如 326 题将\"经胎盘传播\"列入水平传播、350/354/358/376 题麻醉剂与复苏药归类互有出入等）一律照原书保留，未作改动。"
   },
   "answer": [
    "A",
@@ -49225,7 +64741,7 @@ window.QUIZ_DATA = [
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
+   "no": 383,
    "file": "实验动物学 多选题.docx"
   },
   "quality": {
@@ -49237,63 +64753,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 383
  },
  {
-  "id": "labanimal-s197",
+  "id": "labanimal-m365",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "病毒是自然界已知的________的微生物。",
+  "type": "multiple",
+  "stem": "新的实验动物种系或新的模型动物为生命科学的研究提供了____。",
   "options": {
-   "A": "最小",
-   "B": "中等",
-   "C": "最大",
-   "D": "大小难测"
+   "A": "指导原则",
+   "B": "新的手段",
+   "C": "先进的工具",
+   "D": "新的繁育技术"
   },
   "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s198",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "病毒对干燥的抵抗力与________有关。",
-  "options": {
-   "A": "病毒的分布",
-   "B": "病毒的大小",
-   "C": "病毒的种类",
-   "D": "病毒的形状"
-  },
-  "answer": [
+   "B",
    "C"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 6,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -49301,287 +64786,34 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 6
  },
  {
-  "id": "labanimal-s199",
+  "id": "labanimal-m366",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "所有病毒在pH值为________时都比较稳定。",
+  "type": "multiple",
+  "stem": "比较医学研究的目的是____。",
   "options": {
-   "A": "7",
-   "B": "3",
-   "C": "10",
-   "D": "5"
+   "A": "人类相应疾病的发生、发展规律和诊断、预防、治疗",
+   "B": "宿主抗力机制",
+   "C": "临床变化",
+   "D": "药物、致癌物质、残留毒物的作用等变化规律，从而最终战胜人类疾病"
   },
   "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s200",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "大多数病毒能保存于________甘油中。",
-  "options": {
-   "A": "30%",
-   "B": "50%",
-   "C": "75%",
-   "D": "100%"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s201",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "确诊病毒的存在可以通过检查________、接种动物和鸡胚以及细胞、应用荧光抗体技术或免疫电镜技术、血清学等方法来确定病毒的存在。",
-  "options": {
-   "A": "细胞",
-   "B": "组织",
-   "C": "包涵体",
-   "D": "器官"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s202",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "确定实验动物病毒性疾病，除了确诊病毒的存在，还可以通过检查________。",
-  "options": {
-   "A": "有无特异的流行病学存在",
-   "B": "有无特异的临床症状存在",
-   "C": "有无特异的病毒抗体存在",
-   "D": "有无特异的发生与分布"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s203",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "细菌是一种单细胞的微生物，一般要在________下才能看见。",
-  "options": {
-   "A": "放大镜",
-   "B": "显微镜",
-   "C": "望远镜",
-   "D": "电镜"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s204",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "细菌的外部形态较简单，仅有3种基本类型，即球状、杆状和________。",
-  "options": {
-   "A": "扁平状",
-   "B": "螺旋状",
-   "C": "柱状",
-   "D": "锥形"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s205",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "细菌有________、细胞膜、细胞浆、及细胞核等基本构造。",
-  "options": {
-   "A": "细胞壁",
-   "B": "细胞连接",
-   "C": "细胞纤维",
-   "D": "细胞孔"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s206",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "细菌的化学组成中，________占主要成分。",
-  "options": {
-   "A": "蛋白",
-   "B": "水",
-   "C": "脂肪",
-   "D": "碳水化合物"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s207",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "细菌的化学组成中固形物质由C、H、O、N四大元素构成，占菌体总重量的_______。",
-  "options": {
-   "A": "30%－35%",
-   "B": "10%－15%",
-   "C": "50%－65%",
-   "D": "75%－80%"
-  },
-  "answer": [
+   "A",
+   "B",
+   "C",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 23,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -49589,31 +64821,34 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 23
  },
  {
-  "id": "labanimal-s208",
+  "id": "labanimal-m367",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "不同生长期的细菌比重不同，一般均大于________。",
+  "type": "multiple",
+  "stem": "成年雌性小鼠一年四季都有性的活动，性周期 4—5 天，发情周期分成____阶段。",
   "options": {
-   "A": "3",
-   "B": "4",
-   "C": "2",
-   "D": "1"
+   "A": "发情前期",
+   "B": "发情期",
+   "C": "发情后期",
+   "D": "静止期"
   },
   "answer": [
+   "A",
+   "B",
+   "C",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 29,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -49621,191 +64856,33 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 29
  },
  {
-  "id": "labanimal-s209",
+  "id": "labanimal-m368",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "细菌的细胞壁和细胞浆均参与________的调节。",
+  "type": "multiple",
+  "stem": "不适宜做实验动物的豚鼠有____。",
   "options": {
-   "A": "大气压",
-   "B": "比重",
-   "C": "渗透压",
-   "D": "舒张压"
+   "A": "英国种",
+   "B": "秘鲁种",
+   "C": "阿比西尼亚种",
+   "D": "安哥拉种"
   },
   "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s210",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "任何细菌生长繁殖均需要合适的营养条件、________、气体、pH值和渗透压。",
-  "options": {
-   "A": "适宜的空间",
-   "B": "适宜的环境温度",
-   "C": "适宜的容器",
-   "D": "适宜的实验室"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s211",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "理化因素对细菌的化学成分和________影响极大，因此可以用它来达到杀菌或抑菌的目的。",
-  "options": {
-   "A": "新陈代谢",
-   "B": "比重",
-   "C": "渗透压",
-   "D": "形态和大小"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s212",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "对细菌影响较大的理化因素有温度、________、光线、声波、渗透压、消毒剂、pH值等。",
-  "options": {
-   "A": "噪音",
-   "B": "湿度",
-   "C": "换气",
-   "D": "气流速度"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s213",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "________对细菌有明显的致死作用，是最有效的灭菌方法。",
-  "options": {
-   "A": "高湿",
-   "B": "高温",
-   "C": "低温",
-   "D": "低湿"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s214",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "pH值影响细菌的________，可以减弱或抑制细菌的生长，甚至引起细菌的死亡。",
-  "options": {
-   "A": "分布",
-   "B": "流行",
-   "C": "诊断方法",
-   "D": "营养代谢活动"
-  },
-  "answer": [
+   "B",
+   "C",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 48,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -49813,7199 +64890,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 48
  },
  {
-  "id": "labanimal-s215",
+  "id": "labanimal-m369",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "传染病是指由病原微生物引起，具有一定的________和临床表现，并具有传染性的一类疾病。",
-  "options": {
-   "A": "潜伏期",
-   "B": "前驱期",
-   "C": "明显期",
-   "D": "转归期"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s216",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "传染病的发展过程包括以下阶段________。",
-  "options": {
-   "A": "前驱期、明显期(发病期)和转归期3个阶段",
-   "B": "潜伏期、前驱期、明显期(发病期)和转归期4个阶段",
-   "C": "潜伏期、前驱期、和转归3个阶段",
-   "D": "明显期(发病期)和转归期2个阶段"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s217",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物传染病的基本特征是能在实验动物之间________地通过媒介物（生物或非生物的传播媒介）相互传播，构成流行。",
-  "options": {
-   "A": "水平",
-   "B": "直接或间接",
-   "C": "垂直",
-   "D": "被动"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s218",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "对传染性疾病的_______和控制是保证实验动物质量和动物实验结果准确必要的条件。",
-  "options": {
-   "A": "预防",
-   "B": "消毒",
-   "C": "治疗",
-   "D": "灭菌"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s219",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "________、传播途径及对传染病易感的动物，称为传染锁链。",
-  "options": {
-   "A": "传染源",
-   "B": "空气",
-   "C": "饮水",
-   "D": "饲料"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s220",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "病原体由传染源排出后，经一定的方式再侵入到其他________所经的途径称为传播途径。",
-  "options": {
-   "A": "器具",
-   "B": "节肢动物",
-   "C": "易感动物",
-   "D": "传播媒介"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s221",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物的分泌物及排泄物污染的设施、饲料、饮水、垫料、空气和用具均可成为病原体的________。",
-  "options": {
-   "A": "传播媒介",
-   "B": "易感动物",
-   "C": "传染源",
-   "D": "水平传播"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s222",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物对某一病原体易感性的高低不仅与病原体的种类和毒力强弱有关，而且与实验动物特异的________有关。",
-  "options": {
-   "A": "品种品系",
-   "B": "免疫状态",
-   "C": "体形大小",
-   "D": "饲养密度"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s223",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物传染病的流行范围、传播速度、发病率的高低以及________称为流行强度。",
-  "options": {
-   "A": "临床症状",
-   "B": "动物发病时间",
-   "C": "传播方式",
-   "D": "病例间的联系程度"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s224",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "散发性是指传染性疾病在一定时间内呈________出现，而且各个病例在时间和空间上没有明显联系的现象。",
-  "options": {
-   "A": "局限性传播",
-   "B": "散在性发生或零星",
-   "C": "一定地区或动物群",
-   "D": "面积传播"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s225",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "大流行性是指某些疾病具有来势猛、传播快、________、波及面广的流行现象。",
-  "options": {
-   "A": "对实验干扰大",
-   "B": "受害动物比例大",
-   "C": "对饲养和实验人员威胁大",
-   "D": "对大动物影响更大"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s226",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物应用疫苗或治疗制剂可能干扰实验结果，而使实验无效。如使用抗生素或磺胺类药物可使动物的________等脏器组织产生毒性损伤，影响实验结果。",
-  "options": {
-   "A": "肝、胆、肾",
-   "B": "胃肠道",
-   "C": "生殖系统",
-   "D": "肺"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s227",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "经过治疗或免疫的动物，外表虽然健康，但________，成为潜在的传染源。",
-  "options": {
-   "A": "对疾病的抵抗力差",
-   "B": "仍带菌或带毒",
-   "C": "生殖能力差",
-   "D": "好打架斗殴"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s228",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "注意卫生，加强消毒，________，是搞好预防工作的根本措施。",
-  "options": {
-   "A": "消灭节肢动物",
-   "B": "消灭野生动物",
-   "C": "消灭蚊蝇",
-   "D": "消灭病原体"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s229",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "饲养人员应严格按照不同等级实验动物的________要求进行规范操作，认真做好各种记录，发现情况，及时上报。",
-  "options": {
-   "A": "饲养条件",
-   "B": "饲养管理和卫生防疫",
-   "C": "微生物控制",
-   "D": "营养要求"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s230",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "各类实验动物应________，以防交叉感染。",
-  "options": {
-   "A": "分室饲养",
-   "B": "分笼饲养",
-   "C": "分盒饲养",
-   "D": "分楼饲养"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s231",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "饲料和垫料库房应保持________、通风、无虫、无鼠，饲料应达到相应的国家标准。",
-  "options": {
-   "A": "干燥",
-   "B": "湿润",
-   "C": "高温",
-   "D": "高湿"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s232",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "饲养人员和兽医技术人员应________进行健康检查，患有传染病的人员不应从事实验动物工作。",
-  "options": {
-   "A": "每月",
-   "B": "每年",
-   "C": "每季度",
-   "D": "每三年"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s233",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "若发生危害性大的疫病，如鼠痘、流行性出血热等应采取________综合性措施，淘汰、焚烧全部动物，对场地进行彻底消毒、空厩后，方可解除隔离封锁。",
-  "options": {
-   "A": "封锁消息等",
-   "B": "隔离封锁等",
-   "C": "淘汰患病动物等",
-   "D": "检查饲养和实验人员职责等"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s234",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物的隔离措施主要用于________、患病和可疑感染的大动物。",
-  "options": {
-   "A": "新出生的动物",
-   "B": "将要死亡的动物",
-   "C": "新引入的动物",
-   "D": "淘汰的动物"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s235",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "隔离是为了控制________，防止传染病的发生或蔓延。",
-  "options": {
-   "A": "野生动物",
-   "B": "传染源",
-   "C": "节肢动物",
-   "D": "买卖动物"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s236",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "隔离场所应离开________，小动物最好隔离在不锈钢隔离器中，大动物的隔离区应在生产区外的独立房舍中。",
-  "options": {
-   "A": "居民生活区",
-   "B": "闹市繁华区",
-   "C": "动物饲养繁殖区",
-   "D": "工业污染区"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s237",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "在大型实验动物饲养场，为了防止由于引种带入新的病原菌，多采用________的方式引种。",
-  "options": {
-   "A": "引入新出生的动物",
-   "B": "引入即将可以配种的动物",
-   "C": "引入冷冻胚胎",
-   "D": "引入剖腹产动物"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s238",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "检疫就是利用各种动物传染病的诊断方法，对________进行疫病检查，检疫步骤与时间视各动物设施的需求而定。",
-  "options": {
-   "A": "实验动物脏器",
-   "B": "实验动物脑组织",
-   "C": "实验动物及其产品",
-   "D": "实验动物的血液"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s239",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "检疫的目的是确定有无________存在，避免新引进动物造成本设施内已经饲养的健康动物群感染疾病。",
-  "options": {
-   "A": "潜在性疾病",
-   "B": "体外寄生虫",
-   "C": "血液寄生虫",
-   "D": "病毒"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s240",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "新引进的啮齿类动物应该有供应商的实验动物_______，最新健康检测报告，检查运输的包装，注意运输途中是否被病原污染。",
-  "options": {
-   "A": "质量合格证书",
-   "B": "生产动物规模",
-   "C": "质量自检记录",
-   "D": "购买的动物规格记录"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s241",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "新引进的灵长类动物要避免人畜共患病，特别要防止________与结核病。",
-  "options": {
-   "A": "狂犬病",
-   "B": "出血热",
-   "C": "沙门氏菌",
-   "D": "B型疱疹病毒"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s242",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "新引进的犬和猫应该有供应商提供的最新健康报告，犬必须有________、传染性肝炎、犬病毒性出血热等免疫证明，无体外寄生虫、弓形体等",
-  "options": {
-   "A": "B型疱疹病毒",
-   "B": "犬瘟热",
-   "C": "布氏杆菌病",
-   "D": "巴氏杆菌病"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s243",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "主要的灭菌方法有热灭菌法、冷灭菌法和________。",
-  "options": {
-   "A": "X射线",
-   "B": "γ射线",
-   "C": "紫外线",
-   "D": "60Co辐照灭菌法"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s244",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "消毒比灭菌范围狭窄，它不能杀死细菌的________。",
-  "options": {
-   "A": "鞭毛",
-   "B": "芽胞",
-   "C": "纤毛",
-   "D": "DNA"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s245",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "湿热高压灭菌法121℃时需要保持时间________分钟。",
-  "options": {
-   "A": "25",
-   "B": "15",
-   "C": "10",
-   "D": "3"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s246",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "干热高压灭菌法160℃时需要保持________分钟。",
-  "options": {
-   "A": "45",
-   "B": "18",
-   "C": "7.5",
-   "D": "5"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s247",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "预真空高压灭菌法121℃需要保持________分钟。",
-  "options": {
-   "A": "3",
-   "B": "30",
-   "C": "15",
-   "D": "10"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s248",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "低压蒸汽加甲醛灭菌法70-80℃需要保持________。",
-  "options": {
-   "A": "30min",
-   "B": "15min",
-   "C": "2h",
-   "D": "5h"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s249",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物的饲养室和实验室熏蒸消毒方法是________。",
-  "options": {
-   "A": "15ml/m3福尔马林加7.5克高锰酸钾",
-   "B": "0.5%0.05%－0.2%的新洁而灭",
-   "C": "3%－5%的来苏儿",
-   "D": "0.1－1%漂白粉"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s250",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "________热消毒药水清洗是良好的消毒方法。",
-  "options": {
-   "A": "370℃",
-   "B": "80℃",
-   "C": "50℃",
-   "D": "70℃"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s251",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物的饲养室和实验室进行熏蒸消毒，室温保持________。",
-  "options": {
-   "A": "37℃",
-   "B": "50℃",
-   "C": "25℃",
-   "D": "80℃"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s252",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "用15ml/m3福尔马林加7.5克高锰酸钾对实验动物的饲养室和实验室进行熏蒸消毒，熏蒸后静置________。",
-  "options": {
-   "A": "24-48 h",
-   "B": "48-72 h",
-   "C": "24-48 d",
-   "D": "2-4 h"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s253",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "用________洗刷墙壁、门窗、天花板和地面，必要时可以用2%的热烧碱水洗涤，再用高压水冲洗干燥。",
-  "options": {
-   "A": "强酸",
-   "B": "中性的洗涤液",
-   "C": "强碱",
-   "D": "自然水"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s254",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物的饲养室和实验室进行喷雾消毒，喷雾后关闭门窗，保持________。",
-  "options": {
-   "A": "2-3h",
-   "B": "2-3d",
-   "C": "2-3min",
-   "D": "20-30min"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s255",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "鼠痘是实验小鼠的一种烈性传染病 ，临床表现有四肢、尾和头部肿胀、溃烂、 脚趾脱落，故又称________",
-  "options": {
-   "A": "肿胀病",
-   "B": "烂脚病",
-   "C": "烂尾病",
-   "D": "脱脚病"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s256",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "鼠痘病毒可经________侵入机体，也可经呼吸道和消化道感染。",
-  "options": {
-   "A": "皮肤伤口",
-   "B": "肛门",
-   "C": "口腔",
-   "D": "鼻腔"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s257",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "感染鼠痘康复小鼠可以通过粪便________，成为传播感染的主要传染源。",
-  "options": {
-   "A": "长期排毒",
-   "B": "定期排毒",
-   "C": "短期排毒",
-   "D": "偶尔排毒"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s258",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "感染鼠痘小鼠解剖观察可见明显________的肿大。",
-  "options": {
-   "A": "肺",
-   "B": "肝、脾",
-   "C": "心脏",
-   "D": "肾脏"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s259",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验小鼠感染鼠痘不仅会大批死亡，实验中断，而且________使病毒广泛传播，严重影响科研工作。",
-  "options": {
-   "A": "污染环境",
-   "B": "影响饲养人员健康",
-   "C": "影响实验人员健康",
-   "D": "肢体不全"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s260",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "预防控制鼠痘，严格建立检疫制度，防止________进入实验动物设施是最根本的预防措施。",
-  "options": {
-   "A": "所有动物",
-   "B": "隐性带毒鼠",
-   "C": "不同品种动物",
-   "D": "鼠痘病毒"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s261",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "淋巴细胞性脉络丛脑膜炎是一种人和多种动物共患的疾病，但只有持续感染的小鼠和急性感染的________才能传播病毒。",
+  "type": "multiple",
+  "stem": "下列实验动物中____无胆囊。",
   "options": {
    "A": "大鼠",
-   "B": "蒙古沙鼠",
-   "C": "金黄仓鼠",
-   "D": "猴"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s262",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "感染淋巴细胞性脉络丛脑膜炎康复后的小鼠的所有器官中，终生含有高滴度的病毒，可经唾液、鼻分泌物和________向外排毒。",
-  "options": {
-   "A": "皮肤",
-   "B": "尿液",
-   "C": "呼吸",
-   "D": "汗腺"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s263",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "感染淋巴细胞性脉络丛脑膜炎康复后的小鼠，成为无症状的带毒者，并通过子宫和乳汁传给后代，其后代可成为________。",
-  "options": {
-   "A": "短期带毒者",
-   "B": "终生带毒者",
-   "C": "少年期带毒",
-   "D": "老年期带毒者"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s264",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "感染淋巴细胞性脉络丛脑膜炎的小鼠，大脑型特征性的表现是抓着尾巴倒提时，小鼠头部震颤，肢体阵挛性惊厥，最终表现为________。",
-  "options": {
-   "A": "后肢强直性伸展",
-   "B": "立即死亡",
-   "C": "肢体旋转",
-   "D": "尾巴脱落"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s265",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "仙台病毒感染动物解剖时，可见鼠肺呈________，切开时有泡沫状血性液体",
-  "options": {
-   "A": "血红色",
-   "B": "灰白色",
-   "C": "杨梅色",
-   "D": "猪肝色"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s266",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "动物感染仙台病毒5～10天后，________病变愈加明显，偶尔有肺脓肿，恢复期的病灶为灰白色。",
-  "options": {
-   "A": "肝脏",
-   "B": "肺部",
-   "C": "脾",
-   "D": "心脏"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s267",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "动物感染仙台病毒后小鼠的体液免疫和________功能普遍下降，幼鼠发育不良。",
-  "options": {
-   "A": "组织免疫",
-   "B": "器官免疫",
-   "C": "细胞免疫",
-   "D": "动物免疫"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s268",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "诊断小鼠仙台病毒主要采用________，补体结合反应、放射免疫试验和酶免疫测定法都是常用的诊断手段，其中以酶联免疫吸附试验法最为敏感。",
-  "options": {
-   "A": "免疫学方法",
-   "B": "血清学方法",
-   "C": "动物接种",
-   "D": "生化反应"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s269",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "仙台病毒感染后遗留的组织学改变易与________相混淆；对实验性化学致癌作用具有较强的影响，能抑制诱发肺癌",
-  "options": {
-   "A": "中毒性肠炎",
-   "B": "浸润性肺癌",
-   "C": "肝炎",
-   "D": "肺炎"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s270",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "仙台病毒感染妊娠大鼠后，其生殖繁育也会被严重干扰，易造成胚胎________。",
-  "options": {
-   "A": "畸形",
-   "B": "过大",
-   "C": "死亡",
-   "D": "过小"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s271",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "仙台病毒感染是最难以控制的疾病。美国杰克逊实验室采用过滤帽笼盒和________的方法可保持动物免受感染。",
-  "options": {
-   "A": "层流架",
-   "B": "隔离器",
-   "C": "胚胎移植",
-   "D": "剖宫产"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s272",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "鼠肝炎多数情况下呈________或隐性感染，但在某些应激因素作用下而使机体抵抗力下降时容易引起急性发病和死亡。",
-  "options": {
-   "A": "急性",
-   "B": "亚临床感染",
-   "C": "慢性",
-   "D": "流行性"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s273",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "肝炎病毒感染的一般临床症状为抑郁倦怠，营养不良，体重减轻，________。",
-  "options": {
-   "A": "尿液减少",
-   "B": "尿液增加",
-   "C": "尿色变浅",
-   "D": "尿色变深"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s274",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "嗜神经型肝炎病毒常引起________坏死，导致后肢松弛麻痹，也可见到惊厥和旋转以及结膜炎。",
-  "options": {
-   "A": "中枢神经系统",
-   "B": "周围神经系统",
-   "C": "脊神经",
-   "D": "坐骨神经"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s275",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "血清学方法是确诊鼠肝炎病毒感染的重要手段，酶联免疫实验法和________检测法比较敏感，可以作为特异性诊断。",
-  "options": {
-   "A": "间接血凝",
-   "B": "免疫荧光",
-   "C": "血凝抑制",
-   "D": "免疫组化"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s276",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "鼠肝炎病毒可改变各种免疫________。",
-  "options": {
-   "A": "细胞大小",
-   "B": "应答参数",
-   "C": "细胞数量",
-   "D": "组织器官"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s277",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "流行性出血热病毒的自然宿主主要是________，可传染给人，人类主要是由于接触带病毒的宿主动物及其排泄物而受感染。",
-  "options": {
-   "A": "小型啮齿类动物",
-   "B": "猴",
-   "C": "家犬",
-   "D": "家兔"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s278",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "流行病学观察表明，污染尘埃飞沫物形成________吸入感染被认为是流行性出血热最主要的传播途径。",
-  "options": {
-   "A": "气溶胶",
-   "B": "落下菌",
-   "C": "灰尘",
-   "D": "菌落"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s279",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "兔病毒性出血热在自然条件下，________是主要的传播方式，各种途径接种的人工感染均可引起发病。",
-  "options": {
-   "A": "垂直传播",
-   "B": "节肢动物传播",
-   "C": "空气传播",
-   "D": "消化道传播"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s280",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "目前有效的预防兔病毒性出血热的措施是________。",
-  "options": {
-   "A": "定期注射组织灭活疫苗",
-   "B": "动物剖腹产",
-   "C": "自繁动物",
-   "D": "定期外购动物"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s281",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬瘟热感染的动物从鼻液、唾液、眼分泌物和尿中排毒，从而污染饲料、水和器具，通过________传染。",
-  "options": {
-   "A": "消化道",
-   "B": "皮肤",
-   "C": "呼吸道",
-   "D": "产道"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s282",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬瘟热除了从消化道传播，也可由含毒的飞沫、空气经________传染。",
-  "options": {
-   "A": "眼",
-   "B": "呼吸道",
-   "C": "皮肤伤口",
-   "D": "饲料、用具"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s283",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬瘟热早期表现双相热型，即体温升高到39.5～41℃，持续2天左右，此时出现病毒血症，然后体温下降至________，约维持二三天后，体温再次升高到41℃以上。",
-  "options": {
-   "A": "略高于正常体温",
-   "B": "略低于正常体温",
-   "C": "正常体温",
-   "D": "严重低于正常体温"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s284",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "预防犬瘟热的合理措施是免疫接种。目前我国广泛使用的是________，经多年使用表明其安全有效，且可用于紧急接种",
-  "options": {
-   "A": "自身灭活疫苗",
-   "B": "自身弱毒疫苗",
-   "C": "鸡胚细胞培养弱毒疫苗",
-   "D": "肾细胞培养弱毒疫苗"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s285",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬细小病毒感染临床表现以急性出血性肠炎和________为特征。",
-  "options": {
-   "A": "非化脓性心肌炎",
-   "B": "化脓性心肌炎",
-   "C": "非化脓性肺炎",
-   "D": "化脓性肺炎"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s286",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬细小病毒传播途径主要经直接接触或通过________传染。",
-  "options": {
-   "A": "空气由呼吸道",
-   "B": "污染饲料由消化道",
-   "C": "产道垂直",
-   "D": "子宫垂直"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s287",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "天气寒冷，气温骤变、________或有并发感染等均可加重犬细小病毒病情和提高死亡率。",
-  "options": {
-   "A": "饲养密度过小",
-   "B": "喂养次数过频",
-   "C": "饲料过硬",
-   "D": "饲养密度过高"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s288",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬细小病毒感染在临床上表现各异，与年龄和免疫状态有密切关系。3～4周龄仔犬多呈急性心肌炎症状，病死率达_______。",
-  "options": {
-   "A": "30%～50%",
-   "B": "50%～60%",
-   "C": "60%～80%",
-   "D": "80%～100%"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s289",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "肠炎型犬细小病毒感染，犬腹泻，粪便呈________，最后由于心力衰竭和酸中毒而死亡。",
-  "options": {
-   "A": "灰黄色半固体",
-   "B": "杨梅色液体",
-   "C": "灰黄色液体",
-   "D": "绿色液体"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s290",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "狂犬病流行的________特别明显，以一个接着一个的顺序呈散发形式出现。",
-  "options": {
-   "A": "连锁性",
-   "B": "爆发性",
-   "C": "地方性",
-   "D": "季节性"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s291",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "狂犬病终因局部或全身________而死亡。",
-  "options": {
-   "A": "酸中毒",
-   "B": "麻痹",
-   "C": "心力衰竭",
-   "D": "呼吸困难"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s292",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "狂犬病是一种人畜共患的烈性传染病，一旦发病，实验研究需立即中止，并向有关部门报告疫情，________，房舍和周围环境彻底消毒，避免疫情扩散。",
-  "options": {
-   "A": "扑杀发病动物",
-   "B": "隔离发病动物",
-   "C": "检查发病动物",
-   "D": "治疗发病动物"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s293",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬病毒性肝炎传染的方式有多种，但不能通过________",
-  "options": {
-   "A": "消化道感染",
-   "B": "外寄生虫",
-   "C": "呼吸道感染",
-   "D": "直接接触"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s294",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "猫泛白细胞减少症根据流行病学、双相热型、临床症状、_______和病理组织学变化，可以做出初步诊断。",
-  "options": {
-   "A": "精神极度沉郁，被毛粗乱，呕吐频繁",
-   "B": "蹲伏不动，严重脱水，极度虚弱",
-   "C": "食欲减退",
-   "D": "特征性的白细胞减少"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s295",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "________是B病毒的自然宿主，感染率可达10%-60%。",
-  "options": {
-   "A": "恒河猴",
-   "B": "大鼠",
-   "C": "豚鼠",
-   "D": "家犬"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s296",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "恒河猴的幼仔被感染猴B病毒病后，可能由于________保护而呈现亚临床症状。",
-  "options": {
-   "A": "母源抗体免疫",
-   "B": "药物",
-   "C": "人工疫苗",
-   "D": "自身免疫系统不全"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s297",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "B病毒对实验人员和饲养人员有严重威胁，它会引起人的________，造成不可挽回的损失。",
-  "options": {
-   "A": "致死性肾感染",
-   "B": "致死性心感染",
-   "C": "致死性脑感染",
-   "D": "致死性脾感染"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s298",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "许多种类实验动物均可感染沙门氏菌，在实验动物中最常见的是鼠伤寒和________。",
-  "options": {
-   "A": "肺炎沙门氏菌",
-   "B": "肠炎沙门氏菌",
-   "C": "肝炎沙门氏菌",
-   "D": "肾炎沙门氏菌"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s299",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "沙门氏菌病是________。",
-  "options": {
-   "A": "人畜共患病",
-   "B": "啮齿动物性疾病",
-   "C": "非人灵长类疾病",
-   "D": "幼年实验动物性疾病"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s300",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "患病实验动物和________是沙门氏菌病的主要传染源。",
-  "options": {
-   "A": "霉变的饲料",
-   "B": "不洁的饮水",
-   "C": "各种应激",
-   "D": "带菌者"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s301",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物中的小鼠、________、仓鼠、兔、猫和猕猴等均可患泰泽氏病。",
-  "options": {
-   "A": "豚鼠",
-   "B": "大鼠",
-   "C": "地鼠",
-   "D": "犬"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s302",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "泰泽氏病多发生于________季节，与气候、青饲料等因素及饲养管理和卫生条件不良有关。",
-  "options": {
-   "A": "春末至夏春",
-   "B": "夏末至秋春",
-   "C": "秋末至初春",
-   "D": "冬末至初春"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s303",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "泰泽氏病所致疾病有肠型和肝型两种。肠型患病动物临床表现，剧烈腹泻，粪便呈褐色糊状乃至水样，肛门周围、尾巴及后肢污秽，又称________。",
-  "options": {
-   "A": "“湿尾病”",
-   "B": "“环尾病”",
-   "C": "“脱尾病”",
-   "D": "“无尾病”"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s304",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "泰泽氏病诊断根据流行病学、临床症状可做出初步诊断。肝脏的冰冻切片，坏死灶内找到 _______可确诊。",
-  "options": {
-   "A": "螺旋菌",
-   "B": "毛样芽胞菌",
-   "C": "球杆菌或短杆菌",
-   "D": "毛样小孢子菌"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s305",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "布氏杆菌病对生殖实验研究会带来影响，由于________，而导致实验的中断。",
-  "options": {
-   "A": "动物死亡",
-   "B": "动物胚胎畸形",
-   "C": "动物难产",
-   "D": "动物的流产"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s306",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "预防布氏杆菌病，对狗群应在雌犬动情前数周用________进行普查，发现可疑病例，再用其他诊断方法进行确诊。",
-  "options": {
-   "A": "生化反应",
-   "B": "ELISA",
-   "C": "玻片凝集试验",
-   "D": "免疫荧光反应"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s307",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "多杀性巴氏杆菌可使动物发生出________，造成动物大批死亡。",
-  "options": {
-   "A": "鼻炎",
-   "B": "血性败血症",
-   "C": "中耳炎",
-   "D": "生殖道疾病"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s308",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "________的大、小鼠最容易感染支原体。",
-  "options": {
-   "A": "中年",
-   "B": "幼龄鼠",
-   "C": "青年",
-   "D": "老年"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s309",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "支原体常定居于动物呼吸道和________粘膜，对动物致病力不强。",
-  "options": {
-   "A": "生殖道",
-   "B": "消化道",
-   "C": "口腔",
-   "D": "鼻腔"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s310",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "环境中________浓度过高可促进支原体的生长，继而促进肺炎和中耳炎的发生。",
-  "options": {
-   "A": "氨",
-   "B": "氧",
-   "C": "二氧化碳",
-   "D": "二氧化硫"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s311",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "志贺氏菌属各菌型对人均有致病性，可引起________，有的菌型可引起急性胃肠炎。",
-  "options": {
-   "A": "颈部淋巴结肿大",
-   "B": "腹膜炎",
-   "C": "细菌性痢疾",
-   "D": "多发性关节炎"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s312",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "志贺氏菌在实验动物中主要危害________，是引起该种动物发病和死亡的重要病原。",
-  "options": {
-   "A": "小鼠",
-   "B": "猕猴群",
-   "C": "实验犬",
-   "D": "家兔"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s313",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "________是一种人畜共患的慢性传染病，病理特征是在多种组织器官形成结核性肉芽肿（结核结节），继而结节中心干酪样坏死或钙化。",
-  "options": {
-   "A": "志贺氏菌病",
-   "B": "伪结核耶氏菌病",
-   "C": "沙门氏菌病",
-   "D": "结核病"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s314",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验小鼠、      似乎对自然感染支气管败血波氏杆菌有相当的抵抗力",
-  "options": {
-   "A": "仓鼠",
-   "B": "大鼠",
-   "C": "地鼠",
-   "D": "豚鼠"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s315",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "家兔感染支气管败血波氏杆菌特征是________长期不愈，鼻腔流出粘液脓性分泌物。",
-  "options": {
-   "A": "肠炎",
-   "B": "鼻炎",
-   "C": "肝炎",
-   "D": "心肌炎"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s316",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "棒状杆菌病是由棒状杆菌引起的，一般呈隐性感染，当受到应激因素刺激时可呈急性爆发、造成________。",
-  "options": {
-   "A": "肺炎",
-   "B": "伪结核病",
-   "C": "肢体肿大",
-   "D": "肠道充血"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s317",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "温度和湿度对于真菌的生长繁殖是必要的，一般而言，适合于真菌生长的最适温度是________。",
-  "options": {
-   "A": "0℃",
-   "B": "37℃",
-   "C": "42℃",
-   "D": "100℃"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s318",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "不同的寄生虫对宿主是有选择性的，如人的体虱只寄生于人，这一类型的寄生虫，则把它归属于________。",
-  "options": {
-   "A": "多宿主寄生虫",
-   "B": "体外寄生虫",
-   "C": "单宿主寄生虫",
-   "D": "永久寄生虫"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s319",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "寄生虫的成虫和幼虫往往寄生于不同的宿主，我们把成虫寄生的宿主称作________。",
-  "options": {
-   "A": "第一宿主",
-   "B": "中间宿主",
-   "C": "终末宿主",
-   "D": "带虫宿主"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s320",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "当实验动物或其他宿主感染了一种寄生虫，在自行康复或治愈之后，或处于隐性感染阶段，此时动物对寄生虫保持着一定的免疫力，同时也保持着一定量的虫体感染，我们把这种现象称作为________。",
-  "options": {
-   "A": "带虫现象",
-   "B": "带虫宿主",
-   "C": "带虫免疫",
-   "D": "隐性感染现象"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s321",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物皮肤真菌感染的传播方式主要为________，另外，动物体外寄生虫也可传播此病菌。",
-  "options": {
-   "A": "经皮肤感染",
-   "B": "接触感染",
-   "C": "经消化道感染",
-   "D": "经呼吸道感染"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s322",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物感染皮肤真菌后，常用的处理方法是________。",
-  "options": {
-   "A": "继续使用",
-   "B": "治疗后使用",
-   "C": "全群淘汰，对所有的用具和房间进行彻底的熏蒸消毒",
-   "D": "淘汰患病动物"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s323",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "检查血液内的原虫多采用__________，制作血片标本，经染色、镜检来发现血浆或细胞内的虫体。",
-  "options": {
-   "A": "动脉采血",
-   "B": "静脉采血",
-   "C": "刮去皮屑检查",
-   "D": "病理剖检"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s324",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "刚第弓形虫的终末宿主是________，还有一系列的中间宿主。其中，小鼠是主要的中间宿主。",
-  "options": {
-   "A": "狗",
-   "B": "猫",
-   "C": "大鼠",
-   "D": "兔"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s325",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "弓形虫感染后通常没有明显的临床症状。人感染后多数是无症状的隐性感染。实验动物感染弓形虫后，少数有被毛疏松不整，淋巴结肿大，出现________现象。",
-  "options": {
-   "A": "贫血现象",
-   "B": "腹泻症状",
-   "C": "组织脓肿",
-   "D": "流产或死胎"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s326",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "预防弓形虫主要是着眼于防止实验动物的饲料、饮水被猫粪便污染，消灭野鼠。为避免人体感染，接触实验动物后要清洗消毒，儿童不要与猫狗玩耍，孕妇更不要与猫接触。治疗可用磺胺类药物和________合用，效果较好。",
-  "options": {
-   "A": "抗菌增效剂",
-   "B": "广谱抗生素",
-   "C": "喹诺酮类药物",
-   "D": "甲硝唑"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s327",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物中易受感染球虫的主要有兔、小鼠、豚鼠和猴，另外也可感染人，感染人的一种叫作________。",
-  "options": {
-   "A": "隐孢球虫",
-   "B": "等孢子球虫",
-   "C": "小袋虫",
-   "D": "阿米巴虫"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s328",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "________的家兔最易感染球虫病。",
-  "options": {
-   "A": "初生兔",
-   "B": "1月龄",
-   "C": "3月龄",
-   "D": "6月龄"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s329",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "螨病的诊断方法可以根据流行病学、临床症状，结合________，如发现大量螨虫虫体可确诊。",
-  "options": {
-   "A": "病变部位皮肤刮取皮屑检查虫体",
-   "B": "内脏虫体检查",
-   "C": "脏器病理学检查",
-   "D": "肉眼检查"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s330",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "常用的治疗实验动物螨病的药物主要有阿维菌素、灭虫丁注射液等，并采取________的方法。",
-  "options": {
-   "A": "体内给药",
-   "B": "体外给药",
-   "C": "内外结合给药",
-   "D": "直接淘汰"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s331",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "血液寄生虫病主要通过________ 作为中间媒介物来传播。",
-  "options": {
-   "A": "饲料",
-   "B": "节肢动物",
-   "C": "饮水",
-   "D": "工作人员"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s332",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "寄生虫感染动物机体后，常常会使血液中的________数量增多，干扰血液学指标的观察，进而影响实验研究。",
-  "options": {
-   "A": "淋巴细胞",
-   "B": "嗜碱性粒细胞",
-   "C": "嗜酸性粒细胞",
-   "D": "红细胞"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s333",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "在实验动物寄生虫病的控制过程中，一定要加强卫生防疫管理，对所有的患病动物进行隔离或淘汰，另外，________也是行之有效的寄生虫病的防治方法。",
-  "options": {
-   "A": "对所有实验动物进行免疫",
-   "B": "切断传播途径，加强对易感动物的卫生管理",
-   "C": "对所有患病动物进行药物治疗",
-   "D": "只需加强对患病动物和带虫宿主的卫生管理即可"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s334",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "国际实验动物科学协会的简称是 ______ 。",
-  "options": {
-   "A": "ICLAS",
-   "B": "CIOMS",
-   "C": "IUBS",
-   "D": "WHO"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s335",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "澳大利亚实验动物管理的主要法规是   ______。",
-  "options": {
-   "A": "《防止虐待动物法》",
-   "B": "《动物保护法》",
-   "C": "《研究用动物法》",
-   "D": "《实验动物管理与使用法》"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s336",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "我国《实验动物质量管理法》是国家科技部和国家技术监督局于  ______ 联合制发的。",
-  "options": {
-   "A": "1993年12月",
-   "B": "1997年12月",
-   "C": "2000年12月",
-   "D": "2004年12月"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s337",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "国家实验动物质量检测中心（环境、病理）挂靠在 ______。",
-  "options": {
-   "A": "中国药品制品检定所",
-   "B": "上海生物制品研究所",
-   "C": "中国医学科学院实验动物研究所",
-   "D": "中国农业科学院上海寄生虫研究所"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s338",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "我国已建立了哪一类实验动物的种子中心 ______。",
-  "options": {
-   "A": "啮齿类实验动物中心",
-   "B": "实验兔种子中心",
-   "C": "Beagle犬种子中心",
-   "D": "小型猪种子中心"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s339",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "关于实验动物种子的管理，下列哪一项是错误的  ______ 。",
-  "options": {
-   "A": "国家实验动物种子中心是一个网络体系，由各具体品种或品系的实验动物中心共同  组",
-   "B": "国家实验动物种子中心统一负责实验动物的国外引种和为用户提供实验动物种子",
-   "C": "其他单位如有必要，可直接向国外引进国内没有的实验动物品种、品系作为实验动物种子向用户提供",
-   "D": "国家实验动物种子中心，可以是依托于高校科研院所的相对独立实体，也可以是独    立法人"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s340",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列叙述中，违背《实验动物管理条例》精神的是  ______。",
-  "options": {
-   "A": "实验动物繁育室和动物实验室应设在同一区域，按同样的要求进行管理",
-   "B": "对不同等级的实验动物，应当按照相应的微生物控制标准进行管理",
-   "C": "实验动物的保种、饲育应采用国内或国外公认的品种、品系",
-   "D": "应用实验动物应当根据不同的实验目的，选用相应的合格实验动物"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s341",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "关于实验动物许可证的管理，下列哪一项是错误的 ______。",
-  "options": {
-   "A": "省级实验动物检测机构，负责检测实验动物生产和使用单位的实验动物质量及相关条件为许可证的管理提供技术保证",
-   "B": "省、自治区、直辖市科技厅（科委、局）负责受理许可证申请，并进行考核和审批",
-   "C": "许可证的有效期没有规定，获得后将长期有效",
-   "D": "许可证实行年检管理制度，年检不合格的单位，由本省（自治区、直辖市）科技厅（科委、局）吊销其许可证"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s342",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "关于实验动物检测机构的管理，下列哪一项是错误的______。",
-  "options": {
-   "A": "实验动物检测机构必须是实际从事检测活动的相对独立实体，不能从事实验动物的商业性饲育经营活动",
-   "B": "实验动物检测机构应取得中国实验室国家认可协会的认可，并遵守有关规定",
-   "C": "省级实验动物质量检测机构主要从事实验动物质量的检测服务，受省科技主管部门的领导",
-   "D": "省级实验动物质量检测机构需有检测所需要的仪器设备，但不必有专用场所"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s343",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "关于实验动物工作人员的管理，下列哪一项是不正确的  ______。",
-  "options": {
-   "A": "专业从事实验工作的单位，应当根据需要配备适当比例的高、中和初级科技人员和饲育人员",
-   "B": "各类实验动物工作人员必须取得从业人员上岗证，并持证上岗",
-   "C": "各类实验动物工作人员必须遵守实验动物管理法规、制度，熟练掌握操作规程",
-   "D": "实验动物工作人员必须具备大专以上学历"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s344",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "专用于新药临床前安全性评价的法规是  ______。",
-  "options": {
-   "A": "动物福利法",
-   "B": "良好实验室操作规范",
-   "C": "实验动物管理和使用指南",
-   "D": "研究用动物法"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s345",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "有关申请实验动物生产许可证，错误的是 ______ 。",
-  "options": {
-   "A": "实验动物种子必须来源于国家实验动物保种中心或国家认可的种源单位",
-   "B": "具有健全有效的质量管理制度,具有保证实验动物及相关产品质量的饲养、生产环境设施及检测手段",
-   "C": "使用实验动物饲料、垫料及饮水等符合一般卫生要求",
-   "D": "生产的实验动物质量符合国家标准"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s346",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "有关申请实验动物使用许可证，错误的是 ______ 。",
-  "options": {
-   "A": "使用的实验动物及相关产品必须来自有实验动物生产许可证的单位",
-   "B": "对实验动物饲养和实验人员无特殊要求",
-   "C": "实验动物饲育环境及设施符合国家标准",
-   "D": "具有健全有效的质量管理制度"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s347",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "有关实验动物生产、使用许可证的申请、审批、发放，错误的是 ______。",
-  "options": {
-   "A": "向所在省（自治区、直辖市）科技厅（科委、局）提交申请书",
-   "B": "所在省（自治区、直辖市）科技厅（科委、局）受理申请后，组织专家组进行评审，出具专家组验收报告",
-   "C": "合格者由省（自治区、直辖市）科技厅（科委、局）发放许可证",
-   "D": "也可以向所在省质量技术监督部门申请许可证"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s348",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物生产许可证，有效期期为  ______。",
-  "options": {
-   "A": "2年",
-   "B": "3年",
-   "C": "5年",
-   "D": "无时间限制"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s349",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "有关实验动物许可证的监督和管理，错误的是______。",
-  "options": {
-   "A": "出售实验动物时，应提供实验动物质量合格证",
-   "B": "在同一单位内，如高等院校，实验动物许可证各部门可共用",
-   "C": "许可证实行年检管理制度",
-   "D": "许可证有效期满，需重新申请并重新审查发证"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s350",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物从业从员上岗需持有什么证书______。",
-  "options": {
-   "A": "实验动物从业人员岗位证书",
-   "B": "实验动物生产许可证",
-   "C": "实验动物使用许可证",
-   "D": "以上3个证书均需要"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s351",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "关于实验动物质量检测机构的管理，错误的是______。",
-  "options": {
-   "A": "分国家和省两级管理",
-   "B": "国家级以国家标准（GB/T15481）“校准和检验实验室能力的通用要求”为基本条件",
-   "C": "省级与国家级的标准不同",
-   "D": "中级以上技术职称人员不得低于全部技术人员的50%"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s352",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "国家实验动物质量检测机构的主要任务不包括 ______。",
-  "options": {
-   "A": "开展实验动物及相关条件的检测方法检测技术研究",
-   "B": "研究实验动物保种新技术",
-   "C": "培养实验动物质量检测人员",
-   "D": "提供实验动物质量检测和仲裁检验服务"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s353",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "省级实验动物质量检测机构的主要任务，不包括______。",
-  "options": {
-   "A": "引进、收集和保存实验动物品种、品系",
-   "B": "承担实验动物及其相关产品的生产和使用单位所申请的质量检测",
-   "C": "承担对本省实验动物许可证年检的技术检测和实验动物质量的不定期检测",
-   "D": "按上级管理部门的要求提供检测统计报表及有关资料"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s354",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "国家实验动物种子中心的主要任务，不包括  ______。",
-  "options": {
-   "A": "引进、收集和保存实验动物品种、品系",
-   "B": "研究实验动物保种新技术",
-   "C": "负责实验动物质量检测",
-   "D": "培育实验动物新品种、品系"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s355",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "有关国家实验动物种子中心下列描述错误的是  ______。",
-  "options": {
-   "A": "统一负责实验动物的国外引种和为用户提供实验动物种子",
-   "B": "国际交流与技术合作需报国家科技部审批",
-   "C": "其他单位，如有必要，可直接向国外引进国内没有的实验动物品种、品系，供本单位做动物实验",
-   "D": "其他单位，直接向国外引进的国内没有的实验动物品种、品系，也可作为实验动物种子向用户提供"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s356",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "有关动物麻醉的描述，错误的是 ______。",
-  "options": {
-   "A": "麻醉深度要适度",
-   "B": "麻醉过深，正常反应受到抑制",
-   "C": "麻醉过浅，疼痛刺激使一些功能发生改变",
-   "D": "麻醉深浅的改变，对实验结果影响不大"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s357",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "抓取家兔时错误的是 ______。",
-  "options": {
-   "A": "先抓住兔颈部的毛皮",
-   "B": "抓住双耳拎起",
-   "C": "不要抓腹部",
-   "D": "用手托其臀部或腹部"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s358",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______不属于实验环境方面影响动物实验结果的因素。",
-  "options": {
-   "A": "实验对照",
-   "B": "气流、清洁度",
-   "C": "动物营养",
-   "D": "环境微生物"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s359",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______不属于实验动物自身影响动物实验结果的因素。",
-  "options": {
-   "A": "种属",
-   "B": "动物饲养密度",
-   "C": "健康状态",
-   "D": "性别、年龄及体重"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s360",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "不适宜染色标记法的染液是 ______。",
-  "options": {
-   "A": "3%－5%苦味酸溶液",
-   "B": "2%的硝酸银溶液",
-   "C": "墨汁",
-   "D": "0.5%的中性品红溶液"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s361",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "染色标记法编号的方法通常是 ______。",
-  "options": {
-   "A": "不分左右，上下不拘",
-   "B": "先左后右，先上后下",
-   "C": "先右后左，先下后上",
-   "D": "先左后右，先下后上"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s362",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "烙印标记法，用的染液为 ______。",
-  "options": {
-   "A": "溶于酒精的黑墨",
-   "B": "3%－5%苦味酸",
-   "C": "0.5%中性品红溶液",
-   "D": "2%的硝酸银溶液"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s363",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "关于吸入麻醉，下列描述错误的是 ______。",
-  "options": {
-   "A": "采用乙醚、氯仿",
-   "B": "乙醚易引起上呼吸分泌物增多，可先用阿托品预防",
-   "C": "动物的角膜反射消失，瞳孔突然放大，应立即停止麻醉",
-   "D": "如呼吸停止，放弃抢救，停止实验"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s364",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "有关腹腔和静脉给药麻醉方法，描述错误的是 ______。",
-  "options": {
-   "A": "大鼠、小鼠、豚鼠常用腹腔给药麻醉",
-   "B": "麻醉过程平稳，麻醉深度、使用剂量较易掌握和控制",
-   "C": "操作简便，是常用方法",
-   "D": "兔、犬、猴多用静脉给药麻醉"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s365",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "局部麻醉中使用最多的是 ______。",
-  "options": {
-   "A": "浸润麻醉",
-   "B": "表面麻醉",
-   "C": "阻断麻醉",
-   "D": "全身麻醉"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s366",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列描述错误的是 ______。",
-  "options": {
-   "A": "经口给药分灌胃法和口服法",
-   "B": "口服给药和灌胃给药没有什么区别",
-   "C": "灌胃法比口服法给药剂量准确",
-   "D": "给兔犬等灌胃时，应检查胃管一端有无气泡排出，以确定胃管插入胃中"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s367",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "小鼠与大鼠尾静脉注射时，不恰当的方法是 ______。",
-  "options": {
-   "A": "尾部用70~80℃的热水浸润几分钟使血管扩张",
-   "B": "用75%酒精棉球反复擦拭，使血管充盈",
-   "C": "针头尽量采取与尾部平等的角度进针",
-   "D": "要从尾末端处刺入"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s368",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "家兔静脉注射常用 ______。",
-  "options": {
-   "A": "皮下头静脉",
-   "B": "耳缘静脉",
-   "C": "小隐静脉",
-   "D": "尾静脉"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s369",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "猴静脉注射常用 ______。",
-  "options": {
-   "A": "小隐静脉",
-   "B": "股静脉",
-   "C": "皮下头静脉",
-   "D": "以上都是"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s370",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "猫、犬皮下注射部位 ______。",
-  "options": {
-   "A": "大腿外侧",
-   "B": "背部",
-   "C": "腹部",
-   "D": "颈部"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s371",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "皮内注射错误的是 ______。",
-  "options": {
-   "A": "注射部位脱毛、消毒",
-   "B": "左手拇指、食指轻轻提起皮肤",
-   "C": "针头紧贴表层不同程度皮内",
-   "D": "皮肤表面出现白色桔皮样隆起"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s372",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "大鼠、小鼠、豚鼠肌肉注射部位 ______。",
-  "options": {
-   "A": "臀部肌肉",
-   "B": "股部",
-   "C": "大腿外侧肌肉",
-   "D": "以上都是"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s373",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬、猴等大型动物肌肉注射部位 ______。",
-  "options": {
-   "A": "股部肌肉",
-   "B": "臀部肌肉",
-   "C": "腰椎旁肌肉",
-   "D": "大腿外侧肌肉"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s374",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "大鼠、小鼠腹腔注射时，不应 ______。",
-  "options": {
-   "A": "腹部热敷",
-   "B": "回抽无回血或尿液，注入药液",
-   "C": "从下腹两侧向头方刺入进针",
-   "D": "腹部朝上"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s375",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "家兔腹腔注射的部位 ______。",
-  "options": {
-   "A": "上腹部近腹白线左右",
-   "B": "下腹部近腹白线左右两侧1cm处",
-   "C": "下腹部两侧",
-   "D": "上腹部两侧"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s376",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬腹腔注射的部位 ______。",
-  "options": {
-   "A": "脐前腹白线两侧边1-2cm处",
-   "B": "脐后腹白线两侧边1-2cm处",
-   "C": "下腹部两侧",
-   "D": "上腹部两侧"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s377",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "有关给药容量错误的是 ______。",
-  "options": {
-   "A": "不同种类实验动物一次给药时能耐受的最大容量不同",
-   "B": "灌胃太多时易导致胃扩张",
-   "C": "按动物体重估计,一般为10%",
-   "D": "静脉给药容量过多易导致心力衰竭和肺水肿"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s378",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "20克体重小鼠灌胃一次给药耐受的最大容量 ______。",
-  "options": {
-   "A": "0.8ml",
-   "B": "0.4ml",
-   "C": "1.5ml",
-   "D": "2.5ml"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s379",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "小鼠腹腔注射一次给药最大容量 ______。",
-  "options": {
-   "A": "0.5ml",
-   "B": "1.0ml",
-   "C": "1.5ml",
-   "D": "2.5ml"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s380",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "20克体重小鼠静脉注射一次给药最大容量 ______。",
-  "options": {
-   "A": "0.4ml",
-   "B": "0.8ml",
-   "C": "1.5ml",
-   "D": "2.5ml"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s381",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "大鼠灌胃一次给药最大容量 ______。",
-  "options": {
-   "A": "5ml",
-   "B": "2ml",
-   "C": "1ml",
-   "D": "8ml"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s382",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "大鼠腹腔注射一次给药最大容量 ______。",
-  "options": {
-   "A": "1ml",
-   "B": "4ml",
-   "C": "8ml",
-   "D": "10ml"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s383",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "大鼠静脉注射一次给药最大容量 ______。",
-  "options": {
-   "A": "1ml",
-   "B": "4ml",
-   "C": "8ml",
-   "D": "10ml"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s384",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "兔、猫静脉注射一次给药最大容量 ______。",
-  "options": {
-   "A": "20ml",
-   "B": "10ml",
-   "C": "5ml",
-   "D": "1ml"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s385",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "猴静脉注射一次给药最大容量 ______。",
-  "options": {
-   "A": "10ml",
-   "B": "20ml",
-   "C": "50ml",
-   "D": "100ml"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s386",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "猴肌肉注射一次给药最大容量 ______。",
-  "options": {
-   "A": "1ml",
-   "B": "3ml",
-   "C": "8ml",
-   "D": "15ml"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s387",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬肌肉注射一次给药最大容量 ______。",
-  "options": {
-   "A": "1ml",
-   "B": "4ml",
-   "C": "8ml",
-   "D": "15ml"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s388",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬静脉注射一次给药最大容量 ______。",
-  "options": {
-   "A": "100ml",
-   "B": "50ml",
-   "C": "20ml",
-   "D": "10ml"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s389",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "小鼠、大鼠大量取血常用 ______。",
-  "options": {
-   "A": "剪尾采血",
-   "B": "眼眶后静脉丛采血",
-   "C": "断头取血",
-   "D": "股动脉采血"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s390",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "有关家兔采血法，描述错误的是 ______。",
-  "options": {
-   "A": "家兔采血法有耳缘静脉采血",
-   "B": "耳缘静脉采血一次可采血5-10ml",
-   "C": "心脏采血一次可采血20-25m",
-   "D": "心脏采血穿刺部位为第5肋间胸骨左缘3mm处"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s391",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "犬大量连续采血时，常采用 ______。",
-  "options": {
-   "A": "颈静脉采血",
-   "B": "皮下头静脉采血",
-   "C": "小隐静脉采血",
-   "D": "心脏采血"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s392",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "小鼠和大鼠的尿液采集适宜采用 ______。",
-  "options": {
-   "A": "导尿法",
-   "B": "代谢笼法",
-   "C": "压迫膀胱法",
-   "D": "穿刺法"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s393",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "采集未污染尿液的方法 ______。",
-  "options": {
-   "A": "代谢笼法",
-   "B": "导尿法",
-   "C": "压迫膀胱法",
-   "D": "以上都不是"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s394",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "化学药物致死法，使用药物最好为 ______。",
-  "options": {
-   "A": "三氯甲烷",
-   "B": "乙醚",
-   "C": "二氧化碳、氯化钾",
-   "D": "一氧化碳"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s395",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "家兔处死常用 ______。",
-  "options": {
-   "A": "断髓法",
-   "B": "击打法",
-   "C": "空气栓塞法",
-   "D": "乙醚麻醉法"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s396",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "急性实验中去除小动物的被毛，下列哪种方法比较常用？ ______",
-  "options": {
-   "A": "拔毛法",
-   "B": "剪毛法",
-   "C": "剃毛法",
-   "D": "先麻醉后除毛"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s397",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "大动物手术常用的去除动物被毛的方法是  _____   。",
-  "options": {
-   "A": "剪毛法",
-   "B": "拔毛法",
-   "C": "剃毛法",
-   "D": "先麻醉后除毛"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s398",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "吸入麻醉最常用麻醉剂是 ______。",
-  "options": {
-   "A": "水合氯醛",
-   "B": "氨基甲酸乙酯",
-   "C": "硫喷妥钠",
-   "D": "乙醚"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s399",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "操作简便，麻醉过程较平稳，常用的麻醉方法是 ______。",
-  "options": {
-   "A": "吸入法",
-   "B": "腹腔和静脉给药法",
-   "C": "皮下注射法",
-   "D": "肌肉注射"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s400",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列标记法中，最简单、适用于小动物短期实验的是 ______。",
-  "options": {
-   "A": "染色法",
-   "B": "耳缘剪孔法",
-   "C": "烙印法",
-   "D": "挂牌法"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s401",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实施全身麻醉，猫、犬、猪或非人灵长类大动物禁食不能少于 ______。",
-  "options": {
-   "A": "2h",
-   "B": "8h",
-   "C": "12h",
-   "D": "24h"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s402",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "经口给药方法中，既简单方便，又能较好保证剂量准确的是 ______。",
-  "options": {
-   "A": "灌胃法",
-   "B": "口服法",
-   "C": "喂服法",
-   "D": "注射法"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s403",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "兔少量多次的采血途径是 ______。",
-  "options": {
-   "A": "断头",
-   "B": "耳静脉",
-   "C": "心脏",
-   "D": "眼眶静脉丛"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s404",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "自发性动物模型的缺点是 ______。",
-  "options": {
-   "A": "与人类相应疾病相似性不高",
-   "B": "受人为因素的影响",
-   "C": "应用价值一般",
-   "D": "来源困难，种类有限"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s405",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "特定的疾病不会在某种动物身上发生，这种动物可以成为哪种动物模型 ______。",
-  "options": {
-   "A": "自发性动物模型",
-   "B": "诱发性动物模型",
-   "C": "抗疾病型动物模型",
-   "D": "系统疾病动物模型"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s406",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "兔胸腔的特殊结构用于胸外科手术研究比较方便，此动物模型属于 ______。",
-  "options": {
-   "A": "生物医学模型",
-   "B": "抗疾病性模型",
-   "C": "诱发性模型",
-   "D": "自发性模型"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s407",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "属于按照中医症候分类的动物模型是 ______。",
-  "options": {
-   "A": "解表药动物模型",
-   "B": "理气药动物模型",
-   "C": "厥脱症动物模型",
-   "D": "平喘药动物模型"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s408",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "属于按照中药理论分类的动物模型是 ______。",
-  "options": {
-   "A": "气虚动物模型",
-   "B": "温里药动物模型",
-   "C": "血虚动物模型",
-   "D": "阴虚动物模型"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s409",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "先天性T淋巴细胞功能缺陷动物是 ______。",
-  "options": {
-   "A": "裸鼠",
-   "B": "大鼠",
-   "C": "新西兰兔",
-   "D": "Beagle犬"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s410",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "先天性B淋巴细胞功能缺陷动物是 ______。",
-  "options": {
-   "A": "裸小鼠",
-   "B": "BALB/CIH 鼠",
-   "C": "CBA/N小鼠",
-   "D": "NIH小鼠"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s411",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "先天性NK细胞功能缺陷动物是 ______。",
-  "options": {
-   "A": "KM小鼠",
-   "B": "CBA/N小鼠",
-   "C": "裸小鼠",
-   "D": "Beige小鼠"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s412",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "常用于人体肿瘤移植研究的动物是 ______。",
-  "options": {
-   "A": "裸大鼠",
-   "B": "SCID小鼠",
-   "C": "豚鼠",
-   "D": "犬"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s413",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "最适合筛选抗高血压药物的大鼠是 ______。",
-  "options": {
-   "A": "SD大鼠",
-   "B": "Wistar大鼠",
-   "C": "ACI大鼠",
-   "D": "SHR大鼠"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s414",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "哪个不是通常认为的模式动物 ______。",
-  "options": {
-   "A": "果蝇",
-   "B": "班马鱼",
-   "C": "大鼠",
-   "D": "小鼠"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s415",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "研究人类基因功能最理想的模式动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "豚鼠",
-   "D": "犬"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s416",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "转基因动物模型属于下列哪类动物模型 ______。",
-  "options": {
-   "A": "自发性动物模型",
-   "B": "诱发性动物模型",
-   "C": "抗疾病开动动物模型",
-   "D": "生物医学动物模型"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s417",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "获得遗传工程动物模型的基本技术手段是 ______。",
-  "options": {
-   "A": "显微注射转基因",
-   "B": "基因化学和放射性诱变",
-   "C": "基因定位突变",
-   "D": "以上都是"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s418",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "研究最多、最深入的基因敲除动物模型的动物是 ______。",
-  "options": {
-   "A": "基因敲除小鼠",
-   "B": "基因敲除大鼠",
-   "C": "基因敲除豚鼠",
-   "D": "基因敲除兔"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s419",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "显微注射法培育转基因动物时，将外源目的基因注射的正确方法是 ______。",
-  "options": {
-   "A": "注射到成熟卵母细胞的细胞核内",
-   "B": "注射到受精卵的细胞质内",
-   "C": "注射到受精卵的雄性原核内",
-   "D": "注射到受精卵的雌性原核内"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s420",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "将外源目的基因随机插入到小鼠染色体基因组便可得到 ______。",
-  "options": {
-   "A": "转基因小鼠",
-   "B": "基因敲除小鼠",
-   "C": "基因剔除小鼠",
-   "D": "基因替换小鼠"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s421",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "动物实验时对实验动物的基本要求是 ______。",
-  "options": {
-   "A": "个体间的均一性",
-   "B": "容易获得",
-   "C": "遗传的稳定性",
-   "D": "三者均要求"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s422",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "慢性实验周期较长，一般应选择 ______。",
-  "options": {
-   "A": "幼龄动物",
-   "B": "成年动物",
-   "C": "老龄动物",
-   "D": "幼龄动物与老龄动物"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s423",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "年龄是实验动物选择时一个重要的生物量，较敏感的动物年龄是 ______。",
-  "options": {
-   "A": "幼龄动物",
-   "B": "老龄动物",
-   "C": "成年动物",
-   "D": "生病的动物"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s424",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "动物实验结果的外推结论应在 ______情况下作出。",
-  "options": {
-   "A": "使用多种动物",
-   "B": "多次、反复试验",
-   "C": "科学地分析",
-   "D": "结合以上3点"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s425",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______是目前国内科研标准实验动物，适用于大多数科研实验。",
-  "options": {
-   "A": "普通动物",
-   "B": "SPF动物",
-   "C": "清洁动物",
-   "D": "无菌动物"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s426",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "国际公认的标准实验动物是 ______。",
-  "options": {
-   "A": "普通动物",
-   "B": "SPF动物",
-   "C": "清洁动物",
-   "D": "无菌动物"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s427",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "一般来说,淡水中生活的动物尿液是 ______。",
-  "options": {
-   "A": "低渗",
-   "B": "等渗",
-   "C": "高渗",
-   "D": "测不出渗透压"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s428",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "一般来说，海水中生活的动物尿液是 ______。",
-  "options": {
-   "A": "低渗",
-   "B": "等渗",
-   "C": "高渗",
-   "D": "测不出渗透压"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s429",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "一般来说，陆地上生活的动物尿液是 ______。",
-  "options": {
-   "A": "低渗",
-   "B": "等渗",
-   "C": "高渗",
-   "D": "测不出渗透压"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s430",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "适宜选做烧伤实验的动物 ______。",
-  "options": {
-   "A": "豚鼠",
-   "B": "猪",
-   "C": "狗",
-   "D": "兔"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s431",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "适宜实验外科学研究的实验动物 ______。",
-  "options": {
-   "A": "兔",
-   "B": "猴",
-   "C": "犬",
-   "D": "大鼠"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s432",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "食用高胆固醇食物很容易出现动脉粥样硬化典型病灶的实验动物是 ______。",
-  "options": {
-   "A": "小鼠",
    "B": "兔",
-   "C": "猪",
-   "D": "犬"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s433",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "适合观察药物对循环系统的作用机制分析的实验动物 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "豚鼠",
-   "C": "猫",
-   "D": "兔"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s434",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "因为是红绿色盲，不能以红绿色作为条件刺激物，进行条件反射实验的动物是 ______。",
-  "options": {
-   "A": "大鼠",
-   "B": "豚鼠",
-   "C": "兔",
-   "D": "犬"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s435",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "适宜于观察减压神经对心脏影响试验的动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "豚鼠",
-   "D": "兔"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s436",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "适于作发热和检查致热原研究的动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "豚鼠",
-   "D": "兔"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s437",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "无胆囊，不能选作胆囊功能研究的动物是 ______。",
-  "options": {
-   "A": "犬",
-   "B": "大鼠",
-   "C": "猫",
-   "D": "兔"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s438",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "适合作胆管插管收集胆汁，进行消化功能研究的动物是 ______。",
-  "options": {
-   "A": "犬",
-   "B": "大鼠",
-   "C": "豚鼠",
-   "D": "兔"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s439",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "易产生真性糖尿病，胰岛退化，适于糖尿病研究的动物是 ______。",
-  "options": {
-   "A": "猫",
-   "B": "犬",
    "C": "中国地鼠",
-   "D": "兔"
+   "D": "猫"
   },
   "answer": [
+   "A",
    "C"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 49,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -57013,159 +64923,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 49
  },
  {
-  "id": "labanimal-s440",
+  "id": "labanimal-m370",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "何种动物不能合成维生素C？ ______",
+  "type": "multiple",
+  "stem": "下列动物中，____有冬眠现象。",
   "options": {
-   "A": "小鼠、大鼠",
-   "B": "豚鼠、猕猴",
-   "C": "兔、犬",
-   "D": "猫、猪"
+   "A": "金黄地鼠",
+   "B": "中国地鼠",
+   "C": "小鼠",
+   "D": "青蛙"
   },
   "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s441",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "对人型结核杆菌高度易感，病变与人类相似，作为结核病诊断及病理研究首选实验动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "豚鼠",
-   "D": "兔"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s442",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "解热药研究首选动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "家兔",
-   "C": "犬",
-   "D": "豚鼠"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s443",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "做神经节传导阻滞影响的药物试验时，首选 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "猫",
-   "D": "兔"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s444",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "镇咳药筛选试验的首选动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "兔",
-   "D": "豚鼠"
-  },
-  "answer": [
+   "A",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 51,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -57173,95 +64956,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 51
  },
  {
-  "id": "labanimal-s445",
+  "id": "labanimal-m371",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "对化学刺激或电刺激不敏感，故很少用于筛选试验镇咳药的动物是 ______。",
+  "type": "multiple",
+  "stem": "猫属于____动物。",
   "options": {
-   "A": "小鼠",
-   "B": "兔",
-   "C": "豚鼠",
-   "D": "犬"
+   "A": "哺乳纲",
+   "B": "偶蹄目",
+   "C": "爬行纲",
+   "D": "食肉目"
   },
   "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s446",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "因气管平滑肌对致痉剂和药物的反应最敏感，而作为支气管扩张药物研究最常用的动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "豚鼠",
-   "D": "兔"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s447",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "常用实验动物中，有呕吐反射的动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "豚鼠",
-   "D": "犬"
-  },
-  "answer": [
+   "A",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 76,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -57269,31 +64989,34 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 76
  },
  {
-  "id": "labanimal-s448",
+  "id": "labanimal-m372",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "常用实验动物，无呕吐反射的动物是 ______。",
+  "type": "multiple",
+  "stem": "猕猴的应用价值有____。",
   "options": {
-   "A": "兔",
-   "B": "猫",
-   "C": "犬",
-   "D": "猴"
+   "A": "生理学研究",
+   "B": "药理学、毒理学研究",
+   "C": "传染性疾病及其它疾病的研究",
+   "D": "疾病动物模型"
   },
   "answer": [
-   "A"
+   "A",
+   "B",
+   "C",
+   "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 84,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -57301,287 +65024,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 84
  },
  {
-  "id": "labanimal-s449",
+  "id": "labanimal-m373",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "有关利尿药物或抗利尿药物研究的动物，选择错误的是 ______。",
+  "type": "multiple",
+  "stem": "____是草食性动物。",
   "options": {
-   "A": "雄性大鼠",
+   "A": "小型猪",
    "B": "犬",
-   "C": "家兔",
-   "D": "小鼠"
+   "C": "鼠兔",
+   "D": "长爪沙鼠"
   },
   "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s450",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "常用于制备免疫血清的动物是 ______。",
-  "options": {
-   "A": "犬",
-   "B": "兔",
-   "C": "鼠",
-   "D": "猴"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s451",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "皮肤结构与人相似，常用于人烧伤后的敷盖物的动物皮肤是 ______。",
-  "options": {
-   "A": "猪",
-   "B": "兔",
-   "C": "犬",
-   "D": "鼠"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s452",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "适合用于药物对循环系统作用机制的分析的动物是 ______。",
-  "options": {
-   "A": "猫",
-   "B": "小鼠",
-   "C": "兔",
-   "D": "豚鼠"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s453",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "药物LD50常选用的动物是 ______。",
-  "options": {
-   "A": "犬",
-   "B": "封闭群大小鼠",
-   "C": "豚鼠",
-   "D": "兔"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s454",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "不麻醉能耐受手术切割皮肤、肌肉等组织引起的疼痛的动物是 ______。",
-  "options": {
-   "A": "兔",
-   "B": "猪",
-   "C": "树鼩",
-   "D": "豚鼠"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s455",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "适合于各类唇裂、腭裂的研究动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "犬",
-   "D": "兔"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s456",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "长期毒性试验啮齿类动物常用 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "豚鼠",
-   "D": "中国地鼠"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s457",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "长期毒性试验大动物一般选 ______。",
-  "options": {
-   "A": "猴",
-   "B": "猪",
-   "C": "兔",
-   "D": "Beagle犬"
-  },
-  "answer": [
+   "C",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 95,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -57589,351 +65057,33 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 95
  },
  {
-  "id": "labanimal-s458",
+  "id": "labanimal-m374",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "皮肤病学研究中 ______是常选用动物。",
+  "type": "multiple",
+  "stem": "下列实验动物中____有换毛现象。",
   "options": {
-   "A": "青蛙",
-   "B": "狗",
-   "C": "小型猪",
-   "D": "兔"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s459",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "胸腔由纵隔分成互不相通的左右两部分的实验动物是 ______。",
-  "options": {
-   "A": "豚鼠",
-   "B": "兔",
-   "C": "犬",
-   "D": "猪"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s460",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "减压神经独立分支，交感神经与迷走神经合并为迷走交感干的实验动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "兔",
-   "C": "大鼠",
-   "D": "犬"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s461",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列器官或组织，大鼠没有的是 ______。",
-  "options": {
-   "A": "胆囊",
-   "B": "胸腺",
-   "C": "汗腺",
-   "D": "胰腺"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s462",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "食用高胆固醇，高脂肪饲料后易形成动脉粥样硬化与高脂血症模型的动物是 ______。",
-  "options": {
-   "A": "小鼠",
-   "B": "大鼠",
-   "C": "豚鼠",
-   "D": "兔"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s463",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "压迫膀胱法集尿适用于 ______。",
-  "options": {
-   "A": "犬",
-   "B": "小鼠",
-   "C": "大鼠",
-   "D": "豚鼠"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s464",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "一般动物实验应选择多大年龄的动物 ______。",
-  "options": {
-   "A": "幼龄动物",
-   "B": "成年动物",
-   "C": "老龄动物",
-   "D": "成年和老龄动物"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s465",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "做简单的反射弧实验，宜选用的动物是 ______。",
-  "options": {
-   "A": "鼠",
-   "B": "兔",
-   "C": "犬",
-   "D": "蛙和蟾蜍"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s466",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "哪种动物易于调教，通过短期训练即可较好地配合实验，故非常适合进行慢性实验研究           。",
-  "options": {
-   "A": "小鼠",
-   "B": "兔",
-   "C": "犬",
-   "D": "豚鼠"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s467",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "心血管病研究较好的动物模型，通常是          。",
-  "options": {
-   "A": "大鼠",
+   "A": "小型猪",
    "B": "犬",
-   "C": "兔",
-   "D": "小鼠"
+   "C": "鼠兔",
+   "D": "家兔"
   },
   "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s468",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "选用金黄地鼠观察微循环的优点是 ______。",
-  "options": {
-   "A": "颊囊壁组织藻而颜色淡，透光性好，微血管清晰",
-   "B": "颊嗝的伸缩性很大，一般较大的刺激对微循环影响不大",
-   "C": "颊囊是双侧对称，可在同一动物身上进行自身对照",
-   "D": "以上都是"
-  },
-  "answer": [
+   "B",
+   "C",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 96,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -57941,95 +65091,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 96
  },
  {
-  "id": "labanimal-s469",
+  "id": "labanimal-m375",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "在近交系动物管理实践中，由于其他品系动物与本品系动物发生交配所致的实验动物管理事故是______。",
+  "type": "multiple",
+  "stem": "鸡属于____。",
   "options": {
-   "A": "遗传污染",
-   "B": "遗传漂变",
-   "C": "突变",
-   "D": "遗传改变"
+   "A": "哺乳纲",
+   "B": "鸡形目",
+   "C": "鸟纲",
+   "D": "食肉目"
   },
   "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s470",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "在近交系动物管理实践中，一个品系动物基因型在饲养过程中可能发生的随机改变，这种改变多由于近交系动物残留杂合基因分离，造成了亚系的形成，这是______。",
-  "options": {
-   "A": "遗传污染",
-   "B": "遗传漂变",
-   "C": "突变",
-   "D": "遗传改变"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s471",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "在近交系动物管理实践中，由于动物基因组中某个核苷酸残基的置换、缺失或插入，引起一个等位基因的改变，这是______。",
-  "options": {
-   "A": "遗传污染",
-   "B": "遗传漂变",
-   "C": "突变",
-   "D": "遗传改变"
-  },
-  "answer": [
+   "B",
    "C"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 101,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -58037,319 +65124,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 101
  },
  {
-  "id": "labanimal-s472",
+  "id": "labanimal-m376",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物在繁殖过程中，产生与自己相似的个体，以保证物种世代延续。这种子代在形态、生理、生化等方面的特征与亲代的一致性，称为______。",
+  "type": "multiple",
+  "stem": "鸽属于____。",
   "options": {
-   "A": "遗传",
-   "B": "变异",
-   "C": "延续",
-   "D": "繁殖"
+   "A": "哺乳纲",
+   "B": "鸽形目",
+   "C": "鸟纲",
+   "D": "食肉目"
   },
   "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s473",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "控制性状的一对基因不论在纯合或杂交状态时，每个基因都保持各自的独立性，在形成性细胞时，基因分离各自分配到各个性细胞中，这是孟德尔遗传的哪种基本定律        。",
-  "options": {
-   "A": "分离定律",
-   "B": "自由组合定律",
-   "C": "自由组合定律",
-   "D": "随机定律"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s474",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "两对（或多对）相对性状遗传，形成性细胞时，每对性状基因的分离与其他性状的基因分离无关，不同性状的基因组合在一个性细胞中完全是随机的，两性细胞结合成合子，基因型的组合也是随机的，这是孟德尔遗传的______。",
-  "options": {
-   "A": "分离定律",
-   "B": "自由组合定律",
-   "C": "独立定律",
-   "D": "随机定律"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s475",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "一种生物的基因数目远远多于染色体的数目，因而一条染色体上存在多个基因，很多基因存在于同一条染色体上，称为______。",
-  "options": {
-   "A": "基因连锁",
-   "B": "基因同体",
-   "C": "基因同株",
-   "D": "染色体同体"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s476",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "用圆头表示着丝点、黑线表示按细胞学长度比例染色体的相对遗传长度，说明小鼠各染色体上基因之间位置关系及其距离的图谱称为______。",
-  "options": {
-   "A": "小鼠基因连锁图",
-   "B": "小鼠基因同体图",
-   "C": "小鼠基因同株图",
-   "D": "小鼠染色体同体图"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s477",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "对于群体，我们假定一个大群体实行随机交配，则某一后代在亲代中随机取得一对同源等位基因的概率，它还表示动物近交程度的一个指数，这就是这一个体的______。",
-  "options": {
-   "A": "近交系数",
-   "B": "近交指数",
-   "C": "近交概率",
-   "D": "近交频率"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s478",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "至少连续20代的同胞兄妹交配培育而成，品系内所有个体都可追溯到起源于第20代或以后代数的一对共同祖先，是指______。",
-  "options": {
-   "A": "近交系",
-   "B": "封闭群",
-   "C": "杂交群",
-   "D": "重组系"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s479",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "由两个近交系动物杂交后，经连续20代以上兄妹交配育成的近交系，为______。",
-  "options": {
-   "A": "重组近交系",
-   "B": "同源突变系",
-   "C": "同源导入近交系",
-   "D": "转基因动物"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s480",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "两个近交系，除了在一个指明位点等位基因不同外，其他遗传基因全部相同，简称为______。",
-  "options": {
-   "A": "重组近交系",
-   "B": "同源突变系",
-   "C": "同源导入近交系",
-   "D": "转基因动物"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s481",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "通过杂交-互交或回交等方式将一个基因导入到近交系中，由此形成的一个新的近交系与原来的近交系只是在一个很小的染色体片段上的基因不同，称为______。",
-  "options": {
-   "A": "重组近交系",
-   "B": "同源突变系",
-   "C": "同源导入近交系",
-   "D": "转基因动物"
-  },
-  "answer": [
+   "B",
    "C"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 103,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -58357,31 +65157,34 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 103
  },
  {
-  "id": "labanimal-s482",
+  "id": "labanimal-m377",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "通过实验手段将新的遗传物质导入到动物胚细胞中，并能稳定遗传，由此获得的动物称为______。",
+  "type": "multiple",
+  "stem": "鱼的应用价值有____。",
   "options": {
-   "A": "重组近交系",
-   "B": "同源突变系",
-   "C": "同源导入近交系",
-   "D": "转基因动物"
+   "A": "胚胎学的研究",
+   "B": "生理生化方面的研究",
+   "C": "内分泌学的研究",
+   "D": "肿瘤学方面的研究"
   },
   "answer": [
+   "A",
+   "B",
+   "C",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 106,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -58389,223 +65192,34 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 106
  },
  {
-  "id": "labanimal-s483",
+  "id": "labanimal-m378",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "下列属于近交系命名的是______。",
+  "type": "multiple",
+  "stem": "____有冬眠现象。",
   "options": {
-   "A": "A（F87）",
-   "B": "N：NIH",
-   "C": "B6D2F1",
-   "D": "（NMRI X LAC）F2"
+   "A": "地鼠",
+   "B": "蟾蜍",
+   "C": "青蛙",
+   "D": "旱獭"
   },
   "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s484",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列属于封闭群命名的是______。",
-  "options": {
-   "A": "A（F87）",
-   "B": "N：NIH",
-   "C": "B6D2F1",
-   "D": "CXB1"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s485",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列属于杂交群命名的是______。",
-  "options": {
-   "A": "A（F87）",
-   "B": "N：NIH",
-   "C": "B6D2F1",
-   "D": "CXB1"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s486",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列属于重组近交系命名的是______。",
-  "options": {
-   "A": "CXB1",
-   "B": "A/Fa- +/c",
-   "C": "B10.129-H-12b",
-   "D": "C57BL/6J-TgN(CD8Ge)23Jwg"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s487",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列属于同源突变近交系命名的是______。",
-  "options": {
-   "A": "CXB1",
-   "B": "A/Fa- +/c",
-   "C": "B10.129-H-12b",
-   "D": "C57BL/6J-TgN(CD8Ge)23Jwg"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s488",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列属于同源导入近交系命名的是______。",
-  "options": {
-   "A": "CXB1",
-   "B": "A/Fa- +/c",
-   "C": "B10.129-H-12b",
-   "D": "C57BL/6J-TgN(CD8Ge)23Jwg"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s489",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列属于转基因动物命名的是______。",
-  "options": {
-   "A": "CXB1",
-   "B": "A/Fa- +/c",
-   "C": "B10.129-H-12b",
-   "D": "C57BL/6J-TgN(CD8Ge)23Jwg"
-  },
-  "answer": [
+   "A",
+   "B",
+   "C",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 107,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -58613,287 +65227,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 107
  },
  {
-  "id": "labanimal-s490",
+  "id": "labanimal-m379",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "下列哪个选项表示该同源导入近交系的遗传背景为C57BL/10sn(=B10)，导入B10的基因为H-12b，基因提供者为129/J近交系。______",
+  "type": "multiple",
+  "stem": "马属于____。",
   "options": {
-   "A": "B10.129-H-12b",
-   "B": "B10-H-12b.129",
-   "C": "129-H-12b. B10 D",
-   "D": "B10-H-12b"
+   "A": "哺乳纲",
+   "B": "偶蹄目",
+   "C": "爬行纲",
+   "D": "奇蹄目"
   },
   "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s491",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列哪个选项表示来源于美国杰克逊研究所（J）的C57BL/6品系小鼠被转入了的CD8基因组（Ge）；转基因工作在Jon W.Gordon(Jwg)实验室完成,这个小鼠是该实验室通过一系列显微注射后得到的序号为23的小鼠。______",
-  "options": {
-   "A": "C57BL/6J-TgN(CD8Ge)23Jwg",
-   "B": "JwgC57BL/6J-TgN(CD8Ge)23",
-   "C": "C57BL/6J-TgN23 (CD8Ge) Jwg",
-   "D": "TgN(CD8Ge)23Jwg -C57BL/6J"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s492",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "以非近亲交配方式进行繁殖生产的一个实验动物种群，在不从其外部引入新个体的条件下，至少连续繁殖4代以上，称为______。",
-  "options": {
-   "A": "近交系",
-   "B": "封闭群",
-   "C": "杂交群",
-   "D": "重组系"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s493",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "由不同品系或种群之间杂交产生的后代，称为______。",
-  "options": {
-   "A": "近交系",
-   "B": "封闭群",
-   "C": "杂交群",
-   "D": "重组系"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s494",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "皮肤移植法是指每个品系随机抽取至少4只相同性别的成年动物，进行______。",
-  "options": {
-   "A": "同系同体皮肤移植",
-   "B": "异系同体皮肤移植",
-   "C": "同系异体皮肤移植",
-   "D": "异系异体皮肤移植"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s495",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "不携带所规定的人兽共患病病原和动物烈性传染病的病原的动物是______。",
-  "options": {
-   "A": "普通级动物",
-   "B": "清洁动物",
-   "C": "无特定病原体动物",
-   "D": "无菌动物"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s496",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "除普通动物应排除的病原外，不携带对动物危害大和对科学研究干扰大的病原的动物是______。",
-  "options": {
-   "A": "普通级动物",
-   "B": "清洁动物",
-   "C": "无特定病原体动物",
-   "D": "无菌动物"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s497",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "除清洁动物应排除的病原外，不携带主要潜在感染或条件致病和对科学实验干扰大的病原的动物是______。",
-  "options": {
-   "A": "普通级动物",
-   "B": "清洁动物",
-   "C": "无特定病原体动物",
-   "D": "无菌动物"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s498",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "无可检出的一切生命体的动物是______。",
-  "options": {
-   "A": "普通级动物",
-   "B": "清洁动物",
-   "C": "无特定病原体动物",
-   "D": "无菌动物"
-  },
-  "answer": [
+   "A",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 112,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -58901,31 +65260,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 112
  },
  {
-  "id": "labanimal-s499",
+  "id": "labanimal-m380",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "普通级实验兔需排除的病毒为______。",
+  "type": "multiple",
+  "stem": "牛属于____。",
   "options": {
-   "A": "淋巴细胞脉络丛脑膜炎病毒",
-   "B": "兔出血症病毒",
-   "C": "仙台病毒",
-   "D": "汉坦病毒"
+   "A": "哺乳纲",
+   "B": "偶蹄目",
+   "C": "爬行纲",
+   "D": "奇蹄目"
   },
   "answer": [
+   "A",
    "B"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 114,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -58933,31 +65293,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 114
  },
  {
-  "id": "labanimal-s500",
+  "id": "labanimal-m381",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "普通级实验豚鼠需要排除的病毒是______。",
+  "type": "multiple",
+  "stem": "羊属于____。",
   "options": {
-   "A": "淋巴细胞脉络丛脑膜炎病毒",
-   "B": "仙台病毒",
-   "C": "汉坦病毒",
-   "D": "呼肠孤病毒Ⅲ型"
+   "A": "哺乳纲",
+   "B": "偶蹄目",
+   "C": "爬行纲",
+   "D": "奇蹄目"
   },
   "answer": [
-   "A"
+   "A",
+   "B"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 115,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -58965,31 +65326,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 115
  },
  {
-  "id": "labanimal-s501",
+  "id": "labanimal-m382",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "普通级实验猴需要排除的病毒是______。",
+  "type": "multiple",
+  "stem": "____是草食性反刍动物。",
   "options": {
-   "A": "淋巴细胞脉络丛脑膜炎病毒",
-   "B": "仙台病毒",
-   "C": "猴B病毒",
-   "D": "汉坦病毒"
+   "A": "牛",
+   "B": "马",
+   "C": "羊",
+   "D": "兔"
   },
   "answer": [
+   "A",
    "C"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 119,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -58997,63 +65359,33 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 119
  },
  {
-  "id": "labanimal-s502",
+  "id": "labanimal-m383",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "______是在隔离系统内饲育的，经检测其体内外仅有经人工计划接种的已知的微生物或寄生虫的动物。该类动物是向无菌动物接种一种或几种已知菌而获得的。",
+  "type": "multiple",
+  "stem": "病毒有____等特点。",
   "options": {
-   "A": "悉生动物",
-   "B": "SPF级动物",
-   "C": "清洁动物",
-   "D": "普通动物"
+   "A": "对低温的抵抗力强",
+   "B": "对电磁辐射都敏感",
+   "C": "大多数病毒能保存于 50%甘油中",
+   "D": "对酸碱的抵抗力差异不大"
   },
   "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s503",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "普通级实验动物微生物和寄生虫的检测频率要求是______。",
-  "options": {
-   "A": "每一年至少检测动物一次",
-   "B": "每六个月至少检测动物一次",
-   "C": "每三个月至少检测动物一次",
-   "D": "每一个月至少检测动物一次"
-  },
-  "answer": [
+   "A",
+   "B",
    "C"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 126,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -59061,127 +65393,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 126
  },
  {
-  "id": "labanimal-s504",
+  "id": "labanimal-m384",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "清洁级实验动物微生物和寄生虫的检测频率要求是______。",
+  "type": "multiple",
+  "stem": "下列说法正确的是：____。",
   "options": {
-   "A": "每一年至少检测动物一次",
-   "B": "每六个月至少检测动物一次",
-   "C": "每三个月至少检测动物一次",
-   "D": "每一个月至少检测动物一次"
+   "A": "豚鼠体内不能合成维生素 C，只能利用外源维生素 C",
+   "B": "大鼠维生素 A 大量缺乏，会出现主动攻击人的行为",
+   "C": "家兔是草食性动物，所以在饲养过程中可以大量喂食青菜",
+   "D": "犬的视力很好，对远处的静止的物体反应很灵敏"
   },
   "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s505",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "SPF级实验动物微生物和寄生虫的检测频率要求是______。",
-  "options": {
-   "A": "每一年至少检测动物一次",
-   "B": "每六个月至少检测动物一次",
-   "C": "每三个月至少检测动物一次",
-   "D": "每一个月至少检测动物一次"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s506",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "无菌动物微生物和寄生虫的检测频率要求是______。",
-  "options": {
-   "A": "每一年至少检测动物一次",
-   "B": "每六个月至少检测动物一次",
-   "C": "每三个月至少检测动物一次",
-   "D": "每一个月至少检测动物一次"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s507",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物微生物和寄生虫的检测取样要求是______。",
-  "options": {
-   "A": "选择幼年动物用于检测",
-   "B": "选择成年动物用于检测",
-   "C": "选择老年动物用于检测",
-   "D": "选择刚出生动物用于检测"
-  },
-  "answer": [
+   "A",
    "B"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 323,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -59189,159 +65426,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 323
  },
  {
-  "id": "labanimal-s508",
+  "id": "labanimal-m385",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物微生物和寄生虫的检测取样数量：每个小鼠、大鼠、地鼠、豚鼠和兔生产繁殖单元以及每个犬、猴生产繁殖群体，根据动物多少，取样数量也不同，群体大小<100时，取样数量为______。",
+  "type": "multiple",
+  "stem": "树鼩在生物医学研究中的应用，下列说法正确的有____。",
   "options": {
-   "A": ">5只",
-   "B": ">10只",
-   "C": ">20只",
-   "D": ">50只"
+   "A": "甲型肝炎病毒（HAV）可在树鼩体内，感染后 7-13d 就开始从粪便中排毒，但由于很多个体感染后仅见血清转氨酶升高，检测不到 HAV 抗体或者抗体滴度很低，故而树鼩很少用于制作研究人类甲型肝炎病毒的动物模型",
+   "B": "树鼩是研究人类乙型肝炎病毒（HBV）良好的动物模型",
+   "C": "树鼩对黄曲霉素具有天然的抵抗力，故而不能用黄曲霉素诱发产生肿瘤模型",
+   "D": "树鼩是研究人类胆石症的良好动物模型"
   },
   "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s509",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物微生物和寄生虫的检测取样数量：每个隔离器检测取样______。",
-  "options": {
-   "A": "1只",
-   "B": "2只",
-   "C": "5只",
-   "D": "10只"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s510",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "鼠癣螨的宿主是______。",
-  "options": {
-   "A": "大鼠",
-   "B": "小鼠",
-   "C": "豚鼠",
-   "D": "地鼠"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s511",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "鼠肉螨的宿主是______。",
-  "options": {
-   "A": "大鼠",
-   "B": "小鼠",
-   "C": "豚鼠",
-   "D": "地鼠"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s512",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "动物实验是对演出型施加一定的处理，为求得动物对处理结果的可重复性，就要求演出型的稳定。动物对实验处理的反应可用以下公式表示：R＝（A＋B＋C）×D＋E，其中D代表______。",
-  "options": {
-   "A": "动物种的共同反应",
-   "B": "品种及品系特有的反应",
-   "C": "个体反应（个体差异）",
-   "D": "环境影响"
-  },
-  "answer": [
+   "B",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 351,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -59349,127 +65459,33 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 351
  },
  {
-  "id": "labanimal-s513",
+  "id": "labanimal-m386",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "对动物的生殖系统是一个强烈的刺激因素，起定时器作用的环境因素是______。",
+  "type": "multiple",
+  "stem": "树鼩在生物医学研究中的应用，下列说法正确的有____。",
   "options": {
-   "A": "温度",
-   "B": "光照",
-   "C": "换气次数",
-   "D": "湿度"
+   "A": "树鼩对疱疹病毒敏感",
+   "B": "幼年树鼩对轮状病毒十分敏感，因此常用于人类轮状病毒感染的致病机理、免疫调控、疫苗制备及检定等方面的研究",
+   "C": "树鼩的胆汁组成与人类相似，因此是很好的人类胆石症研究模型",
+   "D": "树鼩在自然条件下能产生自发性乳腺癌、淋巴肉瘤、表皮肝细胞癌等"
   },
   "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s514",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物设施中的空调系统集中冷源（冷机、水泵）系统，并将全部空气处理设备（风机、空气表冷器、加湿器、过滤器、加热器等）都集中在同一机房内，将处理过的空气通过风道（管）、风口送至实验动物屏障设施区域内。这是______。",
-  "options": {
-   "A": "集中式空调系统",
-   "B": "半集中式空调系统",
-   "C": "局部式空调系统",
-   "D": "半局部式空调系统"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s515",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______是利用稀释作用，使室内尘源产生的灰尘均匀扩散而被“冲淡”，满足工艺和人的卫生要求，避免涡流把工作区外的灰尘卷入工作区，以减少产品的污染机会。一般采用上送下回的形式，使气流自上而下，与尘粒重力沉降方向一致。",
-  "options": {
-   "A": "空气乱流",
-   "B": "空气层流",
-   "C": "空气矢流",
-   "D": "空气逆流"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s516",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "流线平行、流向单一、具有一定的、均匀的断面速度的气流组织方式，送入房间的气流充满整个洁净室断面，它像“活塞作用”那样把室内随时产的灰尘压至下风侧，再把灰尘排至室外。这称为______。",
-  "options": {
-   "A": "空气乱流",
-   "B": "空气层流",
-   "C": "空气矢流",
-   "D": "空气逆流"
-  },
-  "answer": [
+   "A",
+   "C",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 352,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -59477,351 +65493,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 352
  },
  {
-  "id": "labanimal-s517",
+  "id": "labanimal-m387",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "采用弧形送风口送风，于侧上角送风，对侧下角回风。它是一种新型的气流组织方式，其净化功能是靠流线不交叉的气流的推动作用，将室内污染物排出室外。这称为______。",
+  "type": "multiple",
+  "stem": "常见的复苏与抢救用药有____。",
   "options": {
-   "A": "空气乱流",
-   "B": "空气层流",
-   "C": "空气矢流",
-   "D": "空气逆流"
+   "A": "普鲁卡因",
+   "B": "的卡因",
+   "C": "美解眠",
+   "D": "戊四氮"
   },
   "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s518",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______设置在新风口。一般采用易于清洗和更换的粗、中孔泡沫塑料或其它滤料用于新风过滤，过滤对象是大于10μm的尘粒。",
-  "options": {
-   "A": "粗效空气过滤器",
-   "B": "中效空气过滤器",
-   "C": "高效空气过滤器",
-   "D": "超效空气过滤器"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s519",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______设置在设施系统的正压处。一般采用中、细孔泡沫塑料或其它纤维，滤料的过滤器，用于过滤新风及回风，延长高效空气过滤器使用年限，过滤对象是1-10μm的尘粒。",
-  "options": {
-   "A": "粗效空气过滤器",
-   "B": "中效空气过滤器",
-   "C": "高效空气过滤器",
-   "D": "超效空气过滤器"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s520",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______设置在设施系统的末端。一般采用玻璃纤维滤纸，石棉纤维滤纸和合成纤维滤纸等三类滤料的滤器，主要用于过滤小于1μm的尘粒。",
-  "options": {
-   "A": "粗效空气过滤器",
-   "B": "中效空气过滤器",
-   "C": "高效空气过滤器",
-   "D": "超效空气过滤器"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s521",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______是一种活病原微生物的动物实验设施，该设施重点要求具备防止危险有害因素向设施外传播和扩散的结构和功能。通常的防护主要靠物理学隔离原理，采用负压通风达到防止有害气溶胶扩散的目的。",
-  "options": {
-   "A": "生物安全柜",
-   "B": "生物安全度",
-   "C": "病原危害",
-   "D": "病原危害度"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s522",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "在生物医学研究中，为防止传染病源或其一部分通过直接传染或环境的间接传播对健康人体、动物或植物存在确实或潜在的危害，必须在______中进行。",
-  "options": {
-   "A": "感染性动物实验设施",
-   "B": "病原性动物实验设施",
-   "C": "负压动物实验设施",
-   "D": "控制性动物实验设施"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s523",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "设施符合动物居住的基本要求，不能完全控制传染因子，适用于饲育教学等用途的普通级实验动物，该环境是______。",
-  "options": {
-   "A": "普通环境",
-   "B": "屏障环境",
-   "C": "隔离环境",
-   "D": "半屏障环境"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s524",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "环境设施适用于饲育清洁级实验动物及SPF实验动物，该环境严格控制人员、物品和环境空气的进出，该环境是______。",
-  "options": {
-   "A": "普通环境",
-   "B": "屏障环境",
-   "C": "隔离环境",
-   "D": "半屏障环境"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s525",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "环境设施采用无菌隔离装置以保存无菌或无外来污染动物，该环境是______。",
-  "options": {
-   "A": "普通环境",
-   "B": "屏障环境",
-   "C": "隔离环境",
-   "D": "半屏障环境"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s526",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "饲育、实验均在普通环境中的是哪级动物？______。",
-  "options": {
-   "A": "普通级动物",
-   "B": "清洁级动物",
-   "C": "SPF级动物",
-   "D": "无菌动物"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s527",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "饲育、实验均在隔离环境中的是哪级动物？______。",
-  "options": {
-   "A": "普通级动物",
-   "B": "清洁级动物",
-   "C": "SPF级动物",
-   "D": "无菌动物"
-  },
-  "answer": [
+   "C",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 358,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -59829,63 +65526,33 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 358
  },
  {
-  "id": "labanimal-s528",
+  "id": "labanimal-m388",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物环境指标中，只有动态监测特性的指标是______。",
+  "type": "multiple",
+  "stem": "鸡胚能生产的疫苗有____。",
   "options": {
-   "A": "换气次数",
-   "B": "氨气浓度",
-   "C": "空气洁净度",
-   "D": "微生物落下菌"
+   "A": "新城疫 I 系苗",
+   "B": "口蹄疫 AIII型鼠化病毒",
+   "C": "新城疫 L 系苗",
+   "D": "猪丹毒疫苗"
   },
   "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s529",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物笼器具产品检测时的抽样，笼箱，饮水瓶的数量是______。",
-  "options": {
-   "A": "3-5只/次/批",
-   "B": "5-10只/次/批",
-   "C": "10-15只/次/批",
-   "D": "15-20只/次/批"
-  },
-  "answer": [
+   "A",
+   "B",
    "C"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 361,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -59893,255 +65560,34 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 361
  },
  {
-  "id": "labanimal-s530",
+  "id": "labanimal-m389",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物笼器具产品检测时的抽样，网盖，笼架取样的数量是______。",
+  "type": "multiple",
+  "stem": "关于许可证说法不正确的有____。",
   "options": {
-   "A": "3-5只/次/批",
-   "B": "5-10只/次/批",
-   "C": "10-15只/次/批",
-   "D": "15-20只/次/批"
+   "A": "使用实验动物进行研究的科研项目，应制定科学、合理、可行的实施方案，并严格设计条件，在充分保证实验的精确性和可重复性的前提下便可开展实验",
+   "B": "使用、生产和经营实验动物的组织和个人必须取得实验动物使用许可证",
+   "C": "许可证分为实验动物生产许可证、动物实验许可证、实验动物使用许可证三种",
+   "D": "许可证需要年检并四年换发一次"
   },
   "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s531",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "不带有强制性空气净化装置的笼器具，它包括笼箱、笼架和饮水瓶，这一种笼器具是指______。",
-  "options": {
-   "A": "普通笼器具",
-   "B": "净化笼器具",
-   "C": "隔离笼器具",
-   "D": "屏障笼器具"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s532",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "带有空气净化装置的特殊笼器具，包括层流架、隔离器、带空气过滤帽的塑料笼等，这一种笼器具是指______。",
-  "options": {
-   "A": "普通笼器具",
-   "B": "净化笼器",
-   "C": "隔离笼器具",
-   "D": "屏障笼器具"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s533",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "灵长类动物或豚鼠，因缺乏L－谷氨酸氧化酶，必须人工添加______。",
-  "options": {
-   "A": "维生素A",
-   "B": "维生素B族",
-   "C": "维生素C",
-   "D": "维生素D"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s534",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______是指含粗纤维18％以上，每千克干物质的消化能不超过10467kJ的饲料。如农作物在籽实成熟后，收获籽实所剩余的副产品。",
-  "options": {
-   "A": "粗饲料",
-   "B": "青绿饲料",
-   "C": "青贮饲料",
-   "D": "能量饲料"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s535",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______是指富含叶绿素的植物性饲料，包括牧草、蔬菜类饲料、作物的茎叶、枝叶饲料及水生植物饲料等。",
-  "options": {
-   "A": "粗饲料",
-   "B": "青绿饲料",
-   "C": "青贮饲料",
-   "D": "能量饲料"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s536",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______是指利用青贮技术，使青饲料处于厌氧条件下，利用乳酸菌发酵产生乳酸，使青饲料处于pH 3.8～4.2的环境中，从而较好地保存原有营养价值的青饲料。",
-  "options": {
-   "A": "粗饲料",
-   "B": "青绿饲料",
-   "C": "青贮饲料",
-   "D": "能量饲料"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s537",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______是指粗纤维含量不足18％，或每千克饲料干物质中含消化能10467kJ以上的饲料。主要有谷类籽实、块根、块茎类饲料及其加工副产品。",
-  "options": {
-   "A": "粗饲料",
-   "B": "青绿饲料",
-   "C": "青贮饲料",
-   "D": "能量饲料"
-  },
-  "answer": [
+   "A",
+   "B",
+   "C",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 363,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -60149,63 +65595,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 363
  },
  {
-  "id": "labanimal-s538",
+  "id": "labanimal-m390",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "______是指根据饲养动物的营养需要，将多种饲料原料按饲料配方经工业化生产的均匀混合物。",
+  "type": "multiple",
+  "stem": "标准体重的实验动物给药量，下列说法正确的有____。",
   "options": {
-   "A": "配合饲料",
-   "B": "浓缩饲料",
-   "C": "添加剂预混料",
-   "D": "代乳饲料"
+   "A": "小鼠灌胃给药量应该不超过 0.8ml",
+   "B": "大鼠灌胃给药量应该不超过 5.0ml",
+   "C": "兔子灌胃给药量应该不超过 250ml",
+   "D": "犬灌胃给药量应该不超过 600ml"
   },
   "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s539",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______是以蛋白质饲料为主，混以矿物质和添加剂预混料配比而成。不能直接饲喂动物，须按说明与能量饲料或粗饲料混合后才可使用。",
-  "options": {
-   "A": "配合饲料",
-   "B": "浓缩饲料",
-   "C": "添加剂预混料",
-   "D": "代乳饲料"
-  },
-  "answer": [
+   "A",
    "B"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 365,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -60213,63 +65628,32 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 365
  },
  {
-  "id": "labanimal-s540",
+  "id": "labanimal-m391",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "由营养物质添加剂（如各种氨基酸和维生素等）和非营养物质添加剂（如促生长剂、黏合剂和防霉剂等），按各种饲料配方需要加上必要的载体配制成各种添加剂预混料，分别包装，在配料时按比例加入。这是______。",
+  "type": "multiple",
+  "stem": "标准体重的实验动物给药量，下列说法正确的有____。",
   "options": {
-   "A": "配合饲料",
-   "B": "浓缩饲料",
-   "C": "添加剂预混料",
-   "D": "代乳饲料"
+   "A": "小鼠静脉注射给药量应该不超过 1.0ml",
+   "B": "大鼠静脉注射给药量应该不超过 4.0ml",
+   "C": "犬静脉注射给药量应该不超过 120ml",
+   "D": "兔子静脉注射给药量应该不超过 10ml"
   },
   "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s541",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "能够替代自然乳的全价配合饲料是______。",
-  "options": {
-   "A": "配合饲料",
-   "B": "浓缩饲料",
-   "C": "添加剂预混料",
-   "D": "代乳饲料"
-  },
-  "answer": [
+   "B",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 368,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -60277,543 +65661,33 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
+  "no": 368
  },
  {
-  "id": "labanimal-s542",
+  "id": "labanimal-m392",
   "bank": "labanimal",
-  "type": "single",
-  "stem": "大鼠、小鼠、兔目前最常用的饲喂饲料是______。",
+  "type": "multiple",
+  "stem": "下列说法正确的有____。",
   "options": {
-   "A": "粉状饲料",
-   "B": "颗粒饲料",
-   "C": "膨化饲料",
-   "D": "液体饲料"
+   "A": "鱼泌尿系统比较完善，终端为尿生殖孔，且其繁殖行为多样，有卵生的，也有胎生的",
+   "B": "鱼类饲料中的蛋白质的含量应在 40%以上",
+   "C": "脂肪是鱼类最为重要的能量来源，它所产生的能量是蛋白质和糖类的 2.5 倍，又是脂溶性维生素的溶剂，也是细胞的组成成分，虽然鱼体能合成必需脂肪酸，但是量很少，需要经常补饲鱼体必需脂肪酸",
+   "D": "糖类是鱼类生长所必需的一类营养物质，摄入量不足，鱼代谢紊乱，鱼体减瘦。摄入量过多，超过鱼对糖的利用能力限度，多余部分则合成脂肪，长期摄入过多的糖，会导致脂肪肝，使肝功能减弱，解毒力下降，鱼体呈肥胖型"
   },
   "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s543",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "在实验动物饲料灭菌中有一种方式，能有效地摧毁微生物，也不会在饲料中留下残留量，并且对营养成分破坏极小。它也是饲料灭菌的最佳选择，这种方式是______。",
-  "options": {
-   "A": "高压",
-   "B": "熏蒸",
-   "C": "辐照",
-   "D": "日照"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s544",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "水分太多的实验动物饲料易霉变。贮存的颗粒饲料含水率应低于______。",
-  "options": {
-   "A": "8%",
-   "B": "11%",
-   "C": "16%",
-   "D": "18%"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s545",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物饲料中蛋白质由氨基酸组成，饲料中的蛋白质必须分解成氨基酸，才能被吸收。动物体内不能合成或合成速度及数量不能满足正常生长需要，必须由饲料供给氨基酸，它是______。",
-  "options": {
-   "A": "必需氨基酸",
-   "B": "非必需氨基酸",
-   "C": "植物性氨基酸",
-   "D": "动物性氨基酸"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s546",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______作为能量的主要来源在植物性饲料中含量丰富，约占全部营养物质的70％，是构成机体组织及生命物质的重要成分，也可变为脂肪贮存在体内。",
-  "options": {
-   "A": "碳水化合物",
-   "B": "蛋白质",
-   "C": "氨基酸",
-   "D": "脂肪"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s547",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "碳水化合物可分为两类，一种对实验动物肠粘膜有刺激作用，可促进胃肠蠕动和粪便的排泄，在反刍动物的瘤胃和兔的盲肠内，经微生物的发酵作用，一部分变为脂肪酸为动物利用。它是______。",
-  "options": {
-   "A": "粗纤维",
-   "B": "细纤维",
-   "C": "无氮浸出物",
-   "D": "含氮浸出物"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s548",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "碳水化合物可分为两类，一类是提供热能及转化成脂肪的重要物质。它是______。",
-  "options": {
-   "A": "粗纤维",
-   "B": "细纤维",
-   "C": "无氮浸出物",
-   "D": "含氮浸出物"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s549",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物饲料中的脂肪可分成两大类。其中由脂肪酸与甘油结合而成的是______。",
-  "options": {
-   "A": "真脂肪",
-   "B": "类脂肪",
-   "C": "次脂肪",
-   "D": "混脂肪"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s550",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "缺乏下列哪些微量元素，会表现有异嗜，食欲不振，生产力和繁殖力降低；骨骼病变，如佝偻病，骨端、关节变大，骨骼变形，脊柱和胸骨弯曲，骨软症，骨骼变得多孔而脆弱，易骨折等？______",
-  "options": {
-   "A": "铁、铜",
-   "B": "钠、氯",
-   "C": "钙、磷",
-   "D": "碘"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s551",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物饲料产品检测时抽样：大小鼠、兔、豚鼠饲料抽样的数量为______。",
-  "options": {
-   "A": "0.5kg/次/批",
-   "B": "1kg/次/批",
-   "C": "1.5kg/次/批",
-   "D": "2kg/次/批"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s552",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______是细胞生长增殖、维持上皮组织的正常形态和视网膜功能的重要物质。缺乏它实验动物会生长不良，易感染疾病，神经系统、上皮退化，四肢麻痹，眼疾，胃肠活动失常，丧失生殖能力。",
-  "options": {
-   "A": "维生素A",
-   "B": "维生素D",
-   "C": "维生素E",
-   "D": "维生素B族"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s553",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______是参与调节钙、磷代谢，促进骨的生长和骨组织的矿质化。缺乏它将降低对钙、磷的吸收及利用能力，发生佝偻病、软骨病等。",
-  "options": {
-   "A": "维生素A",
-   "B": "维生素D",
-   "C": "维生素E",
-   "D": "维生素B族"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s554",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "______和生殖、泌乳有关，缺乏后可引起动物不育症。鲜草和其他青绿饲料、干草以及种子的胚芽中含量丰富。",
-  "options": {
-   "A": "维生素A",
-   "B": "维生素D",
-   "C": "维生素E",
-   "D": "维生素B族"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s555",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "清洁级大、小鼠配合饲料中维持饲料常规营养成分为______。",
-  "options": {
-   "A": "水份≤10 蛋白质≤18 粗脂肪≤4 粗纤维≤5 粗灰分≤8",
-   "B": "水份≤11 蛋白质≤14 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "C": "水份≤11 蛋白质≤17 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "D": "水份≤11 蛋白质≤20 粗脂肪≤4.5 粗纤维≤3 粗灰分≤9"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s556",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "普通级兔配合饲料中维持饲料常规营养成分为______。",
-  "options": {
-   "A": "水份≤10 蛋白质≤18 粗脂肪≤4 粗纤维≤5 粗灰分≤8",
-   "B": "水份≤11 蛋白质≤14 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "C": "水份≤11 蛋白质≤17 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "D": "水份≤11 蛋白质≤20 粗脂肪≤4.5 粗纤维≤3 粗灰分≤9"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s557",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "普通级豚鼠配合饲料中维持饲料常规营养成分为______。",
-  "options": {
-   "A": "水份≤10 蛋白质≤18 粗脂肪≤4 粗纤维≤5 粗灰分≤8",
-   "B": "水份≤11 蛋白质≤14 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "C": "水份≤11 蛋白质≤17 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "D": "水份≤11 蛋白质≤20 粗脂肪≤4.5 粗纤维≤3 粗灰分≤9"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s558",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "普通级犬配合饲料中维持饲料常规营养成分为______。",
-  "options": {
-   "A": "水份≤10 蛋白质≤18 粗脂肪≤4 粗纤维≤5 粗灰分≤8",
-   "B": "水份≤11 蛋白质≤14 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "C": "水份≤11 蛋白质≤17 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "D": "水份≤11 蛋白质≤20 粗脂肪≤4.5 粗纤维≤3 粗灰分≤9"
-  },
-  "answer": [
+   "A",
+   "B",
    "D"
   ],
-  "topic": "单项选择题",
+  "topic": "多项选择题",
   "tags": [],
   "source": {
    "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
+   "no": 373,
+   "file": "实验动物学题库_多选题_1-383.md"
   },
   "quality": {
-   "ocr": "docx",
+   "ocr": "md",
    "reviewed": false,
    "needs_review": false,
    "incomplete": false
@@ -60821,615 +65695,7 @@ window.QUIZ_DATA = [
   "explanation": null,
   "version": 2,
   "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s559",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "清洁级大、小鼠配合饲料中生产、繁殖饲料饲料常规营养成分为______。",
-  "options": {
-   "A": "水份≤10 蛋白质≤20 粗脂肪≤4 粗纤维≤5 粗灰分≤8",
-   "B": "水份≤11 蛋白质≤17 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "C": "水份≤11 蛋白质≤20 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "D": "水份≤11 蛋白质≤24 粗脂肪≤6.5 粗纤维≤3 粗灰分≤9"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s560",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "普通级兔配合饲料中生产、繁殖饲料饲料常规营养成分为______。",
-  "options": {
-   "A": "水份≤10 蛋白质≤20 粗脂肪≤4 粗纤维≤5 粗灰分≤8",
-   "B": "水份≤11 蛋白质≤17 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "C": "水份≤11 蛋白质≤20 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "D": "水份≤11 蛋白质≤20 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s561",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "普通级豚鼠配合饲料中生产、繁殖饲料饲料常规营养成分为______。",
-  "options": {
-   "A": "水份≤10 蛋白质≤20 粗脂肪≤4 粗纤维≤5 粗灰分≤8",
-   "B": "水份≤11 蛋白质≤17 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "C": "水份≤11 蛋白质≤20 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "D": "水份≤11 蛋白质≤24 粗脂肪≤6.5 粗纤维≤3 粗灰分≤9"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s562",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "普通级犬配合饲料中生产、繁殖饲料饲料常规营养成分为______。",
-  "options": {
-   "A": "水份≤10 蛋白质≤20 粗脂肪≤4 粗纤维≤5 粗灰分≤8",
-   "B": "水份≤11 蛋白质≤17 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "C": "水份≤11 蛋白质≤20 粗脂肪≤3 粗纤维≤10-15 粗灰分≤9",
-   "D": "水份≤11 蛋白质≤24 粗脂肪≤6.5 粗纤维≤3 粗灰分≤9"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s563",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "动物实验适宜的环境温度为 ______。",
-  "options": {
-   "A": "大于30℃",
-   "B": "21－27℃",
-   "C": "27℃－30℃",
-   "D": "D小于18℃、"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s564",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "动物实验适宜的环境湿度为 ______。",
-  "options": {
-   "A": "40%－70%",
-   "B": "小于40%",
-   "C": "70%－80%",
-   "D": "30%－40%"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s565",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "光照对动物的影响，错误的是 ______。",
-  "options": {
-   "A": "光照长短与动物的性周期有密切关系",
-   "B": "对动物的影响不大",
-   "C": "啮齿类动物应避免强的光照",
-   "D": "国家标准对实验动物的工作照度，动物照度均有规定"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s566",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "下列描述，错误的是 ______。",
-  "options": {
-   "A": "动物也需要有一定的活动空间",
-   "B": "不同种类的动物对空间的要求是不同的",
-   "C": "根据不同的营养要求满足动物各自的营养要求",
-   "D": "为保证营养，可随时调整饲料配方"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s567",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "家兔放射敏感性降低的季节 ______。",
-  "options": {
-   "A": "秋冬",
-   "B": "春夏",
-   "C": "冬夏",
-   "D": "秋春"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s568",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "实验动物哪些指标有昼夜规律性波动 ______。",
-  "options": {
-   "A": "内分泌，血糖",
-   "B": "体温",
-   "C": "基础代谢率",
-   "D": "以上都是"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s569",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "可影响小鼠生殖的环境因素是 ______。",
-  "options": {
-   "A": "温度、湿度",
-   "B": "噪声",
-   "C": "光照",
-   "D": "以上都是"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s570",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "国家标准规定实验动物饲养室湿度，指 ______。",
-  "options": {
-   "A": "绝对湿度",
-   "B": "相对湿度",
-   "C": "饱和湿度",
-   "D": "不饱和湿度"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s571",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "国家标准规定实验动物饲养室的氨浓度不超过 ______。",
-  "options": {
-   "A": "14mg/m3",
-   "B": "14ppm",
-   "C": "24mg/m3",
-   "D": "4mg/m3"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s572",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "国家标准规定实验动物室噪声不得高于 ______。",
-  "options": {
-   "A": "30db",
-   "B": "60db",
-   "C": "80db",
-   "D": "10db"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s573",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "对实验动物散热有主要影响作用的环境因素是 ______。",
-  "options": {
-   "A": "温度",
-   "B": "湿度",
-   "C": "光照",
-   "D": "噪声"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s574",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "有关实验动物的进出口管理，错误的是 ______ 。",
-  "options": {
-   "A": "从国外进口实验动物原种，必须向国家科技部指定的保种、育种和质量监测单位登记",
-   "B": "从国外进口作为原种的实验动物，只需附有饲育单位负责人签发的品系和亚系名称资料",
-   "C": "出口实验动物，必须报国家科技部审批",
-   "D": "进、出口实验动物的检疫工作，按《中华人民共和国进出口动植物检疫条例》的规定办理"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s575",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "世界最大的实验大、小鼠商品化生产、销售公司是  ______。",
-  "options": {
-   "A": "美国查士利华实验室",
-   "B": "北京维能利华实验动物技术有限公司",
-   "C": "杰克逊实验室",
-   "D": "实验动物研究所"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s576",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "国际实验动物科学协会的网站是  ______ 。",
-  "options": {
-   "A": "http://www.iclas.org",
-   "B": "http://www.aaalac.org",
-   "C": "http://www.aalas.org",
-   "D": "http://www.Jax.org"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
- },
- {
-  "id": "labanimal-s577",
-  "bank": "labanimal",
-  "type": "single",
-  "stem": "中国实验动物信息网，网站是 ______。",
-  "options": {
-   "A": "http://www.nicpbp.org.cn",
-   "B": "http://www.lascn.net",
-   "C": "http://www.labanimals.com",
-   "D": "http://www.cnjax.org"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "单项选择题",
-  "tags": [],
-  "source": {
-   "page": null,
-   "no": null,
-   "file": "实验动物学单选题.docx"
-  },
-  "quality": {
-   "ocr": "docx",
-   "reviewed": false,
-   "needs_review": false,
-   "incomplete": false
-  },
-  "explanation": null,
-  "version": 2,
-  "page": null,
-  "no": null
+  "no": 373
  },
  {
   "id": "statworkbook-j0001",
