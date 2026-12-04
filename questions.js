@@ -47378,7 +47378,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "光照：生殖系统的\"定时器\"（542）；与性周期密切相关（613）；内分泌、血糖、体温、基础代谢率均有昼夜规律（616）；温度、湿度、噪声、光照都影响小鼠生殖（617）；啮齿类避免强光；白色大鼠 540–980 lx 持续 65 天角膜完全变性/视网膜退行性变（672）",
   "version": 2,
   "page": null,
   "no": 542
@@ -49044,7 +49044,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "光照：生殖系统的\"定时器\"（542）；与性周期密切相关（613）；内分泌、血糖、体温、基础代谢率均有昼夜规律（616）；温度、湿度、噪声、光照都影响小鼠生殖（617）；啮齿类避免强光；白色大鼠 540–980 lx 持续 65 天角膜完全变性/视网膜退行性变（672）",
   "version": 2,
   "page": null,
   "no": 613
@@ -49140,7 +49140,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "光照：生殖系统的\"定时器\"（542）；与性周期密切相关（613）；内分泌、血糖、体温、基础代谢率均有昼夜规律（616）；温度、湿度、噪声、光照都影响小鼠生殖（617）；啮齿类避免强光；白色大鼠 540–980 lx 持续 65 天角膜完全变性/视网膜退行性变（672）",
   "version": 2,
   "page": null,
   "no": 616
@@ -49172,7 +49172,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "光照：生殖系统的\"定时器\"（542）；与性周期密切相关（613）；内分泌、血糖、体温、基础代谢率均有昼夜规律（616）；温度、湿度、噪声、光照都影响小鼠生殖（617）；啮齿类避免强光；白色大鼠 540–980 lx 持续 65 天角膜完全变性/视网膜退行性变（672）",
   "version": 2,
   "page": null,
   "no": 617
@@ -52468,7 +52468,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "光照：生殖系统的\"定时器\"（542）；与性周期密切相关（613）；内分泌、血糖、体温、基础代谢率均有昼夜规律（616）；温度、湿度、噪声、光照都影响小鼠生殖（617）；啮齿类避免强光；白色大鼠 540–980 lx 持续 65 天角膜完全变性/视网膜退行性变（672）",
   "version": 2,
   "page": null,
   "no": 672
@@ -52704,7 +52704,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
+  "explanation": "比较医学：以动物为替身，通过疾病模型研究发生发展规律、诊断预防治疗、宿主抗力、临床变化、药物/致癌物/残留毒物作用（4、23）",
   "version": 2,
   "page": null,
   "no": 4
@@ -53285,7 +53285,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": "许可证只有两类：生产许可证、使用许可证（21）\n全选高频章节：各动物生物学特性（47 题）、各传染病（21 题）、动物模型与药理（18 题）、概论法规（13 题）、专题动物（13 题）。完整清单见全选题专项文件。",
+  "explanation": "许可证只有两类：生产许可证、使用许可证（21）",
   "version": 2,
   "page": null,
   "no": 21
@@ -54142,7 +54142,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": "应用：免疫学、血清学诊断、营养学、药理学（47）；不适宜作实验动物：秘鲁种、阿比西尼亚种、安哥拉种（英国种可用）（48）\n全选高频章节：各动物生物学特性（47 题）、各传染病（21 题）、动物模型与药理（18 题）、概论法规（13 题）、专题动物（13 题）。完整清单见全选题专项文件。",
+  "explanation": "应用：免疫学、血清学诊断、营养学、药理学（47）；不适宜作实验动物：秘鲁种、阿比西尼亚种、安哥拉种（英国种可用）（48）",
   "version": 2,
   "page": null,
   "no": 47
@@ -64233,7 +64233,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选 ABD，C「国内大型实验动物中心很少…买不到合适的动物」不选：原书列出的计划性原因只有三条——可供使用时间短、用量峰谷与规格要求多变、繁殖规律难控且有生产周期；C 属外部供应描述，不在其中。",
   "version": 2,
   "page": null,
   "no": 364
@@ -64820,7 +64820,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": "全选题：题干属开放式列举（包括／有／特点／措施／应用），四个选项均成立，遇到同类题干可优先怀疑全选。",
+  "explanation": "比较医学：以动物为替身，通过疾病模型研究发生发展规律、诊断预防治疗、宿主抗力、临床变化、药物/致癌物/残留毒物作用（4、23）",
   "version": 2,
   "page": null,
   "no": 23
