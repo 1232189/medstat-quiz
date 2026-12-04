@@ -47459,10 +47459,12 @@ window.QUIZ_DATA = [
    "D": "空气逆流"
   },
   "answer": [
-   "A"
+   "B"
   ],
   "topic": "单项选择题",
-  "tags": [],
+  "tags": [
+   "答案人工校正"
+  ],
   "source": {
    "page": null,
    "no": 545,
@@ -47470,7 +47472,7 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "docx",
-   "reviewed": false,
+   "reviewed": true,
    "needs_review": false,
    "incomplete": false
   },
