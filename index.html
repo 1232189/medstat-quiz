@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = 'f7beb276';
+  var LOCAL = '06eca181';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -244,7 +244,7 @@ button{touch-action:manipulation}
 </head>
 <body>
 <div id="app"></div>
-<script src="questions.js?v=f9c0dc7b"></script>
+<script src="questions.js?v=235d7661"></script>
 <script src="feedback-config.js?v=b920c553"></script>
 <script>
 (function(){
@@ -705,6 +705,16 @@ function startWith(list, instant, note){
   if(instant === true) st.mode = 'instant';
   render();
 }
+/* 即时判读模式：答完立刻记账，中途退出也留在错题本；交卷模式仍在 finish 统一记 */
+function recordWrong(q, correct){
+  var w = store.get(K.wrong,[]);
+  var k = w.indexOf(q.id);
+  if(correct){
+    if(k>=0){ w.splice(k,1); store.set(K.wrong,w); }
+  } else if(k<0){
+    w.push(q.id); store.set(K.wrong,w);
+  }
+}
 function finish(){
   st.elapsed = Date.now() - st.started;
   st.results = st.queue.map(function(q){
@@ -733,7 +743,9 @@ function next(){
     st.hint='先选一个答案'; renderQuiz(); return;
   }
   if(st.mode==='instant' && TYPES[typeOf(q)].multi && !st.locked){
-    st.locked = true; st.hint = ''; renderQuiz(); return;
+    st.locked = true; st.hint = '';
+    recordWrong(q, isCorrect(q, st.chosen[q.id]));
+    renderQuiz(); return;
   }
   st.hint = '';
   if(st.i === st.queue.length-1){ finish(); return; }
@@ -754,7 +766,10 @@ function choose(k){
   if(st.mode==='instant' && chosenArray(st.chosen[q.id]).length) return;
   st.chosen[q.id] = [k];
   st.hint = '';
-  if(st.mode==='instant') st.locked = true;
+  if(st.mode==='instant'){
+    st.locked = true;
+    recordWrong(q, isCorrect(q, [k]));
+  }
   renderQuiz();
 }
 function toggleFlag(){

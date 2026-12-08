@@ -35,7 +35,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "样本量固定时，α与β反向变化：把第一类错误概率α压得越小，拒绝域越窄，就越不容易拒绝实际上不成立的H0，第二类错误概率β随之增大。两者不存在相等关系，也不是无法确定。",
   "version": 2,
   "page": 2,
   "no": 1,
@@ -79,7 +79,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "P值是在H0成立前提下得到当前或更极端样本的概率。P越小，拒绝H0的理由越充分，推断的是两总体均数不同；样本均数差多少是既成事实，不是P值回答的问题。",
   "version": 2,
   "page": 2,
   "no": 2,
@@ -121,7 +121,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "男性吸烟率与女性吸烟率之比属于两个同类率相比，是相对比。率是事件发生的频率，构成比是部分占总体的比重，都不能直接给出「多少倍」。",
   "version": 2,
   "page": 2,
   "no": 4,
@@ -164,7 +164,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "四格表能否用卡方检验、用普通还是校正卡方，取决于理论频数T而不是实际频数。有一个实际数为0时T可能仍≥5，也可能<5或<1，必须算出T后才能决定。",
   "version": 2,
   "page": 2,
   "no": 5,
@@ -206,7 +206,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "相对数是两个有联系指标之比，包括率、构成比、相对比。潜伏期的百分位数是描述数值变量分布位置的指标，不属于相对数。",
   "version": 2,
   "page": 2,
   "no": 6,
@@ -249,7 +249,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "两组各9例，治愈数7与1，四格表理论频数偏小（最小理论频数不足5），卡方近似不可靠，u检验和t检验也不适用于这种二分类率的比较，宜用直接计算概率法（Fisher确切概率法）。",
   "version": 2,
   "page": 3,
   "no": 7,
@@ -290,7 +290,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "恶性肿瘤死亡率随年龄升高。甲地粗死亡率高而标化后低于乙地，说明甲地人口中老年人比例更高，粗率被年龄结构抬高；标化消除结构差异后显示出真实水平。",
   "version": 2,
   "page": 3,
   "no": 8,
@@ -332,7 +332,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "多个率比较的R×C表，允许有不超过1/5的格子理论数在1~5之间，本题只有一个格子如此，可以直接作卡方检验，无需校正或合并。校正是2×2表的规则。",
   "version": 2,
   "page": 3,
   "no": 9,
@@ -374,7 +374,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "配对符号秩和检验的H0是差值总体中位数为0。若H0成立，正差值与负差值应大致各占一半，正秩和与负秩和相差不大；相差过大才拒绝H0。",
   "version": 2,
   "page": 3,
   "no": 10,
@@ -417,7 +417,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "两小样本比较不能直接指定t检验或秩和检验。先判断资料是否满足正态性和方差齐性：满足用t检验，不满足（尤其严重偏态或等级资料）用秩和检验。",
   "version": 2,
   "page": 3,
   "no": 11,
@@ -462,7 +462,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "资料本身满足t检验条件时，t检验是效率最高的方法。改用秩和检验会损失信息、降低检验效能，方法是把第二类错误概率β增大（第一类错误概率仍由α控制）。",
   "version": 2,
   "page": 4,
   "no": 12,
@@ -503,7 +503,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "10个非零差值编秩为1~10，正秩和与负秩和之和必为55。10+15=25≠55，不可能；18.5+36.5=55是允许的并列秩次结果。",
   "version": 2,
   "page": 4,
   "no": 13,
@@ -548,7 +548,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "配对设计秩和检验对「差值」作检验，H0为差值的总体中位数等于0（正、负秩和大致相等），不是两样本总体均数相等或分布相同。",
   "version": 2,
   "page": 4,
   "no": 14,
@@ -591,7 +591,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "秩和检验适用于等级资料、严重偏态的定量资料及兼有等级和定量性质的资料。无序的3分类资料没有顺序信息，不能编秩，应使用卡方检验。",
   "version": 2,
   "page": 4,
   "no": 15,
@@ -635,7 +635,7 @@ window.QUIZ_DATA = [
    "needs_review": true,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "频数表把原始值归组，会丢失组内具体数值，只能借组中值近似计算均数，不能精确算出；但它便于发现异常值、整理数据并进一步计算。",
   "version": 2,
   "page": 4,
   "no": 16,
@@ -678,7 +678,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "符号秩和检验以T=min(T+,T−)作统计量，T越小越拒绝H0。T落在界值范围内时P大于相应概率（即不拒绝H0）；T超出界值范围P才小于该概率。",
   "version": 2,
   "page": 4,
   "no": 17,
@@ -720,7 +720,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "χ²>χ²₀.₀₅,₃ 表示在α=0.05水准拒绝「四个总体率相同」的H0。结论只能说各总体率不同或不全相同，不能推出每两个率都不同，更不能说样本率。",
   "version": 2,
   "page": 5,
   "no": 18,
@@ -765,7 +765,7 @@ window.QUIZ_DATA = [
    "fill_basis": "Wilcoxon 符号秩和检验中差值为 0 的对子应舍去，对子数相应减少",
    "fill_confidence": 0.8
   },
-  "explanation": null,
+  "explanation": "配对资料中差值为0的对子不提供方向信息，应舍弃，对子数相应减少，再对剩余非零差值编秩；不能随意给秩次1、2或1.5。",
   "version": 2,
   "page": 5,
   "no": 19,
@@ -805,7 +805,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "均数相近、单位相同时，标准差越大说明个体值越分散，均数的代表性越差。本题标准差大的那组代表性最差（题干「标准差=」为OCR缺失，按语义取此解）。",
   "version": 2,
   "page": 5,
   "no": 20,
@@ -847,7 +847,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "评价某一个体（1名5岁男孩）的体重在该年龄人群中处于什么位置，应查该市5岁男孩体重的正常值（参考值）范围；可信区间估计的是总体均数，不是个体值。",
   "version": 2,
   "page": 5,
   "no": 21,
@@ -889,7 +889,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "等级资料各等级间只有顺序、差别不可度量，不能任意转换为有数值大小的定量资料；按需可以合并为二分类的计数资料。",
   "version": 2,
   "page": 5,
   "no": 23,
@@ -932,7 +932,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "两独立样本均数t检验的条件是：两样本独立、分别来自正态总体、两总体方差相等（方差齐性）。代表性属于抽样设计问题，不是t检验的数学前提。",
   "version": 2,
   "page": 6,
   "no": 24,
@@ -975,7 +975,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "α（检验水准）由研究者在检验前人为指定，如0.05；P值由样本数据计算得到。两者意义不同：α是允许犯第一类错误的最大概率，P是实际观测到的证据强度。",
   "version": 2,
   "page": 6,
   "no": 25,
@@ -1014,7 +1014,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "第二类错误是H0实际上不成立却未拒绝H0（假阴性），不是「拒绝成立」的H0。把二者说反即为错误。",
   "version": 2,
   "page": 6,
   "no": 26,
@@ -1054,7 +1054,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "500/√100=50为标准误，3100±1.96×50是总体均数的95%可信区间，含义是该区间包含该市新生儿平均出生体重的可信度为95%；它不描述个体值的分布范围。",
   "version": 2,
   "page": 6,
   "no": 27,
@@ -1097,7 +1097,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "P<α时按检验准则拒绝H0、接受H1，即结论支持H1（其把握为1−α的意义）。这不是说H0本身成立的概率小于α——频率学派不对假设赋予概率。",
   "version": 2,
   "page": 6,
   "no": 28,
@@ -1141,7 +1141,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "每个数据同减一个常数，两组均数都减同一常数，均数差不变；标准差、标准误也不变，所以t值和检验结论都不变。",
   "version": 2,
   "page": 6,
   "no": 29,
@@ -1185,7 +1185,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "用配对t检验还是两独立样本t检验，取决于实验设计（是否配对），不是看结果或资料表面特征。α也不只能取0.05，单侧也未必优于双侧。",
   "version": 2,
   "page": 7,
   "no": 30,
@@ -1230,7 +1230,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "样本量增大时，分位数估计更稳定，个体值的参考值范围趋于稳定。标准误是变小而非变大，样本标准差不一定变小，可信区间的准确度由可信度决定而非样本量。",
   "version": 2,
   "page": 7,
   "no": 31,
@@ -1272,7 +1272,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "可信度从95%提高到99%，区间变宽，包含总体参数的把握（准确度）提高，但区间更宽、定位更粗，精确度下降。",
   "version": 2,
   "page": 7,
   "no": 32,
@@ -1312,7 +1312,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "标准正态分布中μ~μ+1.96σ之间的面积为95%/2=0.475≈0.48。若问μ±1.96σ才是0.95。",
   "version": 2,
   "page": 7,
   "no": 34,
@@ -1357,7 +1357,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "两总体均数的可信区间都取95%可信度，可信度相同。标准差小者区间更窄、精确度更高，但不改变「95%」这一可信度。",
   "version": 2,
   "page": 7,
   "no": 35,
@@ -1402,7 +1402,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "中心极限定理：不论总体为何分布，只要样本含量足够大，样本均数的抽样分布近似正态分布，据此可用u检验近似处理。",
   "version": 2,
   "page": 8,
   "no": 36,
@@ -1442,7 +1442,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "总体均数72与抽样得到的样本均数78之间的差异，来源于随机抽样造成的抽样误差，不是测量误差或个体差异本身。",
   "version": 2,
   "page": 8,
   "no": 37,
@@ -1482,7 +1482,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "血铅等有害物含量通常呈偏态分布，且医学上关注过高值，95%参考值范围取单侧上限，即小于P95（<P95）。均数±1.64s只适用于正态近似资料。",
   "version": 2,
   "page": 8,
   "no": 38,
@@ -1523,7 +1523,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "总体是研究对象全部个体某项指标的全体取值，即该地所有20~29岁健康女性的血红蛋白测量值；抽取的2000人及其测量值是样本。",
   "version": 2,
   "page": 8,
   "no": 39,
@@ -1567,7 +1567,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "正态分布关于x=μ对称，只有μ=0时才关于Y轴对称，因此「以Y轴为对称轴」不是一般性质。曲线是一簇、下面积有规律、由μ和σ两参数决定，均正确。",
   "version": 2,
   "page": 8,
   "no": 40,
@@ -1607,7 +1607,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "均数可正可负也可为0（如收支差、变化量）；标准差是离均差平方和开方，恒为非负值。",
   "version": 2,
   "page": 9,
   "no": 41,
@@ -1648,7 +1648,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "参考值范围针对的是「正常人」——排除了影响该指标的有关疾病和其他因素的人群，并非毫无任何疾病的人。A、B、D都是制定参考值范围的正确原则。",
   "version": 2,
   "page": 9,
   "no": 42,
@@ -1693,7 +1693,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "儿童与成年人身高单位虽同为cm，但均数相差很大，直接比较标准差会因水平不同产生误导，应比较变异系数CV=s/均数。",
   "version": 2,
   "page": 9,
   "no": 43,
@@ -1731,7 +1731,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "5人的潜伏期排序为5、6、8、10、>13，末端是开口值不能算均数；取中间位置第3个数，中位数为8天。",
   "version": 2,
   "page": 9,
   "no": 44,
@@ -1773,7 +1773,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "只有正态分布或近似正态分布资料，均数与标准差才能全面刻画其分布特征（位置和离散度）；偏态资料需用中位数和四分位数间距。",
   "version": 2,
   "page": 9,
   "no": 45,
@@ -1816,7 +1816,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "全距（极差）只由最大值与最小值决定，任一端出现极端值都会直接改变它，因此受极端值影响最大；四分位数间距最稳健。",
   "version": 2,
   "page": 9,
   "no": 46,
@@ -1857,7 +1857,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "记录的是每人「是否患高血压」这一属性（是/否两类），属于二分类的定性资料；虽然由舒张压数值划分而来，但分析时已不再保留连续数值。",
   "version": 2,
   "page": 9,
   "no": 47,
@@ -1901,7 +1901,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "资料类型由研究设计和分析目的决定，不能记录后任意转换：定量可降为等级或计数，但计数资料无法还原出定量信息。其余三项说法均正确。",
   "version": 2,
   "page": 10,
   "no": 48,
@@ -1942,7 +1942,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "由样本推断总体，要求样本对总体有代表性，即按随机原则抽取、能反映总体特征；「有意义」「典型」或「任意」都不能保证推断有效。",
   "version": 2,
   "page": 10,
   "no": 49,
@@ -1985,7 +1985,7 @@ window.QUIZ_DATA = [
    "fill_basis": "单侧或双侧检验应由研究目的决定，不能因更容易得出阳性结论而选单侧",
    "fill_confidence": 0.85
   },
-  "explanation": null,
+  "explanation": "单侧或双侧检验应在研究设计阶段依据专业知识确定，不能因为单侧更容易得出「有差别」的结论就事后选用，否则会人为抬高第一类错误风险。",
   "version": 2,
   "page": 10,
   "no": 5,
@@ -2025,7 +2025,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "平均数（集中趋势指标）包括算术均数、几何均数、中位数等；极差是描述离散程度的指标，不属于平均数。",
   "version": 2,
   "page": 10,
   "no": 51,
@@ -2066,7 +2066,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "t分布随自由度ν增大逐渐逼近标准正态分布，当ν→∞时两者完全一致，因此大样本时t界值近似u界值。",
   "version": 2,
   "page": 10,
   "no": 52,
@@ -2105,7 +2105,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "抽样误差源自个体变异和随机抽样：即使抽样完全随机，不同样本算得的统计量也会不同。没有个体变异就不会有抽样误差。",
   "version": 2,
   "page": 10,
   "no": 53,
@@ -2141,7 +2141,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "统计学正是研究数据的收集、整理、分析与推断的科学，题干表述正确。",
   "version": 2,
   "page": 10,
   "no": 54,
@@ -2179,7 +2179,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "参考值范围只涵盖约95%（或99%）的正常人，本来就有约5%的正常人落在范围之外；超出参考值范围提示需结合临床进一步判断，不等于一定患病。",
   "version": 2,
   "page": 10,
   "no": 55,
@@ -2215,7 +2215,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "s是绝对离散指标，CV=s/均数是相对离散指标。单位相同但两组均数相差较大时，s与CV的结论可能不一致；均数相近时才趋于一致。",
   "version": 2,
   "page": 10,
   "no": 56,
@@ -2255,7 +2255,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "95%可信区间的含义是：反复抽样构造的这类区间中，约95%能覆盖同一个固定的总体均数。不是「100个总体均数中有95个落入该区间」——总体均数只有一个且不是随机的。",
   "version": 2,
   "page": 10,
   "no": 57,
@@ -2294,7 +2294,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "统计推断正是用样本中获得的已知信息（统计量）去推断未知的总体特征（参数），包括参数估计和假设检验两大内容。",
   "version": 2,
   "page": 10,
   "no": 58,
@@ -2333,7 +2333,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "总体与样本是相对于研究范围而言的。一个研究中的样本，在另一项以它为研究对象的调查中就可以构成总体，划分随研究目的而变。",
   "version": 2,
   "page": 10,
   "no": 59,
@@ -2378,7 +2378,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "配对设计秩和检验对差值作检验，H0是差值总体的中位数为0，等价于正、负秩和大致平衡；与总体均数或分布是否相同无关。",
   "version": 2,
   "page": 10,
   "no": 60,
@@ -2421,7 +2421,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "两小样本检验首先要判断资料是否满足t检验的正态性与方差齐性条件：满足用t检验，否则用秩和检验，不能直接指定某一种。",
   "version": 2,
   "page": 11,
   "no": 62,
@@ -2464,7 +2464,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "成组设计两样本秩和检验的H0是两样本对应的总体分布相同；它不是检验样本均数或样本中位数相等，也不是「差值分布相同」（那是配对设计）。",
   "version": 2,
   "page": 11,
   "no": 65,
@@ -2505,7 +2505,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "配对设计检验的是每对数据的差值，因此把X1与X2的差值取绝对值后从小到大编秩，再按差值正负分别求秩和；不能把两组数据混在一起编秩。",
   "version": 2,
   "page": 12,
   "no": 67,
@@ -2546,7 +2546,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "两样本秩和检验先把全部N个数据混合编秩，秩次总和为N(N+1)/2；H0成立时各组实际秩和应接近其理论秩和（按例数分配，例数相等时各占一半），相差过大才拒绝H0。选项中的公式因OCR截断显示不全。",
   "version": 2,
   "page": 12,
   "no": 68,
@@ -2586,7 +2586,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "编秩时相同数值本应取平均秩次，但关键是「跨组的相同值」才必须取平均秩次，以免人为造成两组秩和系统性偏差；同组内的并列对组间比较影响较小。",
   "version": 2,
   "page": 12,
   "no": 69,
@@ -2628,7 +2628,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "潜伏期的百分位数是数值变量的位置指标，不是两个指标之比，因此不属于相对数。性别比、发病率、出生率都是相对数。",
   "version": 2,
   "page": 12,
   "no": 70,
@@ -2672,7 +2672,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "A错在P>α只能「不拒绝H0」，不能说「接受H0」；B错在P值反映的是拒绝H0的证据强度，受样本量影响，不能直接等同于两总体率相差的幅度。两句都不对，故选C。",
   "version": 2,
   "page": 13,
   "no": 73,
@@ -2715,7 +2715,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "k个样本率比较的χ²检验，自由度等于组数减1，即k−1；约束条件是各组频数合计固定。",
   "version": 2,
   "page": 13,
   "no": 74,
@@ -2759,7 +2759,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "2×2四格表的自由度恒为(2−1)(2−1)=1，与总样本量无关。样本量影响的是能否使用卡方近似及用何种校正，不影响自由度。",
   "version": 2,
   "page": 13,
   "no": 75,
@@ -2802,7 +2802,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "本例n=30<40，即使理论频数尚可，按四格表规则也应选用确切概率法（Fisher法）；样本量较大且T≥5时才用普通卡方，1≤T<5时才谈校正卡方。本题非配对设计，不用配对卡方。",
   "version": 2,
   "page": 13,
   "no": 77,
@@ -2844,7 +2844,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "标准化法通过统一人口年龄等内部构成，消除构成差异对总率的影响，使两组率在同一标准下可比；它不反映实际水平，也不是把大率变小、小率变大。",
   "version": 2,
   "page": 14,
   "no": 78,
@@ -2887,7 +2887,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "门诊疾病分类统计是各病种就诊人数占全部就诊人数的构成情况，可计算构成比；发病率、死亡率需要人口分母，病死率需要某病死亡数与患病数。",
   "version": 2,
   "page": 14,
   "no": 80,
@@ -2930,7 +2930,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "某病占全部急性传染病的比重是部分与Overall总体之比，属于构成比，不是患病率、死亡率或病死率。",
   "version": 2,
   "page": 14,
   "no": 81,
@@ -2972,7 +2972,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "率反映某现象在一定人群中发生的频率或强度，是发生强度的指标；构成比说明内部比重，相对比说明两者倍数关系，平均数说明水平。",
   "version": 2,
   "page": 14,
   "no": 82,
@@ -3014,7 +3014,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "男性吸烟率除以女性吸烟率是两个同类指标之比，属于相对比，用于表达「是对方的多少倍」。",
   "version": 2,
   "page": 14,
   "no": 83,
@@ -3058,7 +3058,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "P>0.1，不拒绝H0，此结论有可能漏掉真实存在的差异，即犯第二类错误；但β取决于真实效应大小和样本量，本题未给出，所以错误概率未知。",
   "version": 2,
   "page": 15,
   "no": 84,
@@ -3102,7 +3102,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "P值越小，拒绝H0的证据越强，结论是越有理由认为两总体均数不同；样本均数差别是已观测到的事实，P值不回答「差别有多大」。",
   "version": 2,
   "page": 15,
   "no": 86,
@@ -3141,7 +3141,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "第二类错误指H0实际上不成立却未能拒绝H0（假阴性）；把「拒绝成立的H0」（第一类错误）说成第二类错误即为错误。",
   "version": 2,
   "page": 15,
   "no": 88,
@@ -3186,7 +3186,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "P<α的严格解释：若H0成立，从中抽到当前样本或差别更大样本的概率小于α，故拒绝H0。频率学派不能说「H0成立的概率小于α」——假设本身不随机。",
   "version": 2,
   "page": 15,
   "no": 89,
@@ -3230,7 +3230,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "配对还是成组t检验由实验设计决定，与结果无关。P>α应表述为「不拒绝H0」而非「接受H0犯错误概率很小」；α也不只取0.05，单侧未必优于双侧。",
   "version": 2,
   "page": 16,
   "no": 90,
@@ -3274,7 +3274,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "P值是在H0成立的前提下，获得当前样本以及更极端样本的概率。它不是第一类错误概率（那是α），也不是H0成立的概率。",
   "version": 2,
   "page": 16,
   "no": 91,
@@ -3315,7 +3315,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "α由研究者在检验前指定，P由实际样本计算，两者数值上没有可直接换算的关系；统计推断只比较P与α的大小来决定是否拒绝H0。",
   "version": 2,
   "page": 16,
   "no": 92,
@@ -3360,7 +3360,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "成组设计t检验的两个前提是正态性和方差齐性。检验前应先作方差齐性检验；若方差不齐，需改用t′检验或变量变换，而不是直接套用普通t检验。",
   "version": 2,
   "page": 16,
   "no": 93,
@@ -3404,7 +3404,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "t>t₀.₀₅,ν 表示P<0.05，在α=0.05水准拒绝H0，推断两总体均数不等。样本均数本来就可以直接算出是否相等，无需假设检验。",
   "version": 2,
   "page": 34,
   "no": 17,
@@ -3446,7 +3446,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "病例组标准差200、对照组40，两者相差5倍，方差齐性明显不满足；两样本量又较小，不能作普通t检验或u检验，应采用校正自由度的t′检验（Welch检验）。",
   "version": 2,
   "page": 17,
   "no": 95,
@@ -3489,7 +3489,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "两独立样本t检验的自由度ν=n₁+n₂−2；(r−1)(c−1)是卡方检验自由度，n−1是单样本t检验自由度。",
   "version": 2,
   "page": 17,
   "no": 96,
@@ -3533,7 +3533,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "42.8是个体值的标准差而非标准误，1.64对应双侧90%，所以414.1±1.64×42.8是个体值的90%参考值范围，不是总体均数的可信区间。",
   "version": 2,
   "page": 17,
   "no": 414,
@@ -3578,7 +3578,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "均数的抽样误差σ/√n 与√n成反比，增大样本含量是减小抽样误差最直接可行的办法；严格执行随机抽样保证无偏，但不减小误差大小。",
   "version": 2,
   "page": 18,
   "no": 101,
@@ -3622,7 +3622,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "可信区间宽度=2×t界值×标准误，样本量增大时标准误减小，区间变窄，精确度提高；可信度仍固定为95%，不会因n增大而「更可信」。",
   "version": 2,
   "page": 18,
   "no": 105,
@@ -3662,7 +3662,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "可信度1−α表示重复抽样构造的区间中覆盖总体参数的比例，即把握度；α是允许犯第一类错误的概率，β是第二类错误概率。",
   "version": 2,
   "page": 19,
   "no": 107,
@@ -3705,7 +3705,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "抽样误差的标准误σ/√n，只有增加样本量能直接压缩它。随机抽样保证代表性、设立对照控制混杂，都不改变误差的数值；个体变异是客观存在的。",
   "version": 2,
   "page": 19,
   "no": 111,
@@ -3750,7 +3750,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "标准误是样本统计量（如样本均数）的标准差，反映抽样误差大小和样本统计量的波动；它反映的不是总体参数的变异——总体参数是固定值，没有变异。",
   "version": 2,
   "page": 20,
   "no": 112,
@@ -3792,7 +3792,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "t分布与标准正态分布同为以0为中心的对称分布，但尾部更厚、峰更低；自由度越大越接近标准正态分布。",
   "version": 2,
   "page": 20,
   "no": 113,
@@ -3834,7 +3834,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "中心极限定理保证样本含量足够大时，样本均数的分布近似正态，即使原始变量X偏离正态。注意是「近似」而非「一定」正态。",
   "version": 2,
   "page": 20,
   "no": 114,
@@ -3877,7 +3877,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "自由度ν→∞时t分布趋于标准正态分布，t界值趋于u界值；与F分布、χ²分布、二项分布无关。",
   "version": 2,
   "page": 20,
   "no": 116,
@@ -3915,7 +3915,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "小概率事件（如α=0.05）在一次试验中几乎不会发生的思想，是假设检验中「P小则拒绝H0」的逻辑基础。表述为基本不会发生，正确。",
   "version": 2,
   "page": 20,
   "no": 117,
@@ -3954,7 +3954,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "t分布是一簇曲线，形状由自由度决定；自由度越小尾部越厚、峰越低，自由度增大趋近标准正态分布。",
   "version": 2,
   "page": 20,
   "no": 118,
@@ -3994,7 +3994,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "血铅为偏态分布且只关心过高有害，95%参考值范围取单侧上限P95，即<P95；均数±1.96s只适用于正态或近似正态资料。",
   "version": 2,
   "page": 21,
   "no": 121,
@@ -4038,7 +4038,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "正态分布关于x=μ对称，μ=0时才关于Y轴对称。曲线是一簇、下面积有规律、由μ与σ两参数决定，都是正确的。",
   "version": 2,
   "page": 21,
   "no": 122,
@@ -4079,7 +4079,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "参考值范围针对排除了影响该指标疾病的「正常人」，并非没有任何疾病的人；A、B、D分别是确定单双侧、界值范围和正常人的正确原则。",
   "version": 2,
   "page": 21,
   "no": 124,
@@ -4120,7 +4120,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "观察单位是研究中接受观测的基本个体（如一个人、一只动物）；全体观察单位构成总体，抽取的部分构成样本。",
   "version": 2,
   "page": 22,
   "no": 125,
@@ -4164,7 +4164,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "μ（总体均数）与σ（总体标准差）是描述正态总体的固定量，称为总体参数；从样本算出的均数与标准差才是统计量。",
   "version": 2,
   "page": 22,
   "no": 127,
@@ -4205,7 +4205,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "正态曲线的形状由σ决定：σ越大，数据越分散，曲线越扁平、峰越低；μ只决定曲线的中心位置，不影响形状。",
   "version": 2,
   "page": 22,
   "no": 128,
@@ -4248,7 +4248,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "2.58是99%对应的界值，0.428是个体标准差s，区间4.141±2.58×0.428描述个体红细胞数的分布范围，即99%正常值（参考值）范围；可信区间要用标准误。",
   "version": 2,
   "page": 22,
   "no": 129,
@@ -4292,7 +4292,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "正态分布资料用均数±1.96s（或均数±2.58s）法制定参考值范围；偏态资料可用百分位数法。对数正态分布常用百分位数法或先作对数变换，B、C、D的绝对化表述均不当。",
   "version": 2,
   "page": 22,
   "no": 130,
@@ -4336,7 +4336,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "身高(cm)与体重(kg)度量单位不同、均数水平也不可直接比，比较相对变异程度应用变异系数CV=s/均数，消除量纲和平均水平的影响。",
   "version": 2,
   "page": 23,
   "no": 132,
@@ -4374,7 +4374,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "体重可以取值连续变化并有实际数值大小，是定量变量；职业、性别、血型都是无序分类的定性变量。",
   "version": 2,
   "page": 23,
   "no": 135,
@@ -4412,7 +4412,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "R是极差（全距），描述定量资料的离散程度；P50与M都是中位数，G是几何均数，后三者描述集中趋势。",
   "version": 2,
   "page": 23,
   "no": 136,
@@ -4453,7 +4453,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "四分位数（P25、P50、P75）是位置指标，本身描述分布位置；四分位数间距P75−P25、P90−P10和极差都是离散程度指标。",
   "version": 2,
   "page": 23,
   "no": 138,
@@ -4498,7 +4498,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "中位数是位置居中的数，描述定量资料的集中位置；变异系数、方差和四分位数间距都是离散程度指标。",
   "version": 2,
   "page": 24,
   "no": 139,
@@ -4539,7 +4539,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "有限总体指所包含的观察单位数是有限的、可以逐一数清的；无限总体的观察单位数无限或无法穷尽。",
   "version": 2,
   "page": 24,
   "no": 140,
@@ -4579,7 +4579,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "随机事件的概率介于0和1之间（不含端点）：P=0是不可能事件，P=1是必然事件，一般随机事件0<P<1。P<0.05只是小概率的常用标准，不是概率的取值范围。",
   "version": 2,
   "page": 24,
   "no": 141,
@@ -4617,7 +4617,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "个体变异虽然表现随机，但总体上有规律可循（如服从某种分布、可用均数与标准差描述），这正是统计规律的基础，故说法正确。",
   "version": 2,
   "page": 24,
   "no": 142,
@@ -4659,7 +4659,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "ABO血型是互不相容的类别，各类之间无顺序、无数值大小，属于无序分类资料（分类资料），不是等级资料或定量资料。",
   "version": 2,
   "page": 24,
   "no": 143,
@@ -4703,7 +4703,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "资料类型不能任意转换：定量资料可降为等级或分类资料，但分类资料无法还原为定量资料。其余三项正确，尤其同质是相对的个体变异普遍存在。",
   "version": 2,
   "page": 24,
   "no": 145,
@@ -4745,7 +4745,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "治愈、显效、缓解、无效四个等级之间有明确顺序，但等级间差距不可度量，属于等级资料。它兼具定性属性，但不能简单等同于无序分类或计数资料。",
   "version": 2,
   "page": 25,
   "no": 146,
@@ -4787,7 +4787,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "本题给的是100例患者中各年龄组的人数分布，只能计算构成比，说明41~岁组占比最大；不能由患者内部构成推断该年龄组「易发」，也没有一般人群分母可算发病率。",
   "version": 2,
   "page": 25,
   "no": 148,
@@ -4823,7 +4823,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "统计分析由两部分组成：统计描述（用均数、率、图表等概括数据特征）与统计推断（参数估计和假设检验），表述正确。",
   "version": 2,
   "page": 25,
   "no": 149,
@@ -4865,7 +4865,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "抗体滴度按倍比稀释（1:20、1:40…）呈几何级数变化，取对数后近似对称，平均滴度应计算几何均数G，而不是算术均数。",
   "version": 2,
   "page": 26,
   "no": 4,
@@ -4906,7 +4906,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "评价一个5岁儿童智商是否正常，应与同年龄人群的智商参考值（正常值）范围比较；可信区间估计的是总体均数，且不应用全年龄段人群。",
   "version": 2,
   "page": 27,
   "no": 5,
@@ -4948,7 +4948,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "等级资料各等级只有顺序、差别不可度量，可以根据需要合并成二分类的分类资料，但不能转换为有数值大小的定量资料。",
   "version": 2,
   "page": 27,
   "no": 6,
@@ -4990,7 +4990,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "血型是互不相容的无序类别，属于分类资料；各类人数只是频数，血型本身不具数值大小，也不是等级。",
   "version": 2,
   "page": 27,
   "no": 7,
@@ -5034,7 +5034,7 @@ window.QUIZ_DATA = [
    "fill_basis": "随机事件的概率介于 0 和 1 之间",
    "fill_confidence": 0.9
   },
-  "explanation": null,
+  "explanation": "随机事件（可能发生也可能不发生）的概率严格介于0与1之间；P=0和P=1分别是必然不发生和必然发生。",
   "version": 2,
   "page": 27,
   "no": 9,
@@ -5074,7 +5074,7 @@ window.QUIZ_DATA = [
    "fill_basis": "医学参考值范围正是根据正常人数据估计绝大多数人某项指标所在范围",
    "fill_confidence": 0.85
   },
-  "explanation": null,
+  "explanation": "医学参考值范围正是根据正常人样本数据，估计绝大多数（通常95%或99%）正常人某项指标的波动范围，表述正确。",
   "version": 2,
   "page": 27,
   "no": 10,
@@ -5116,7 +5116,7 @@ window.QUIZ_DATA = [
    "fill_basis": "抽样要求样本具有代表性、随机性和可靠性",
    "fill_confidence": 0.8
   },
-  "explanation": null,
+  "explanation": "抽样要求样本具有代表性（能反映总体）、随机性（按随机原则抽取）和可靠性（数据准确），表述正确。",
   "version": 2,
   "page": 27,
   "no": 11,
@@ -5161,7 +5161,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "注：题库此题答案标D（变异系数）疑为录入有误——描述定量资料集中位置的应是C中位数；四分位数间距、方差、变异系数都是离散程度指标。按学理选C。",
   "version": 2,
   "page": 27,
   "no": 1,
@@ -5206,7 +5206,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "儿童与成年人身高单位虽同，均数水平相差很大，直接比较标准差会误导，应比较变异系数。含不确定值也不一定能用中位数；标准差越大代表均数代表性越差。",
   "version": 2,
   "page": 27,
   "no": 2,
@@ -5247,7 +5247,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "四分位数是位置指标（P25、P50、P75），本身不描述离散程度；四分位数间距P75−P25、P90−P10和极差都是离散指标。",
   "version": 2,
   "page": 27,
   "no": 3,
@@ -5285,7 +5285,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "血型是无序分类变量；脉搏、肺活量、红细胞计数都是可取连续数值的定量变量。",
   "version": 2,
   "page": 28,
   "no": 6,
@@ -5327,7 +5327,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "反映某现象实际发生频率或强度的指标是率。要剔除年龄构成差异的影响、真实反映发生强度，宜用年龄别发病率；构成比只说明内部比重，发展速度是动态数列指标。",
   "version": 2,
   "page": 28,
   "no": 7,
@@ -5371,7 +5371,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "变异系数CV=标准差/均数，是两个同类且相关的指标之比，属于相对比；它不是率、构成比，也不属于动态数列。",
   "version": 2,
   "page": 28,
   "no": 8,
@@ -5409,7 +5409,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "职业病的患病风险与工龄密切相关。比较两厂同工种工人患病率，须假定两厂该工种工人的工龄构成相同（或先作工龄标化），否则粗率不可比；与总人数、患病人数无关。",
   "version": 2,
   "page": 28,
   "no": 9,
@@ -5449,7 +5449,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "R（极差/全距）是离散程度指标；G是几何均数，P50是第50百分位数（中位数），M也是中位数，三者描述集中位置。",
   "version": 2,
   "page": 28,
   "no": 10,
@@ -5493,7 +5493,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "身高与体重单位不同、均数水平不可直接比，比较相对变异度用变异系数CV=s/均数，可消除量纲与平均水平差异。",
   "version": 2,
   "page": 28,
   "no": 13,
@@ -5535,7 +5535,7 @@ window.QUIZ_DATA = [
    "fill_basis": "资料含不确定值时应取中位数，5 个观测的中位数为 8 天",
    "fill_confidence": 0.75
   },
-  "explanation": null,
+  "explanation": "5人潜伏期排序为5、6、8、10、>13，末位为开口值不能求均数，取中间位置的值为中位数，即8天。",
   "version": 2,
   "page": 28,
   "no": 14,
@@ -5571,7 +5571,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "三类变量只能从信息量高的向低的转换（定量→等级→分类），分类变量不能还原为定量变量，因此不能「相互」转换，说法错误。",
   "version": 2,
   "page": 29,
   "no": 1,
@@ -5616,7 +5616,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "2.58对应99%界值，0.428是个体标准差s，区间4.141±2.58×0.428是个体红细胞数的99%正常值（参考值）范围；后半段选项为OCR串行，大样本均数近似正态是正确的统计量分布表述。",
   "version": 2,
   "page": 29,
   "no": 2,
@@ -5662,7 +5662,7 @@ window.QUIZ_DATA = [
    "fill_basis": "B 项末尾粘连了 C 的内容「（、世近似E态分布」",
    "fill_confidence": 0.8
   },
-  "explanation": null,
+  "explanation": "中心极限定理：样本含量足够大时，样本均数的分布近似正态分布，即使原变量偏离正态；是「近似」而非「一定」。",
   "version": 2,
   "page": 29,
   "no": 8,
@@ -5707,7 +5707,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "μ与σ是描述正态总体的固定量，称总体参数；从样本算得的均数与标准差称统计量，二者不可混称。",
   "version": 2,
   "page": 30,
   "no": 9,
@@ -5745,7 +5745,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "参考值范围针对的是排除了影响该指标疾病的正常人，而不是「没有任何疾病的人」；A、C、D分别是正常人定义、单双侧确定和95%/99%界值的正确原则。",
   "version": 2,
   "page": 30,
   "no": 11,
@@ -5788,7 +5788,7 @@ window.QUIZ_DATA = [
    "fill_basis": "B 项末尾粘连了 C 的内容「～、均数±1.64S」",
    "fill_confidence": 0.85
   },
-  "explanation": null,
+  "explanation": "血铅呈偏态分布且有害的是过高值，95%参考值范围取单侧上限P95，即<P95；均数±1.64s只适用于正态近似资料。",
   "version": 2,
   "page": 30,
   "no": 14,
@@ -5832,7 +5832,7 @@ window.QUIZ_DATA = [
    "fill_basis": "题干 3100±1.96×500 为该市新生儿出生体重的95%可信区间，A 项描述个体值范围",
    "fill_confidence": 0.8
   },
-  "explanation": null,
+  "explanation": "注：算式中的50是标准误（500/√100），3100±1.96×50是总体均数的95%可信区间，不是95%个体参考值范围；按学理应选D「包含该市新生儿平均出生体重，可信度95%」，题库标A疑为录入有误。",
   "version": 2,
   "page": 31,
   "no": 1,
@@ -5877,7 +5877,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "注：两总体均数之差的可信区间包含0，说明两总体均数差别无统计学意义，按学理应选C；题库标A「两样本均数差别无统计意义」表述有误——样本均数是否相等可直接算出，无需推断。",
   "version": 2,
   "page": 31,
   "no": 2,
@@ -5917,7 +5917,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "标准正态曲线下，μ−1.96σ到μ的面积为0.475，μ到μ+2.58σ的面积为0.495，两者相加为0.97，即97%。",
   "version": 2,
   "page": 31,
   "no": 4,
@@ -5962,7 +5962,7 @@ window.QUIZ_DATA = [
    "fill_basis": "B 项「一顶 正态分布」里的正态分布属于 C 项",
    "fill_confidence": 0.7
   },
-  "explanation": null,
+  "explanation": "每位病人治愈与否是独立的伯努利试验，治愈概率固定为p，n人中的治愈人数服从二项分布；大样本时可用正态近似，但严格分布是二项分布。",
   "version": 2,
   "page": 31,
   "no": 5,
@@ -6007,7 +6007,7 @@ window.QUIZ_DATA = [
    "fill_basis": "标准正态分布中间 90% 面积对应的界值为 ±1.64",
    "fill_confidence": 0.85
   },
-  "explanation": null,
+  "explanation": "标准正态曲线中间90%面积，两侧各留5%，对应u界值为±1.64；±1.96对应中间95%。",
   "version": 2,
   "page": 31,
   "no": 6,
@@ -6047,7 +6047,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "总体均数72与样本均数78之差来自随机抽样造成的抽样误差，不是测量误差，也不是个体差异本身。",
   "version": 2,
   "page": 31,
   "no": 8,
@@ -6092,7 +6092,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "标准误是样本统计量的标准差，反映样本统计量之间的波动，即抽样误差大小；总体参数是固定值，不存在「参数的变异」。",
   "version": 2,
   "page": 32,
   "no": 9,
@@ -6135,7 +6135,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "抽样误差的度量σ/√n 只随样本量n增大而减小；随机抽样保证代表性、设立对照控制混杂，个体变异是客观存在，都不能改变误差数值。",
   "version": 2,
   "page": 32,
   "no": 10,
@@ -6176,7 +6176,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "两独立样本均数比较的t检验自由度为n₁+n₂−2；n−1是单样本t检验，(r−1)(c−1)是卡方检验。",
   "version": 2,
   "page": 32,
   "no": 3,
@@ -6225,7 +6225,7 @@ window.QUIZ_DATA = [
    "fill_basis": "C 项末尾粘连了 D 的内容「．完全随机设计的方差分析」",
    "fill_confidence": 0.85
   },
-  "explanation": null,
+  "explanation": "完全随机设计（成组设计）两样本均数比较，满足正态性和方差齐性时，可用成组t检验；两组的方差分析与之等价（F=t²），此处选项中只有方差分析适用。配对t检验要求配对设计，秩和检验用于不满足参数条件时。",
   "version": 2,
   "page": 32,
   "no": 5,
@@ -6266,7 +6266,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "α是研究者事先指定的检验水准，P由样本数据算出，两者无固定数值换算关系；推断只依据P≤α则拒绝H0、P>α则不拒绝。",
   "version": 2,
   "page": 33,
   "no": 7,
@@ -6310,7 +6310,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "P值是假定H0成立时，得到当前样本结果以及更极端结果的概率；它不是H0成立的概率，也不是第一类错误概率（那是α）。",
   "version": 2,
   "page": 33,
   "no": 8,
@@ -6354,7 +6354,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "P<α的统计解释：若H0成立，从该总体抽到当前样本或差别更大样本的概率小于α，故拒绝H0。不能说「H0成立的可能性小于α」。",
   "version": 2,
   "page": 33,
   "no": 10,
@@ -6399,7 +6399,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "n增大则标准误减小，可信区间宽度2×t界值×标准误随之变窄；可信度仍为95%，不会改变。",
   "version": 2,
   "page": 33,
   "no": 13,
@@ -6441,7 +6441,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "注：可信度从95%提高到99%，准确度（覆盖真值的把握）提高、精确度（区间宽度）下降，按学理应选D「准确度提高，精确度下降」；题库标B疑为录入有误。",
   "version": 2,
   "page": 34,
   "no": 14,
@@ -6486,7 +6486,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "样本量增大，分位数估计更稳定，个体值参考值范围趋于稳定。标准误变小而非变大，样本标准差不一定变小，可信区间的准确度由可信度决定。",
   "version": 2,
   "page": 34,
   "no": 15,
@@ -6527,7 +6527,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "第二类错误是H0实际上不成立却没有拒绝H0（假阴性），即「不拒绝实际上不成立的H0」；拒绝了成立的H0是第一类错误。",
   "version": 2,
   "page": 34,
   "no": 18,
@@ -6570,7 +6570,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "α（检验水准）由研究者在检验前指定；P值由样本数据计算得到。两者含义不同，也不能互相替代。",
   "version": 2,
   "page": 34,
   "no": 21,
@@ -6613,7 +6613,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "|t|<t₀.₁（双侧）说明P>0.1>0.05，在α=0.05水准不拒绝H0；这种结论可能漏掉真实差异，即犯第二类错误，但β未知。",
   "version": 2,
   "page": 35,
   "no": 0,
@@ -6655,7 +6655,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "男性吸烟率与女性吸烟率之比是两个同类指标的比，属相对比，表示「是对方的多少倍」。",
   "version": 2,
   "page": 35,
   "no": 1,
@@ -6697,7 +6697,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "率反映某现象发生的频率和强度；构成比说明部分占总体的比重，相对比说明倍数关系，平均数说明集中趋势。",
   "version": 2,
   "page": 35,
   "no": 2,
@@ -6740,7 +6740,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "细菌性痢疾占全部急性传染病的比重是部分与总体之比，属于构成比；患病率、死亡率、病死率都需要特定分母。",
   "version": 2,
   "page": 35,
   "no": 3,
@@ -6784,7 +6784,7 @@ window.QUIZ_DATA = [
    "fill_basis": "B 项末尾粘连了 C 的内容「、表示某现象发生的强度」",
    "fill_confidence": 0.85
   },
-  "explanation": null,
+  "explanation": "构成比的各组成部分之和必然等于100%（或1）。它是部分占总体的比重，不表示强度，也不是两个同类指标之比（那是相对比）。",
   "version": 2,
   "page": 35,
   "no": 4,
@@ -6827,7 +6827,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "门诊各科疾病分类统计给出各病种就诊人数，可以计算各病种占全部就诊人数的构成比；发病率、死亡率需人口分母，病死率需某病死亡数。",
   "version": 2,
   "page": 35,
   "no": 6,
@@ -6868,7 +6868,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "恶性肿瘤死亡率随年龄升高。甲地粗死亡率高但标化后低于乙地，说明甲地老年人比例更高，粗率被年龄构成抬高；标化消除了这一差异。",
   "version": 2,
   "page": 35,
   "no": 7,
@@ -6913,7 +6913,7 @@ window.QUIZ_DATA = [
    "fill_basis": "A 项末尾粘连了 B 的内容「b、使率能在任意两组资料中对比」",
    "fill_confidence": 0.8
   },
-  "explanation": null,
+  "explanation": "注：题库标A「使较大的率变小、较小的率变大」不符合标准化法的目的——按学理正确答案应是C「消除内部构成差异，使率具有更好的可比性」。标准化只是统一构成后比较，不是刻意调整率的大小。",
   "version": 2,
   "page": 35,
   "no": 8,
@@ -6953,7 +6953,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "动态数列用增长速度、发展速度、增长量等指标描述事物随时间的变化趋势；均数与标准差是描述数据集中位置和离散程度的静态指标，不能反映时间趋势。",
   "version": 2,
   "page": 36,
   "no": 9,
@@ -6998,7 +6998,7 @@ window.QUIZ_DATA = [
    "fill_basis": "A 项末尾粘连了 C 的内容「2、女婴与男婴的性别比」",
    "fill_confidence": 0.85
   },
-  "explanation": null,
+  "explanation": "相对数是两个有联系指标之比（率、构成比、相对比）。潜伏期的百分位数是数值变量分布的位置指标，不属于相对数。",
   "version": 2,
   "page": 36,
   "no": 10,
@@ -7041,7 +7041,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "注：题库标C「不可用卡方检验」与同类题（实际数为0时还不能决定）冲突，疑为选项错位；按学理应选A「还不能决定是否能用卡方检验」——要看理论频数T才能定，有一个实际数为0并不自动排除卡方检验。",
   "version": 2,
   "page": 36,
   "no": 2,
@@ -7084,7 +7084,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "P<0.01 表示在α=0.01水准拒绝「三个总体率相同」的H0，结论是三个总体率不等或不全相同；不能说「肯定不等」，也不能说每个率彼此都不同。",
   "version": 2,
   "page": 36,
   "no": 5,
@@ -7131,7 +7131,7 @@ window.QUIZ_DATA = [
    "fill_basis": "B 项末尾粘连了「直接计算概率法」；n 小、理论频数过小时应改用此法",
    "fill_confidence": 0.8
   },
-  "explanation": null,
+  "explanation": "两组各9例、治愈数7与1，四格表理论频数偏小，卡方近似不可靠，u检验与t检验也不适用于二分类率，宜用直接计算概率法（Fisher确切概率法）。",
   "version": 2,
   "page": 36,
   "no": 7,
@@ -7173,7 +7173,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "四格表中一个实际数为0时，不能仅凭这一点决定能否用卡方检验，须先算出各格理论频数T再判断：T≥5用普通卡方，1≤T<5用校正卡方，n<40或T<1用确切概率法。",
   "version": 2,
   "page": 37,
   "no": 8,
@@ -7218,7 +7218,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "A、B、C三项均不正确：P>α应「不拒绝H0」而非「接受H0」；P值不等于两总体率相差的幅度（还受样本量影响）；双侧不能拒绝时改单侧会抬高第一类错误风险。故选「以上都不对」。",
   "version": 2,
   "page": 37,
   "no": 10,
@@ -7258,7 +7258,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "两样本秩和检验编秩时，凡不同组的相同数值必须取平均秩次，避免人为造成某组秩和偏大或偏小；H0成立时各组实际秩和应接近其理论秩和（总秩和N(N+1)/2按例数分配）。",
   "version": 2,
   "page": 37,
   "no": 1,
@@ -7303,7 +7303,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "配对设计秩和检验对X1与X2的差值绝对值从小到大编秩，再按正负分别求秩和；H0成立时正秩和与负秩和相差不大。其余选项分别是成组设计或错误假设。",
   "version": 2,
   "page": 37,
   "no": 3,
@@ -7347,7 +7347,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "配对秩和检验的H0是差值总体的中位数等于0；成组设计才检验两总体分布相同，t检验才检验总体均数相同。",
   "version": 2,
   "page": 38,
   "no": 9,
@@ -7386,7 +7386,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": null,
+  "explanation": "符号秩和检验中，10个非零差值编秩为1~10，正秩和与负秩和之和必为55。若题中给出的正负秩和组合不等于55（如10与15之和25），则计算不正确，故判断为正确（指出其确有错误）。",
   "version": 2,
   "page": 38,
   "no": 10,
@@ -7432,7 +7432,7 @@ window.QUIZ_DATA = [
    "fill_basis": "A 项「正偏态分布P正态分布」中的 P 是被认错的 B 项字母",
    "fill_confidence": 0.8
   },
-  "explanation": null,
+  "explanation": "均数与标准差只有对正态分布或近似正态分布资料才能全面描述分布特征（位置与离散度）；偏态、正偏态、L型分布都需中位数与四分位数间距。",
   "version": 2,
   "page": 39,
   "no": 1,
@@ -7478,7 +7478,7 @@ window.QUIZ_DATA = [
    "fill_basis": "抽样误差指样本指标与总体指标之间由抽样产生的差别",
    "fill_confidence": 0.9
   },
-  "explanation": null,
+  "explanation": "抽样误差指样本指标（统计量）与总体指标（参数）之间由于抽样而产生的差别；个体间的差异是个体变异，不是抽样误差本身。",
   "version": 2,
   "page": 39,
   "no": 3,
@@ -7518,7 +7518,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "总体是根据研究目的确定的研究对象全体，不是任意想象或单纯按时间、人群划分的全体，研究目的决定了总体的边界与观察单位。",
   "version": 2,
   "page": 39,
   "no": 4,
@@ -7565,7 +7565,7 @@ window.QUIZ_DATA = [
    "fill_basis": "统计量由样本数据计算得出，不含未知参数",
    "fill_confidence": 0.9
   },
-  "explanation": null,
+  "explanation": "统计量是由样本数据计算出的指标（如样本均数、样本率）；描述总体特征的量是参数（如总体均数μ），参数通常未知、需由统计量估计。",
   "version": 2,
   "page": 39,
   "no": 5,
@@ -7609,7 +7609,7 @@ window.QUIZ_DATA = [
    "fill_basis": "随机事件可能发生也可能不发生，概率介于 0 和 1 之间",
    "fill_confidence": 0.9
   },
-  "explanation": null,
+  "explanation": "随机事件是在一次试验中可能发生也可能不发生的事件，其概率0<P<1；P=0是不可能事件，P=1是必然事件。",
   "version": 2,
   "page": 39,
   "no": 6,
@@ -7655,7 +7655,7 @@ window.QUIZ_DATA = [
    "fill_basis": "等级资料只能转换为分类资料，不能转换为定量资料，D 项说法不正确",
    "fill_confidence": 0.8
   },
-  "explanation": null,
+  "explanation": "等级资料只有顺序、等级差别不可度量，可以合并转换为分类资料，但不能转换为有数值大小的定量资料。",
   "version": 2,
   "page": 39,
   "no": 7,
@@ -7700,7 +7700,7 @@ window.QUIZ_DATA = [
    "fill_basis": "个体变异不受已知影响因素完全控制，故 D 项表述不成立",
    "fill_confidence": 0.7
   },
-  "explanation": null,
+  "explanation": "个体变异是生物体固有的、有规律的变异，来自个体间的不同质，不能被已知影响因素完全控制；能控制的已知因素造成的差异不属于个体变异。",
   "version": 2,
   "page": 40,
   "no": 10,
@@ -7742,7 +7742,7 @@ window.QUIZ_DATA = [
    "fill_basis": "统计表标题置于表上方，统计图标题置于图下方",
    "fill_confidence": 0.9
   },
-  "explanation": null,
+  "explanation": "统计表的标题写在表的上方，统计图的标题写在图的下方，这是统计图表的基本规范。",
   "version": 2,
   "page": 40,
   "no": 13,
@@ -7784,7 +7784,7 @@ window.QUIZ_DATA = [
    "fill_basis": "均数描述平均水平，C 项末尾残留「芮趋势」即离散趋势",
    "fill_confidence": 0.75
   },
-  "explanation": null,
+  "explanation": "均数描述变量值的平均水平（集中趋势）；极差、方差等描述离散趋势，变化范围也不是均数的含义。",
   "version": 2,
   "page": 41,
   "no": 14,
@@ -7832,7 +7832,7 @@ window.QUIZ_DATA = [
    "fill_basis": "变异系数是标准差与均数之比，为无量纲指标",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "标准差、极差、四分位数间距都带原始变量的量纲；变异系数CV=s/均数是无量纲的比值，没有单位，用于不同单位或均数相差悬殊时的变异比较。",
   "version": 2,
   "page": 41,
   "no": 15,
@@ -7877,7 +7877,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "偏态分布资料（尤其有开口组段）宜用四分位数间距描述变异度，中位数描述集中趋势；均数±标准差法只适用于正态资料。",
   "version": 2,
   "page": 41,
   "no": 16,
@@ -7922,7 +7922,7 @@ window.QUIZ_DATA = [
    "fill_basis": "均数受极端值影响，并不比中位数更精确，D 项不正确",
    "fill_confidence": 0.85
   },
-  "explanation": null,
+  "explanation": "注：题库标D「比中位数更精确」——在正态或对称分布下算术均数确实比中位数更充分、更有效，D的表述并不算错；真正不正确的是C「适用于分布不明及偏态资料」。此处按题库答案记录，但提请留意。",
   "version": 2,
   "page": 41,
   "no": 19,
@@ -7967,7 +7967,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "2岁男童与成年男生身高单位虽同但均数相差悬殊，直接比较标准差或极差会受平均水平影响，应比较变异系数CV=s/均数。",
   "version": 2,
   "page": 41,
   "no": 20,
@@ -8012,7 +8012,7 @@ window.QUIZ_DATA = [
    "fill_basis": "标准正态分布从均数到 μ+1.96σ 的单侧面积为 0.475",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "标准正态曲线下μ~μ+1.96σ的面积为95%/2=47.5%；μ±1.96σ才是95%。",
   "version": 2,
   "page": 41,
   "no": 1,
@@ -8053,7 +8053,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "正态曲线形状由标准差σ决定：σ越大越分散、峰越低越扁平；μ只决定中心位置，不影响形状。",
   "version": 2,
   "page": 41,
   "no": 2,
@@ -8095,7 +8095,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "评价1名5岁男孩体重是否偏高或偏矮，用该市同年龄男孩体重的正常值（参考值）范围来对照；可信区间估计总体均数，不能用于判断个体。",
   "version": 2,
   "page": 41,
   "no": 3,
@@ -8141,7 +8141,7 @@ window.QUIZ_DATA = [
    "fill_basis": "标准正态分布的均数为 0、标准差为 1",
    "fill_confidence": 0.98
   },
-  "explanation": null,
+  "explanation": "标准正态分布是μ=0、σ=1的正态分布，记作N(0,1)；任何正态变量经u=(X−μ)/σ变换后都服从它。",
   "version": 2,
   "page": 42,
   "no": 7,
@@ -8188,7 +8188,7 @@ window.QUIZ_DATA = [
    "fill_basis": "抽样误差是按抽样产生的样本指标与总体指标之间的差别",
    "fill_confidence": 0.75
   },
-  "explanation": null,
+  "explanation": "抽样误差指由随机抽样造成的样本指标之间的差异，以及样本指标与总体指标之差；个体之间的差别属于个体变异，不是抽样误差。",
   "version": 2,
   "page": 42,
   "no": 8,
@@ -8235,7 +8235,7 @@ window.QUIZ_DATA = [
    "fill_basis": "Sx 表示样本均数的标准误，反映样本均数的离散程度",
    "fill_confidence": 0.9
   },
-  "explanation": null,
+  "explanation": "Sₓ̄（样本均数的标准误）反映样本均数之间的离散程度，即样本均数的抽样误差大小；总体的标准差是σ，描述个体值的离散。",
   "version": 2,
   "page": 42,
   "no": 9,
@@ -8282,7 +8282,7 @@ window.QUIZ_DATA = [
    "fill_basis": "样本含量固定时标准差越小表示个体差异越小，均数代表性越好",
    "fill_confidence": 0.75
   },
-  "explanation": null,
+  "explanation": "样本含量一定时，标准差越小说明个体值越集中在均数附近，均数的代表性越好；标准误小反映的是抽样误差小，与「均数代表性」的表述侧重不同。",
   "version": 2,
   "page": 43,
   "no": 11,
@@ -8325,7 +8325,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "抽样误差的根本来源是总体中存在个体变异，加之随机抽样只抽取部分个体；若总体中所有个体完全相同，抽样就不会产生误差。",
   "version": 2,
   "page": 43,
   "no": 12,
@@ -8370,7 +8370,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "随机抽样必须遵循随机化原则，让每个观察单位都有同等被抽中的机会，使样本能较好代表总体；它不是随意抽取，也不是研究者挑选，样本量并非越大越好。",
   "version": 2,
   "page": 43,
   "no": 13,
@@ -8414,7 +8414,7 @@ window.QUIZ_DATA = [
    "fill_basis": "增加样本量是减小抽样误差最直接可行的方法",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "减小抽样误差最切实可行的办法是增加观察例数（σ/√n随n增大而减小）；严格挑选对象反而破坏随机性，改善条件与校正仪器针对的是系统误差。",
   "version": 2,
   "page": 43,
   "no": 16,
@@ -8454,7 +8454,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "参考值范围指绝大多数正常人（通常95%或99%）某项指标的波动范围；不是全部正常人，也不是病人。",
   "version": 2,
   "page": 43,
   "no": 17,
@@ -8498,7 +8498,7 @@ window.QUIZ_DATA = [
    "fill_basis": "正态分布 μ±2.58σ 区间包含 99% 的面积",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "标准正态曲线下μ±2.58σ之间的面积为99%；μ±1.96σ为95%。",
   "version": 2,
   "page": 44,
   "no": 18,
@@ -8543,7 +8543,7 @@ window.QUIZ_DATA = [
    "fill_basis": "参考值范围基于正常人，并不要求「没有任何疾病」，B 项表述不正确",
    "fill_confidence": 0.75
   },
-  "explanation": null,
+  "explanation": "参考值范围中的「正常人」指排除了影响该指标的有关疾病者，并非「没有任何疾病」的人（如近视者仍可为血红蛋白正常者）；其余三项正确。",
   "version": 2,
   "page": 44,
   "no": 19,
@@ -8585,7 +8585,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "尿铅呈对数正态且关注过高值，95%参考值范围取单侧上限：先对lgX求均数与标准差，算上限lg⁻¹(lgG+1.64·s_lgX)，即小于该上限（<lg⁻¹(G+1.64lgX)）。",
   "version": 2,
   "page": 44,
   "no": 20,
@@ -8629,7 +8629,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "P值越小，拒绝H0的证据越充分，推断的是两总体均数不同；样本均数差别可直接算得，P值不回答差别的大小。",
   "version": 2,
   "page": 44,
   "no": 1,
@@ -8673,7 +8673,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "注：本题选项因OCR串行严重错位，题库标D。核心考点是：拒绝H0时只可能犯第一类错误（α），不拒绝H0时只可能犯第二类错误（β）；检验效能为1−β，指两总体确有差异时按检验水准发现该差异的能力。",
   "version": 2,
   "page": 44,
   "no": 2,
@@ -8718,7 +8718,7 @@ window.QUIZ_DATA = [
    "fill_basis": "两样本同减一个常数不改变均数差与标准误，t 值不变",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "两样本每个数据同减一个常数，两组均数都减该常数，均数差不变；标准差与标准误也不变，故t值和检验结论都不变。",
   "version": 2,
   "page": 45,
   "no": 6,
@@ -8764,7 +8764,7 @@ window.QUIZ_DATA = [
    "fill_basis": "第一类错误即 H0 为真却拒绝 H0",
    "fill_confidence": 0.98
   },
-  "explanation": null,
+  "explanation": "第一类错误是H0实际上成立却被拒绝（弃真）；H0成立且未拒绝H0是正确的判断，不是错误。",
   "version": 2,
   "page": 45,
   "no": 7,
@@ -8813,7 +8813,7 @@ window.QUIZ_DATA = [
    "fill_basis": "P 值为 H0 成立时抽到现有或更极端样本的概率，小于 α 时拒绝 H0",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "P<α而拒绝H0的依据：若H0成立，从中抽到当前样本或差别更大样本的概率小于α，小概率事件在一次试验中发生，故怀疑H0不成立。不能说「H0成立的概率小于α」。",
   "version": 2,
   "page": 45,
   "no": 8,
@@ -8860,7 +8860,7 @@ window.QUIZ_DATA = [
    "fill_basis": "P 值为 H0 成立时获得现有差别及更大差别的概率",
    "fill_confidence": 0.98
   },
-  "explanation": null,
+  "explanation": "P值是在H0成立假定下，获得当前差别以及更大差别的概率；它不是H0成立的概率，也不是第一类错误概率α。",
   "version": 2,
   "page": 46,
   "no": 10,
@@ -8905,7 +8905,7 @@ window.QUIZ_DATA = [
    "fill_basis": "第二类错误即不拒绝实际上不成立的 H0",
    "fill_confidence": 0.98
   },
-  "explanation": null,
+  "explanation": "第二类错误是H0实际上不成立却未拒绝H0（存伪）；拒绝成立的H0是第一类错误。",
   "version": 2,
   "page": 46,
   "no": 11,
@@ -8954,7 +8954,7 @@ window.QUIZ_DATA = [
    "fill_basis": "检验效能等于 1-β",
    "fill_confidence": 0.98
   },
-  "explanation": null,
+  "explanation": "检验效能（把握度）为1−β，即H0不成立时正确拒绝H0的概率；α是第一类错误概率，1−α是置信度。",
   "version": 2,
   "page": 46,
   "no": 12,
@@ -8999,7 +8999,7 @@ window.QUIZ_DATA = [
    "fill_basis": "可信度 1-α 越大，所需可信区间越宽",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "可信度1−α越大（如95%→99%），临界值越大，可信区间越宽；准确度提高以精确度下降为代价。",
   "version": 2,
   "page": 46,
   "no": 14,
@@ -9042,7 +9042,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "增大样本含量使标准误Sₓ̄减小、抽样误差减小、可信区间变窄，但可信度1−α是研究者事先设定的（如95%），不会因n增大而自动变大。",
   "version": 2,
   "page": 46,
   "no": 15,
@@ -9090,7 +9090,7 @@ window.QUIZ_DATA = [
    "fill_basis": "x±2.58Sx 是按标准误构造的总体均数 99% 可信区间",
    "fill_confidence": 0.9
   },
-  "explanation": null,
+  "explanation": "x̄±2.58·Sₓ̄ 用的是标准误，是总体均数的99%可信区间；若用标准差s（x̄±2.58s）才是个体值的99%参考值范围。",
   "version": 2,
   "page": 47,
   "no": 18,
@@ -9139,7 +9139,7 @@ window.QUIZ_DATA = [
    "fill_basis": "可信区间最常用的置信度为 95%",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "统计推断中最常用的可信度P为0.95（95%可信区间），其次为99%；可信度越高区间越宽。",
   "version": 2,
   "page": 47,
   "no": 19,
@@ -9180,7 +9180,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "方差分析中若各处理组效应无差别，组间均方MS组间与组内均方MS组内都估计同一误差方差，F=MS组间/MS组内应接近于1；远大于1才提示组间有差别。",
   "version": 2,
   "page": 48,
   "no": 3,
@@ -9225,7 +9225,7 @@ window.QUIZ_DATA = [
    "fill_basis": "MS 组内即组内均方，是组内离均差平方和除以自由度",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "完全随机设计方差分析中，MS组内（组内均方）是组内平方和除以组内自由度，反映随机误差与个体变异；MS组间反映处理效应加误差。",
   "version": 2,
   "page": 48,
   "no": 4,
@@ -9265,7 +9265,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "配伍组设计方差分析把总自由度分解为处理、配伍与误差三部分，故ν配伍=ν总−ν处理−ν误差，不能错误地写成减处理再加误差。",
   "version": 2,
   "page": 48,
   "no": 5,
@@ -9310,7 +9310,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "三组均数比较若反复作两两t检验，每次都按α水准判断，多次比较累积的第一类错误概率会超过α。应先用方差分析作整体检验，必要时再用专门的两两比较方法。",
   "version": 2,
   "page": 48,
   "no": 6,
@@ -9351,7 +9351,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "处理因素无作用时，组间均方与组内均方都估计同一误差方差，理论上F=MS组间/MS组内=1；实际样本中F会在1附近波动，远大于1才提示处理效应存在。",
   "version": 2,
   "page": 48,
   "no": 7,
@@ -9393,7 +9393,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "两组均数比较时，完全随机设计的单因素方差分析与成组t检验等价，满足F=t²。题库选项因OCR错位显示为C，按学理关系是F=t²。",
   "version": 2,
   "page": 48,
   "no": 8,
@@ -9438,7 +9438,7 @@ window.QUIZ_DATA = [
    "fill_basis": "方差分析要求方差齐性，各组方差相差较大时不能直接使用",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "方差分析要求各组总体方差相等（方差齐性）。若各组方差相差较大，直接作方差分析会使F检验失真，需先作变量变换或用近似方法。均数或样本量不同本身不妨碍分析。",
   "version": 2,
   "page": 49,
   "no": 10,
@@ -9483,7 +9483,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "方差分析适用于两个或多个样本均数比较、析因设计分析交互作用、回归方程与偏回归系数的检验；资料分布的拟合优度检验用χ²检验，不属于方差分析。",
   "version": 2,
   "page": 49,
   "no": 11,
@@ -9525,7 +9525,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "单因素方差分析把总变异分解为组间变异（处理效应+误差）和组内变异（误差）两部分，据此构造F统计量。",
   "version": 2,
   "page": 49,
   "no": 12,
@@ -9567,7 +9567,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "方差齐性检验采用双侧检验，临界值为F(α/2)；方差分析的单侧F检验临界值为F(α)。分子分母自由度相同时，双侧界值大于单侧界值，故方差齐性检验的F界值较大。",
   "version": 2,
   "page": 49,
   "no": 13,
@@ -9615,7 +9615,7 @@ window.QUIZ_DATA = [
    "fill_basis": "t 值超过界值即拒绝 H0，结论为两总体均数不同",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "t>t₀.₀₅,ν 表示P<0.05，在α=0.05水准拒绝H0，推断两总体均数不同；样本均数是否相等无需假设检验。",
   "version": 2,
   "page": 49,
   "no": 15,
@@ -9656,7 +9656,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "完全随机设计方差分析中，平方和可分解：SS总=SS组间+SS组内；均方不可直接相加（MS总≠MS组间+MS组内），组间与组内均方的大小也不存在必然的大小关系。",
   "version": 2,
   "page": 50,
   "no": 16,
@@ -9701,7 +9701,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "F>F₀.₀₅(v₁,v₂) 表示P<0.05，拒绝「四个总体均数相等」的H0，结论是至少有两个总体均数不等；不能确定具体哪两对不同，也不断言四个均数全不相等。",
   "version": 2,
   "page": 50,
   "no": 17,
@@ -9744,7 +9744,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "组间均方MS组间反映的是处理效应与抽样误差的共同作用；若处理无效应，它只估计误差方差。与只反映误差的MS组内相比，F统计量才能判断处理是否起作用。",
   "version": 2,
   "page": 50,
   "no": 18,
@@ -9789,7 +9789,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "两样本均数比较在条件满足时可用成组t检验；大样本时u检验可作近似；也可作两组方差分析（与t检验等价，F=t²）。因此三种方法均可用。",
   "version": 2,
   "page": 50,
   "no": 19,
@@ -9838,7 +9838,7 @@ window.QUIZ_DATA = [
    "fill_basis": "两两比较均无统计学意义但整体 F 检验显著，说明第一组与第三组来自不同总体",
    "fill_confidence": 0.7
   },
-  "explanation": null,
+  "explanation": "整体F检验显著，两两比较中第1组与第3组有差别，而第2组与两组均无显著差别。这只能说明第1、3组来自不同总体，尚不能判断第2组究竟属于哪一个（检验效能不足，不是第2组必然居中）。",
   "version": 2,
   "page": 50,
   "no": 20,
@@ -9880,7 +9880,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "四格表中一个实际数为0时，能否作χ²检验还取决于理论频数T与总例数n：T≥5且n≥40用普通χ²，1≤T<5用校正χ²，T<1或n<40用确切概率法。不能仅凭实际数为0下结论。",
   "version": 2,
   "page": 51,
   "no": 1,
@@ -9925,7 +9925,7 @@ window.QUIZ_DATA = [
    "fill_basis": "多个样本率比较的卡方检验要求理论数不小于1且1~5的格子不超过1/5，A、B 均正确",
    "fill_confidence": 0.9
   },
-  "explanation": null,
+  "explanation": "多个样本构成比比较的χ²检验要求：理论频数T≥1，且1≤T<5的格子数不超过总格子数的1/5。两条都满足，故选C。",
   "version": 2,
   "page": 51,
   "no": 3,
@@ -9963,7 +9963,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "χ²统计量是若干非负项的加和，取值范围为0≤χ²<+∞；不会为负，也没有固定上限1。",
   "version": 2,
   "page": 51,
   "no": 6,
@@ -10005,7 +10005,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "χ²>χ²₀.₀₅ 表示在α=0.05水准拒绝「各总体率相同」的H0，结论为各总体率不同或不全相同；样本率可直接算出，无需推断，也不能断定每个总体率都彼此不同。",
   "version": 2,
   "page": 51,
   "no": 7,
@@ -10050,7 +10050,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "描述分类变量资料的相对数主要包括三类：率（发生强度）、构成比（内部比重）、相对比（倍数关系）；百分比、千分比只是率的表示形式，发病率等是具体的率。",
   "version": 2,
   "page": 52,
   "no": 8,
@@ -10092,7 +10092,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "多个样本构成比比较的χ²检验，H0是各总体构成比相同，备择假设H1是各总体构成比不同或不全相同；不必每个构成比都彼此不同。",
   "version": 2,
   "page": 52,
   "no": 9,
@@ -10140,7 +10140,7 @@ window.QUIZ_DATA = [
    "fill_basis": "四格表出现 0 和 1 等过小理论数，应改用确切概率法",
    "fill_confidence": 0.9
   },
-  "explanation": null,
+  "explanation": "四格表a=26，b=0，c=18，d=1，最小理论频数偏小（且b=0），不满足χ²近似条件，应采用确切概率法（Fisher法），不能用普通或校正χ²检验。",
   "version": 2,
   "page": 52,
   "no": 10,
@@ -10185,7 +10185,7 @@ window.QUIZ_DATA = [
    "fill_basis": "成组秩和检验在 H0 成立时各组实际秩和与理论秩和相差不大",
    "fill_confidence": 0.9
   },
-  "explanation": null,
+  "explanation": "成组比较秩和检验把全部N个数据混合编秩，秩次总和为N(N+1)/2。H0成立时各组实际秩和应接近按例数分配的理论秩和，相差过大才拒绝H0。",
   "version": 2,
   "page": 52,
   "no": 1,
@@ -10229,7 +10229,7 @@ window.QUIZ_DATA = [
    "fill_basis": "配对秩和检验对配对差值按绝对值从小到大编秩",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "配对资料秩和检验先将X1与X2的差值取绝对值从小到大编秩，再由差值正负分别求正秩和与负秩和；不能把两组数据混合编秩。",
   "version": 2,
   "page": 52,
   "no": 3,
@@ -10273,7 +10273,7 @@ window.QUIZ_DATA = [
    "fill_basis": "配对比较中 T+ 与 T- 之和应等于 n(n+1)/2=210，C 项 148+42=190，明显有错",
    "fill_confidence": 0.85
   },
-  "explanation": null,
+  "explanation": "配对符号秩和检验中，n=20时正、负秩和之和必为n(n+1)/2=210；T+=148、T−=42之和只有190，不等于210，这项计算肯定有错。其余组合之和均符合。",
   "version": 2,
   "page": 53,
   "no": 4,
@@ -10320,7 +10320,7 @@ window.QUIZ_DATA = [
    "fill_basis": "非参数检验在已知总体分布时检验效能低于参数检验，不属于优点",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "非参数统计不依赖总体分布的具体形式，适用于未知分布和有序分类资料；但在总体分布已知且满足参数检验条件时，其检验效能低于相应的参数检验，这是它的主要缺点。",
   "version": 2,
   "page": 53,
   "no": 5,
@@ -10366,7 +10366,7 @@ window.QUIZ_DATA = [
    "fill_basis": "等级资料只能转换为分类资料，不能直接转换为定量资料",
    "fill_confidence": 0.8
   },
-  "explanation": null,
+  "explanation": "等级资料只有顺序、等级间差别不可度量，可合并为分类资料，但不能转换为有数值大小的定量资料。",
   "version": 2,
   "page": 53,
   "no": 6,
@@ -10413,7 +10413,7 @@ window.QUIZ_DATA = [
    "fill_basis": "两组等级资料比较宜用秩和检验",
    "fill_confidence": 0.95
   },
-  "explanation": null,
+  "explanation": "两组等级资料的比较宜用秩和检验；t检验和方差分析要求定量资料且满足正态、方差齐，χ²检验适用于无序分类资料的率或构成比比较。",
   "version": 2,
   "page": 53,
   "no": 7,
@@ -10458,7 +10458,7 @@ window.QUIZ_DATA = [
    "fill_basis": "符号秩和检验中 T+ 与 T- 之和应为 n(n+1)/2=55，D 项 10+15=25 不符",
    "fill_confidence": 0.85
   },
-  "explanation": null,
+  "explanation": "n=10时正、负秩和之和必为1+2+…+10=55；T−=10、T+=15之和仅25，不等于55，肯定计算错误；T−=18.5、T+=36.5之和为55，是含并列秩次的合法结果。",
   "version": 2,
   "page": 53,
   "no": 9,
@@ -10499,7 +10499,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": null,
+  "explanation": "决定系数R²表示因变量变异中可由回归解释的比例，接近0说明直线回归解释力很弱、贡献很小。相关系数只度量直线关系的密切程度和方向，接近0只说明无线性相关，不代表变量间没有任何（如曲线）关系。",
   "version": 2,
   "page": 55,
   "no": 9,
