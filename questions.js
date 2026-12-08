@@ -856,6 +856,56 @@ window.QUIZ_DATA = [
   "lecture": ""
  },
  {
+  "id": "p05-022",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "假设检验的把握度（1-β）增大",
+  "options": {
+   "A": "标准差增大",
+   "B": "I类错误的概率增大",
+   "C": "II类错误的概率增大",
+   "D": "变异系数增大"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "假设检验基础",
+  "tags": [
+   "假设检验",
+   "把握度",
+   "标准差",
+   "变异系数",
+   "率",
+   "变异",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 5,
+   "no": 22,
+   "lecture": "",
+   "image": "pages/p05.png",
+   "clean_image": "pages/p05_clean.png",
+   "y": 1826,
+   "y_end": 2134
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "把握度即检验效能1-β。在样本量等其他条件不变时，α与β此消彼长：β减小则α增大，即犯第一类错误的概率增大，故选B。",
+  "version": 3,
+  "page": 5,
+  "no": 22,
+  "image": "pages/p05.png",
+  "clean_image": "pages/p05_clean.png",
+  "lecture": ""
+ },
+ {
   "id": "p05-023",
   "bank": "medstat",
   "type": "single",
@@ -1276,6 +1326,52 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": 7,
   "no": 32,
+  "image": "pages/p07.png",
+  "clean_image": "pages/p07_clean.png",
+  "lecture": ""
+ },
+ {
+  "id": "p07-033",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "统计推断的内容",
+  "options": {
+   "A": "是用样本指标估计相应总体指标",
+   "B": "是检验统计上的“假设”",
+   "C": "A、B均不是",
+   "D": "A、B均是"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "假设检验基础",
+  "tags": [
+   "总体",
+   "样本",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 7,
+   "no": 33,
+   "lecture": "",
+   "image": "pages/p07.png",
+   "clean_image": "pages/p07_clean.png",
+   "y": 1643,
+   "y_end": 1947
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "统计推断包括参数估计（用样本指标估计总体指标）和假设检验（对统计假设作检验）两方面，A、B均属其内容的部分表述，故选D。",
+  "version": 3,
+  "page": 7,
+  "no": 33,
   "image": "pages/p07.png",
   "clean_image": "pages/p07_clean.png",
   "lecture": ""
@@ -3493,6 +3589,51 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": 17,
   "no": 96,
+  "image": "pages/p17.png",
+  "clean_image": "pages/p17_clean.png",
+  "lecture": ""
+ },
+ {
+  "id": "p17-100",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "测得1096名飞行员的红细胞数（单位：万/mm³），该资料服从正态分布，其均数为414.1，标准差为42.8，求得区间（414.1-1.64×42.8，414.1+1.64×42.8），称为红细胞数的",
+  "options": {
+   "A": "总体均数的95%可信区间",
+   "B": "总体均数的90%可信区间",
+   "C": "个体值的95%参考值范围",
+   "D": "个体值的90%参考值范围"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "正态分布与参考值范围",
+  "tags": [
+   "正态分布",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 17,
+   "no": 100,
+   "lecture": "",
+   "image": "pages/p17.png",
+   "clean_image": "pages/p17_clean.png",
+   "y": 2245,
+   "y_end": 2281
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "1.64对应双侧90%的界值；区间用均数±1.64倍标准差，估计的是个体值的波动范围（参考值范围），而非总体均数的可信区间（后者用标准误），故选D。",
+  "version": 3,
+  "page": 17,
+  "no": 100,
   "image": "pages/p17.png",
   "clean_image": "pages/p17_clean.png",
   "lecture": ""
@@ -5798,6 +5939,51 @@ window.QUIZ_DATA = [
   "lecture": "第一讲 绪论"
  },
  {
+  "id": "p30-015",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "均数和标准差的说法正确的是",
+  "options": {
+   "A": "均数会是负数，标准差不会",
+   "B": "标准差会是负数，均数不会",
+   "C": "两者都会是负数",
+   "D": "两者都不会是负数"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "统计描述与变异指标",
+  "tags": [
+   "标准差",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 30,
+   "no": 15,
+   "lecture": "第一讲 绪论",
+   "image": "pages/p30.png",
+   "clean_image": "pages/p30_clean.png",
+   "y": 2083,
+   "y_end": 2142
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "均数可正可负，如温度差值、收支差额均可为负；标准差是离均差平方和开方，恒不小于0，故A正确。",
+  "version": 3,
+  "page": 30,
+  "no": 15,
+  "image": "pages/p30.png",
+  "clean_image": "pages/p30_clean.png",
+  "lecture": "第一讲 绪论"
+ },
+ {
   "id": "p31-001",
   "bank": "medstat",
   "type": "single",
@@ -6014,6 +6200,51 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": 31,
   "no": 6,
+  "image": "pages/p31.png",
+  "clean_image": "pages/p31_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p31-007",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "正态分布的理论基础可用于",
+  "options": {
+   "A": "t分布",
+   "B": "二项分布",
+   "C": "泊松分布",
+   "D": "以上均可"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "正态分布与抽样分布",
+  "tags": [
+   "正态分布",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 31,
+   "no": 7,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p31.png",
+   "clean_image": "pages/p31_clean.png",
+   "y": 1945,
+   "y_end": 1999
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "t分布以标准正态分布为极限；二项分布在大样本（np、n(1-p)均较大）时可用正态近似；泊松分布在λ较大时也近似正态。三者均可借正态分布处理，故选D。",
+  "version": 3,
+  "page": 31,
+  "no": 7,
   "image": "pages/p31.png",
   "clean_image": "pages/p31_clean.png",
   "lecture": "第五讲抽样误差"
@@ -6366,6 +6597,52 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
+  "id": "p33-012",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "统计推断的内容",
+  "options": {
+   "A": "是检验统计上的“假设”",
+   "B": "A、B均是",
+   "C": "是用样本指标估计相应总体指标",
+   "D": "A、B均不是"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "假设检验基础",
+  "tags": [
+   "总体",
+   "样本",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 33,
+   "no": 12,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p33.png",
+   "clean_image": "pages/p33_clean.png",
+   "y": 2021,
+   "y_end": 2256
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "统计推断由参数估计（用样本指标估计总体指标）和假设检验（检验统计假设）两部分组成，A、C两项分别对应二者，故选B。",
+  "version": 3,
+  "page": 33,
+  "no": 12,
+  "image": "pages/p33.png",
+  "clean_image": "pages/p33_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
   "id": "p33-013",
   "bank": "medstat",
   "type": "single",
@@ -6583,6 +6860,52 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
+  "id": "p35-022",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "当H0：μ1=μ2，H1：μ1≠μ2，α=0.05时，求得检验统计量|t|<t0.1,ν（注：此处0.1为双侧概率），故P>0.1，在α=0.05水准上不拒绝H0，此时可能犯",
+  "options": {
+   "A": "第一类错误，但未知",
+   "B": "第二类错误，但未知",
+   "C": "第一类错误，且已知",
+   "D": "第二类错误，且已知"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "假设检验基础",
+  "tags": [
+   "H0",
+   "统计量",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 35,
+   "no": 22,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p35.png",
+   "clean_image": "pages/p35_clean.png",
+   "y": 233,
+   "y_end": 289
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "|t|<t0.1说明P>0.1，不拒绝H0；此时若H0实际不成立则犯第二类错误，但其概率β未知，故选B。不拒绝H0时不可能犯第一类错误。",
+  "version": 3,
+  "page": 35,
+  "no": 22,
+  "image": "pages/p35.png",
+  "clean_image": "pages/p35_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
   "id": "p35-000",
   "bank": "medstat",
   "type": "single",
@@ -6792,6 +7115,53 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": 35,
   "no": 4,
+  "image": "pages/p35.png",
+  "clean_image": "pages/p35_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p35-005",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "男性吸烟率是女性的10倍，该指标为",
+  "options": {
+   "A": "频率",
+   "B": "构成比",
+   "C": "率",
+   "D": "相对比"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "相对数指标",
+  "tags": [
+   "率",
+   "构成比",
+   "相对比",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 35,
+   "no": 5,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p35.png",
+   "clean_image": "pages/p35_clean.png",
+   "y": 1482,
+   "y_end": 1657
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "两个有联系但相互独立的指标之比（男性吸烟率/女性吸烟率）为相对比，说明一者是另一者的若干倍，故选D。",
+  "version": 3,
+  "page": 35,
+  "no": 5,
   "image": "pages/p35.png",
   "clean_image": "pages/p35_clean.png",
   "lecture": "第五讲抽样误差"
@@ -7318,6 +7688,56 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
+  "id": "p38-007",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "秩和检验的适用条件中，以下不适用的是",
+  "options": {
+   "A": "兼有等级和定量性质的资料",
+   "B": "数值分布极度偏态的定量资料",
+   "C": "无序多分类资料",
+   "D": "等级资料"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "秩和检验",
+  "tags": [
+   "第一类错误",
+   "第二类错误",
+   "t检验",
+   "秩和检验",
+   "率",
+   "样本",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 38,
+   "no": 7,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p38.png",
+   "clean_image": "pages/p38_clean.png",
+   "y": 923,
+   "y_end": 1446
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "秩和检验适用于等级资料、分布极度偏态的定量资料以及兼有等级与定量性质的资料；无序多分类资料无大小顺序可编秩，应用卡方检验，故选C。",
+  "version": 3,
+  "page": 38,
+  "no": 7,
+  "image": "pages/p38.png",
+  "clean_image": "pages/p38_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
   "id": "p38-009",
   "bank": "medstat",
   "type": "single",
@@ -7670,6 +8090,56 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
+  "id": "p40-008",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "变异是指",
+  "options": {
+   "A": "样本间的差异",
+   "B": "总体间的差异",
+   "C": "同质个体间的差异",
+   "D": "样本与总体间的差异"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "基础概念与资料类型",
+  "tags": [
+   "总体",
+   "样本",
+   "变异",
+   "定量资料",
+   "计数资料",
+   "计量资料",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 40,
+   "no": 8,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p40.png",
+   "clean_image": "pages/p40_clean.png",
+   "y": 532,
+   "y_end": 1107
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "变异指在同质基础上观察单位之间的差异，是个体差异的体现；不同样本或总体之间的差异不是变异概念本身，故选C。",
+  "version": 3,
+  "page": 40,
+  "no": 8,
+  "image": "pages/p40.png",
+  "clean_image": "pages/p40_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
   "id": "p40-010",
   "bank": "medstat",
   "type": "single",
@@ -7710,6 +8180,100 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": 40,
   "no": 10,
+  "image": "pages/p40.png",
+  "clean_image": "pages/p40_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p40-011",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "以下对概率的描述哪项是错误的",
+  "options": {
+   "A": "其值的大小在0和1之间",
+   "B": "当样本含量n充分大时，我们有理由将频率近似为概率",
+   "C": "随机事件发生的概率小于0.05或0.01时，可以认为在一次抽样中它不可能发生",
+   "D": "必然事件发生的概率为0.05"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "概率基础",
+  "tags": [
+   "率",
+   "样本含量",
+   "样本",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 40,
+   "no": 11,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p40.png",
+   "clean_image": "pages/p40_clean.png",
+   "y": 1470,
+   "y_end": 1831
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "必然事件的概率为1，不可能事件的概率为0；概率为0.05或0.01的是小概率事件，并非必然事件，D错误，故选D。",
+  "version": 3,
+  "page": 40,
+  "no": 11,
+  "image": "pages/p40.png",
+  "clean_image": "pages/p40_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p40-012",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "频数表不能",
+  "options": {
+   "A": "用于分类资料",
+   "B": "方便进一步统计分析计算",
+   "C": "便于发现异常值",
+   "D": "精确估计算术均数的值"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "统计描述与变异指标",
+  "tags": [
+   "频数表",
+   "分类资料",
+   "异常值",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 40,
+   "no": 12,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p40.png",
+   "clean_image": "pages/p40_clean.png",
+   "y": 1831,
+   "y_end": 2122
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "频数表经分组汇总后丢失了原始数值，只能用组中值近似计算均数，不能精确估计；但它可用于分类资料、便于计算并发现异常值，故选D。",
+  "version": 3,
+  "page": 40,
+  "no": 12,
   "image": "pages/p40.png",
   "clean_image": "pages/p40_clean.png",
   "lecture": "第五讲抽样误差"
@@ -8111,6 +8675,142 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
+  "id": "p42-004",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "关于标准正态分布曲线下的面积，错误的是",
+  "options": {
+   "A": "-1.96到1.96间曲线下面积是95%",
+   "B": "1.96到2.58间曲线下面积是2%",
+   "C": "-1.96到-1.645间曲线下面积是2.5%",
+   "D": "大于1.96的曲线下面积为5%"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "正态分布与参考值范围",
+  "tags": [
+   "正态分布",
+   "标准正态分布",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 42,
+   "no": 4,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p42.png",
+   "clean_image": "pages/p42_clean.png",
+   "y": 315,
+   "y_end": 676
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "标准正态分布大于1.96的单侧面积约为2.5%，双侧（|Z|>1.96）才约5%；故“大于1.96的曲线下面积为5%”错误，选D。",
+  "version": 3,
+  "page": 42,
+  "no": 4,
+  "image": "pages/p42.png",
+  "clean_image": "pages/p42_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p42-005",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "下列关于正态分布的说法，不正确的是",
+  "options": {
+   "A": "正态分布曲线是一簇曲线",
+   "B": "正态分布以Y轴为对称轴，左右对称",
+   "C": "正态分布由两个参数决定，即总体均数μ和总体标准差σ",
+   "D": "正态分布曲线下面积有一定规律"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "正态分布与参考值范围",
+  "tags": [
+   "正态分布",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 42,
+   "no": 5,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p42.png",
+   "clean_image": "pages/p42_clean.png",
+   "y": 676,
+   "y_end": 822
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "正态分布以总体均数μ为对称轴，只有μ=0时对称轴才是Y轴；μ不同则对称轴位置不同，故B说法不正确，选B。",
+  "version": 3,
+  "page": 42,
+  "no": 5,
+  "image": "pages/p42.png",
+  "clean_image": "pages/p42_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p42-006",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "某市某年102名7岁南通坐高频数分布如下：组段（坐高cm）61~、62~、63~、64~、65~、66~、67~，频数分别为1、3、4、14、15、21、17。欲制定7岁南通坐高的95%正常值范围，宜用",
+  "options": {
+   "A": "x̄±1.96s",
+   "B": "P2.5-P97.5",
+   "C": "P95",
+   "D": "x̄±1.64s"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "正态分布与参考值范围",
+  "tags": [
+   "正常值范围",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 42,
+   "no": 6,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p42.png",
+   "clean_image": "pages/p42_clean.png",
+   "y": 1039,
+   "y_end": 1397
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "坐高近似正态分布，95%正常值范围（双侧）为x̄±1.96s；x̄±1.64s只涵盖约90%，P95用于单侧上限，故选A。",
+  "version": 3,
+  "page": 42,
+  "no": 6,
+  "image": "pages/p42.png",
+  "clean_image": "pages/p42_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
   "id": "p42-007",
   "bank": "medstat",
   "type": "single",
@@ -8246,6 +8946,53 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": 42,
   "no": 9,
+  "image": "pages/p42.png",
+  "clean_image": "pages/p42_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p42-010",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "关于t分布，哪项是错误的",
+  "options": {
+   "A": "t分布是一簇关于0对称的曲线",
+   "B": "当ν趋近于∞时，t分布趋向于标准正态分布",
+   "C": "ν越大，则tα,ν越大",
+   "D": "相同ν，α越小，则tα,ν越大"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "t分布与抽样分布",
+  "tags": [
+   "正态分布",
+   "标准正态分布",
+   "t分布",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 42,
+   "no": 10,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p42.png",
+   "clean_image": "pages/p42_clean.png",
+   "y": 2264,
+   "y_end": 457
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "自由度ν越大，t分布越接近标准正态，t界值越小并趋于u界值，故“ν越大tα,ν越大”错误，选C。α越小则尾部界值越大，D正确。",
+  "version": 3,
+  "page": 42,
+  "no": 10,
   "image": "pages/p42.png",
   "clean_image": "pages/p42_clean.png",
   "lecture": "第五讲抽样误差"
@@ -8689,6 +9436,52 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
+  "id": "p45-003",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "正常人的平均脉搏为72次/分，测定其中100人，平均为78次/分，标准差5次/分，若检验结果P>0.05，结论是",
+  "options": {
+   "A": "不能认为样本山区与一般总体脉搏均数不同",
+   "B": "样本山区与一般总体脉搏均数不同",
+   "C": "不能认为山区总体与一般总体脉搏均数不同",
+   "D": "山区总体与一般总体脉搏均数不同"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "假设检验结论表述",
+  "tags": [
+   "总体",
+   "样本",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 45,
+   "no": 3,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p45.png",
+   "clean_image": "pages/p45_clean.png",
+   "y": 316,
+   "y_end": 534
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "P>0.05不拒绝H0，统计结论应针对总体而言，即不能认为该总体（山区）脉搏均数与一般总体不同；且“不拒绝”不等于“证明相同”，故选C。",
+  "version": 3,
+  "page": 45,
+  "no": 3,
+  "image": "pages/p45.png",
+  "clean_image": "pages/p45_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
   "id": "p45-006",
   "bank": "medstat",
   "type": "single",
@@ -8826,6 +9619,52 @@ window.QUIZ_DATA = [
   "no": 8,
   "image": "pages/p45.png",
   "clean_image": "pages/p45_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p46-009",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "在假设检验中，P值和α的关系为",
+  "options": {
+   "A": "P值越大，α值就越大",
+   "B": "P值越大，α值就越小",
+   "C": "P值和α均由研究者事先确定",
+   "D": "P值的大小与α值的大小无关"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "假设检验基础",
+  "tags": [
+   "假设检验",
+   "P值",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 46,
+   "no": 9,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p46.png",
+   "clean_image": "pages/p46_clean.png",
+   "y": 242,
+   "y_end": 602
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "P值由样本数据计算得到，α是研究者事先设定的检验水准，二者来源不同、大小无关；推断时用P与α比较，故选D。",
+  "version": 3,
+  "page": 46,
+  "no": 9,
+  "image": "pages/p46.png",
+  "clean_image": "pages/p46_clean.png",
   "lecture": "第五讲抽样误差"
  },
  {
@@ -9058,6 +9897,56 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
+  "id": "p47-016",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "测量某项正态分布的医学指标n次，得其均值和标准差，求得区间（x̄±t0.05,ν·Sx̄）所代表的含义为",
+  "options": {
+   "A": "99%医学参考值范围",
+   "B": "95%医学参考值范围",
+   "C": "99%总体均数可信区间",
+   "D": "95%总体均数可信区间"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "区间估计",
+  "tags": [
+   "可信区间",
+   "参考值范围",
+   "医学参考值",
+   "正态分布",
+   "抽样误差",
+   "标准差",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 47,
+   "no": 16,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p47.png",
+   "clean_image": "pages/p47_clean.png",
+   "y": 386,
+   "y_end": 1178
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "用均数±t界值×标准误构造的是总体均数的可信区间；t0.05为双侧0.05水准，对应95%可信度，故选D。参考值范围用标准差而非标准误。",
+  "version": 3,
+  "page": 47,
+  "no": 16,
+  "image": "pages/p47.png",
+  "clean_image": "pages/p47_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
   "id": "p47-018",
   "bank": "medstat",
   "type": "single",
@@ -9150,6 +10039,54 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": 47,
   "no": 19,
+  "image": "pages/p47.png",
+  "clean_image": "pages/p47_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p47-001",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "完全随机设计、随机配伍组设计的总变异分别可分解成几个部分？",
+  "options": {
+   "A": "2，2",
+   "B": "2，3",
+   "C": "3，2",
+   "D": "3，4"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "方差分析",
+  "tags": [
+   "自由度",
+   "方差分析",
+   "方差",
+   "变异",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 47,
+   "no": 1,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p47.png",
+   "clean_image": "pages/p47_clean.png",
+   "y": 1926,
+   "y_end": 388
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "完全随机设计的总变异分解为组间（处理）与组内（误差）2部分；随机配伍组设计再分出配伍间变异，共处理、配伍、误差3部分，故选B。",
+  "version": 3,
+  "page": 47,
+  "no": 1,
   "image": "pages/p47.png",
   "clean_image": "pages/p47_clean.png",
   "lecture": "第五讲抽样误差"
@@ -9409,6 +10346,54 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
+  "id": "p48-009",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "将60名高血压病人随机等分成三组后分别用A、B和C方法治疗。以服药前后血压的差值为疗效，欲比较三种方法的效果是否相同，正确的是",
+  "options": {
+   "A": "作三个差值样本比较的t检验",
+   "B": "作三个差值样本比较的方差分析",
+   "C": "作配伍组设计资料的方差分析",
+   "D": "作两两比较的t检验"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "方差分析",
+  "tags": [
+   "t检验",
+   "方差分析",
+   "方差",
+   "样本",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 48,
+   "no": 9,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p48.png",
+   "clean_image": "pages/p48_clean.png",
+   "y": 2192,
+   "y_end": 458
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "三组受试者随机等分，属完全随机设计；比较三个独立样本差值的总体均数应用单因素方差分析，多个t检验会增大第一类错误，故选B。",
+  "version": 3,
+  "page": 48,
+  "no": 9,
+  "image": "pages/p48.png",
+  "clean_image": "pages/p48_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
   "id": "p49-010",
   "bank": "medstat",
   "type": "single",
@@ -9578,6 +10563,55 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": 49,
   "no": 13,
+  "image": "pages/p49.png",
+  "clean_image": "pages/p49_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p49-014",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "接受不同处理的三个独立随机样本，样本含量分别为n1、n2和n3，在进行成组设计资料的方差分析时，SS总的自由度是",
+  "options": {
+   "A": "n1+n2+n3",
+   "B": "n1+n2+n3-1",
+   "C": "2",
+   "D": "n1+n2+n3-3"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "方差分析",
+  "tags": [
+   "自由度",
+   "方差分析",
+   "方差",
+   "样本含量",
+   "样本",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 49,
+   "no": 14,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p49.png",
+   "clean_image": "pages/p49_clean.png",
+   "y": 1900,
+   "y_end": 2336
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "总离均差平方和以总均数为约束，自由度为总例数减1，即N-1=n1+n2+n3-1；其中处理间自由度k-1=2、组内为N-k，故选B。",
+  "version": 3,
+  "page": 49,
+  "no": 14,
   "image": "pages/p49.png",
   "clean_image": "pages/p49_clean.png",
   "lecture": "第五讲抽样误差"
@@ -9936,6 +10970,97 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": 51,
   "no": 3,
+  "image": "pages/p51.png",
+  "clean_image": "pages/p51_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p51-004",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "说明某现象发生强度的指标为",
+  "options": {
+   "A": "均数",
+   "B": "率",
+   "C": "构成比",
+   "D": "相对比"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "相对数指标",
+  "tags": [
+   "构成比",
+   "相对比",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 51,
+   "no": 4,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p51.png",
+   "clean_image": "pages/p51_clean.png",
+   "y": 1492,
+   "y_end": 1639
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "率是某现象实际发生数与可能发生该现象的总数之比，反映发生强度；构成比说明内部构成，相对比说明两者倍数关系，故选B。",
+  "version": 3,
+  "page": 51,
+  "no": 4,
+  "image": "pages/p51.png",
+  "clean_image": "pages/p51_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p51-005",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "配对四格表作χ²检验时的检验假设为",
+  "options": {
+   "A": "B=C",
+   "B": "A=C",
+   "C": "B=D",
+   "D": "A=B"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "卡方检验",
+  "tags": [
+   "四格表",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 51,
+   "no": 5,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p51.png",
+   "clean_image": "pages/p51_clean.png",
+   "y": 1639,
+   "y_end": 1779
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "配对四格表中a、d为结果一致的对子，提供的信息不能区分两种处理；差异只体现在b、c两格，H0为两处理阳性率相同，即B=C，故选A。",
+  "version": 3,
+  "page": 51,
+  "no": 5,
   "image": "pages/p51.png",
   "clean_image": "pages/p51_clean.png",
   "lecture": "第五讲抽样误差"
@@ -10429,6 +11554,56 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
+  "id": "p53-008",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "作两样本均数比较时，已知n1、n2均小于30、总体方差不齐且极度偏态的资料宜用",
+  "options": {
+   "A": "t检验",
+   "B": "u检验",
+   "C": "F检验",
+   "D": "秩和检验"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "秩和检验",
+  "tags": [
+   "t检验",
+   "u检验",
+   "秩和检验",
+   "F检验",
+   "方差",
+   "总体",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 53,
+   "no": 8,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p53.png",
+   "clean_image": "pages/p53_clean.png",
+   "y": 1754,
+   "y_end": 1903
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "样本量小、总体方差不齐且分布极度偏态，不满足t检验的正态性与方差齐性条件，宜用不依赖总体分布的秩和检验，故选D。",
+  "version": 3,
+  "page": 53,
+  "no": 8,
+  "image": "pages/p53.png",
+  "clean_image": "pages/p53_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
   "id": "p53-009",
   "bank": "medstat",
   "type": "single",
@@ -10474,6 +11649,384 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
+  "id": "p53-010",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "符合t检验条件的数值变量资料如果采用秩和检验，则",
+  "options": {
+   "A": "第一类错误增大",
+   "B": "第二类错误增大",
+   "C": "第一类错误减少",
+   "D": "第二类错误减少"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "秩和检验",
+  "tags": [
+   "第一类错误",
+   "第二类错误",
+   "t检验",
+   "秩和检验",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 53,
+   "no": 10,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p53.png",
+   "clean_image": "pages/p53_clean.png",
+   "y": 2332,
+   "y_end": 628
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "资料满足t检验条件时t检验效能最高；改用秩和检验会损失部分信息、检验效能降低，第二类错误概率β增大，故选B。",
+  "version": 3,
+  "page": 53,
+  "no": 10,
+  "image": "pages/p53.png",
+  "clean_image": "pages/p53_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p54-001",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "回归系数的假设检验",
+  "options": {
+   "A": "只能用r的检验代替",
+   "B": "只能用t检验",
+   "C": "只能用F检验",
+   "D": "三者均可"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "相关与回归",
+  "tags": [
+   "假设检验",
+   "t检验",
+   "F检验",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 54,
+   "no": 1,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p54.png",
+   "clean_image": "pages/p54_clean.png",
+   "y": 628,
+   "y_end": 986
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "对同一资料，回归系数b的t检验、回归方程的F检验和相关系数r的t检验等价（F=t²），三者均可用于回归系数的显著性检验，故选D。",
+  "version": 3,
+  "page": 54,
+  "no": 1,
+  "image": "pages/p54.png",
+  "clean_image": "pages/p54_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p54-002",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "同一双变量资料，进行直线相关与回归分析，有",
+  "options": {
+   "A": "r>0，b<0",
+   "B": "r>0，b>0",
+   "C": "r<0，b>0",
+   "D": "r=b"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "相关与回归",
+  "tags": [
+   "残缺补全"
+  ],
+  "source": {
+   "page": 54,
+   "no": 2,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p54.png",
+   "clean_image": "pages/p54_clean.png",
+   "y": 986,
+   "y_end": 1344
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "回归系数b与相关系数r符号一致：r>0为正相关，回归直线斜率b也必>0；但量纲不同，二者数值一般不相等，故选B。",
+  "version": 3,
+  "page": 54,
+  "no": 2,
+  "image": "pages/p54.png",
+  "clean_image": "pages/p54_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p54-003",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "某实验测得12只大鼠肾重与心重，散点图显示两指标呈线性趋势，算得相关系数为0.79，总体相关系数95%的可信区间为（0.75，0.90），若要推断两者之间是否有线性相关关系，则",
+  "options": {
+   "A": "还必须对相关系数作假设检验",
+   "B": "还必须对决定系数作假设检验",
+   "C": "据现有信息可以判断存在线性相关关系",
+   "D": "据现有信息可以判断不存在线性相关关系"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "相关与回归",
+  "tags": [
+   "假设检验",
+   "可信区间",
+   "总体",
+   "线性相关",
+   "相关系数",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 54,
+   "no": 3,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p54.png",
+   "clean_image": "pages/p54_clean.png",
+   "y": 1344,
+   "y_end": 1852
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "总体相关系数ρ的95%可信区间(0.75,0.90)不包含0，等价于在α=0.05水准上拒绝H0:ρ=0，可直接判断存在线性相关，无需再作检验，故选C。",
+  "version": 3,
+  "page": 54,
+  "no": 3,
+  "image": "pages/p54.png",
+  "clean_image": "pages/p54_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p54-004",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "根据20对(x,y)数据算得相关系数r后，仍需进行显著性检验，若用t检验，自由度应该是",
+  "options": {
+   "A": "20",
+   "B": "19",
+   "C": "18",
+   "D": "2"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "相关与回归",
+  "tags": [
+   "自由度",
+   "t检验",
+   "相关系数",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 54,
+   "no": 4,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p54.png",
+   "clean_image": "pages/p54_clean.png",
+   "y": 1852,
+   "y_end": 2071
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "相关系数的t检验统计量t=r√(n-2)/√(1-r²)，自由度ν=n-2=20-2=18，故选C。",
+  "version": 3,
+  "page": 54,
+  "no": 4,
+  "image": "pages/p54.png",
+  "clean_image": "pages/p54_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p54-005",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "某资料中变量x与y进行相关分析，Pearson相关系数为0.5，对其进行假设检验得P=0.34，则",
+  "options": {
+   "A": "x与y间无关",
+   "B": "x与y间呈正相关",
+   "C": "x与y间可能还有曲线回归关系",
+   "D": "x与y间一定没有直线回归关系"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "相关与回归",
+  "tags": [
+   "假设检验",
+   "相关系数",
+   "直线回归",
+   "曲线回归",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 54,
+   "no": 5,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p54.png",
+   "clean_image": "pages/p54_clean.png",
+   "y": 2071,
+   "y_end": 386
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "P=0.34>0.05，在α=0.05水准不拒绝H0:ρ=0，尚不能认为存在直线相关，即按本题选项应选“一定没有直线回归关系”。严格地说，不拒绝H0只表示证据不足，不能证明绝对无关，D的表述偏强，但按卷面答案记D。",
+  "version": 3,
+  "page": 54,
+  "no": 5,
+  "image": "pages/p54.png",
+  "clean_image": "pages/p54_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p55-006",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "在对两个变量x与y进行直线相关分析后发现：相关系数r的值近似为0，经检验，得P>0.9。下专业结论时，正确的表述应该是",
+  "options": {
+   "A": "x与y之间呈直线关系",
+   "B": "x与y之间呈曲线关系",
+   "C": "x与y之间没有直线关系",
+   "D": "x与y之间毫无关系"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "相关与回归",
+  "tags": [
+   "t检验",
+   "方差分析",
+   "方差",
+   "相关系数",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 55,
+   "no": 6,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p55.png",
+   "clean_image": "pages/p55_clean.png",
+   "y": 386,
+   "y_end": 1255
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "r≈0且P>0.9，远不能拒绝H0，说明没有证据认为二者存在直线关系，故选C。但这不等于“毫无关系”，可能存在曲线关系，故D过度推断。",
+  "version": 3,
+  "page": 55,
+  "no": 6,
+  "image": "pages/p55.png",
+  "clean_image": "pages/p55_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p55-008",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "设ρ为总体相关系数，根据实际资料算得样本相关系数r后，需进行显著性检验，其原假设应该是",
+  "options": {
+   "A": "H0：r=0",
+   "B": "H0：r≠0",
+   "C": "H0：ρ=0",
+   "D": "H0：ρ≠0"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "相关与回归",
+  "tags": [
+   "总体",
+   "样本",
+   "相关系数",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 55,
+   "no": 8,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p55.png",
+   "clean_image": "pages/p55_clean.png",
+   "y": 1255,
+   "y_end": 1686
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "假设检验的对象是总体参数而非样本统计量，故H0应为总体相关系数ρ=0（两变量无直线相关），选C。",
+  "version": 3,
+  "page": 55,
+  "no": 8,
+  "image": "pages/p55.png",
+  "clean_image": "pages/p55_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
   "id": "p55-009",
   "bank": "medstat",
   "type": "single",
@@ -10513,6 +12066,189 @@ window.QUIZ_DATA = [
   "image": "pages/p55.png",
   "clean_image": "pages/p55_clean.png",
   "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p55-010",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "用最小二乘法确定直线回归方程的原则是各观察点",
+  "options": {
+   "A": "距直线的纵向距离相等",
+   "B": "距直线的纵向距离平方和最小",
+   "C": "与直线的垂直距离相等",
+   "D": "与直线的垂直距离平方和最小"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "相关与回归",
+  "tags": [
+   "直线回归",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 55,
+   "no": 10,
+   "lecture": "第五讲抽样误差",
+   "image": "pages/p55.png",
+   "clean_image": "pages/p55_clean.png",
+   "y": 2045,
+   "y_end": 2338
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "最小二乘法要求因变量实测值与回归估计值之差（纵向残差）的平方和最小，故选B；不是垂直距离，也不是距离相等。",
+  "version": 3,
+  "page": 55,
+  "no": 10,
+  "image": "pages/p55.png",
+  "clean_image": "pages/p55_clean.png",
+  "lecture": "第五讲抽样误差"
+ },
+ {
+  "id": "p40-009",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "某市癌症登记处1972年1月1日至2001年12月31日肺癌发病登记报告显示：30年间登记并经核实肺癌病例8167例，其中男性5859例，女性2308例。该资料属于",
+  "options": {
+   "A": "计量资料",
+   "B": "计数资料",
+   "C": "半定量资料",
+   "D": "定量资料"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "基础概念与资料类型",
+  "tags": [
+   "资料类型",
+   "计数资料",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 40,
+   "no": 9,
+   "lecture": "",
+   "image": "pages/p40.png",
+   "clean_image": "pages/p40_clean.png",
+   "y": 0,
+   "y_end": 0
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "肺癌病例数是按人计数得到的间断数据，属计数资料（定性资料）；若计算发病率、构成比等才为导出指标，故选B。",
+  "version": 1,
+  "page": 40,
+  "no": 9,
+  "image": "pages/p40.png",
+  "clean_image": "pages/p40_clean.png",
+  "lecture": ""
+ },
+ {
+  "id": "p47-017",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "一定的概率由样本均数估计总体均数，宜采用",
+  "options": {
+   "A": "抽样误差估计",
+   "B": "点估计",
+   "C": "参考值范围估计",
+   "D": "区间估计"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "区间估计",
+  "tags": [
+   "区间估计",
+   "可信区间",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 47,
+   "no": 17,
+   "lecture": "",
+   "image": "pages/p47.png",
+   "clean_image": "pages/p47_clean.png",
+   "y": 0,
+   "y_end": 0
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "按给定的可信度（一定的概率）用样本均数估计总体均数所在范围，即区间估计；点估计只给单一数值且不涉及概率，故选D。",
+  "version": 1,
+  "page": 47,
+  "no": 17,
+  "image": "pages/p47.png",
+  "clean_image": "pages/p47_clean.png",
+  "lecture": ""
+ },
+ {
+  "id": "p55-007",
+  "bank": "medstat",
+  "type": "single",
+  "stem": "假设一组正常人的胆固醇值和血磷值均近似服从正态分布，为分析该两项指标间的关系，可选用",
+  "options": {
+   "A": "配对t检验",
+   "B": "成组t检验",
+   "C": "相关回归",
+   "D": "方差分析"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "相关与回归",
+  "tags": [
+   "相关分析",
+   "回归分析",
+   "残缺补全"
+  ],
+  "source": {
+   "page": 55,
+   "no": 7,
+   "lecture": "",
+   "image": "pages/p55.png",
+   "clean_image": "pages/p55_clean.png",
+   "y": 0,
+   "y_end": 0
+  },
+  "quality": {
+   "ocr": "rapidocr",
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷图片转写件",
+   "fill_confidence": 0.9
+  },
+  "explanation": "对同一组观察对象的两个正态定量指标，分析其相互关系用直线相关与回归；t检验比较均数差异，方差分析比较多组均数，故选C。",
+  "version": 1,
+  "page": 55,
+  "no": 7,
+  "image": "pages/p55.png",
+  "clean_image": "pages/p55_clean.png",
+  "lecture": ""
  },
  {
   "id": "labanimal-j001",
