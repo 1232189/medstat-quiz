@@ -65835,7 +65835,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "子女数只能取0、1、2…等整数，不能连续取值，但数值有实际计数意义，属于离散型定量变量。",
   "version": 2,
   "page": 1,
   "no": 1
@@ -65867,7 +65867,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "同质指研究对象具有共同特征，同质个体之间仍存在的差异就是个体变异，它是统计规律存在的前提。",
   "version": 2,
   "page": 1,
   "no": 2
@@ -65899,7 +65899,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "考试题目可看作从该课程全部知识点这个总体中随机抽取的样本，用这次考试成绩推断学生对课程的掌握程度，属于一次随机抽样。",
   "version": 2,
   "page": 1,
   "no": 3
@@ -65997,7 +65997,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "血压可在一定区间内连续取值，是连续型定量变量；职业、性别、民族都是无序分类变量。",
   "version": 2,
   "page": 1,
   "no": 1
@@ -66031,7 +66031,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "1000名被调查的新生是从目标总体中随机抽取的观察单位集合，构成一份随机样本；调查表是载体，新生个体才是观察单位。",
   "version": 2,
   "page": 1,
   "no": 2
@@ -66065,7 +66065,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "一年患感冒次数只能取非负整数，各数值间无等级归类含义，属于不具有分类的离散型资料；不是连续型也不是有序分类。",
   "version": 2,
   "page": 1,
   "no": 3
@@ -66099,7 +66099,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "总体个体具有同质性，同时在同质基础上普遍存在变异，即大同小异；有变异不排斥来自同一总体，D的说法错误。",
   "version": 2,
   "page": 1,
   "no": 4
@@ -66133,7 +66133,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "85%是依据该大规模抽样研究所规定的入选标准所对应的糖尿病患者总体中，降糖有效的比例估计值；A把率当成确定计数，B把它当成个体概率，C未限定研究总体的入选标准。",
   "version": 2,
   "page": 1,
   "no": 5
@@ -66261,7 +66261,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "血压是连续型定量变量，描述200人血压的分布宜绘制频数图（直方图），反映各区间人数或频率的分布情况。",
   "version": 2,
   "page": 3,
   "no": 4
@@ -66327,7 +66327,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "中位数把变量值按大小排序后取居中位置，描述的是数据的平均水平（集中位置）；变化范围、频数分布、相互差别分别由极差、频数图和离散指标描述。",
   "version": 2,
   "page": 3,
   "no": 1
@@ -66361,7 +66361,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "资料两端为开口组段时无法计算极差和标准差，宜用中位数描述集中位置、四分位数间距（四分位数范围）描述离散程度。",
   "version": 2,
   "page": 4,
   "no": 2
@@ -66395,7 +66395,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "年龄分8组是有序分类变量，疗效有效率随年龄组变化，描述两个有序变量的变化趋势宜用线图；圆图、百分条图用于构成比，直方图用于连续变量频数分布。",
   "version": 2,
   "page": 4,
   "no": 3
@@ -66429,7 +66429,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "直方图纵轴既可表示频数、频率，也可表示频率密度（频率/组距），三者只差一个比例常数，图形形状相同，故选D。",
   "version": 2,
   "page": 4,
   "no": 4
@@ -66719,7 +66719,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "二项分布描述n次独立试验中成功次数X的取值，X只能取0到n的整数，是典型的离散型分布。",
   "version": 2,
   "page": 7,
   "no": 1
@@ -66753,7 +66753,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "二项分布在n固定时，π越接近0.5，成功与失败的概率越均衡，分布越接近对称；π趋近0或1时呈明显偏态。样本率P是抽样结果，不决定总体分布的对称性。",
   "version": 2,
   "page": 7,
   "no": 2
@@ -66787,7 +66787,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "尿氟偏高为异常，只需计算单侧上限。X服从对数正态分布时，Y=lgX服从正态分布，先在Y尺度上取单侧95%上限Ȳ+1.64S_Y，再取反对数得lg⁻¹(Ȳ+1.64S_Y)。",
   "version": 2,
   "page": 7,
   "no": 3
@@ -66821,7 +66821,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "每个X_i服从B(4,0.01)，且相互独立，10个独立二项变量之和仍服从二项分布，参数为n=4×10=40、π=0.01，即Y~B(40,0.01)。",
   "version": 2,
   "page": 7,
   "no": 4
@@ -66855,7 +66855,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "10个Poisson(2.2)变量之和服从Poisson(22)，除以10后Y的均数与方差均为2.2，但取值变为连续倍数；由于和的总体均数22较大，Poisson分布逼近正态，故Y近似服从正态分布。",
   "version": 2,
   "page": 7,
   "no": 5
@@ -66951,7 +66951,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "n很大时，n个独立B(1,π)变量之和服从B(n,π)，由中心极限定理近似服从均数nπ、方差nπ(1−π)的正态分布；样本均数X̄的均数为π、方差为π(1−π)/n。题干的下标因OCR错位，按此理解。",
   "version": 2,
   "page": 9,
   "no": 3
@@ -67111,7 +67111,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "拒绝成立的H0是第一类错误（弃真），其概率最大为α；第二类错误发生在H0不成立却未拒绝时，与拒绝H0无关。",
   "version": 2,
   "page": 15,
   "no": 2
@@ -67207,7 +67207,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "用t分布统计量t=(X̄−μ)/(S/√n)时，要求资料来自正态总体；样本量很大时依据中心极限定理，即使原变量非正态，样本均数也近似正态，t检验近似可用。",
   "version": 2,
   "page": 15,
   "no": 0
@@ -67241,7 +67241,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "可信区间宽度=2×t界值×S/√n，n增大则标准误减小，区间变窄；可信度1−α是事先设定的，不随n改变。",
   "version": 2,
   "page": 15,
   "no": 1
@@ -67275,7 +67275,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "两总体均数95%可信区间的可信度都是事先设定的95%，与标准差大小无关；标准差小只会使区间更窄（精确度更高），不会提高可信度。",
   "version": 2,
   "page": 16,
   "no": 2
@@ -67309,7 +67309,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "可信度1−α越大，临界值（t或u界值）越大，可信区间越宽；提高可信度是以牺牲精确度为代价的。",
   "version": 2,
   "page": 16,
   "no": 3
@@ -67343,7 +67343,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "可信区间不包含总体均数的概率就是α；1−α越大，α越小，不包含总体均数的概率越小。",
   "version": 2,
   "page": 16,
   "no": 4
@@ -67377,7 +67377,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "题干因OCR串行残缺，核心是：在H0（μ=μ0）成立的前提下，样本均数落在μ0±1.96σ_X̄之外的概率只有5%，因此该区间包含样本均数的概率为95%；若问「包含总体均数」则涉及可信区间。按原卷答案记。",
   "version": 2,
   "page": 16,
   "no": 5
@@ -67411,7 +67411,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "增大样本量使标准误S_X̄变小、抽样误差减小、同样可信度下可信区间变窄；但可信度1−α由研究者事先指定，不会因n增大而自动变大。",
   "version": 2,
   "page": 16,
   "no": 7
@@ -67445,7 +67445,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "正态总体均数的可信区间用样本均数±t界值×标准误，即X̄±t·S_X̄；μ±1.96σ是个体值的参考范围，不是可信区间。选项下标因OCR错位，按此理解。",
   "version": 2,
   "page": 16,
   "no": 8
@@ -67479,7 +67479,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "两个总体均数的可信区间若完全不重叠，说明两总体均数差别有统计学意义；有重叠并不能直接判定无差别，需作正式检验。选项把「样本均数」与「总体均数」混用，按推断对象应为总体。",
   "version": 2,
   "page": 16,
   "no": 9
@@ -67513,7 +67513,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "按学理，两总体均数之差的可信区间包含0，说明两总体均数差别无统计学意义，应选C。题库答案B与此相反，疑为答案串位，已列入疑点清单；复习时按C理解：包含0意味着0是差值的可能取值。",
   "version": 2,
   "page": 16,
   "no": 10
@@ -67547,7 +67547,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "第二类错误是H0实际上不成立却未拒绝H0（存伪）；拒绝成立的H0是第一类错误，未拒绝成立的H0是正确判断。",
   "version": 2,
   "page": 17,
   "no": 11
@@ -67581,7 +67581,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "P值越小，拒绝H0的证据越充分，越有理由认为两总体均数不同；样本均数差别是已观测到的事实，P值回答的是关于总体的推断，也不度量差别大小。",
   "version": 2,
   "page": 17,
   "no": 12
@@ -67615,7 +67615,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "α（检验水准）由研究者在检验前指定；P值由实际样本数据计算得到，两者含义不同，也没有固定数值换算关系。",
   "version": 2,
   "page": 17,
   "no": 13
@@ -67649,7 +67649,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "按α=0.05水准拒绝H0，若这一推断有误，只能是拒绝了实际上成立的H0，即第一类错误，其概率就是预先设定的α=0.05。",
   "version": 2,
   "page": 17,
   "no": 14
@@ -67683,7 +67683,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "P值的定义是：若H0成立，从该总体抽到当前样本或更极端样本的概率。它小于α所以拒绝H0；频率学派不讨论「H0成立的概率」。",
   "version": 2,
   "page": 17,
   "no": 15
@@ -67877,7 +67877,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "病例对照研究按暴露史回顾比较病例与对照，研究对象已经按结局选定，选择病例和对照时容易产生选择性偏倚；它回顾既往资料，研究周期短、不易失访，病例通常较易收集。",
   "version": 2,
   "page": 19,
   "no": 1
@@ -67911,7 +67911,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "病例对照研究先按是否患病选人，再回顾暴露史，可在较短时间内研究罕见病和潜伏期长的疾病；队列研究才需要长期随访，且更适合罕见暴露。",
   "version": 2,
   "page": 20,
   "no": 2
@@ -67945,7 +67945,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "对照应来自与病例同一源人群、除所研究疾病外在其他方面尽可能可比的非患病者，即根据研究背景选择符合一定条件的人，而不是笼统的健康人或医院其他人。",
   "version": 2,
   "page": 20,
   "no": 3
@@ -67979,7 +67979,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "配对设计通过对可能影响结果的混杂因素（如年龄、性别）逐个匹配，使试验组与对照组在这些因素上一致，从而控制混杂因素对结果的影响。",
   "version": 2,
   "page": 20,
   "no": 4
@@ -68013,7 +68013,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "随机区组设计把同质个体组成区组，在区组内随机分配，可控制已知的混杂因素；当效应指标与混杂因素有关时，配对设计能进一步提高检验效能。完全随机设计只能在概率意义上平衡混杂，不能保证消除。",
   "version": 2,
   "page": 20,
   "no": 5
@@ -68111,7 +68111,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "P>0.05只能说不拒绝H0、没有足够证据推断两总体均数不同；不能反过来「接受H0」断定两总体均数相等或两样本来自同一总体。",
   "version": 2,
   "page": 22,
   "no": 1
@@ -68145,7 +68145,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "P<0.001拒绝H0，结论应是两总体均数不同（选项D）。题库答案A写的是「样本均数差异有统计学意义」，样本均数可直接算出、无需推断，疑为答案串位，已列入疑点清单。",
   "version": 2,
   "page": 22,
   "no": 2
@@ -68179,7 +68179,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "两独立样本秩和检验把两组数据混合，按从小到大统一编秩，再分别把各组的秩次相加求各组秩和，据较小样本组的秩和作推断。",
   "version": 2,
   "page": 23,
   "no": 3
@@ -68213,7 +68213,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "分布类型不清时不满足t检验的正态性前提，宜用不依赖总体分布具体形式的秩和检验；χ²检验用于分类资料。",
   "version": 2,
   "page": 23,
   "no": 4
@@ -68247,7 +68247,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "选择检验方法时先看资料是否独立、正态、方差齐等条件，在满足条件的参数方法中优先选检验效能（Power）高的，而不是固定首选t检验或秩和检验。",
   "version": 2,
   "page": 23,
   "no": 5
@@ -68281,7 +68281,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "两样本量均小于30、总体方差不齐且呈偏态分布，正态性与方差齐性都不满足，t检验与t′检验均不适用，应选秩和检验。",
   "version": 2,
   "page": 23,
   "no": 6
@@ -68315,7 +68315,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "两样本均数t检验的无效假设H0是两总体均数相等（μ1=μ2）；样本均数是已观测到的数值，不能作为假设检验的对象。",
   "version": 2,
   "page": 23,
   "no": 7
@@ -68349,7 +68349,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "两样本秩和检验的H0是两总体分布相同，备择假设H1是两总体分布不相同；它不针对均数，也不要求「不全相等」。",
   "version": 2,
   "page": 23,
   "no": 8
@@ -68383,7 +68383,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "秩和检验属非参数方法，不依赖总体分布的具体形式，这是它相对t检验的主要优点；代价是在满足参数检验条件时检验效能较低。",
   "version": 2,
   "page": 23,
   "no": 9
@@ -68417,7 +68417,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "Poisson分布的均数与观察单位数（人时、面积等）成正比，观察单位数不等时先换算成相同观察单位（如每万人年）再比较，否则粗计数不可比。",
   "version": 2,
   "page": 23,
   "no": 10
@@ -68451,7 +68451,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "Y=40较大时Poisson分布已近似正态；除以常数10得X=Y/10仍是连续化数值，不再服从Poisson分布，但由正态变量乘以非零常数仍为正态，故X近似服从正态分布。",
   "version": 2,
   "page": 23,
   "no": 11
@@ -68613,7 +68613,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "完全随机设计单因素方差分析中平方和可以分解：SS总=SS组间+SS组内；均方不能直接相加，组间均方与组内均方的大小也无必然关系。",
   "version": 2,
   "page": 28,
   "no": 1
@@ -68647,7 +68647,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "多个样本定量资料不满足独立、正态、方差齐条件时，不能用方差分析或t检验，应采用非参数方法Kruskal-Wallis检验（H检验）。",
   "version": 2,
   "page": 29,
   "no": 2
@@ -68681,7 +68681,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "组数为2时，单因素方差分析与双侧t检验完全等价，满足F=t²。选项文字因OCR错位，按此关系理解；题库答案D即此意。",
   "version": 2,
   "page": 29,
   "no": 3
@@ -68715,7 +68715,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "组内均方MS组内由组内变异除以组内自由度得到，只反映随机误差与个体变异，是对误差方差的估计；组间均方才是处理效应加误差。",
   "version": 2,
   "page": 29,
   "no": 5
@@ -68749,7 +68749,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "g个总体方差齐性检验的H0是各总体方差相等，拒绝H0说明σ1²、σ2²、…、σg²不全相等；它检验的是总体方差而非样本方差或均数。",
   "version": 2,
   "page": 29,
   "no": 6
@@ -68845,7 +68845,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "随机区组设计的方差分析把总变异分解为处理、区组与误差三部分，前提是研究因素与区组因素之间不存在交互作用，否则无法单独估计误差。",
   "version": 2,
   "page": 32,
   "no": 3
@@ -68943,7 +68943,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "配对设计与成组设计由研究设计决定，不能混用。成组设计资料作配对t检验会人为丢失自由度、降低效率，说它「合理」是错误的。",
   "version": 2,
   "page": 32,
   "no": 1
@@ -68977,7 +68977,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "配对设计秩和检验对每对数据的差值作检验，H0是差值总体的中位数为0；若检验总体均数则为配对t检验的假设。",
   "version": 2,
   "page": 32,
   "no": 2
@@ -69011,7 +69011,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "Friedman检验属非参数方法，在满足参数检验条件时其检验效能低于相应的方差分析，因此更容易不拒绝实际上有差别的H0，即第二类错误概率增大。",
   "version": 2,
   "page": 33,
   "no": 3
@@ -69043,7 +69043,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "随机区组设计方差分析中平方和分解成立：SS总=SS处理+SS区组+SS误差；均方之间不存在这种直接相加关系。",
   "version": 2,
   "page": 33,
   "no": 4
@@ -69077,7 +69077,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "随机区组设计假定处理因素与区组因素无交互作用，研究背景上通常要排除这种交互作用的存在，才能把剩余变异作为误差项。",
   "version": 2,
   "page": 33,
   "no": 5
@@ -69175,7 +69175,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "体重单位由市斤改为kg，数值按固定比例缩小，回归截距a和回归系数b都随之改变（均变为原来的相应倍数），方程整体重标。",
   "version": 2,
   "page": 39,
   "no": 5
@@ -69209,7 +69209,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "双变量正态资料中，Y对X的回归系数b_YX与X对Y的回归系数b_XY满足b_YX·b_XY=r²，故r²等于两回归系数之积。",
   "version": 2,
   "page": 39,
   "no": 6
@@ -69403,7 +69403,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "两组有序分类（等级）资料的比较应用秩和检验；t检验与F检验要求定量资料，χ²检验仅利用分类信息、忽略等级顺序。",
   "version": 2,
   "page": 47,
   "no": 1
@@ -69437,7 +69437,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "等级资料按频数累加确定秩次范围，同一等级的个体取该等级秩次范围上下界的平均数作为平均秩次（相同秩次）。",
   "version": 2,
   "page": 47,
   "no": 2
@@ -69471,7 +69471,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "相同秩次过多时方差会偏小，须用校正系数c<1修正：Z校正=Z/√c，故Z值增大、P值减小，更接近真实结论。",
   "version": 2,
   "page": 47,
   "no": 3
@@ -69505,7 +69505,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "等级资料相同秩次较多时，不校正的H值被低估，P值偏大，容易把来自不同总体的样本误判为无统计学意义，即增大第二类错误。",
   "version": 2,
   "page": 48,
   "no": 4
@@ -69539,7 +69539,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "四组疗效为有序分类资料，比较其等级分布差异宜用秩和检验（Kruskal-Wallis H检验）；方差分析要求定量资料，χ²检验忽略等级次序。",
   "version": 2,
   "page": 48,
   "no": 5
@@ -69573,7 +69573,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "两独立样本秩和检验通常取例数较小者的秩和作为检验统计量T；两组例数相等时可任取一组。",
   "version": 2,
   "page": 48,
   "no": 6
@@ -69925,7 +69925,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "生存分析的结局事件（如死亡、复发）通常按发生与否定义为二分类变量，再结合生存时间构成随访资料。",
   "version": 2,
   "page": 58,
   "no": 3
@@ -70023,7 +70023,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "Log-rank检验比较的是两条总体生存率曲线是否相同，H0为两总体生存曲线一致；它不只是比较中位生存时间或平均生存时间。",
   "version": 2,
   "page": 59,
   "no": 5
@@ -70185,7 +70185,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "灵敏度高则假阴性（漏诊）少，漏诊率=1−灵敏度；但假阳性率（误诊率）=1−特异度，由特异度决定，与灵敏度无关，故B不正确。",
   "version": 2,
   "page": 62,
   "no": 1
@@ -70219,7 +70219,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "灵敏度由患病组样本估计，其抽样误差只取决于患病组例数和灵敏度本身，与非患病组样本量无关。患病率低时所需样本量反而更高；诊断试验病例与非病例比例不必等同于人群患病率；灵敏度高指发现患者的能力强，不等于检测精度高。",
   "version": 2,
   "page": 62,
   "no": 2
@@ -70253,7 +70253,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "筛查的目的是尽量不漏掉患者，故首先要求灵敏度高；特异度高的试验适合确诊而非筛查。筛查的病例与非病例应来自目标人群，而不是限定在医院就诊者。",
   "version": 2,
   "page": 62,
   "no": 3
@@ -70287,7 +70287,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "ROC曲线下面积接近1说明诊断试验判别能力很强，而不是「对诊断疾病不敏感」；A、B描述面积反映各界值平均灵敏度/特异度，C说明其精度要求高，均非错误表述。",
   "version": 2,
   "page": 62,
   "no": 4
@@ -70321,7 +70321,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "筛查性诊断试验的非患者组应来自目标人群中确实未患该病者，体检合格者可能漏诊早期患者，不能等同于非患者；A、B、D对患者组与非患者组的来源描述均合理。",
   "version": 2,
   "page": 62,
   "no": 5
@@ -70547,7 +70547,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "析因设计研究多个定量因素各水平及其交互作用，资料应为定量资料而非计数资料；它能考察交互作用、寻找最优水平组合，每次试验各因素同时施加。",
   "version": 2,
   "page": 65,
   "no": 1
@@ -70581,7 +70581,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "交叉设计分析中需考虑处理因素、处理顺序（先后效应）和试验阶段（周期效应）；配伍因素是随机区组设计中的概念，不属于交叉设计分析的要素。",
   "version": 2,
   "page": 65,
   "no": 2
@@ -70615,7 +70615,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "二阶段交叉设计的总变异可分解为：处理间、个体间、阶段（周期）间、 carry-over（残留效应）和误差，共5个部分。",
   "version": 2,
   "page": 65,
   "no": 3
@@ -70649,7 +70649,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "交互作用的无效假设H0是两药合用的效应等于单用甲药与单用乙药效应之和（相加模型下无交互作用）；若合用效应偏离这个和，才提示存在交互作用。",
   "version": 2,
   "page": 65,
   "no": 4
@@ -70683,7 +70683,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "交叉设计不只能安排两个处理，也可安排多个处理在两个或多个阶段交叉进行；其优点是每个个体接受多种处理、节省样本量，适合个体间变异大的指标，是成组设计与配对设计的结合。",
   "version": 2,
   "page": 65,
   "no": 5
@@ -70875,7 +70875,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "Logistic回归以是否发病为结局，不直接处理发生时间；Cox比例风险模型把生存时间纳入分析，研究设计若考虑时间效应和删失，应按Cox模型的要求收集资料。",
   "version": 2,
   "page": 68,
   "no": 6
@@ -70909,7 +70909,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "共线性指多个自变量之间存在高度线性相关，使某一自变量可由其他自变量的线性组合近似表示，导致回归系数估计不稳定。",
   "version": 2,
   "page": 68,
   "no": 1
@@ -70943,7 +70943,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "Logistic回归的因变量可以是二分类、多分类有序或多分类无序变量，分别对应二项Logistic、有序Logistic与多项Logistic回归，故选D。",
   "version": 2,
   "page": 68,
   "no": 2
@@ -70977,7 +70977,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "优势比OR=exp(β)。β=0时OR=exp(0)=1，表示自变量对结局无影响；β>0则OR>1，β<0则OR<1。",
   "version": 2,
   "page": 69,
   "no": 3
@@ -71011,7 +71011,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "三种回归模型都可用于筛选影响因素（自变量）并控制混杂：多重线性回归对应定量因变量，Logistic回归对应分类因变量，Cox回归对应生存结局。",
   "version": 2,
   "page": 69,
   "no": 5
@@ -71205,7 +71205,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "雪球抽样通过被访者推荐扩大样本，属于非概率抽样；单纯随机、系统、整群抽样都按已知概率抽取，属于概率抽样。",
   "version": 2,
   "page": 72,
   "no": 1
@@ -71239,7 +71239,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "整群抽样以自然群体（如班级、村）为单位抽取，组织方便、简便易行；代价是抽样误差通常大于单纯随机抽样，群间差异大时精度较差。",
   "version": 2,
   "page": 72,
   "no": 2
@@ -71273,7 +71273,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "病例对照研究的对照应来自病例所来源的同一目标人群，最好从该地区未患该病的全人群中选取，以减少选择偏倚；医院其他患者、同事或亲戚都可能引入偏倚。",
   "version": 2,
   "page": 72,
   "no": 3
@@ -71307,7 +71307,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "队列研究从暴露出发随访观察发病，能较直接地验证病因与疾病的因果关系，这是它相对病例对照研究的最大优点；缺点是研究周期长、易失访、控制混杂较难。",
   "version": 2,
   "page": 72,
   "no": 4
@@ -71341,7 +71341,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "病例对照研究不能直接计算相对危险度RR，只能计算比值比OR作为RR的近似（罕见病条件下）；其余三项都是病例对照研究的特点。",
   "version": 2,
   "page": 72,
   "no": 5
@@ -71375,7 +71375,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "队列研究按暴露与否分组，前瞻性随访观察结局发生，是由因到果的前瞻性研究（回顾性队列是特殊情形）；它属于观察性研究而非干预性研究。",
   "version": 2,
   "page": 73,
   "no": 6
@@ -71409,7 +71409,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "队列研究对象的选择原则是按是否暴露于某危险因素分为暴露组与非暴露组，再随访比较两组的发病情况。",
   "version": 2,
   "page": 73,
   "no": 7
@@ -71443,7 +71443,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "队列研究是观察性研究，不施加人为处理（那是实验性研究）；按暴露分组、由因到果、可研究一种暴露的多种疾病结局，都是队列研究的特点。",
   "version": 2,
   "page": 73,
   "no": 8
@@ -71477,7 +71477,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "统计学联系不等于因果联系，可能虚假、间接或因果；需结合时间顺序、剂量反应、一致性等标准判断，不能仅凭一次统计关联下因果结论。",
   "version": 2,
   "page": 73,
   "no": 9
@@ -71541,7 +71541,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "去死因寿命表假定去除某死因后重新计算期望寿命，可反映该死因对居民寿命的损害程度（损失寿命年）。",
   "version": 2,
   "page": 77,
   "no": 2
@@ -71669,7 +71669,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "n个独立B(1,π)变量之和服从B(n,π)，n很大时依中心极限定理近似服从均数nπ、方差nπ(1−π)的正态分布；样本均数X̄的均数为π、方差为π(1−π)/n。题干下标因OCR错位，按此理解。",
   "version": 2,
   "page": 9,
   "no": 3
@@ -71701,7 +71701,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "拒绝成立的H0所犯的是第一类错误（弃真），其概率不超过α；第二类错误发生在H0不成立却未拒绝时，与拒绝H0无关。",
   "version": 2,
   "page": 15,
   "no": 2
@@ -71797,7 +71797,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "总体均数的t可信区间X̄±t_(α/2,n−1)·S/√n 要求资料来自正态总体；样本量很大时由中心极限定理，即使原变量非正态，样本均数也近似正态，可近似使用。",
   "version": 2,
   "page": 15,
   "no": 0
@@ -71861,7 +71861,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "两独立样本四格表χ²检验的适用条件是n≥40且所有理论频数T≥5；否则用校正χ²（1≤T<5）或确切概率法（T<1或n<40）。",
   "version": 2,
   "page": 41,
   "no": 1
@@ -71893,7 +71893,7 @@ window.QUIZ_DATA = [
    "needs_review": false,
    "incomplete": false
   },
-  "explanation": null,
+  "explanation": "按学理，3个样本率比较时H1应为「三个总体率不全相同」，而不是「互不相同」——只要有一个不同即可拒绝H0。题库答案标T与此冲突，疑为答案串位，已列入疑点清单。",
   "version": 2,
   "page": 41,
   "no": 2
