@@ -898,7 +898,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "把握度即检验效能1-β。在样本量等其他条件不变时，α与β此消彼长：β减小则α增大，即犯第一类错误的概率增大，故选B。",
-  "version": 3,
+  "version": 2,
   "page": 5,
   "no": 22,
   "image": "pages/p05.png",
@@ -1369,7 +1369,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "统计推断包括参数估计（用样本指标估计总体指标）和假设检验（对统计假设作检验）两方面，A、B均属其内容的部分表述，故选D。",
-  "version": 3,
+  "version": 2,
   "page": 7,
   "no": 33,
   "image": "pages/p07.png",
@@ -3631,7 +3631,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "1.64对应双侧90%的界值；区间用均数±1.64倍标准差，估计的是个体值的波动范围（参考值范围），而非总体均数的可信区间（后者用标准误），故选D。",
-  "version": 3,
+  "version": 2,
   "page": 17,
   "no": 100,
   "image": "pages/p17.png",
@@ -5976,7 +5976,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "均数可正可负，如温度差值、收支差额均可为负；标准差是离均差平方和开方，恒不小于0，故A正确。",
-  "version": 3,
+  "version": 2,
   "page": 30,
   "no": 15,
   "image": "pages/p30.png",
@@ -6242,7 +6242,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "t分布以标准正态分布为极限；二项分布在大样本（np、n(1-p)均较大）时可用正态近似；泊松分布在λ较大时也近似正态。三者均可借正态分布处理，故选D。",
-  "version": 3,
+  "version": 2,
   "page": 31,
   "no": 7,
   "image": "pages/p31.png",
@@ -6635,7 +6635,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "统计推断由参数估计（用样本指标估计总体指标）和假设检验（检验统计假设）两部分组成，A、C两项分别对应二者，故选B。",
-  "version": 3,
+  "version": 2,
   "page": 33,
   "no": 12,
   "image": "pages/p33.png",
@@ -6898,7 +6898,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "|t|<t0.1说明P>0.1，不拒绝H0；此时若H0实际不成立则犯第二类错误，但其概率β未知，故选B。不拒绝H0时不可能犯第一类错误。",
-  "version": 3,
+  "version": 2,
   "page": 35,
   "no": 22,
   "image": "pages/p35.png",
@@ -7159,7 +7159,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "两个有联系但相互独立的指标之比（男性吸烟率/女性吸烟率）为相对比，说明一者是另一者的若干倍，故选D。",
-  "version": 3,
+  "version": 2,
   "page": 35,
   "no": 5,
   "image": "pages/p35.png",
@@ -7730,7 +7730,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "秩和检验适用于等级资料、分布极度偏态的定量资料以及兼有等级与定量性质的资料；无序多分类资料无大小顺序可编秩，应用卡方检验，故选C。",
-  "version": 3,
+  "version": 2,
   "page": 38,
   "no": 7,
   "image": "pages/p38.png",
@@ -8132,7 +8132,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "变异指在同质基础上观察单位之间的差异，是个体差异的体现；不同样本或总体之间的差异不是变异概念本身，故选C。",
-  "version": 3,
+  "version": 2,
   "page": 40,
   "no": 8,
   "image": "pages/p40.png",
@@ -8224,7 +8224,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "必然事件的概率为1，不可能事件的概率为0；概率为0.05或0.01的是小概率事件，并非必然事件，D错误，故选D。",
-  "version": 3,
+  "version": 2,
   "page": 40,
   "no": 11,
   "image": "pages/p40.png",
@@ -8271,7 +8271,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "频数表经分组汇总后丢失了原始数值，只能用组中值近似计算均数，不能精确估计；但它可用于分类资料、便于计算并发现异常值，故选D。",
-  "version": 3,
+  "version": 2,
   "page": 40,
   "no": 12,
   "image": "pages/p40.png",
@@ -8713,7 +8713,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "标准正态分布大于1.96的单侧面积约为2.5%，双侧（|Z|>1.96）才约5%；故“大于1.96的曲线下面积为5%”错误，选D。",
-  "version": 3,
+  "version": 2,
   "page": 42,
   "no": 4,
   "image": "pages/p42.png",
@@ -8758,7 +8758,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "正态分布以总体均数μ为对称轴，只有μ=0时对称轴才是Y轴；μ不同则对称轴位置不同，故B说法不正确，选B。",
-  "version": 3,
+  "version": 2,
   "page": 42,
   "no": 5,
   "image": "pages/p42.png",
@@ -8803,7 +8803,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "坐高近似正态分布，95%正常值范围（双侧）为x̄±1.96s；x̄±1.64s只涵盖约90%，P95用于单侧上限，故选A。",
-  "version": 3,
+  "version": 2,
   "page": 42,
   "no": 6,
   "image": "pages/p42.png",
@@ -8990,7 +8990,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "自由度ν越大，t分布越接近标准正态，t界值越小并趋于u界值，故“ν越大tα,ν越大”错误，选C。α越小则尾部界值越大，D正确。",
-  "version": 3,
+  "version": 2,
   "page": 42,
   "no": 10,
   "image": "pages/p42.png",
@@ -9474,7 +9474,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "P>0.05不拒绝H0，统计结论应针对总体而言，即不能认为该总体（山区）脉搏均数与一般总体不同；且“不拒绝”不等于“证明相同”，故选C。",
-  "version": 3,
+  "version": 2,
   "page": 45,
   "no": 3,
   "image": "pages/p45.png",
@@ -9660,7 +9660,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "P值由样本数据计算得到，α是研究者事先设定的检验水准，二者来源不同、大小无关；推断时用P与α比较，故选D。",
-  "version": 3,
+  "version": 2,
   "page": 46,
   "no": 9,
   "image": "pages/p46.png",
@@ -9939,7 +9939,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "用均数±t界值×标准误构造的是总体均数的可信区间；t0.05为双侧0.05水准，对应95%可信度，故选D。参考值范围用标准差而非标准误。",
-  "version": 3,
+  "version": 2,
   "page": 47,
   "no": 16,
   "image": "pages/p47.png",
@@ -10084,7 +10084,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "完全随机设计的总变异分解为组间（处理）与组内（误差）2部分；随机配伍组设计再分出配伍间变异，共处理、配伍、误差3部分，故选B。",
-  "version": 3,
+  "version": 2,
   "page": 47,
   "no": 1,
   "image": "pages/p47.png",
@@ -10386,7 +10386,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "三组受试者随机等分，属完全随机设计；比较三个独立样本差值的总体均数应用单因素方差分析，多个t检验会增大第一类错误，故选B。",
-  "version": 3,
+  "version": 2,
   "page": 48,
   "no": 9,
   "image": "pages/p48.png",
@@ -10609,7 +10609,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "总离均差平方和以总均数为约束，自由度为总例数减1，即N-1=n1+n2+n3-1；其中处理间自由度k-1=2、组内为N-k，故选B。",
-  "version": 3,
+  "version": 2,
   "page": 49,
   "no": 14,
   "image": "pages/p49.png",
@@ -11013,7 +11013,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "率是某现象实际发生数与可能发生该现象的总数之比，反映发生强度；构成比说明内部构成，相对比说明两者倍数关系，故选B。",
-  "version": 3,
+  "version": 2,
   "page": 51,
   "no": 4,
   "image": "pages/p51.png",
@@ -11058,7 +11058,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "配对四格表中a、d为结果一致的对子，提供的信息不能区分两种处理；差异只体现在b、c两格，H0为两处理阳性率相同，即B=C，故选A。",
-  "version": 3,
+  "version": 2,
   "page": 51,
   "no": 5,
   "image": "pages/p51.png",
@@ -11596,7 +11596,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "样本量小、总体方差不齐且分布极度偏态，不满足t检验的正态性与方差齐性条件，宜用不依赖总体分布的秩和检验，故选D。",
-  "version": 3,
+  "version": 2,
   "page": 53,
   "no": 8,
   "image": "pages/p53.png",
@@ -11689,7 +11689,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "资料满足t检验条件时t检验效能最高；改用秩和检验会损失部分信息、检验效能降低，第二类错误概率β增大，故选B。",
-  "version": 3,
+  "version": 2,
   "page": 53,
   "no": 10,
   "image": "pages/p53.png",
@@ -11736,7 +11736,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "对同一资料，回归系数b的t检验、回归方程的F检验和相关系数r的t检验等价（F=t²），三者均可用于回归系数的显著性检验，故选D。",
-  "version": 3,
+  "version": 2,
   "page": 54,
   "no": 1,
   "image": "pages/p54.png",
@@ -11780,7 +11780,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "回归系数b与相关系数r符号一致：r>0为正相关，回归直线斜率b也必>0；但量纲不同，二者数值一般不相等，故选B。",
-  "version": 3,
+  "version": 2,
   "page": 54,
   "no": 2,
   "image": "pages/p54.png",
@@ -11829,7 +11829,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "总体相关系数ρ的95%可信区间(0.75,0.90)不包含0，等价于在α=0.05水准上拒绝H0:ρ=0，可直接判断存在线性相关，无需再作检验，故选C。",
-  "version": 3,
+  "version": 2,
   "page": 54,
   "no": 3,
   "image": "pages/p54.png",
@@ -11876,7 +11876,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "相关系数的t检验统计量t=r√(n-2)/√(1-r²)，自由度ν=n-2=20-2=18，故选C。",
-  "version": 3,
+  "version": 2,
   "page": 54,
   "no": 4,
   "image": "pages/p54.png",
@@ -11924,7 +11924,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "P=0.34>0.05，在α=0.05水准不拒绝H0:ρ=0，尚不能认为存在直线相关，即按本题选项应选“一定没有直线回归关系”。严格地说，不拒绝H0只表示证据不足，不能证明绝对无关，D的表述偏强，但按卷面答案记D。",
-  "version": 3,
+  "version": 2,
   "page": 54,
   "no": 5,
   "image": "pages/p54.png",
@@ -11972,7 +11972,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "r≈0且P>0.9，远不能拒绝H0，说明没有证据认为二者存在直线关系，故选C。但这不等于“毫无关系”，可能存在曲线关系，故D过度推断。",
-  "version": 3,
+  "version": 2,
   "page": 55,
   "no": 6,
   "image": "pages/p55.png",
@@ -12019,7 +12019,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "假设检验的对象是总体参数而非样本统计量，故H0应为总体相关系数ρ=0（两变量无直线相关），选C。",
-  "version": 3,
+  "version": 2,
   "page": 55,
   "no": 8,
   "image": "pages/p55.png",
@@ -12105,7 +12105,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "最小二乘法要求因变量实测值与回归估计值之差（纵向残差）的平方和最小，故选B；不是垂直距离，也不是距离相等。",
-  "version": 3,
+  "version": 2,
   "page": 55,
   "no": 10,
   "image": "pages/p55.png",
@@ -12151,7 +12151,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "肺癌病例数是按人计数得到的间断数据，属计数资料（定性资料）；若计算发病率、构成比等才为导出指标，故选B。",
-  "version": 1,
+  "version": 2,
   "page": 40,
   "no": 9,
   "image": "pages/p40.png",
@@ -12197,7 +12197,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "按给定的可信度（一定的概率）用样本均数估计总体均数所在范围，即区间估计；点估计只给单一数值且不涉及概率，故选D。",
-  "version": 1,
+  "version": 2,
   "page": 47,
   "no": 17,
   "image": "pages/p47.png",
@@ -12243,7 +12243,7 @@ window.QUIZ_DATA = [
    "fill_confidence": 0.9
   },
   "explanation": "对同一组观察对象的两个正态定量指标，分析其相互关系用直线相关与回归；t检验比较均数差异，方差分析比较多组均数，故选C。",
-  "version": 1,
+  "version": 2,
   "page": 55,
   "no": 7,
   "image": "pages/p55.png",
