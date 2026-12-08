@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = 'bbe3b03f';
+  var LOCAL = 'f7beb276';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -162,6 +162,16 @@ h1{font-family:var(--display);font-size:clamp(36px,7vw,60px);line-height:1.14;le
 .witem p{margin:0 0 8px;font-size:14px;line-height:1.7}
 .witem .small{font-family:var(--mono);font-size:11px;color:var(--ink-soft)}
 .witem .small b{color:var(--green)}
+.wbtools{display:flex;align-items:center;gap:12px;margin:18px 0 0;flex-wrap:wrap}
+.wbsel{font-family:var(--mono);font-size:12px;color:var(--ink-soft)}
+.wcheck{flex:0 0 22px;width:22px;height:22px;border:2px solid #AFC2CE;border-radius:6px;display:grid;place-items:center;
+  font-size:13px;font-weight:700;color:#fff;margin-top:2px}
+.wcheck.on{background:var(--ink);border-color:var(--ink)}
+.witem[data-act]{cursor:pointer}
+.witem.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink) inset}
+.wbody{flex:1;min-width:0}
+.cta-danger{background:var(--red)}
+.cta-danger[disabled]{opacity:.4}
 .linkbtn{background:transparent;border:0;border-bottom:1px solid var(--line);padding:0 0 1px;font-size:12px;color:var(--ink);cursor:pointer;font-family:var(--body)}
 .linkbtn:hover{border-color:var(--red);color:var(--red)}
 .viewer{position:fixed;inset:0;z-index:20;background:rgba(12,26,38,.95);display:flex;flex-direction:column;animation:fade .18s ease-out}
@@ -646,13 +656,34 @@ function renderResult(){
 function renderWrongBook(){
   var ids = store.get(K.wrong,[]);
   var list = DATA.filter(function(q){return ids.indexOf(q.id)>=0;});
+  var sel = !!st.wbsel;
+  var picked = (st.wbpick||[]).filter(function(id){ return ids.indexOf(id)>=0; });
+  st.wbpick = picked;
+  if(sel && !list.length){ sel = st.wbsel = false; }
+
+  var tools = list.length ? (
+    '<div class="wbtools">' +
+      '<button class="ghost" data-act="wbmode">' + (sel ? '退出批量' : '批量移除') + '</button>' +
+      (sel ?
+        '<button class="linkbtn" data-act="wball">' + (picked.length === list.length ? '取消全选' : '全选') + '</button>' +
+        '<span class="wbsel">已选 ' + picked.length + ' / ' + list.length + ' 题</span>' : '') +
+    '</div>') : '';
+
   var body = list.length ? '<div class="wlist">'+list.map(function(q){
-    return '<div class="witem"><div><p>'+esc(q.stem)+'</p>' +
+    var on = sel && picked.indexOf(q.id)>=0;
+    return '<div class="witem'+(on?' on':'')+'"'+(sel?' data-act="wbpick" data-v="'+esc(q.id)+'"':'')+'>' +
+      (sel ? '<span class="wcheck'+(on?' on':'')+'">'+(on?'✓':'')+'</span>' : '') +
+      '<div class="wbody"><p>'+esc(q.stem)+'</p>' +
       '<div class="small">正确答案 <b>'+answerArray(q).join('、')+'</b> · '+esc(typeOf(q)==='judge' ? optionLabel(q, answerArray(q)[0]||'T') : (q.options[answerArray(q)[0]]||''))+
       ((q.source&&q.source.image) ? ' · <button class="linkbtn" data-act="vopen" data-v="'+esc(q.id)+':image">第 '+q.page+' 页原卷 ↗</button>' : '')+'</div></div>' +
-      '<button class="ghost" data-act="drop" data-v="'+esc(q.id)+'">移除</button></div>';
+      (sel ? '' : '<button class="ghost" data-act="drop" data-v="'+esc(q.id)+'">移除</button>') +
+      '</div>';
   }).join('')+'</div>'+
-  '<div class="startbar"><button class="cta" data-act="practiceWrong">练这些错题 <span>→</span></button></div>'
+  (sel
+    ? '<div class="startbar"><button class="cta cta-danger" data-act="wbremove"'+(picked.length?'':' disabled')+'>'+
+        (st.wbconfirm ? '再点一次确认移除 '+picked.length+' 题' : '移除所选 '+(picked.length||'')+' 题')+' <span>→</span></button>' +
+      '<p class="fineprint">点题目可勾选／取消，退出批量不会删除任何题</p></div>'
+    : '<div class="startbar"><button class="cta" data-act="practiceWrong">练这些错题 <span>→</span></button></div>')
   : '<div class="empty"><h2>错题本是空的</h2><p>答错的题会自动收进来，之后再练一遍。</p>' +
     '<button class="cta" data-act="home">去做一套题</button></div>';
   app.innerHTML =
@@ -661,7 +692,7 @@ function renderWrongBook(){
     '<main class="wrap"><section class="result" style="padding-top:34px">' +
       '<p class="eyebrow">Review / 待复习</p>' +
       '<h1 style="font-size:38px;margin:0 0 6px">错题本</h1>' +
-      '<p class="lede">答对一次即移出。题目来自 OCR 转写，拿不准就核对原页。</p>' + body +
+      '<p class="lede">答对一次即移出。也可以手动批量移除已掌握的题。</p>' + tools + body +
     '</section></main>';
 }
 
@@ -978,7 +1009,7 @@ document.addEventListener('click', function(e){
     var d = drawSet(pool(), st.count);
     startWith(d.list, false, d.note);
   }
-  else if(act==='wrongbook'){ st.view='wrongbook'; render(); }
+  else if(act==='wrongbook'){ st.view='wrongbook'; st.wbconfirm=false; render(); }
   else if(act==='home' || act==='exit'){ st.view='home'; render(); }
   else if(act==='choose'){ choose(v); }
   else if(act==='next'){ next(); }
@@ -987,6 +1018,28 @@ document.addEventListener('click', function(e){
   else if(act==='practiceWrong'){
     var ids = store.get(K.wrong,[]);
     startWith(DATA.filter(function(q){return ids.indexOf(q.id)>=0;}), true);
+  }
+  else if(act==='wbmode'){ st.wbsel = !st.wbsel; st.wbpick = []; st.wbconfirm = false; render(); }
+  else if(act==='wbpick'){
+    var pa = st.wbpick || []; var pk = pa.indexOf(v);
+    if(pk>=0) pa.splice(pk,1); else pa.push(v);
+    st.wbpick = pa; st.wbconfirm = false; render();
+  }
+  else if(act==='wball'){
+    var wi = store.get(K.wrong,[]);
+    var wl = DATA.filter(function(q){ return wi.indexOf(q.id)>=0; });
+    var all = wl.map(function(q){ return q.id; });
+    st.wbpick = (st.wbpick||[]).length === all.length ? [] : all;
+    st.wbconfirm = false; render();
+  }
+  else if(act==='wbremove'){
+    var sel = (st.wbpick||[]).slice();
+    if(!sel.length) return;
+    if(!st.wbconfirm){ st.wbconfirm = true; render(); return; }
+    var w2 = store.get(K.wrong,[]).filter(function(id){ return sel.indexOf(id)<0; });
+    store.set(K.wrong, w2);
+    st.wbpick = []; st.wbsel = !!w2.length; st.wbconfirm = false;
+    render(); toast('已移除 ' + sel.length + ' 题');
   }
   else if(act==='drop'){
     var w = store.get(K.wrong,[]); var j = w.indexOf(v);
