@@ -5136,7 +5136,7 @@ window.QUIZ_DATA = [
    "D": "变异系数"
   },
   "answer": [
-   "D"
+   "C"
   ],
   "topic": "统计描述与变异指标",
   "tags": [
@@ -5145,7 +5145,8 @@ window.QUIZ_DATA = [
    "四分位数间距",
    "中位数",
    "变异",
-   "定量资料"
+   "定量资料",
+   "答案OCR校正"
   ],
   "source": {
    "page": 27,
@@ -5158,10 +5159,10 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": false,
+   "reviewed": true,
    "needs_review": true
   },
-  "explanation": "注：题库此题答案标D（变异系数）疑为录入有误——描述定量资料集中位置的应是C中位数；四分位数间距、方差、变异系数都是离散程度指标。按学理选C。",
+  "explanation": "选择C中位数，它是描述定量资料集中位置的指标；四分位数间距、方差、变异系数都描述离散程度。",
   "version": 2,
   "page": 27,
   "no": 1,
@@ -5808,11 +5809,12 @@ window.QUIZ_DATA = [
    "D": "该范围包含该市新生儿平均出生体重，可信度为95%"
   },
   "answer": [
-   "A"
+   "D"
   ],
   "topic": "统计描述与变异指标",
   "tags": [
-   "标准差"
+   "标准差",
+   "答案OCR校正"
   ],
   "source": {
    "page": 31,
@@ -5825,14 +5827,14 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": false,
+   "reviewed": true,
    "needs_review": true,
    "incomplete": false,
    "filled": true,
    "fill_basis": "题干 3100±1.96×500 为该市新生儿出生体重的95%可信区间，A 项描述个体值范围",
    "fill_confidence": 0.8
   },
-  "explanation": "注：算式中的50是标准误（500/√100），3100±1.96×50是总体均数的95%可信区间，不是95%个体参考值范围；按学理应选D「包含该市新生儿平均出生体重，可信度95%」，题库标A疑为录入有误。",
+  "explanation": "选D：算式中50是标准误（500/√100），3100±1.96×50是总体均数的95%可信区间，含义为该区间包含该市新生儿平均出生体重的可信度为95%；A把它误当成个体参考值范围。",
   "version": 2,
   "page": 31,
   "no": 1,
@@ -5852,7 +5854,7 @@ window.QUIZ_DATA = [
    "D": "可认为两总体均数差别有统计意义"
   },
   "answer": [
-   "A"
+   "C"
   ],
   "topic": "t 检验与方差分析",
   "tags": [
@@ -5861,7 +5863,8 @@ window.QUIZ_DATA = [
    "总体",
    "样本",
    "样本均数",
-   "总体均数"
+   "总体均数",
+   "答案OCR校正"
   ],
   "source": {
    "page": 31,
@@ -5874,10 +5877,10 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": false,
+   "reviewed": true,
    "needs_review": false
   },
-  "explanation": "注：两总体均数之差的可信区间包含0，说明两总体均数差别无统计学意义，按学理应选C；题库标A「两样本均数差别无统计意义」表述有误——样本均数是否相等可直接算出，无需推断。",
+  "explanation": "选C：两总体均数之差的可信区间包含0，说明两总体均数差别无统计学意义；A说的是「两样本」，样本均数是否相等可直接算出，无需推断。",
   "version": 2,
   "page": 31,
   "no": 2,
@@ -6419,13 +6422,14 @@ window.QUIZ_DATA = [
    "D": "准确度提高，而精确度下降"
   },
   "answer": [
-   "B"
+   "D"
   ],
   "topic": "正态分布与抽样误差",
   "tags": [
    "可信区间",
    "总体",
-   "参数"
+   "参数",
+   "答案OCR校正"
   ],
   "source": {
    "page": 34,
@@ -6438,10 +6442,10 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": false,
+   "reviewed": true,
    "needs_review": true
   },
-  "explanation": "注：可信度从95%提高到99%，准确度（覆盖真值的把握）提高、精确度（区间宽度）下降，按学理应选D「准确度提高，精确度下降」；题库标B疑为录入有误。",
+  "explanation": "选D：可信度从95%提高到99%，临界值变大、区间变宽，准确度（覆盖真值的把握）提高，精确度（区间宽度）下降。",
   "version": 2,
   "page": 34,
   "no": 14,
@@ -6888,13 +6892,14 @@ window.QUIZ_DATA = [
    "D": "把率变成实际水平"
   },
   "answer": [
-   "A"
+   "C"
   ],
   "topic": "卡方检验与相对数",
   "tags": [
    "率",
    "标准化",
-   "率的标准化"
+   "率的标准化",
+   "答案OCR校正"
   ],
   "source": {
    "page": 35,
@@ -6907,13 +6912,13 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": false,
+   "reviewed": true,
    "needs_review": false,
    "filled": true,
    "fill_basis": "A 项末尾粘连了 B 的内容「b、使率能在任意两组资料中对比」",
    "fill_confidence": 0.8
   },
-  "explanation": "注：题库标A「使较大的率变小、较小的率变大」不符合标准化法的目的——按学理正确答案应是C「消除内部构成差异，使率具有更好的可比性」。标准化只是统一构成后比较，不是刻意调整率的大小。",
+  "explanation": "选C：标准化法通过统一内部构成（如年龄），消除构成差异对总率的影响，使两组率更可比；它不改变实际水平，也不是刻意把大率变小。",
   "version": 2,
   "page": 35,
   "no": 8,
@@ -7018,14 +7023,15 @@ window.QUIZ_DATA = [
    "D": "必须用校正卡方检验"
   },
   "answer": [
-   "C"
+   "A"
   ],
   "topic": "卡方检验与相对数",
   "tags": [
    "卡方检验",
    "校正卡方",
    "四格表",
-   "率"
+   "率",
+   "答案OCR校正"
   ],
   "source": {
    "page": 36,
@@ -7038,10 +7044,10 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": false,
+   "reviewed": true,
    "needs_review": true
   },
-  "explanation": "注：题库标C「不可用卡方检验」与同类题（实际数为0时还不能决定）冲突，疑为选项错位；按学理应选A「还不能决定是否能用卡方检验」——要看理论频数T才能定，有一个实际数为0并不自动排除卡方检验。",
+  "explanation": "选A：一个实际数为0时还不能决定能否用卡方检验，要先算理论频数T——T≥5用普通卡方，1≤T<5用校正卡方，n<40或T<1用确切概率法。",
   "version": 2,
   "page": 36,
   "no": 2,
@@ -7897,12 +7903,13 @@ window.QUIZ_DATA = [
    "D": "比中位数更精确"
   },
   "answer": [
-   "D"
+   "C"
   ],
   "topic": "统计描述与变异指标",
   "tags": [
    "中位数",
-   "算术均数"
+   "算术均数",
+   "答案OCR校正"
   ],
   "source": {
    "page": 41,
@@ -7915,14 +7922,14 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": false,
+   "reviewed": true,
    "needs_review": true,
    "incomplete": false,
    "filled": true,
    "fill_basis": "均数受极端值影响，并不比中位数更精确，D 项不正确",
    "fill_confidence": 0.85
   },
-  "explanation": "注：题库标D「比中位数更精确」——在正态或对称分布下算术均数确实比中位数更充分、更有效，D的表述并不算错；真正不正确的是C「适用于分布不明及偏态资料」。此处按题库答案记录，但提请留意。",
+  "explanation": "选C：算术均数适用于对称分布资料，对分布不明或偏态资料并不适用；A、B、D都是均数相对中位数的特点（正态资料下均数更有效）。按原卷答案C。",
   "version": 2,
   "page": 41,
   "no": 19,
@@ -8673,7 +8680,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "注：本题选项因OCR串行严重错位，题库标D。核心考点是：拒绝H0时只可能犯第一类错误（α），不拒绝H0时只可能犯第二类错误（β）；检验效能为1−β，指两总体确有差异时按检验水准发现该差异的能力。",
+  "explanation": "选D：两总体确有差异时，按检验水准发现该差异的能力是检验效能1−β，不是β，故D说法不对。其余三项正确：拒绝H0只可能犯第一类错误，不拒绝H0只可能犯第二类错误，统计推断结论具有概率性。",
   "version": 2,
   "page": 44,
   "no": 2,
@@ -9393,7 +9400,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "两组均数比较时，完全随机设计的单因素方差分析与成组t检验等价，满足F=t²。题库选项因OCR错位显示为C，按学理关系是F=t²。",
+  "explanation": "选C：两组均数比较时，完全随机设计的单因素方差分析与成组t检验等价，满足F=t²（选项C印刷为t²=F）。A、B的「更可靠」都不成立。",
   "version": 2,
   "page": 48,
   "no": 8,
