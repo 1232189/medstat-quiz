@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = 'cab897b1';
+  var LOCAL = '81130dc6';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -244,7 +244,7 @@ button{touch-action:manipulation}
 </head>
 <body>
 <div id="app"></div>
-<script src="questions.js?v=fd33f4e8"></script>
+<script src="questions.js?v=85aa931b"></script>
 <script src="feedback-config.js?v=b920c553"></script>
 <script>
 (function(){
@@ -256,7 +256,8 @@ var app = document.getElementById('app');
 var ABCD = ['A','B','C','D'];
 var K = {wrong:'quiz_wrong_v1', flag:'quiz_flag_v1', hist:'quiz_hist_v1',
          stat:'quiz_stat_v1', sess:'quiz_session_v1',
-         seen:'quiz_seen_v1', round:'quiz_round_v1'};
+         seen:'quiz_seen_v1', round:'quiz_round_v1',
+         wbseen:'quiz_wbseen_v1', wbround:'quiz_wbround_v1', wbcount:'quiz_wbcount_v1'};
 var esc = function(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
   return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
 var store = {
@@ -267,6 +268,7 @@ var store = {
 var st = {view:'home', bank:'', topic:'__all__', mode:'instant', count:10,
           queue:[], i:0, chosen:{}, results:[], started:0, elapsed:0, locked:false, hint:''};
 st.bank = (BANKS[0] && BANKS[0].id) || '__all__';
+st.wbcount = store.get(K.wbcount, 10);
 var tick = null;
 var viewer = null;
 var FB = window.QUIZ_FEEDBACK_CONFIG || {channel:'local',target:'',appVersion:'2',contactHint:''};
@@ -378,6 +380,36 @@ function drawSet(list, want){
   var picked = shuffle(fresh.slice()).slice(0, Math.min(n, fresh.length));
   if(picked.length < n){
     note = '本轮只剩 ' + fresh.length + ' 题没做，本套 ' + picked.length + ' 题，做完就开新一轮'
+         + (note ? '；' + note : '');
+  }
+  return {list: shuffle(picked), fresh: picked.length, old: 0, note: note};
+}
+/* ---------- 错题本抽题：独立的 seen/轮次，本轮不重复，练完开新一轮 ---------- */
+function wbSeenMap(){ var m = store.get(K.wbseen, {}); return (m && typeof m === 'object') ? m : {}; }
+function drawWrongSet(list, want){
+  var m = wbSeenMap();
+  var fresh = [], done = [];
+  list.forEach(function(q){ (m[q.id] ? done : fresh).push(q); });
+  var wr = store.get(K.wbround, {}) || {};
+  var rk = 'wb';
+  if(!fresh.length && done.length){            // 本轮错题都练过 → 开新一轮
+    list.forEach(function(q){ delete m[q.id]; });
+    store.set(K.wbseen, m);
+    fresh = list.slice(); done = [];
+    wr[rk] = (wr[rk] || 0) + 1;
+    store.set(K.wbround, wr);
+  }
+  var note = wr[rk] ? ('错题已练 ' + wr[rk] + ' 轮') : '';
+  if(!want){
+    return {list: shuffle(list.slice()), fresh: fresh.length, old: done.length,
+            note: note ? note + '，本套重练全部错题' : ''};
+  }
+  var n = Math.min(want, list.length);
+  var picked = shuffle(fresh.slice()).slice(0, Math.min(n, fresh.length));
+  picked.forEach(function(q){ m[q.id] = Date.now(); });   // 抽出即标记，下次不再抽到
+  store.set(K.wbseen, m);
+  if(picked.length < n){
+    note = '本轮只剩 ' + fresh.length + ' 道错题，本套 ' + picked.length + ' 题，练完就开新一轮'
          + (note ? '；' + note : '');
   }
   return {list: shuffle(picked), fresh: picked.length, old: 0, note: note};
@@ -668,6 +700,21 @@ function renderWrongBook(){
         '<button class="linkbtn" data-act="wball">' + (picked.length === list.length ? '取消全选' : '全选') + '</button>' +
         '<span class="wbsel">已选 ' + picked.length + ' / ' + list.length + ' 题</span>' : '') +
     '</div>') : '';
+  var wbm = wbSeenMap();
+  var wbDone = list.filter(function(q){ return !!wbm[q.id]; }).length;
+  var wbRounds = (store.get(K.wbround,{})||{}).wb || 0;
+  var practicePanel = (list.length && !sel) ? (
+    '<section class="panel" style="margin-top:18px">' +
+      '<div class="row"><span class="label">本套题量</span><div class="cntwrap">' +
+        '<div class="segment">' +
+          [10,20,50,100,200,0].map(function(n){
+            return '<button data-act="wbcount" data-v="'+n+'" aria-pressed="'+(st.wbcount===n)+'">'+(n?n+' 题':'全部')+'</button>';
+          }).join('') +
+        '</div>' +
+        '<p class="roundhint">本轮已练 <b>'+wbDone+'</b> / '+list.length+' 题'+(wbRounds?'　已练 '+wbRounds+' 轮':'')+
+          '　<button class="linkbtn" data-act="wbresetseen">重置进展</button></p>' +
+      '</div></div>' +
+    '</section>') : '';
 
   var body = list.length ? '<div class="wlist">'+list.map(function(q){
     var on = sel && picked.indexOf(q.id)>=0;
@@ -683,7 +730,8 @@ function renderWrongBook(){
     ? '<div class="startbar"><button class="cta cta-danger" data-act="wbremove"'+(picked.length?'':' disabled')+'>'+
         (st.wbconfirm ? '再点一次确认移除 '+picked.length+' 题' : '移除所选 '+(picked.length||'')+' 题')+' <span>→</span></button>' +
       '<p class="fineprint">点题目可勾选／取消，退出批量不会删除任何题</p></div>'
-    : '<div class="startbar"><button class="cta" data-act="practiceWrong">练这些错题 <span>→</span></button></div>')
+    : '<div class="startbar"><button class="cta" data-act="practiceWrong">练这些错题 <span>→</span></button>' +
+      '<p class="fineprint">按所选题量乱序抽取，本轮不重复，练完自动开新一轮</p></div>')
   : '<div class="empty"><h2>错题本是空的</h2><p>答错的题会自动收进来，之后再练一遍。</p>' +
     '<button class="cta" data-act="home">去做一套题</button></div>';
   app.innerHTML =
@@ -692,7 +740,7 @@ function renderWrongBook(){
     '<main class="wrap"><section class="result" style="padding-top:34px">' +
       '<p class="eyebrow">Review / 待复习</p>' +
       '<h1 style="font-size:38px;margin:0 0 6px">错题本</h1>' +
-      '<p class="lede">答对一次即移出。也可以手动批量移除已掌握的题。</p>' + tools + body +
+      '<p class="lede">答对一次即移出。可以选题量乱序练习，本轮不重复；也可以手动批量移除已掌握的题。</p>' + tools + practicePanel + body +
     '</section></main>';
 }
 
@@ -1032,7 +1080,14 @@ document.addEventListener('click', function(e){
   else if(act==='redo'){ startWith(st.results.filter(function(r){return !r.correct;}).map(function(r){return r.q;})); }
   else if(act==='practiceWrong'){
     var ids = store.get(K.wrong,[]);
-    startWith(DATA.filter(function(q){return ids.indexOf(q.id)>=0;}), true);
+    var d = drawWrongSet(DATA.filter(function(q){return ids.indexOf(q.id)>=0;}), st.wbcount);
+    startWith(d.list, true, d.note);
+  }
+  else if(act==='wbcount'){ st.wbcount = parseInt(v,10); store.set(K.wbcount, st.wbcount); render(); }
+  else if(act==='wbresetseen'){
+    store.set(K.wbseen, {});
+    var wrr = store.get(K.wbround, {}) || {}; wrr.wb = 0; store.set(K.wbround, wrr);
+    render();
   }
   else if(act==='wbmode'){ st.wbsel = !st.wbsel; st.wbpick = []; st.wbconfirm = false; render(); }
   else if(act==='wbpick'){
