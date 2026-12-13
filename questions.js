@@ -1,5 +1,5 @@
 /* 由 build_app_data.py 从 banks/ 生成，请勿手改 */
-window.QUIZ_BANKS = [{"id": "medstat", "name": "医学统计学", "subtitle": "5 号公寓复印店《医学统计学题库-05》", "dir": "medstat", "enabled": true, "id_prefix": "p", "source_pdf": "统计 打印店选择题库.pdf", "pipeline": "clean_pages.py → segment_from_coords.py → normalize.py → validate_bank.py"}, {"id": "labanimal", "name": "实验动物学", "subtitle": "实验动物学 单选 / 多选 / 判断题（docx 导入）", "dir": "labanimal", "enabled": true, "id_prefix": "lab", "source_docx": "实验动物学/*.docx", "pipeline": "import_docx.py"}, {"id": "statworkbook", "name": "赵耐青统计练习册", "subtitle": "是非题与选择题（含解析）", "dir": "statworkbook", "enabled": true, "id_prefix": "zhao", "source_pdf": "赵耐青 统计练习册.pdf", "pipeline": "extract_pdf_text.py → import_answer_book.py"}];
+window.QUIZ_BANKS = [{"id": "medstat", "name": "医学统计学", "subtitle": "5 号公寓复印店《医学统计学题库-05》", "dir": "medstat", "enabled": true, "id_prefix": "p", "source_pdf": "统计 打印店选择题库.pdf", "pipeline": "clean_pages.py → segment_from_coords.py → normalize.py → validate_bank.py"}, {"id": "labanimal", "name": "实验动物学", "subtitle": "实验动物学 单选 / 多选 / 判断题（docx 导入）", "dir": "labanimal", "enabled": true, "id_prefix": "lab", "source_docx": "实验动物学/*.docx", "pipeline": "import_docx.py"}, {"id": "statworkbook", "name": "赵耐青统计练习册", "subtitle": "是非题与选择题（含解析）", "dir": "statworkbook", "enabled": true, "id_prefix": "zhao", "source_pdf": "赵耐青 统计练习册.pdf", "pipeline": "extract_pdf_text.py → import_answer_book.py"}, {"id": "biostat", "name": "生物统计学试卷", "subtitle": "南通大学2024—2025学年研究生试卷（A）· 含答案解析", "dir": "biostat", "enabled": true, "id_prefix": "bio", "source_docx": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx", "pipeline": "parse_biostat.py（docx文本层转写）"}];
 window.QUIZ_DATA = [
  {
   "id": "p02-001",
@@ -73989,5 +73989,2610 @@ window.QUIZ_DATA = [
   "version": 2,
   "page": 77,
   "no": 4
+ },
+ {
+  "id": "bio-001",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "下列哪一种说法不正确",
+  "options": {
+   "A": "由于生物个体变异普遍存在，因而观察单位间的“同质”也是相对的",
+   "B": "临床研究发现某药物的治愈率为65%，我们可以认为用该药治疗一名患者时治愈的可能性为65%，而这一数值是经过大量的疗效观察得到的",
+   "C": "对于某项指标的结果进行记录后，可以根据需要任意转换资料的类型",
+   "D": "等级资料的各个等级之间只有顺序而无数量大小，等级之间的差别不可度量"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "资料类型由指标本身的性质决定，记录后不能按需要任意转换。计量资料按数量分组可整理成频数表资料，但这并不等于可以把计数资料、等级资料互相“任意转换”。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 1,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 1
+ },
+ {
+  "id": "bio-002",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "为了由样本推断总体，样本应该是",
+  "options": {
+   "A": "总体中有代表性的一部分",
+   "B": "总体中任意的一部分",
+   "C": "总体中有意义的一部分",
+   "D": "总体中典型的部分"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "抽样研究的核心是样本对总体具有代表性，须遵循随机化原则从总体中抽取；任意抽取或刻意挑选“典型”单位都会引入偏倚。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 2,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 2
+ },
+ {
+  "id": "bio-003",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "某血库提供6094例ABO血型人数分布如下：血型O型1823人，A型1598人，B型2032人，AB型641人。该资料的类型是",
+  "options": {
+   "A": "等级资料",
+   "B": "分类资料",
+   "C": "定量资料",
+   "D": "以上都不是"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "ABO血型只有类别之分，既无数量大小也无顺序，按类别清点人数所得为无序分类资料（计数资料），常用率或构成比描述。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 3,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 3
+ },
+ {
+  "id": "bio-004",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "概率描述的是",
+  "options": {
+   "A": "总体具有的特征",
+   "B": "样本具有的特征",
+   "C": "某事件发生可能性大小",
+   "D": "随机变量的可能取值和出现的概率"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "概率是描述随机事件发生可能性大小的数值，取值在0～1之间；描述随机变量全部取值及对应概率的是概率分布，不是概率本身。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 4,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 4
+ },
+ {
+  "id": "bio-005",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "下列关于描述定量资料特征的统计量的说法，不正确的是",
+  "options": {
+   "A": "算术均数适用于对称资料平均水平的描述",
+   "B": "比较儿童和成年人身高的变异程度，不宜直接比较标准差",
+   "C": "标准差越大，说明资料的代表性越差",
+   "D": "当资料中含有不确定值时，一定可以用中位数描述其平均水平"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "含“未检出”“＞某值”等不确定值时，须视其性质与比例作专门处理，中位数并非在任何情况下都能直接使用，“一定可以”过于绝对。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 5,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 5
+ },
+ {
+  "id": "bio-006",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "把P25、P50、P75标在一个数轴上，则",
+  "options": {
+   "A": "P50一定在P25和P75的中点",
+   "B": "P50一定靠近P25一些",
+   "C": "P50一定靠近P75一些",
+   "D": "以上都不是"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "百分位数的相对位置取决于分布形态：对称分布时P50大致居中点，正偏态时偏向下限一侧，负偏态时偏向上限一侧，因此A、B、C都不能“一定”成立。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 6,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 6
+ },
+ {
+  "id": "bio-007",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "将一组定量资料整理成频数表的主要目的是",
+  "options": {
+   "A": "化为计数资料",
+   "B": "便于计算",
+   "C": "能够更精确地检验",
+   "D": "描述资料的分布特征"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "频数表能直观显示资料的集中趋势、离散程度、分布形态（对称或偏态）以及有无异常值，是描述分布特征的基本工具。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 7,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 7
+ },
+ {
+  "id": "bio-008",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "某地调查，男性大学生100名，身高标准差为4.09cm，体重标准差为4.10kg，比较两者的变异程度，结果有：",
+  "options": {
+   "A": "体重变异度较大",
+   "B": "身高变异度较大",
+   "C": "两者变异程度相同",
+   "D": "由于单位不同，两者标准差不能直接比较"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "标准差带量纲，身高（cm）与体重（kg）单位不同，数值接近也不能直接比较，应计算变异系数CV＝s/x̄后再作比较。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 8,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 8
+ },
+ {
+  "id": "bio-009",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "正态分布曲线下，横轴上，从均数μ到μ+1.96σ所对应的面积占整个正态分布曲线下面积的",
+  "options": {
+   "A": "0.98",
+   "B": "0.45",
+   "C": "0.475",
+   "D": "0.95"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "μ±1.96σ范围内面积为0.95，曲线左右对称，故单侧μ到μ+1.96σ的面积为0.95/2＝0.475。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 9,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 9
+ },
+ {
+  "id": "bio-010",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "下列关于医学参考值范围描述中不正确的是",
+  "options": {
+   "A": "习惯确定只包含95%或99%的正常人的界值",
+   "B": "根据专业知识确定取单侧界限或双侧界限",
+   "C": "排除了有关疾病等因素对所研究指标有影响的正常人的解剖、生理、生化等数据的波动范围",
+   "D": "没有任何疾病的人的解剖、生理、生化等数据的波动范围"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "参考值范围来自“正常人”（排除相关疾病及影响因素者）的实测数据，是多数正常人所在的波动范围，并非“没有任何疾病的人”的绝对标准，也不等同于诊断界值。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 10,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 10
+ },
+ {
+  "id": "bio-011",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "为了了解某地20—29岁健康女性血红蛋白的正常值范围，现随机调查了该地2000名20—29岁的健康女性，并对其血红蛋白进行测量，请问本次调查的总体是",
+  "options": {
+   "A": "抽取的这2000名20—29岁的健康女性的血红蛋白测量值",
+   "B": "抽取的这2000名20—29岁的健康女性",
+   "C": "该地所有20—29岁的健康女性的血红蛋白测量值",
+   "D": "该地所有20—29岁的健康女性"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "总体是同质观察单位某项变量值的集合。研究指标是血红蛋白，总体即该地全部20—29岁健康女性的血红蛋白测量值，2000名只是样本。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 11,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 11
+ },
+ {
+  "id": "bio-012",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "均数和标准差的说法正确的是",
+  "options": {
+   "A": "标准差会是负数，均数不会",
+   "B": "均数会是负数，标准差不会",
+   "C": "两者都不会是负数",
+   "D": "两者都会是负数"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "均数随变量取值可正可负；标准差由离均差平方和平均后开方得到，恒为非负值。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 12,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 12
+ },
+ {
+  "id": "bio-013",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "下列哪种方法可以降低抽样误差？",
+  "options": {
+   "A": "增大个体变异",
+   "B": "严格遵循随机抽样原则",
+   "C": "设立对照",
+   "D": "增加样本量"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "抽样误差的大小取决于个体变异与样本量：增大样本量可使标准误减小；增大个体变异反而加大误差，随机抽样与设立对照主要用于控制偏倚。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 13,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 13
+ },
+ {
+  "id": "bio-014",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "正常人平均脉搏为72次/分，而测定其中100人的平均脉搏为78次/分，这两者之差称为",
+  "options": {
+   "A": "随机测量误差",
+   "B": "系统误差",
+   "C": "个体差异",
+   "D": "抽样误差"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "样本均数78与总体均数72之差由随机抽样造成，属抽样误差，其大小可用均数的标准误衡量。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 14,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 14
+ },
+ {
+  "id": "bio-015",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "抽样误差指的是",
+  "options": {
+   "A": "由某些固定的因素引起的误差",
+   "B": "样本量不够引起的误差",
+   "C": "样本统计量与总体参数间的误差",
+   "D": "由不可预知的偶然因素引起的误差"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "抽样误差指抽样引起的样本统计量与总体参数之间的差异，属随机误差，不可避免，但可估计并加以控制。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 15,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 15
+ },
+ {
+  "id": "bio-016",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "抽样误差产生的原因是",
+  "options": {
+   "A": "样本不是随机抽样",
+   "B": "测量不准确",
+   "C": "资料不是正态分布",
+   "D": "个体差异及随机抽样"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "个体间存在变异，又只抽取部分个体观察，样本统计量才会不同于总体参数；两者缺一都不会产生抽样误差。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 16,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 16
+ },
+ {
+  "id": "bio-017",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "为了解某市新生儿出生体重的情况，随机抽取该市区100名新生儿，其平均出生体重为3100g，标准差为500g，那么用算式3100±1.96×50（g）计算得到的区间，可以解释为",
+  "options": {
+   "A": "该范围包含该市新生儿平均出生体重，可信度为95%",
+   "B": "该市95%的新生儿出生体重在此范围内",
+   "C": "该市新生儿出生体重在此范围内的可能性为95%",
+   "D": "该范围有95%的可能性包含了该市新生儿的平均出生体重"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "式中50g为标准误（500/√100），所求为总体均数的95%可信区间，含义是该区间有95%的可能性包含该市新生儿的平均出生体重。B、C把可信区间误当作95%个体观察值所在的范围。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 17,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 17
+ },
+ {
+  "id": "bio-018",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "甲乙两人分别从随机数字表抽得30个（各取两位数字）随机数字作为两个样本，求得X̄1、s12；X̄2、s22，则理论上有：",
+  "options": {
+   "A": "X̄1＝X̄2，s12＝s22",
+   "B": "作两样本均数的t检验，必然得出无差别的结论",
+   "C": "作两方差齐性的F检验，必然方差齐",
+   "D": "分别由甲、乙两样本求出的总体均数的95%可信区间，很可能重叠"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "两样本来自同一总体，均数与方差不会恰好相等，t检验、F检验也不必然得出无差别或方差齐的结论；但两样本均数都围绕同一总体均数波动，其95%可信区间很可能重叠。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 18,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 18
+ },
+ {
+  "id": "bio-019",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "可信度由95%提高到99%，相应总体参数之可信区间的",
+  "options": {
+   "A": "准确度下降，而精确度提高",
+   "B": "准确度提高，精确度也提高",
+   "C": "准确度下降，精确度也下降",
+   "D": "准确度提高，而精确度下降"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "可信度提高时界值增大（t0.01/2＞t0.05/2），区间变宽：包含总体参数的概率（准确度）提高，而区间变宽使精确度下降。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 19,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 19
+ },
+ {
+  "id": "bio-020",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "假设检验的目的是",
+  "options": {
+   "A": "检验样本统计量是否不同",
+   "B": "检验样本统计量与总体参数是否不同",
+   "C": "检验总体参数是否不同",
+   "D": "检验样本的P值是否为小概率"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "假设检验是用样本信息推断总体，回答总体参数（总体均数、总体率等）之间是否有差别，结论不针对样本统计量本身。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 20,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 20
+ },
+ {
+  "id": "bio-021",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "如果正常人某个指标服从对数正态分布，设求得的中位数为X2，求得的95%正常值范围的下限和上限为X1和X3，则：",
+  "options": {
+   "A": "X2＝(X1+X3)/2",
+   "B": "X2＝√(X1·X3)",
+   "C": "X2＝(lg-1X1+lg-1X3)/2",
+   "D": "X2＝(X1·X3)/2"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "对数正态分布资料取对数后呈对称分布，中位数（即几何均数）位于下限与上限的几何中心，故X2＝√(X1·X3)。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 21,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 21
+ },
+ {
+  "id": "bio-022",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "独立两样本均数的t检验时，查t界值表的自由度为",
+  "options": {
+   "A": "n1+n2-2",
+   "B": "1",
+   "C": "n-1",
+   "D": "(r-1)(c-1)"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "两独立样本t检验用合并方差估计总体方差，自由度ν＝n1+n2-2；n-1用于配对t检验，(r-1)(c-1)用于行×列表χ2检验。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 22,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 22
+ },
+ {
+  "id": "bio-023",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "对两样本均数比较的假设检验，若t＞t0.05/2,ν，则可认为",
+  "options": {
+   "A": "两样本均数相等",
+   "B": "两总体均数相等",
+   "C": "两样本均数不等",
+   "D": "两总体均数不等"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "t＞t0.05/2,ν即P＜0.05，拒绝H0（两总体均数相等），可认为两总体均数不等。假设检验的结论只能针对总体，不能针对样本。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 23,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 23
+ },
+ {
+  "id": "bio-024",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "以下关于可信区间，正确的是",
+  "options": {
+   "A": "可信区间是包含未知总体参数的一个范围",
+   "B": "可信区间包含可信区间上下限两个值",
+   "C": "可信区间的确切含义是指由样本计算出的可信区间包含了总体参数，其可信度为1-α",
+   "D": "可信区间的确切含义是指总体参数落在该区间的可能性为1-α"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "总体参数是固定的未知常数而非随机变量，故不能说“参数落在此区间的概率为1-α”；确切含义是重复抽样所得区间中约有(1-α)包含总体参数。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 24,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 24
+ },
+ {
+  "id": "bio-025",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "关于假设检验，下面哪一项说法是正确的",
+  "options": {
+   "A": "采用配对t检验还是两样本t检验是由实验设计方案决定的",
+   "B": "检验水准α只能取0.05",
+   "C": "若P＞α，则接受H0犯错误的可能性很小",
+   "D": "单侧检验优于双侧检验"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "配对设计与成组设计对应不同的t检验；α可按研究需要取0.05、0.01等；P＞α只是“不拒绝H0”，不能说明接受H0犯错的可能性很小；单、双侧由专业知识决定，无优劣之分。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 25,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 25
+ },
+ {
+  "id": "bio-026",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "在样本均数与总体均数差别比较的假设检验中，p＜α，结果拒绝H0，接受H1，原因是",
+  "options": {
+   "A": "H0假设成立的可能性小于α",
+   "B": "H1假设成立的可能性大于1-α",
+   "C": "从H0成立的总体中抽样得到现有样本或差别更大的样本的可能性小于α",
+   "D": "H0成立的可能性小于α且H1成立的可能性大于1-α"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "P值是在H0成立的前提下，得到当前样本或更极端样本的概率。P＜α说明这种极端情况出现的可能性很小，依据“小概率事件在一次抽样中不易发生”而拒绝H0。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 26,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 26
+ },
+ {
+  "id": "bio-027",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "两个样本均值比较，经t检验，差异有显著性，P越小，说明",
+  "options": {
+   "A": "两样本均数差别越大",
+   "B": "越有理由认为两样本均数不同",
+   "C": "越有理由认为两总体均数不同",
+   "D": "两总体差别越大"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "P越小，拒绝H0的证据越强，越有理由认为两总体均数不同；P值大小与差别大小并无对应关系，也不能对样本下结论。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 27,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 27
+ },
+ {
+  "id": "bio-028",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "在两样本均数比较的t检验中，关于P值、α值及两者间关系的说法正确的是",
+  "options": {
+   "A": "α值是研究者指定的",
+   "B": "两者意义相同，数值不同",
+   "C": "P值是研究者指定的",
+   "D": "两者意义相同，数值相同"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "α是研究者事先规定的检验水准（允许犯第一类错误的概率上限），P是由样本数据算得的小概率；二者意义不同，数值一般也不相等。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 28,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 28
+ },
+ {
+  "id": "bio-029",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "用大剂量维生素E治疗产妇产后缺乳，以安慰剂为对照。治疗组：有效12例，无效6例；安慰剂组：有效3例，无效9例。欲考察维生素E是否有效，应选择",
+  "options": {
+   "A": "配对卡方检验",
+   "B": "校正卡方检验",
+   "C": "卡方检验",
+   "D": "确切概率法"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "两组为成组设计的两独立样本率比较，总例数n＝30＜40，四格表资料应采用Fisher确切概率法；校正χ2检验用于n≥40但存在1≤T＜5的情形。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 29,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 29
+ },
+ {
+  "id": "bio-030",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "计算乙肝疫苗接种后血清学检查的阳转率，分子为",
+  "options": {
+   "A": "乙肝患者人数",
+   "B": "平均人口数",
+   "C": "乙肝疫苗接种人数",
+   "D": "乙肝疫苗接种后的阳转人数"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "阳转率＝接种后血清学阳转人数／接种人数×100%，分子为阳转人数，分母为接种人数。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 30,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 30
+ },
+ {
+  "id": "bio-031",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "某医师治疗了两例视网膜炎患者，1例有效，下列哪项说法是不合适的",
+  "options": {
+   "A": "有效率为50%",
+   "B": "最好用绝对数表示",
+   "C": "必须用率表示时，应同时给出其可信区间",
+   "D": "分母太小，用相对数不可靠"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "观察例数仅2例，分母过小，率极不稳定，直接报告“有效率50%”会夸大结论；宜用绝对数表述，必须用率时应同时给出可信区间。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 31,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 31
+ },
+ {
+  "id": "bio-032",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "行×列表χ2检验时，以下正确的是",
+  "options": {
+   "A": "不宜有实际数小于5",
+   "B": "不宜有理论数小于5",
+   "C": "不宜有理论数小于5或小于1",
+   "D": "不宜有1/5以上的理论数小于5或有一格理论数小于1"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "行×列表χ2检验要求理论数不宜过小：1/5以上格子T＜5或任一格T＜1时，需合并类别、删去行（列）或改用确切概率法。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 32,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 32
+ },
+ {
+  "id": "bio-033",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "配对比较的秩和检验的基本思想是，如果H0成立，则",
+  "options": {
+   "A": "各理论秩和等于N(N+1)/4，其中N为总例数",
+   "B": "各理论秩和等于N(N+1)/2，其中N为总例数",
+   "C": "各实际秩和应当等于其理论秩和",
+   "D": "各实际秩和应当与其理论秩和相差不大"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "H0成立（差值总体中位数为0）时，正、负秩和应接近相等，各实际秩和与其理论秩和相差不大，差别仅由随机误差造成，据此判断差值是否来自中位数为0的总体。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 33,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 33
+ },
+ {
+  "id": "bio-034",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "分别用X1和X2代表某配对设计资料的两个变量，若需进行秩和检验，则应",
+  "options": {
+   "A": "把X1和X2混合从小到大编秩",
+   "B": "把X1和X2混合按绝对值从小到大编秩",
+   "C": "把X1和X2的差数（不等于0）按绝对值从小到大编秩",
+   "D": "分别按X1和X2从小到大编秩"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "配对设计的符号秩和检验针对配对差值：先求d＝X1－X2，剔除d＝0者，再按|d|从小到大编秩，并按差值正负冠以符号。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 34,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 34
+ },
+ {
+  "id": "bio-035",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "四个样本率作比较，χ2＞χ20.01(3)，可认为",
+  "options": {
+   "A": "各总体率不同或不全相同",
+   "B": "各总体率均不相同",
+   "C": "各样本率均不同",
+   "D": "各样本率不同或不全相同"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "χ2检验的结论针对总体：拒绝H0只说明各总体率不等或不全相同，不能说明两两之间均不同（需进一步作多重比较），也不能针对样本率下结论。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 35,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 35
+ },
+ {
+  "id": "bio-036",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "秩和检验的适用条件中，以下不适用的是",
+  "options": {
+   "A": "等级资料",
+   "B": "数值分布极度偏态的定量资料",
+   "C": "兼有等级和定量性质的资料",
+   "D": "无序多分类资料"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "无序多分类资料只能按类别清点频数，用χ2检验；秩和检验适用于有顺序信息的等级资料或分布明显偏态的定量资料。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 36,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 36
+ },
+ {
+  "id": "bio-037",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "对两个相关的变量X、Y拟合了回归直线，评价拟合优劣的标准之一是",
+  "options": {
+   "A": "剩余标准差sy·x越大越好",
+   "B": "剩余标准差sy·x越小越好",
+   "C": "相关系数r越趋近于0越好",
+   "D": "回归直线的斜率越大越好"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "剩余标准差反映各观察值偏离回归直线的平均程度，越小说明回归方程对资料的拟合越好；r越趋近0表示无直线相关，斜率大小与拟合优劣无关。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 37,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 37
+ },
+ {
+  "id": "bio-038",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "关于相关与回归的说法，正确的是",
+  "options": {
+   "A": "对相关系数的进行检验的p值越小，说明回归系数越大",
+   "B": "回归系数越大，相关系数也越大",
+   "C": "对相关系数的进行检验的p值越小，对回归系数进行检验的p值也越小",
+   "D": "相关系数的绝对值越大，回归系数的绝对值也越大"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "对同一资料，相关系数与回归系数的假设检验完全等价，两者P值相同；而r与b的大小受量纲和变异程度影响，不能相互推定。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 38,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 38
+ },
+ {
+  "id": "bio-039",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "直线相关与回归分析中，下列描述不正确的是",
+  "options": {
+   "A": "r值的范围在[-1，+1]之间",
+   "B": "已知r来自ρ≠0的总体，则r＞0表示正相关，r＜0表示负相关",
+   "C": "已知Y和X相关，则必可计算其直线回归方程",
+   "D": "回归描述两变量的依存关系，相关描述其相互关系"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "相关只反映两变量数量上的伴随关系，若实际为曲线关系则不能拟合直线回归方程；回归分析还要求两变量间存在依存关系，故“必可计算”不成立。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 39,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 39
+ },
+ {
+  "id": "bio-040",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "适合分析糖尿病人的血糖水平与胰岛素水平之间关系的方法是",
+  "options": {
+   "A": "配对比较的t检验",
+   "B": "成组比较的t检验",
+   "C": "相关分析或回归分析",
+   "D": "χ2检验"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "血糖与胰岛素均为定量变量，研究两者的相互关系与依赖关系，应采用直线相关或回归分析。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 40,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 40
+ },
+ {
+  "id": "bio-041",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "实验设计的基本原则是",
+  "options": {
+   "A": "对照、重复、随机",
+   "B": "随机、重复、均衡",
+   "C": "随机、对照、齐同",
+   "D": "对照、随机、均衡"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "实验设计的三原则为对照、重复、随机化；均衡与齐同是随机化和对照所要达到的效果，不属于独立原则。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 41,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 41
+ },
+ {
+  "id": "bio-042",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "关于试验设计中的样本含量问题，以下说法最合理的是",
+  "options": {
+   "A": "样本含量越少越好",
+   "B": "样本含量越大越好",
+   "C": "可以通过减小变量的标准差来降低样本含量",
+   "D": "在其他条件不变时，要提高假设检验的把握度，可通过增加样本量来实现"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "样本量应事先估计：过小则把握度不足，过大则浪费资源并可能把微小差别判为显著；其他条件不变时，增加样本量可减小标准误、提高检验效能。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 42,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 42
+ },
+ {
+  "id": "bio-043",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "研究设计中，“重复”的作用之一是",
+  "options": {
+   "A": "避免过大的抽样误差",
+   "B": "使各组的离散程度减小",
+   "C": "避免估计参数时的偏倚",
+   "D": "增强各组间的可比性"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "重复即保证足够的样本例数，可降低抽样误差、使均数趋于稳定，提高估计精度和检验效能；增强可比性主要依靠随机化与对照。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 43,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 43
+ },
+ {
+  "id": "bio-044",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "实验研究中，设立对照可以",
+  "options": {
+   "A": "排除抽样误差对分析的干扰",
+   "B": "减少第二类错误",
+   "C": "减少第一类错误",
+   "D": "排除非实验因素对分析的干扰"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "对照的作用是使各组在非处理因素上尽量均衡，从而排除非实验因素（混杂因素）对结果的干扰，突出处理因素的效应。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 44,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 44
+ },
+ {
+  "id": "bio-045",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "对于二项分布X～B(n,π)，其对应的样本率p近似正态分布的条件是",
+  "options": {
+   "A": "nπ＞5",
+   "B": "n(1-π)＞5",
+   "C": "nπ＞5或n(1-π)＞5",
+   "D": "nπ＞5且n(1-π)＞5"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "样本率p近似服从正态分布要求np和n(1-p)均大于5，两者须同时满足（“且”而非“或”），否则分布明显偏斜，不宜用正态近似。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 45,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 45
+ },
+ {
+  "id": "bio-046",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "生存分析中关于“终止事件”（或“死亡事件”）的叙述，正确的是",
+  "options": {
+   "A": "泛指处理措施失败或是失效的特征事件",
+   "B": "特指引起生物体死亡的事件",
+   "C": "一般是研究者资料分析阶段确定的",
+   "D": "导致观察对象意外死亡的事件"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "生存分析中的“死亡”是广义的终点事件，指出现了研究者关心的失效特征（死亡、复发、痊愈、设备故障等），须在研究设计阶段预先明确规定。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 46,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 46
+ },
+ {
+  "id": "bio-047",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "下列选项中不属于生存资料分析方法是",
+  "options": {
+   "A": "Kaplan-Meier法",
+   "B": "寿命表法",
+   "C": "Log-rank检验",
+   "D": "t检验"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "生存资料含删失数据、分布多非正态，常用Kaplan-Meier法、寿命表法估计生存率，用Log-rank检验比较生存曲线；t检验不适用于此类资料。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 47,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 47
+ },
+ {
+  "id": "bio-048",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "随机变量X服从参数为λ的Poisson分布，其方差为σ2，则Poisson分布近似正态分布的条件为",
+  "options": {
+   "A": "π接近0或1",
+   "B": "μ较小",
+   "C": "π接近0.5",
+   "D": "σ2≥20"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "Poisson分布的均数与方差均为λ，当λ＝σ2≥20时分布趋于对称，可用正态近似处理；λ较小时分布右偏，不宜近似。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 48,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 48
+ },
+ {
+  "id": "bio-049",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "在双正态变量的相关与回归分析中",
+  "options": {
+   "A": "|r|值愈大则|b|愈大",
+   "B": "|r|值愈大则|b|愈小",
+   "C": "|r|值愈大所描绘散点愈靠近回归线",
+   "D": "|r|值愈大所描绘散点愈远离回归线"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "|r|越大，散点越集中于回归直线附近，相关越密切；回归系数b＝r·sy/sx，其大小还与两变量的标准差有关，不能由|r|单独推断。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 49,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 49
+ },
+ {
+  "id": "bio-050",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "t分布和标准正态分布比较：",
+  "options": {
+   "A": "中心位置左移",
+   "B": "中心位置右移",
+   "C": "分布曲线尖峭",
+   "D": "分布曲线平坦一些"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "t分布以0为中心、左右对称，中心位置与标准正态分布相同；但峰值较低、尾部较厚，曲线更平坦，自由度越小越明显，ν→∞时趋近标准正态分布。",
+  "topic": "选择题",
+  "tags": [
+   "选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 50,
+   "section": "选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 50
+ },
+ {
+  "id": "bio-051",
+  "bank": "biostat",
+  "type": "judge",
+  "stem": "统计工作中整理资料是最关键最重要的一步。",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "explanation": "统计工作的关键是统计设计，它决定资料的收集方式、分析内容和质量控制；整理资料只是整个研究过程中的中间环节。",
+  "topic": "判断题",
+  "tags": [
+   "判断题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 51,
+   "section": "判断题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 51
+ },
+ {
+  "id": "bio-052",
+  "bank": "biostat",
+  "type": "judge",
+  "stem": "只要某人的某项指标值超过其参考值范围，就可以判断这个人一定有病。",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "explanation": "参考值范围只覆盖95%（或99%）的正常人，正常人也有5%（或1%）的概率超出该范围；超出者未必有病，落在范围内也不能排除疾病，应结合临床判断。",
+  "topic": "判断题",
+  "tags": [
+   "判断题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 52,
+   "section": "判断题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 52
+ },
+ {
+  "id": "bio-053",
+  "bank": "biostat",
+  "type": "judge",
+  "stem": "t分布曲线的形态与自由度大小有关。",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "T"
+  ],
+  "explanation": "t分布是一簇曲线，自由度越小曲线越低平、尾部越厚；自由度增大时逐渐接近标准正态分布，故形态与自由度有关。",
+  "topic": "判断题",
+  "tags": [
+   "判断题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 53,
+   "section": "判断题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 53
+ },
+ {
+  "id": "bio-054",
+  "bank": "biostat",
+  "type": "judge",
+  "stem": "测定60名正常成年女性血小板数所得资料只能是计量资料。",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "explanation": "血小板数为计量资料，但若按“偏低、正常、偏高”等分组记录和整理，即可作为等级资料分析，故“只能是”不成立。",
+  "topic": "判断题",
+  "tags": [
+   "判断题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 54,
+   "section": "判断题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 54
+ },
+ {
+  "id": "bio-055",
+  "bank": "biostat",
+  "type": "judge",
+  "stem": "中位生存时间就是生存时间的中位数。",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "T"
+  ],
+  "explanation": "中位生存时间即生存时间的中位数，表示恰有50%的观察对象仍未发生终点事件的时间，常用Kaplan-Meier法估计。",
+  "topic": "判断题",
+  "tags": [
+   "判断题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 55,
+   "section": "判断题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 55
+ },
+ {
+  "id": "bio-056",
+  "bank": "biostat",
+  "type": "judge",
+  "stem": "标准误可用来衡量观察值与样本均数间的差异大小。",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "explanation": "衡量观察值与样本均数间差异大小的是标准差；标准误反映的是样本均数之间的离散程度，即抽样误差的大小。",
+  "topic": "判断题",
+  "tags": [
+   "判断题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 56,
+   "section": "判断题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 56
+ },
+ {
+  "id": "bio-057",
+  "bank": "biostat",
+  "type": "judge",
+  "stem": "CV小，表示用该样本均数估计总体均数的可靠性大。",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "explanation": "CV（变异系数）反映资料的相对变异程度，CV小只说明变异相对较小；均数估计总体均数的可靠性由标准误或可信区间的宽度衡量。",
+  "topic": "判断题",
+  "tags": [
+   "判断题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 57,
+   "section": "判断题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 57
+ },
+ {
+  "id": "bio-058",
+  "bank": "biostat",
+  "type": "judge",
+  "stem": "在均数为m标准差为s的正态总体中随机抽样，(m-1.96s，m+1.96s)的概率为5%。",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "explanation": "正态曲线下μ±1.96σ包含95%的观察值，落在此范围外的概率才是5%，题中把两个概率颠倒了。",
+  "topic": "判断题",
+  "tags": [
+   "判断题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 58,
+   "section": "判断题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 58
+ },
+ {
+  "id": "bio-059",
+  "bank": "biostat",
+  "type": "judge",
+  "stem": "设p1来自π1总体，p2来自π2总体，若p1＝p2，则必有π1＝π2。",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "explanation": "样本率受抽样误差影响，两个样本率相等并不等于两个总体率相等；反之，总体率相同也可能抽得不同的样本率。",
+  "topic": "判断题",
+  "tags": [
+   "判断题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 59,
+   "section": "判断题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 59
+ },
+ {
+  "id": "bio-060",
+  "bank": "biostat",
+  "type": "judge",
+  "stem": "二项分布的均数等于方差。",
+  "options": {
+   "T": "正确",
+   "F": "错误"
+  },
+  "answer": [
+   "F"
+  ],
+  "explanation": "二项分布的均数为nπ、方差为nπ(1-π)，二者仅在π＝0.5时相等（此时方差最大），一般情况下方差不等于均数。",
+  "topic": "判断题",
+  "tags": [
+   "判断题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 60,
+   "section": "判断题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 60
+ },
+ {
+  "id": "bio-061",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "【共用背景】某医生研究青木香治疗高血压的效果，测得10名病人治疗前后的舒张压（mmHg）：治疗前/治疗后依次为110/90、146/120、110/96、113/110、115/116、90/93、109/73、129/103、133/101、110/90。检验统计量t=3.99，α=0.05的界值为2.262。\n此资料类型为",
+  "options": {
+   "A": "定量资料",
+   "B": "无序分类资料",
+   "C": "等级资料",
+   "D": "开口资料"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "舒张压为测量所得的数值，有度量衡单位，可作加减运算，属定量资料（计量资料）。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 61,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 61
+ },
+ {
+  "id": "bio-062",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "此资料设计类型为",
+  "options": {
+   "A": "完全随机设计",
+   "B": "配对设计",
+   "C": "随机双盲对照设计",
+   "D": "区组设计"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "同一批病人在治疗前、后各测量一次，两个变量来自同一观察单位，属自身对照的配对设计。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 62,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 62
+ },
+ {
+  "id": "bio-063",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "该资料应选择统计分析方法：",
+  "options": {
+   "A": "成组t检验",
+   "B": "配对t检验",
+   "C": "卡方检验",
+   "D": "配对四格表检验"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "配对设计的定量资料，差值近似正态时用配对t检验，检验差值总体均数是否为0，即治疗前后舒张压有无变化。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 63,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 63
+ },
+ {
+  "id": "bio-064",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "该资料分析的备择假设检验为：",
+  "options": {
+   "A": "H0：两样本差值均数为零",
+   "B": "H1：两样本差值均数不为零",
+   "C": "H0：两总体差值均数为零",
+   "D": "H1：两总体差值均数不为零"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "配对t检验的备择假设针对总体：H1：μd≠0，即治疗前后舒张压差值的总体均数不为零；A、C表述的是原假设，B针对样本，不能作为假设。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 64,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 64
+ },
+ {
+  "id": "bio-065",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "若检验水准为0.05，该资料分析的结论应判断为：",
+  "options": {
+   "A": "P<0.05，差异有统计学意义，可以认为该药治疗高血压有效。",
+   "B": "P<0.05，差异有统计学意义，确定该药治疗高血压有效。",
+   "C": "P>0.05，差异无统计学意义，还不能确定该药治疗高血压有效。",
+   "D": "P>0.05，差异无统计学意义，治疗前后的舒张压两总体均数有差别。"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "t＝3.99＞2.262，P＜0.05，拒绝H0，差异有统计学意义，可认为青木香方能降低舒张压、治疗高血压有效；但统计结论只能说“可以认为”，不能“确定”，也不存在P＞0.05的推断前提。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 65,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 65
+ },
+ {
+  "id": "bio-066",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "【共用背景】某医院治疗乳腺癌患者：单纯手术治疗组观察84例，存活57例；联合治疗组47例，存活39例。问两组存活率有无差别？\n此资料类型为",
+  "options": {
+   "A": "定量资料",
+   "B": "无序分类资料",
+   "C": "等级资料",
+   "D": "开口资料"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "按疗法分组、按结局（存活／死亡）清点例数，所得的是计数资料，属无序分类资料。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 66,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 66
+ },
+ {
+  "id": "bio-067",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "此资料设计类型为",
+  "options": {
+   "A": "完全随机设计",
+   "B": "配对设计",
+   "C": "随机双盲对照设计",
+   "D": "区组设计"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "两组病人相互独立、分别接受不同疗法后比较结局，属完全随机设计的成组比较，不是同一对象的前后配对。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 67,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 67
+ },
+ {
+  "id": "bio-068",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "该资料应选择统计分析方法：",
+  "options": {
+   "A": "成组t检验",
+   "B": "配对t检验",
+   "C": "四格表卡方检验",
+   "D": "配对四格表卡方检验"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "两独立样本率的比较，总例数n＝131＞40且各格理论数均＞5，应采用四格表χ2检验。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 68,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 68
+ },
+ {
+  "id": "bio-069",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "该资料分析的备择假设检验为：",
+  "options": {
+   "A": "H0：两样本率相等",
+   "B": "H1：两样本率不相等",
+   "C": "H0：两总体率相等",
+   "D": "H1：两总体率不相等"
+  },
+  "answer": [
+   "D"
+  ],
+  "explanation": "H1针对总体率：π1≠π2，即两种疗法的总体存活率不等；A、C属原假设，B针对样本率，不能作为假设。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 69,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 69
+ },
+ {
+  "id": "bio-070",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "若检验水准为0.05，该资料分析的结论应判断为：",
+  "options": {
+   "A": "P<0.05，差异有统计学意义，可以确定两总体率有差别",
+   "B": "P<0.05，差异有统计学意义，两总体率无差别",
+   "C": "P>0.05，差异无统计学意义，还不能确定两总体率有差别",
+   "D": "P>0.05，差异无统计学意义，两总体率有差别"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "χ2＝(57×8－27×39)2×131/(84×47×96×35)≈3.52＜3.84，P＞0.05，不拒绝H0，尚不能认为联合治疗与单纯手术的总体存活率有差别。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 70,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 70
+ },
+ {
+  "id": "bio-071",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "【共用背景】为研究雌激素对子宫发育的作用，将12只未成年大白鼠按种系相同、体重相近分为4个区组，每组3只，随机注射0.2、0.4、0.8μg/100g三种剂量雌激素，一段时间后取子宫称重（mg）。表2.1子宫重量：甲106/116/145，乙42/68/115，丙70/111/133，丁42/63/87（依次为0.2/0.4/0.8剂量）。表2.2方差分析：总变异SS=13075、ν=11；处理组SS=6074、ν=2、MS=3037、F=33.6、P<0.05；区组SS=6458、ν=3、MS=2153、F=23.8、P<0.05；误差SS=543、ν=6、MS=90.5。\n该资料的数据类型是什么？采用什么统计设计？",
+  "options": {
+   "A": "数值资料，完全随机设计",
+   "B": "数值资料，配对设计",
+   "C": "数值资料，区组设计",
+   "D": "分类资料，区组设计"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "子宫重量为称量所得的数值，属定量（数值）资料；按种系相同、体重相近划分4个区组，每个区组内随机安排3种剂量，属随机区组设计。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 71,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 71
+ },
+ {
+  "id": "bio-072",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "比较三个剂量组之间大白鼠子宫质量的差异有无统计学意义，如何建立备择假设？",
+  "options": {
+   "A": "μ1≠μ2≠μ3",
+   "B": "μ1、μ2、μ3不等或不全相等",
+   "C": "μ甲≠μ乙≠μ丙≠μ丁",
+   "D": "μ甲、μ乙、μ丙、μ丁不等或不全相等"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "方差分析的备择假设为各处理组总体均数不等或不全相等，须用“不等或不全相等”表述；C、D把区组因素当成了处理因素，比较对象错误。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 72,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 72
+ },
+ {
+  "id": "bio-073",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "根据表2.2方差分析结果，处理组的P值是多少，如何下结论？（已知α=0.05时的界值为5.15）",
+  "options": {
+   "A": "P>0.05，不拒绝H0，差异无统计学意义，不能认为三个剂量组间大白鼠子宫质量有差异。",
+   "B": "P>0.05，接受H0，差异无统计学意义，三个剂量组间大白鼠子宫质量相等。",
+   "C": "P<0.05，拒绝H0，接受H1，差异有统计学意义，三个剂量组间大白鼠子宫质量不等或不全相等。",
+   "D": "P<0.05，拒绝H0，接受H1，差异有统计学意义，三个剂量组间大白鼠子宫质量都不相等。"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "F处理＝MS处理/MS误差＝3037/(543/6)＝33.6＞5.15，P＜0.05，拒绝H0，可认为三个剂量组的子宫重量不等或不全相等；但不能据此说各组两两之间都不相等。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 73,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 73
+ },
+ {
+  "id": "bio-074",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "根据上面的方差分析表，区组的P值是多少，如何下结论？（已知α=0.05时的界值为4.76）",
+  "options": {
+   "A": "P>0.05，不拒绝H0，差异无统计学意义，不能认为区组间大白鼠子宫质量有差异。",
+   "B": "P>0.05，接受H0，差异有统计学意义，三个剂量组间大白鼠子宫质量都不相等。",
+   "C": "P<0.05，拒绝H0，接受H1，差异有统计学意义，区组间大白鼠子宫质量有差异。",
+   "D": "P<0.05，拒绝H0，接受H1，差异有统计学意义，区组间大白鼠子宫质量不等或不全相等。"
+  },
+  "answer": [
+   "C"
+  ],
+  "explanation": "F区组＝MS区组/MS误差＝2153/90.5≈23.8＞4.76，P＜0.05，说明不同种系（区组）间子宫重量有差别，区组划分有效，可提高处理组比较的检验效能。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 74,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 74
+ },
+ {
+  "id": "bio-075",
+  "bank": "biostat",
+  "type": "single",
+  "stem": "如果处理组数为2，本题方差分析和t检验的关系是",
+  "options": {
+   "A": "和成组t检验等价，F=t2",
+   "B": "和配对t检验等价，F=t2",
+   "C": "和配对t检验等价，t=F2",
+   "D": "和t检验无关"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "随机区组设计且只有2个处理组时，方差分析等价于配对t检验，且F＝t2；只有在完全随机设计比较两组时，才与成组t检验等价。",
+  "topic": "分析型选择题",
+  "tags": [
+   "分析型选择题"
+  ],
+  "source": {
+   "file": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx",
+   "no": 75,
+   "section": "分析型选择题"
+  },
+  "quality": {
+   "ocr": false,
+   "reviewed": true,
+   "needs_review": false,
+   "incomplete": false,
+   "filled": true,
+   "fill_basis": "原卷自带答案与解析，逐题转写，答案字母未改动（判断题A正确/B错误转为T/F）"
+  },
+  "version": 2,
+  "no": 75
  }
 ];
