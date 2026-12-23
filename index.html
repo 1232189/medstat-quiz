@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = 'cfc2eb86';
+  var LOCAL = '77c230a1';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -118,6 +118,8 @@ h1{font-family:var(--display);font-size:clamp(36px,7vw,60px);line-height:1.14;le
 .speak{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin-left:10px;vertical-align:middle;border:1px solid var(--line);border-radius:50%;background:var(--sheet);color:var(--ink);cursor:pointer;padding:0;flex:none}
 .speak:hover{background:var(--ink);color:#fff}
 .speak.playing{background:var(--ink);color:#fff}
+.speak.loading{opacity:.55;animation:speakpulse .8s ease-in-out infinite}
+@keyframes speakpulse{0%,100%{opacity:.45}50%{opacity:.9}}
 .speak:active{transform:scale(.94)}
 .opts{display:flex;flex-direction:column;gap:10px}
 .opt{display:flex;align-items:flex-start;gap:14px;width:100%;padding:15px 17px;border:1px solid var(--line);border-radius:11px;background:var(--sheet);text-align:left;transition:transform .15s,border-color .15s,background .15s}
@@ -648,20 +650,48 @@ function preloadAudio(src){
   if(!src) return;
   try{ var a = getAudio(src); if(a.readyState === 0) a.load(); }catch(e){}
 }
-function playAudio(src, btn){
-  try{
-    var a = getAudio(src);
-    if(_audioEl && _audioEl !== a){ try{ _audioEl.pause(); }catch(e){} }
-    _audioEl = a;
-    try{ a.currentTime = 0; }catch(e){}
-    if(btn){
-      btn.classList.add('playing');
-      a.onended = function(){ btn.classList.remove('playing'); };
-      a.onerror = function(){ btn.classList.remove('playing'); };
+function prefetchAudio(list){
+  // 开考时后台预取整套题音频（文件很小，浏览器自动排队）
+  for(var i=0;i<list.length;i++){
+    var src = list[i] && list[i].audio;
+    if(src && !_audioCache[src]){
+      var a = getAudio(src);
+      try{ a.load(); }catch(e){}
     }
+  }
+}
+function playAudio(src, btn){
+  var a;
+  try{ a = getAudio(src); }catch(e){ return; }
+  if(_audioEl && _audioEl !== a){ try{ _audioEl.pause(); }catch(e){} }
+  _audioEl = a;
+  var clear = function(){ if(btn) btn.classList.remove('playing','loading'); };
+  var start = function(){
+    try{ a.currentTime = 0; }catch(e){}
     var p = a.play();
-    if(p && p.catch){ p.catch(function(){ if(btn) btn.classList.remove('playing'); }); }
-  }catch(e){ if(btn) btn.classList.remove('playing'); }
+    if(p && p.then){
+      p.then(function(){ if(btn) btn.classList.remove('loading'); })
+       .catch(function(){ clear(); });
+    }
+  };
+  if(btn) btn.classList.add('playing');
+  if(a.readyState >= 3){
+    start();
+  } else {
+    // 还没缓冲好：显示加载态，等 canplay 再播，避免点了没声或吞音
+    if(btn) btn.classList.add('loading');
+    var fired = false;
+    var onReady = function(){
+      if(fired) return; fired = true;
+      try{ a.removeEventListener('canplay', onReady); a.removeEventListener('canplaythrough', onReady); }catch(e){}
+      start();
+    };
+    try{ a.addEventListener('canplay', onReady); a.addEventListener('canplaythrough', onReady); }catch(e){}
+    a.onerror = clear;
+    try{ if(a.readyState === 0) a.load(); }catch(e){}
+    setTimeout(onReady, 1500);   // 兜底：1.5 秒后无论如何尝试
+  }
+  a.onended = clear;
 }
 function feedbackHtml(q){
   var ok = isCorrect(q, st.chosen[q.id]);
@@ -824,6 +854,7 @@ function startWith(list, instant, note){
   st.i = 0; st.chosen = {}; st.results = []; st.started = Date.now();
   st.locked = false; st.hint = note || ''; st.view = 'quiz';
   markSeen(st.queue.map(function(q){ return q.id; }));
+  prefetchAudio(st.queue);
   if(instant === true) st.mode = 'instant';
   render();
 }
