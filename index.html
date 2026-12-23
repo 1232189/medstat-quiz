@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = '49366b0c';
+  var LOCAL = 'cfc2eb86';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -634,17 +634,32 @@ function optionHtml(q){
       '<span class="box"></span><span class="otext">'+lead+esc(text)+'</span></button>';
   }).join('');
 }
-var _audioEl = null;
+var _audioEl = null, _audioCache = {};
+function getAudio(src){
+  if(!_audioCache[src]){
+    var a = new Audio();
+    a.preload = 'auto';
+    a.src = src;
+    _audioCache[src] = a;
+  }
+  return _audioCache[src];
+}
+function preloadAudio(src){
+  if(!src) return;
+  try{ var a = getAudio(src); if(a.readyState === 0) a.load(); }catch(e){}
+}
 function playAudio(src, btn){
   try{
-    if(_audioEl){ try{ _audioEl.pause(); }catch(e){} }
-    _audioEl = new Audio(src);
+    var a = getAudio(src);
+    if(_audioEl && _audioEl !== a){ try{ _audioEl.pause(); }catch(e){} }
+    _audioEl = a;
+    try{ a.currentTime = 0; }catch(e){}
     if(btn){
       btn.classList.add('playing');
-      _audioEl.onended = function(){ btn.classList.remove('playing'); };
-      _audioEl.onerror = function(){ btn.classList.remove('playing'); };
+      a.onended = function(){ btn.classList.remove('playing'); };
+      a.onerror = function(){ btn.classList.remove('playing'); };
     }
-    var p = _audioEl.play();
+    var p = a.play();
     if(p && p.catch){ p.catch(function(){ if(btn) btn.classList.remove('playing'); }); }
   }catch(e){ if(btn) btn.classList.remove('playing'); }
 }
@@ -713,6 +728,8 @@ function renderQuiz(){
     var el = document.getElementById('timer');
     if(el) el.textContent = fmt(Date.now()-st.started);
   },1000);
+  preloadAudio(q.audio);
+  if(st.queue[st.i+1]) preloadAudio(st.queue[st.i+1].audio);
   saveSession();
 }
 
