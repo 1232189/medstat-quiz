@@ -74852,7 +74852,7 @@ window.QUIZ_DATA = [
   "id": "en-b-u1-001",
   "bank": "english_basic",
   "type": "single",
-  "stem": "dazzling",
+  "stem": "dazzling /ˈdæzlɪŋ/",
   "options": {
    "A": "导航的",
    "B": "（按法律规定等）必须的，强制的",
@@ -74879,14 +74879,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：dazzling = 眼花缭乱的；炫目的。其余选项：A「导航的」(干扰项)；B「（按法律规定等）必须的，强制的」(干扰项)；C「无用的；不重要的」(干扰项)",
+  "explanation": "正确答案 D：dazzling = 眼花缭乱的；炫目的 /ˈdæzlɪŋ/\n【构词】dazzle v.（使眼花）+ -ing（形容词后缀）→ 令人眼花的\n【其他形式】dazzle v. 使眼花；dazzlingly adv. 耀眼地；dazzled adj. 被眩目的\n【近义词】brilliant, stunning, spectacular\n其余选项：A「导航的」(干扰项)；B「（按法律规定等）必须的，强制的」(干扰项)；C「无用的；不重要的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-002",
   "bank": "english_basic",
   "type": "single",
-  "stem": "array",
+  "stem": "array /əˈreɪ/",
   "options": {
    "A": "大堆；大群；大量",
    "B": "人类学家",
@@ -74913,14 +74913,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：array = 大堆；大群；大量。其余选项：B「人类学家」(干扰项)；C「偶然；侥幸；意外」(干扰项)；D「（相邻两者相似但起首与末尾截然不同的）连续体」(干扰项)",
+  "explanation": "正确答案 A：array = 大堆；大群；大量 /əˈreɪ/\n【构词】源自古法语 areier（排列、整理）→ 排列整齐的一组 → 大堆、阵列\n【其他形式】arrayed adj. 排列好的；array v. 排列、部署\n【近义词】collection, range, assortment\n其余选项：B「人类学家」(干扰项)；C「偶然；侥幸；意外」(干扰项)；D「（相邻两者相似但起首与末尾截然不同的）连续体」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-003",
   "bank": "english_basic",
   "type": "single",
-  "stem": "innumerable",
+  "stem": "innumerable /ɪˈnjuːmərəbl/",
   "options": {
    "A": "基础的；基本的",
    "B": "多得数不清的；很多的",
@@ -74947,14 +74947,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：innumerable = 多得数不清的；很多的。其余选项：A「基础的；基本的」(干扰项)；C「时间的」(干扰项)；D「以实验（或经验）为依据的；经验主义的」(干扰项)",
+  "explanation": "正确答案 B：innumerable = 多得数不清的；很多的 /ɪˈnjuːmərəbl/\n【构词】in-（不）+ numer（数，拉丁语）+ -able（可…的）→ 数不清的\n【其他形式】number n. 数字；numerous adj. 许多的；innumerably adv.\n【近义词】countless, myriad, numberless\n其余选项：A「基础的；基本的」(干扰项)；C「时间的」(干扰项)；D「以实验（或经验）为依据的；经验主义的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-004",
   "bank": "english_basic",
   "type": "single",
-  "stem": "reputed",
+  "stem": "reputed /rɪˈpjuːtɪd/",
   "options": {
    "A": "凹凸不平的；有尖突的；锯齿状的",
    "B": "阳性的",
@@ -74981,14 +74981,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：reputed = 据称的；号称的。其余选项：A「凹凸不平的；有尖突的；锯齿状的」(干扰项)；B「阳性的」(干扰项)；D「阴性的」(干扰项)",
+  "explanation": "正确答案 C：reputed = 据称的；号称的 /rɪˈpjuːtɪd/\n【构词】re-（反复）+ putare（认为，拉丁语）→ 被普遍认为的\n【其他形式】repute n. 名声 v. 认为；reputation n. 名誉；reputedly adv. 据说\n【近义词】supposed, alleged, believed\n其余选项：A「凹凸不平的；有尖突的；锯齿状的」(干扰项)；B「阳性的」(干扰项)；D「阴性的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-005",
   "bank": "english_basic",
   "type": "single",
-  "stem": "controversy",
+  "stem": "controversy /ˈkɒntrəvɜːsi/",
   "options": {
    "A": "大堆；大群；大量",
    "B": "数词；数字",
@@ -75015,14 +75015,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：controversy = 争论；辩论；论战。其余选项：A「大堆；大群；大量」(干扰项)；B「数词；数字」(干扰项)；C「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)",
+  "explanation": "正确答案 D：controversy = 争论；辩论；论战 /ˈkɒntrəvɜːsi/\n【构词】contro-（相反）+ vers（转，拉丁语）+ -y → 各执一词 → 争论\n【其他形式】controversial adj. 有争议的；controversially adv.；controversialist n. 好争论者\n【近义词】dispute, debate, contention\n其余选项：A「大堆；大群；大量」(干扰项)；B「数词；数字」(干扰项)；C「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-006",
   "bank": "english_basic",
   "type": "single",
-  "stem": "anthropologist",
+  "stem": "anthropologist /ˌænθrəˈpɒlədʒɪst/",
   "options": {
    "A": "人类学家",
    "B": "技艺；武艺；功绩",
@@ -75049,14 +75049,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：anthropologist = 人类学家。其余选项：B「技艺；武艺；功绩」(干扰项)；C「知觉；感知」(干扰项)；D「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)",
+  "explanation": "正确答案 A：anthropologist = 人类学家 /ˌænθrəˈpɒlədʒɪst/\n【构词】anthropo-（人类，希腊语 anthropos）+ -logy（学科）+ -ist（人）→ 人类学家\n【其他形式】anthropology n. 人类学；anthropological adj. 人类学的\n【近义词】ethnologist, social scientist\n其余选项：B「技艺；武艺；功绩」(干扰项)；C「知觉；感知」(干扰项)；D「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-007",
   "bank": "english_basic",
   "type": "single",
-  "stem": "empirical",
+  "stem": "empirical /ɪmˈpɪrɪkl/",
   "options": {
    "A": "遍布的；充斥各处的；弥漫的",
    "B": "以实验（或经验）为依据的；经验主义的",
@@ -75083,14 +75083,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：empirical = 以实验（或经验）为依据的；经验主义的。其余选项：A「遍布的；充斥各处的；弥漫的」(干扰项)；C「眼花缭乱的；炫目的」(干扰项)；D「（按法律规定等）必须的，强制的」(干扰项)",
+  "explanation": "正确答案 B：empirical = 以实验（或经验）为依据的；经验主义的 /ɪmˈpɪrɪkl/\n【构词】empeiria（经验，希腊语）+ -ical → 凭经验的、实证的\n【其他形式】empirically adv.；empiricism n. 经验主义；empiricist n. 经验主义者\n【近义词】experiential, observed, practical\n其余选项：A「遍布的；充斥各处的；弥漫的」(干扰项)；C「眼花缭乱的；炫目的」(干扰项)；D「（按法律规定等）必须的，强制的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-008",
   "bank": "english_basic",
   "type": "single",
-  "stem": "reside",
+  "stem": "reside /rɪˈzaɪd/",
   "options": {
    "A": "行进；前往",
    "B": "把（纸张等）变换位置，打乱次序",
@@ -75117,14 +75117,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：reside = 居住；定居。其余选项：A「行进；前往」(干扰项)；B「把（纸张等）变换位置，打乱次序」(干扰项)；D「区别；辨别；区分」(干扰项)",
+  "explanation": "正确答案 C：reside = 居住；定居 /rɪˈzaɪd/\n【构词】re-（向后）+ sedere（坐，拉丁语）→ 坐下不走 → 居住\n【其他形式】residence n. 住所；resident n. 居民；residential adj. 居住的\n【近义词】live, dwell, inhabit\n其余选项：A「行进；前往」(干扰项)；B「把（纸张等）变换位置，打乱次序」(干扰项)；D「区别；辨别；区分」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-009",
   "bank": "english_basic",
   "type": "single",
-  "stem": "Aboriginal",
+  "stem": "Aboriginal /ˌæbəˈrɪdʒənl/",
   "options": {
    "A": "阳性的",
    "B": "（按法律规定等）必须的，强制的",
@@ -75151,14 +75151,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：Aboriginal = 澳大利亚土著的。其余选项：A「阳性的」(干扰项)；B「（按法律规定等）必须的，强制的」(干扰项)；C「多得数不清的；很多的」(干扰项)",
+  "explanation": "正确答案 D：Aboriginal = 澳大利亚土著的 /ˌæbəˈrɪdʒənl/\n【构词】ab-（远离，拉丁语 ab）+ origin（起源）+ -al（形容词后缀）→ 原住地的 → 土著的\n【其他形式】aborigine n. 土著居民；aboriginally adv.\n【近义词】indigenous, native, original\n其余选项：A「阳性的」(干扰项)；B「（按法律规定等）必须的，强制的」(干扰项)；C「多得数不清的；很多的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-010",
   "bank": "english_basic",
   "type": "single",
-  "stem": "cardinal",
+  "stem": "cardinal /ˈkɑːdɪnl/",
   "options": {
    "A": "最重要的；基本的",
    "B": "多得数不清的；很多的",
@@ -75185,14 +75185,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：cardinal = 最重要的；基本的。其余选项：B「多得数不清的；很多的」(干扰项)；C「凹凸不平的；有尖突的；锯齿状的」(干扰项)；D「阳性的」(干扰项)",
+  "explanation": "正确答案 A：cardinal = 最重要的；基本的 /ˈkɑːdɪnl/\n【构词】cardin-（门轴，拉丁语 cardo）+ -al → 如门轴般关键的 → 最重要的\n【其他形式】cardinal n. 红衣主教、基数；cardinally adv.；cardinal number 基数\n【近义词】fundamental, principal, chief\n其余选项：B「多得数不清的；很多的」(干扰项)；C「凹凸不平的；有尖突的；锯齿状的」(干扰项)；D「阳性的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-011",
   "bank": "english_basic",
   "type": "single",
-  "stem": "consequence",
+  "stem": "consequence /ˈkɒnsɪkwəns/",
   "options": {
    "A": "大堆；大群；大量",
    "B": "结果；后果",
@@ -75219,14 +75219,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：consequence = 结果；后果。其余选项：A「大堆；大群；大量」(干扰项)；C「（知识、活动的）领域，范围，范畴」(干扰项)；D「人类学家」(干扰项)",
+  "explanation": "正确答案 B：consequence = 结果；后果 /ˈkɒnsɪkwəns/\n【构词】con-（一起）+ sequi（跟随，拉丁语）+ -ence → 随后而来之事 → 结果\n【其他形式】consequent adj. 随之而来的；consequently adv. 因此；in consequence 结果\n【近义词】result, outcome, effect\n其余选项：A「大堆；大群；大量」(干扰项)；C「（知识、活动的）领域，范围，范畴」(干扰项)；D「人类学家」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-012",
   "bank": "english_basic",
   "type": "single",
-  "stem": "oriented",
+  "stem": "oriented /ˈɔːrientɪd/",
   "options": {
    "A": "阴性的",
    "B": "眼花缭乱的；炫目的",
@@ -75253,14 +75253,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：oriented = 有方向感的。其余选项：A「阴性的」(干扰项)；B「眼花缭乱的；炫目的」(干扰项)；D「遍布的；充斥各处的；弥漫的」(干扰项)",
+  "explanation": "正确答案 C：oriented = 有方向感的 /ˈɔːrientɪd/\n【构词】orient（定向）+ -ed → 有方向感的、以…为导向的\n【其他形式】orient v.；orientation n. 方向、取向；market-oriented adj. 市场导向的\n【近义词】directed, aligned, focused\n其余选项：A「阴性的」(干扰项)；B「眼花缭乱的；炫目的」(干扰项)；D「遍布的；充斥各处的；弥漫的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-013",
   "bank": "english_basic",
   "type": "single",
-  "stem": "navigational",
+  "stem": "navigational /ˌnævɪˈɡeɪʃənl/",
   "options": {
    "A": "多得数不清的；很多的",
    "B": "时间的",
@@ -75287,14 +75287,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：navigational = 导航的。其余选项：A「多得数不清的；很多的」(干扰项)；B「时间的」(干扰项)；C「凹凸不平的；有尖突的；锯齿状的」(干扰项)",
+  "explanation": "正确答案 D：navigational = 导航的 /ˌnævɪˈɡeɪʃənl/\n【构词】navis（船，拉丁语）+ -igare（驱使）→ navigate（航行）+ -ional → 导航的\n【其他形式】navigate v. 导航；navigation n. 航海、导航；navigator n. 航海家\n【近义词】navigating, directional, marine\n其余选项：A「多得数不清的；很多的」(干扰项)；B「时间的」(干扰项)；C「凹凸不平的；有尖突的；锯齿状的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-014",
   "bank": "english_basic",
   "type": "single",
-  "stem": "feat",
+  "stem": "feat /fiːt/",
   "options": {
    "A": "技艺；武艺；功绩",
    "B": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词",
@@ -75321,14 +75321,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：feat = 技艺；武艺；功绩。其余选项：B「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)；C「知觉；感知」(干扰项)；D「方向；目标；定向」(干扰项)",
+  "explanation": "正确答案 A：feat = 技艺；武艺；功绩 /fiːt/\n【构词】源自古法语 fait（所做之事，拉丁语 factum）→ 功绩、技艺\n【其他形式】常与 accomplish/perform 搭配：a remarkable feat；feat of strength 力量的壮举\n【近义词】achievement, accomplishment, exploit\n其余选项：B「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)；C「知觉；感知」(干扰项)；D「方向；目标；定向」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-015",
   "bank": "english_basic",
   "type": "single",
-  "stem": "fundamental",
+  "stem": "fundamental /ˌfʌndəˈmentl/",
   "options": {
    "A": "凹凸不平的；有尖突的；锯齿状的",
    "B": "基础的；基本的",
@@ -75355,14 +75355,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：fundamental = 基础的；基本的。其余选项：A「凹凸不平的；有尖突的；锯齿状的」(干扰项)；C「导航的」(干扰项)；D「澳大利亚土著的」(干扰项)",
+  "explanation": "正确答案 B：fundamental = 基础的；基本的 /ˌfʌndəˈmentl/\n【构词】fundamentum（基础，拉丁语 fundus '底部'）+ -al → 基础的\n【其他形式】fundamentally adv.；fundament n. 基础；fundamentals n. 基本原则\n【近义词】basic, essential, underlying\n其余选项：A「凹凸不平的；有尖突的；锯齿状的」(干扰项)；C「导航的」(干扰项)；D「澳大利亚土著的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-016",
   "bank": "english_basic",
   "type": "single",
-  "stem": "domain",
+  "stem": "domain /dəˈmeɪn/",
   "options": {
    "A": "技艺；武艺；功绩",
    "B": "数词；数字",
@@ -75389,14 +75389,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：domain = （知识、活动的）领域，范围，范畴。其余选项：A「技艺；武艺；功绩」(干扰项)；B「数词；数字」(干扰项)；D「大堆；大群；大量」(干扰项)",
+  "explanation": "正确答案 C：domain = （知识、活动的）领域，范围，范畴 /dəˈmeɪn/\n【构词】dominus（主人，拉丁语）→ 主人管辖的范围 → 领域\n【其他形式】domain name 域名；dominion n. 领土、统治；dominate v. 支配\n【近义词】field, realm, sphere\n其余选项：A「技艺；武艺；功绩」(干扰项)；B「数词；数字」(干扰项)；D「大堆；大群；大量」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-017",
   "bank": "english_basic",
   "type": "single",
-  "stem": "temporal",
+  "stem": "temporal /ˈtempərəl/",
   "options": {
    "A": "（按法律规定等）必须的，强制的",
    "B": "导航的",
@@ -75423,14 +75423,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：temporal = 时间的。其余选项：A「（按法律规定等）必须的，强制的」(干扰项)；B「导航的」(干扰项)；C「以实验（或经验）为依据的；经验主义的」(干扰项)",
+  "explanation": "正确答案 D：temporal = 时间的 /ˈtempərəl/\n【构词】tempus（时间，拉丁语）+ -al → 时间的\n【其他形式】temporally adv.；temporality n. 时间性；temporary adj. 暂时的\n【近义词】time-related, chronological, secular\n其余选项：A「（按法律规定等）必须的，强制的」(干扰项)；B「导航的」(干扰项)；C「以实验（或经验）为依据的；经验主义的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-018",
   "bank": "english_basic",
   "type": "single",
-  "stem": "shuffle",
+  "stem": "shuffle /ˈʃʌfl/",
   "options": {
    "A": "把（纸张等）变换位置，打乱次序",
    "B": "居住；定居",
@@ -75457,14 +75457,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：shuffle = 把（纸张等）变换位置，打乱次序。其余选项：B「居住；定居」(干扰项)；C「区别；辨别；区分」(干扰项)；D「管闲事；干涉；干预」(干扰项)",
+  "explanation": "正确答案 A：shuffle = 把（纸张等）变换位置，打乱次序 /ˈʃʌfl/\n【构词】中古英语 shovelen（拖脚走），与 shove 同源 → 拖着脚 → 打乱、洗牌\n【其他形式】shuffler n.；shuffle cards 洗牌；shuffle one's feet 拖着脚走\n【近义词】mix, rearrange, jumble\n其余选项：B「居住；定居」(干扰项)；C「区别；辨别；区分」(干扰项)；D「管闲事；干涉；干预」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-019",
   "bank": "english_basic",
   "type": "single",
-  "stem": "proceed",
+  "stem": "proceed /prəˈsiːd/",
   "options": {
    "A": "把（纸张等）变换位置，打乱次序",
    "B": "行进；前往",
@@ -75491,14 +75491,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：proceed = 行进；前往。其余选项：A「把（纸张等）变换位置，打乱次序」(干扰项)；C「居住；定居」(干扰项)；D「管闲事；干涉；干预」(干扰项)",
+  "explanation": "正确答案 B：proceed = 行进；前往 /prəˈsiːd/\n【构词】pro-（向前）+ cedere（走，拉丁语）→ 向前走 → 行进、继续\n【其他形式】procedure n. 程序；proceeding n. 进程、诉讼；process n. 过程\n【近义词】advance, continue, move on\n其余选项：A「把（纸张等）变换位置，打乱次序」(干扰项)；C「居住；定居」(干扰项)；D「管闲事；干涉；干预」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-020",
   "bank": "english_basic",
   "type": "single",
-  "stem": "random",
+  "stem": "random /ˈrændəm/",
   "options": {
    "A": "以实验（或经验）为依据的；经验主义的",
    "B": "最重要的；基本的",
@@ -75525,14 +75525,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：random = 随机的；随意的。其余选项：A「以实验（或经验）为依据的；经验主义的」(干扰项)；B「最重要的；基本的」(干扰项)；D「锯齿状的」(干扰项)",
+  "explanation": "正确答案 C：random = 随机的；随意的 /ˈrændəm/\n【构词】源自古法语 randon（急速、随意），原义 '策马疾驰' → 随意的\n【其他形式】randomly adv.；randomness n.；at random 随机地\n【近义词】arbitrary, haphazard, chance\n其余选项：A「以实验（或经验）为依据的；经验主义的」(干扰项)；B「最重要的；基本的」(干扰项)；D「锯齿状的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-021",
   "bank": "english_basic",
   "type": "single",
-  "stem": "spontaneously",
+  "stem": "spontaneously /spɒnˈteɪniəsli/",
   "options": {
    "A": "不可否认地；无可争辩地",
    "B": "内在地；固有地",
@@ -75559,14 +75559,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：spontaneously = 自然地；自发地。其余选项：A「不可否认地；无可争辩地」(干扰项)；B「内在地；固有地」(干扰项)；C「最终；最后；终归」(干扰项)",
+  "explanation": "正确答案 D：spontaneously = 自然地；自发地 /spɒnˈteɪniəsli/\n【构词】sponte（自愿地，拉丁语）+ -aneous + -ly → 自发地\n【其他形式】spontaneous adj. 自发的；spontaneity n. 自发性；spontaneous combustion 自燃\n【近义词】naturally, automatically, unprompted\n其余选项：A「不可否认地；无可争辩地」(干扰项)；B「内在地；固有地」(干扰项)；C「最终；最后；终归」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-022",
   "bank": "english_basic",
   "type": "single",
-  "stem": "orientation",
+  "stem": "orientation /ˌɔːriənˈteɪʃn/",
   "options": {
    "A": "方向；目标；定向",
    "B": "技艺；武艺；功绩",
@@ -75593,14 +75593,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：orientation = 方向；目标；定向。其余选项：B「技艺；武艺；功绩」(干扰项)；C「争论；辩论；论战」(干扰项)；D「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)",
+  "explanation": "正确答案 A：orientation = 方向；目标；定向 /ˌɔːriənˈteɪʃn/\n【构词】oriens（东方的，拉丁语 oriri '升起'）→ 朝向 → 定位、取向\n【其他形式】orient v. 定向；oriented adj. 有方向感的；orientate v. (英)\n【近义词】direction-finding, positioning, alignment\n其余选项：B「技艺；武艺；功绩」(干扰项)；C「争论；辩论；论战」(干扰项)；D「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-023",
   "bank": "english_basic",
   "type": "single",
-  "stem": "meddle",
+  "stem": "meddle /ˈmedl/",
   "options": {
    "A": "区别；辨别；区分",
    "B": "管闲事；干涉；干预",
@@ -75627,14 +75627,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：meddle = 管闲事；干涉；干预。其余选项：A「区别；辨别；区分」(干扰项)；C「把（纸张等）变换位置，打乱次序」(干扰项)；D「居住；定居」(干扰项)",
+  "explanation": "正确答案 B：meddle = 管闲事；干涉；干预 /ˈmedl/\n【构词】源自古法语 medler（混合），与 mix 同源 → 掺和 → 干涉\n【其他形式】meddler n. 爱管闲事的人；meddlesome adj. 好管闲事的；meddle in/with 干涉\n【近义词】interfere, tamper, intrude\n其余选项：A「区别；辨别；区分」(干扰项)；C「把（纸张等）变换位置，打乱次序」(干扰项)；D「居住；定居」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-024",
   "bank": "english_basic",
   "type": "single",
-  "stem": "perception",
+  "stem": "perception /pəˈsepʃn/",
   "options": {
    "A": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词",
    "B": "技艺；武艺；功绩",
@@ -75661,14 +75661,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：perception = 知觉；感知。其余选项：A「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)；B「技艺；武艺；功绩」(干扰项)；D「人类学家」(干扰项)",
+  "explanation": "正确答案 C：perception = 知觉；感知 /pəˈsepʃn/\n【构词】per-（贯穿）+ capere（拿取，拉丁语）→ 感知 → 知觉、看法\n【其他形式】perceive v. 感知；perceptive adj. 敏锐的；perceptual adj. 知觉的\n【近义词】awareness, insight, understanding\n其余选项：A「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)；B「技艺；武艺；功绩」(干扰项)；D「人类学家」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-025",
   "bank": "english_basic",
   "type": "single",
-  "stem": "continuum",
+  "stem": "continuum /kənˈtɪnjuəm/",
   "options": {
    "A": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词",
    "B": "人类学家",
@@ -75695,14 +75695,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：continuum = （相邻两者相似但起首与末尾截然不同的）连续体。其余选项：A「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)；B「人类学家」(干扰项)；C「数词；数字」(干扰项)",
+  "explanation": "正确答案 D：continuum = （相邻两者相似但起首与末尾截然不同的）连续体 /kənˈtɪnjuəm/\n【构词】continue（连续）+ -um（拉丁语中性名词后缀）→ 连续体\n【其他形式】复数 continua；continue v. 继续；continuous adj. 连续的；continuity n. 连续性\n【近义词】continuity, spectrum, range\n其余选项：A「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)；B「人类学家」(干扰项)；C「数词；数字」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-026",
   "bank": "english_basic",
   "type": "single",
-  "stem": "discriminate",
+  "stem": "discriminate /dɪˈskrɪmɪneɪt/",
   "options": {
    "A": "区别；辨别；区分",
    "B": "行进；前往",
@@ -75729,14 +75729,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：discriminate = 区别；辨别；区分。其余选项：B「行进；前往」(干扰项)；C「把（纸张等）变换位置，打乱次序」(干扰项)；D「管闲事；干涉；干预」(干扰项)",
+  "explanation": "正确答案 A：discriminate = 区别；辨别；区分 /dɪˈskrɪmɪneɪt/\n【构词】dis-（分开）+ criminare（区分，拉丁语）→ 区别对待 → 歧视；辨别\n【其他形式】discrimination n. 歧视、辨别；discriminating adj. 有鉴别力的；discriminate against 歧视\n【近义词】distinguish, differentiate, tell apart\n其余选项：B「行进；前往」(干扰项)；C「把（纸张等）变换位置，打乱次序」(干扰项)；D「管闲事；干涉；干预」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-027",
   "bank": "english_basic",
   "type": "single",
-  "stem": "obligatory",
+  "stem": "obligatory /əˈblɪɡətəri/",
   "options": {
    "A": "眼花缭乱的；炫目的",
    "B": "（按法律规定等）必须的，强制的",
@@ -75763,14 +75763,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：obligatory = （按法律规定等）必须的，强制的。其余选项：A「眼花缭乱的；炫目的」(干扰项)；C「下意识的；潜意识的」(干扰项)；D「锯齿状的」(干扰项)",
+  "explanation": "正确答案 B：obligatory = （按法律规定等）必须的，强制的 /əˈblɪɡətəri/\n【构词】ob-（对着）+ ligare（捆绑，拉丁语）→ 被约束的 → 强制性的\n【其他形式】obligation n. 义务；oblige v. 迫使、施恩；obligatorily adv.\n【近义词】compulsory, mandatory, required\n其余选项：A「眼花缭乱的；炫目的」(干扰项)；C「下意识的；潜意识的」(干扰项)；D「锯齿状的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-028",
   "bank": "english_basic",
   "type": "single",
-  "stem": "frivolous",
+  "stem": "frivolous /ˈfrɪvələs/",
   "options": {
    "A": "错综复杂的",
    "B": "（按法律规定等）必须的，强制的",
@@ -75797,14 +75797,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：frivolous = 无用的；不重要的。其余选项：A「错综复杂的」(干扰项)；B「（按法律规定等）必须的，强制的」(干扰项)；D「时间的」(干扰项)",
+  "explanation": "正确答案 C：frivolous = 无用的；不重要的 /ˈfrɪvələs/\n【构词】frivolus（轻浮的，拉丁语）+ -ous（形容词后缀）→ 轻浮的、无聊的\n【其他形式】frivolity n. 轻浮；frivolously adv.；frivolous lawsuit 无理诉讼\n【近义词】trivial, silly, superficial\n其余选项：A「错综复杂的」(干扰项)；B「（按法律规定等）必须的，强制的」(干扰项)；D「时间的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-029",
   "bank": "english_basic",
   "type": "single",
-  "stem": "fluke",
+  "stem": "fluke /fluːk/",
   "options": {
    "A": "大堆；大群；大量",
    "B": "人类学家",
@@ -75831,14 +75831,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：fluke = 偶然；侥幸；意外。其余选项：A「大堆；大群；大量」(干扰项)；B「人类学家」(干扰项)；C「（知识、活动的）领域，范围，范畴」(干扰项)",
+  "explanation": "正确答案 D：fluke = 偶然；侥幸；意外 /fluːk/\n【构词】原为台球术语 '侥幸击中'，词源不详（一说方言 fluke '比目鱼'）→ 侥幸、偶然\n【其他形式】fluky / flukey adj. 侥幸的；by a fluke 侥幸地\n【近义词】chance, accident, stroke of luck\n其余选项：A「大堆；大群；大量」(干扰项)；B「人类学家」(干扰项)；C「（知识、活动的）领域，范围，范畴」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-030",
   "bank": "english_basic",
   "type": "single",
-  "stem": "subconscious",
+  "stem": "subconscious /ˌsʌbˈkɒnʃəs/",
   "options": {
    "A": "下意识的；潜意识的",
    "B": "最重要的；基本的",
@@ -75865,14 +75865,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：subconscious = 下意识的；潜意识的。其余选项：B「最重要的；基本的」(干扰项)；C「澳大利亚土著的」(干扰项)；D「阴性的」(干扰项)",
+  "explanation": "正确答案 A：subconscious = 下意识的；潜意识的 /ˌsʌbˈkɒnʃəs/\n【构词】sub-（在下面）+ conscious（有意识的）→ 下意识的\n【其他形式】subconsciously adv.；conscious adj. 有意识的；subconsciousness n. 潜意识\n【近义词】unconscious, subliminal, hidden\n其余选项：B「最重要的；基本的」(干扰项)；C「澳大利亚土著的」(干扰项)；D「阴性的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-031",
   "bank": "english_basic",
   "type": "single",
-  "stem": "masculine",
+  "stem": "masculine /ˈmæskjəlɪn/",
   "options": {
    "A": "无用的；不重要的",
    "B": "阳性的",
@@ -75899,14 +75899,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：masculine = 阳性的。其余选项：A「无用的；不重要的」(干扰项)；C「锯齿状的」(干扰项)；D「遍布的；充斥各处的；弥漫的」(干扰项)",
+  "explanation": "正确答案 B：masculine = 阳性的 /ˈmæskjəlɪn/\n【构词】masculus（男性的，拉丁语）+ -ine（形容词后缀）→ 男性的\n【其他形式】masculinity n. 男性气质；masculinely adv.；feminine adj. 女性的（反义）\n【近义词】male, manly, virile\n其余选项：A「无用的；不重要的」(干扰项)；C「锯齿状的」(干扰项)；D「遍布的；充斥各处的；弥漫的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-032",
   "bank": "english_basic",
   "type": "single",
-  "stem": "feminine",
+  "stem": "feminine /ˈfemənɪn/",
   "options": {
    "A": "据称的；号称的",
    "B": "无用的；不重要的",
@@ -75933,14 +75933,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：feminine = 阴性的。其余选项：A「据称的；号称的」(干扰项)；B「无用的；不重要的」(干扰项)；D「有方向感的」(干扰项)",
+  "explanation": "正确答案 C：feminine = 阴性的 /ˈfemənɪn/\n【构词】femina（女人，拉丁语）+ -ine（形容词后缀）→ 女性的\n【其他形式】femininity n. 女性气质；feminism n. 女权主义；feminist n. 女权主义者\n【近义词】womanly, female, girlish\n其余选项：A「据称的；号称的」(干扰项)；B「无用的；不重要的」(干扰项)；D「有方向感的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-033",
   "bank": "english_basic",
   "type": "single",
-  "stem": "possessive",
+  "stem": "possessive /pəˈzesɪv/",
   "options": {
    "A": "技艺；武艺；功绩",
    "B": "（知识、活动的）领域，范围，范畴",
@@ -75967,14 +75967,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：possessive = 所有格形容词（或代词等）；物主形容词（或代词等）；属有词。其余选项：A「技艺；武艺；功绩」(干扰项)；B「（知识、活动的）领域，范围，范畴」(干扰项)；C「偶然；侥幸；意外」(干扰项)",
+  "explanation": "正确答案 D：possessive = 所有格形容词（或代词等）；物主形容词（或代词等）；属有词 /pəˈzesɪv/\n【构词】possess（拥有）+ -ive（形容词后缀）→ 占有欲强的\n【其他形式】possess v. 拥有；possession n. 拥有、财产；possessively adv.\n【近义词】jealous, controlling, proprietorial\n其余选项：A「技艺；武艺；功绩」(干扰项)；B「（知识、活动的）领域，范围，范畴」(干扰项)；C「偶然；侥幸；意外」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-034",
   "bank": "english_basic",
   "type": "single",
-  "stem": "numeral",
+  "stem": "numeral /ˈnjuːmərəl/",
   "options": {
    "A": "数词；数字",
    "B": "（相邻两者相似但起首与末尾截然不同的）连续体",
@@ -76001,14 +76001,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：numeral = 数词；数字。其余选项：B「（相邻两者相似但起首与末尾截然不同的）连续体」(干扰项)；C「方向；目标；定向」(干扰项)；D「人类学家」(干扰项)",
+  "explanation": "正确答案 A：numeral = 数词；数字 /ˈnjuːmərəl/\n【构词】numerus（数字，拉丁语）+ -al → 数字符号\n【其他形式】number n. 数字；numerical adj. 数字的；numerous adj. 众多的\n【近义词】digit, figure, number\n其余选项：B「（相邻两者相似但起首与末尾截然不同的）连续体」(干扰项)；C「方向；目标；定向」(干扰项)；D「人类学家」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-035",
   "bank": "english_basic",
   "type": "single",
-  "stem": "jagged",
+  "stem": "jagged /ˈdʒæɡɪd/",
   "options": {
    "A": "遍布的；充斥各处的；弥漫的",
    "B": "凹凸不平的；有尖突的；锯齿状的",
@@ -76035,14 +76035,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：jagged = 凹凸不平的；有尖突的；锯齿状的。其余选项：A「遍布的；充斥各处的；弥漫的」(干扰项)；C「错综复杂的」(干扰项)；D「有方向感的」(干扰项)",
+  "explanation": "正确答案 B：jagged = 凹凸不平的；有尖突的；锯齿状的 /ˈdʒæɡɪd/\n【构词】jag（锯齿状缺口，中古英语）+ -ed → 锯齿状的\n【其他形式】jag n. 尖突 v. 割出锯齿；jaggedly adv.；jagged edge 参差的边缘\n【近义词】serrated, ragged, uneven\n其余选项：A「遍布的；充斥各处的；弥漫的」(干扰项)；C「错综复杂的」(干扰项)；D「有方向感的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-036",
   "bank": "english_basic",
   "type": "single",
-  "stem": "serrated",
+  "stem": "serrated /səˈreɪtɪd/",
   "options": {
    "A": "（按法律规定等）必须的，强制的",
    "B": "随机的；随意的",
@@ -76069,14 +76069,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：serrated = 锯齿状的。其余选项：A「（按法律规定等）必须的，强制的」(干扰项)；B「随机的；随意的」(干扰项)；D「据称的；号称的」(干扰项)",
+  "explanation": "正确答案 C：serrated = 锯齿状的 /səˈreɪtɪd/\n【构词】serra（锯子，拉丁语）+ -ated → 锯齿状的\n【其他形式】serrate v. 使成锯齿状；serration n. 锯齿；serrated edge 锯齿边\n【近义词】jagged, saw-toothed, notched\n其余选项：A「（按法律规定等）必须的，强制的」(干扰项)；B「随机的；随意的」(干扰项)；D「据称的；号称的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-037",
   "bank": "english_basic",
   "type": "single",
-  "stem": "whereas",
+  "stem": "whereas /ˌweərˈæz/",
   "options": {
    "A": "眼花缭乱的；炫目的",
    "B": "大堆；大群；大量",
@@ -76103,14 +76103,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：whereas = （用以比较或对比两个事实）然而，但是，尽管。其余选项：A「眼花缭乱的；炫目的」(干扰项)；B「大堆；大群；大量」(干扰项)；C「多得数不清的；很多的」(干扰项)",
+  "explanation": "正确答案 D：whereas = （用以比较或对比两个事实）然而，但是，尽管 /ˌweərˈæz/\n【构词】where（哪里）+ as（如此）→ 而、然而（对比连词）\n【其他形式】while（同义连词）；whereas 引导对比从句\n【近义词】while, whilst, although\n其余选项：A「眼花缭乱的；炫目的」(干扰项)；B「大堆；大群；大量」(干扰项)；C「多得数不清的；很多的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-038",
   "bank": "english_basic",
   "type": "single",
-  "stem": "intricate",
+  "stem": "intricate /ˈɪntrɪkət/",
   "options": {
    "A": "错综复杂的",
    "B": "随机的；随意的",
@@ -76137,14 +76137,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：intricate = 错综复杂的。其余选项：B「随机的；随意的」(干扰项)；C「锯齿状的」(干扰项)；D「阳性的」(干扰项)",
+  "explanation": "正确答案 A：intricate = 错综复杂的 /ˈɪntrɪkət/\n【构词】in-（在内）+ tricae（纠缠，拉丁语 '琐碎'）→ 缠绕复杂的\n【其他形式】intricacy n. 错综复杂；intricately adv.；intricate pattern 繁复的图案\n【近义词】complex, elaborate, convoluted\n其余选项：B「随机的；随意的」(干扰项)；C「锯齿状的」(干扰项)；D「阳性的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u1-039",
   "bank": "english_basic",
   "type": "single",
-  "stem": "pervasive",
+  "stem": "pervasive /pəˈveɪsɪv/",
   "options": {
    "A": "阳性的",
    "B": "遍布的；充斥各处的；弥漫的",
@@ -76171,14 +76171,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：pervasive = 遍布的；充斥各处的；弥漫的。其余选项：A「阳性的」(干扰项)；C「眼花缭乱的；炫目的」(干扰项)；D「有方向感的」(干扰项)",
+  "explanation": "正确答案 B：pervasive = 遍布的；充斥各处的；弥漫的 /pəˈveɪsɪv/\n【构词】per-（贯穿）+ vadere（走，拉丁语）→ 走遍各处的 → 弥漫的\n【其他形式】pervade v. 弥漫于；pervasively adv.；pervasiveness n.\n【近义词】widespread, ubiquitous, all-pervading\n其余选项：A「阳性的」(干扰项)；C「眼花缭乱的；炫目的」(干扰项)；D「有方向感的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-040",
   "bank": "english_basic",
   "type": "single",
-  "stem": "underpinning",
+  "stem": "underpinning /ˌʌndəˈpɪnɪŋ/",
   "options": {
    "A": "奉献；献身",
    "B": "基础",
@@ -76205,14 +76205,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：underpinning = 基础。其余选项：A「奉献；献身」(干扰项)；C「抄写员；作者」(干扰项)；D「证实；确认书；证明书」(干扰项)",
+  "explanation": "正确答案 B：underpinning = 基础 /ˌʌndəˈpɪnɪŋ/\n【构词】under（在下）+ pin（钉住）+ -ing → 从下面钉住 → 支撑、基础\n【其他形式】underpin v. 支撑、巩固；underpinnings n. 基础（复数常用）\n【近义词】foundation, support, basis\n其余选项：A「奉献；献身」(干扰项)；C「抄写员；作者」(干扰项)；D「证实；确认书；证明书」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-041",
   "bank": "english_basic",
   "type": "single",
-  "stem": "succinct",
+  "stem": "succinct /səkˈsɪŋkt/",
   "options": {
    "A": "不动摇的；坚定的；始终如一的",
    "B": "固有的；内在的；本身的",
@@ -76239,14 +76239,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：succinct = 简明的；言简意赅的。其余选项：A「不动摇的；坚定的；始终如一的」(干扰项)；B「固有的；内在的；本身的」(干扰项)；D「不相关的；粗鲁无礼的」(干扰项)",
+  "explanation": "正确答案 C：succinct = 简明的；言简意赅的 /səkˈsɪŋkt/\n【构词】sub-（下面）+ cingere（束带，拉丁语）+ -t → 束紧的 → 简洁的\n【其他形式】succinctly adv.；succinctness n.；succinct summary 言简意赅的总结\n【近义词】concise, terse, pithy\n其余选项：A「不动摇的；坚定的；始终如一的」(干扰项)；B「固有的；内在的；本身的」(干扰项)；D「不相关的；粗鲁无礼的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-042",
   "bank": "english_basic",
   "type": "single",
-  "stem": "nutshell",
+  "stem": "nutshell /ˈnʌtʃel/",
   "options": {
    "A": "雕像；雕塑品；雕刻品",
    "B": "（尤指新的或艰苦的）努力，尝试",
@@ -76273,14 +76273,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：nutshell = 坚果壳。其余选项：A「雕像；雕塑品；雕刻品」(干扰项)；B「（尤指新的或艰苦的）努力，尝试」(干扰项)；C「承诺；许诺；保证」(干扰项)",
+  "explanation": "正确答案 D：nutshell = 坚果壳 /ˈnʌtʃel/\n【构词】nut（坚果）+ shell（壳）→ 坚果壳 → 极小的容量 → 简而言之\n【其他形式】in a nutshell 简言之；put it in a nutshell 一言以蔽之；nutshell n. 坚果壳\n【近义词】summary, in brief, essence\n其余选项：A「雕像；雕塑品；雕刻品」(干扰项)；B「（尤指新的或艰苦的）努力，尝试」(干扰项)；C「承诺；许诺；保证」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-043",
   "bank": "english_basic",
   "type": "single",
-  "stem": "probe",
+  "stem": "probe /prəʊb/",
   "options": {
    "A": "探究；盘问；追问",
    "B": "确保；使确定",
@@ -76307,14 +76307,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：probe = 探究；盘问；追问。其余选项：B「确保；使确定」(干扰项)；C「描绘；描述」(干扰项)；D「详细解释；详细分析」(干扰项)",
+  "explanation": "正确答案 A：probe = 探究；盘问；追问 /prəʊb/\n【构词】拉丁语 probare（检验）→ 探针 → 探查\n【其他形式】probing adj. 追根究底的；probe into 深入调查；probation n. 试用期（同根）\n【近义词】investigate, examine, explore\n其余选项：B「确保；使确定」(干扰项)；C「描绘；描述」(干扰项)；D「详细解释；详细分析」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-044",
   "bank": "english_basic",
   "type": "single",
-  "stem": "mathematician",
+  "stem": "mathematician /ˌmæθəməˈtɪʃn/",
   "options": {
    "A": "交响乐；交响曲",
    "B": "数学家",
@@ -76341,14 +76341,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：mathematician = 数学家。其余选项：A「交响乐；交响曲」(干扰项)；C「坚果壳」(干扰项)；D「承诺；许诺；保证」(干扰项)",
+  "explanation": "正确答案 B：mathematician = 数学家 /ˌmæθəməˈtɪʃn/\n【构词】mathema（学问，希腊语）+ -atician（人）→ 数学家\n【其他形式】mathematics n. 数学；mathematical adj. 数学的；maths/math 缩写\n【近义词】numerical scientist, algebraist\n其余选项：A「交响乐；交响曲」(干扰项)；C「坚果壳」(干扰项)；D「承诺；许诺；保证」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-045",
   "bank": "english_basic",
   "type": "single",
-  "stem": "acknowledge",
+  "stem": "acknowledge /əkˈnɒlɪdʒ/",
   "options": {
    "A": "研究；调查",
    "B": "阐释；说明；澄清",
@@ -76375,14 +76375,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：acknowledge = 承认（属实）。其余选项：A「研究；调查」(干扰项)；B「阐释；说明；澄清」(干扰项)；D「探究；盘问；追问」(干扰项)",
+  "explanation": "正确答案 C：acknowledge = 承认（属实） /əkˈnɒlɪdʒ/\n【构词】ac-（向）+ know（知道）+ -ledge → 承认知道 → 承认\n【其他形式】acknowledgment n. 承认、致谢；knowledge n. 知识；acknowledged adj. 公认的\n【近义词】admit, recognize, concede\n其余选项：A「研究；调查」(干扰项)；B「阐释；说明；澄清」(干扰项)；D「探究；盘问；追问」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-046",
   "bank": "english_basic",
   "type": "single",
-  "stem": "impertinent",
+  "stem": "impertinent /ɪmˈpɜːtɪnənt/",
   "options": {
    "A": "值得赞扬（或嘉许）的",
    "B": "进化的",
@@ -76409,14 +76409,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：impertinent = 不相关的；粗鲁无礼的。其余选项：A「值得赞扬（或嘉许）的」(干扰项)；B「进化的」(干扰项)；C「简明的；言简意赅的」(干扰项)",
+  "explanation": "正确答案 D：impertinent = 不相关的；粗鲁无礼的 /ɪmˈpɜːtɪnənt/\n【构词】in-（不）+ pertinere（属于，拉丁语）+ -ent → 不相关的 → 无礼的\n【其他形式】impertinence n. 无礼；pertinent adj. 相关的、切题的；impertinently adv.\n【近义词】impudent, insolent, cheeky\n其余选项：A「值得赞扬（或嘉许）的」(干扰项)；B「进化的」(干扰项)；C「简明的；言简意赅的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-047",
   "bank": "english_basic",
   "type": "single",
-  "stem": "intrinsic",
+  "stem": "intrinsic /ɪnˈtrɪnzɪk/",
   "options": {
    "A": "固有的；内在的；本身的",
    "B": "进化的",
@@ -76443,14 +76443,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：intrinsic = 固有的；内在的；本身的。其余选项：B「进化的」(干扰项)；C「值得赞扬（或嘉许）的」(干扰项)；D「不相关的；粗鲁无礼的」(干扰项)",
+  "explanation": "正确答案 A：intrinsic = 固有的；内在的；本身的 /ɪnˈtrɪnzɪk/\n【构词】intrinsecus（在内部，拉丁语）+ -ic → 内在的\n【其他形式】intrinsically adv. 内在地；extrinsic adj. 外在的（反义）\n【近义词】inherent, innate, essential\n其余选项：B「进化的」(干扰项)；C「值得赞扬（或嘉许）的」(干扰项)；D「不相关的；粗鲁无礼的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-048",
   "bank": "english_basic",
   "type": "single",
-  "stem": "constantly",
+  "stem": "constantly /ˈkɒnstəntli/",
   "options": {
    "A": "自然地；自发地",
    "B": "始终；一直；重复不断地",
@@ -76477,14 +76477,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：constantly = 始终；一直；重复不断地。其余选项：A「自然地；自发地」(干扰项)；C「内在地；固有地」(干扰项)；D「优雅地；超凡地」(干扰项)",
+  "explanation": "正确答案 B：constantly = 始终；一直；重复不断地 /ˈkɒnstəntli/\n【构词】con-（加强）+ stare（站立，拉丁语）+ -ant + -ly → 一直站着 → 不断地\n【其他形式】constant adj. 不断的、恒定的；constancy n. 恒常；inconstant adj. 多变的\n【近义词】continually, persistently, always\n其余选项：A「自然地；自发地」(干扰项)；C「内在地；固有地」(干扰项)；D「优雅地；超凡地」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-049",
   "bank": "english_basic",
   "type": "single",
-  "stem": "dedication",
+  "stem": "dedication /ˌdedɪˈkeɪʃn/",
   "options": {
    "A": "方面",
    "B": "（权力、影响的）范围",
@@ -76511,14 +76511,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：dedication = 奉献；献身。其余选项：A「方面」(干扰项)；B「（权力、影响的）范围」(干扰项)；D「获奖者；荣誉获得者」(干扰项)",
+  "explanation": "正确答案 C：dedication = 奉献；献身 /ˌdedɪˈkeɪʃn/\n【构词】de-（完全）+ dicare（宣告，拉丁语）+ -ation → 献身 → 奉献、专注\n【其他形式】dedicate v. 奉献；dedicated adj. 专注的；dedicatory adj. 题献的\n【近义词】devotion, commitment, devotion\n其余选项：A「方面」(干扰项)；B「（权力、影响的）范围」(干扰项)；D「获奖者；荣誉获得者」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-050",
   "bank": "english_basic",
   "type": "single",
-  "stem": "commendable",
+  "stem": "commendable /kəˈmendəbl/",
   "options": {
    "A": "进化的",
    "B": "简明的；言简意赅的",
@@ -76545,14 +76545,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：commendable = 值得赞扬（或嘉许）的。其余选项：A「进化的」(干扰项)；B「简明的；言简意赅的」(干扰项)；C「固有的；内在的；本身的」(干扰项)",
+  "explanation": "正确答案 D：commendable = 值得赞扬（或嘉许）的 /kəˈmendəbl/\n【构词】com-（加强）+ mandare（托付，拉丁语）→ 值得托付赞扬 → 值得称赞的\n【其他形式】commend v. 称赞、推荐；commendation n. 赞扬；commendably adv.\n【近义词】praiseworthy, admirable, laudable\n其余选项：A「进化的」(干扰项)；B「简明的；言简意赅的」(干扰项)；C「固有的；内在的；本身的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-051",
   "bank": "english_basic",
   "type": "single",
-  "stem": "reverence",
+  "stem": "reverence /ˈrevərəns/",
   "options": {
    "A": "尊敬；崇敬",
    "B": "基础",
@@ -76579,14 +76579,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：reverence = 尊敬；崇敬。其余选项：B「基础」(干扰项)；C「坚果壳」(干扰项)；D「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)",
+  "explanation": "正确答案 A：reverence = 尊敬；崇敬 /ˈrevərəns/\n【构词】re-（加强）+ vereri（敬畏，拉丁语）+ -ence → 敬畏\n【其他形式】revere v. 崇敬；reverent adj. 恭敬的；irreverent adj. 不恭的\n【近义词】awe, veneration, respect\n其余选项：B「基础」(干扰项)；C「坚果壳」(干扰项)；D「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-052",
   "bank": "english_basic",
   "type": "single",
-  "stem": "uphold",
+  "stem": "uphold /ʌpˈhəʊld/",
   "options": {
    "A": "承认（属实）",
    "B": "支持，维护（正义等）",
@@ -76613,14 +76613,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：uphold = 支持，维护（正义等）。其余选项：A「承认（属实）」(干扰项)；C「描绘；描述」(干扰项)；D「阐释；说明；澄清」(干扰项)",
+  "explanation": "正确答案 B：uphold = 支持，维护（正义等） /ʌpˈhəʊld/\n【构词】up（向上）+ hold（握持）→ 向上托住 → 维护、支持\n【其他形式】upholder n. 拥护者；uphold the law 维护法律；过去式 upheld\n【近义词】support, sustain, defend\n其余选项：A「承认（属实）」(干扰项)；C「描绘；描述」(干扰项)；D「阐释；说明；澄清」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-053",
   "bank": "english_basic",
   "type": "single",
-  "stem": "unwavering",
+  "stem": "unwavering /ʌnˈweɪvərɪŋ/",
   "options": {
    "A": "固有的；内在的；本身的",
    "B": "值得赞扬（或嘉许）的",
@@ -76647,14 +76647,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：unwavering = 不动摇的；坚定的；始终如一的。其余选项：A「固有的；内在的；本身的」(干扰项)；B「值得赞扬（或嘉许）的」(干扰项)；D「进化的」(干扰项)",
+  "explanation": "正确答案 C：unwavering = 不动摇的；坚定的；始终如一的 /ʌnˈweɪvərɪŋ/\n【构词】un-（不）+ waver（摇摆，中古英语）+ -ing → 不动摇的\n【其他形式】waver v. 摇摆、犹豫；waveringly adv.；unwaveringly adv. 坚定地\n【近义词】steadfast, resolute, unswerving\n其余选项：A「固有的；内在的；本身的」(干扰项)；B「值得赞扬（或嘉许）的」(干扰项)；D「进化的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-054",
   "bank": "english_basic",
   "type": "single",
-  "stem": "commitment",
+  "stem": "commitment /kəˈmɪtmənt/",
   "options": {
    "A": "微小的细节",
    "B": "丰富多彩的画面；挂毯；织锦；绣帷",
@@ -76681,14 +76681,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：commitment = 承诺；许诺；保证。其余选项：A「微小的细节」(干扰项)；B「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)；C「基础」(干扰项)",
+  "explanation": "正确答案 D：commitment = 承诺；许诺；保证 /kəˈmɪtmənt/\n【构词】commit（承诺、投入）+ -ment（名词后缀）→ 承诺、投入\n【其他形式】commit v. 犯（错）、承诺；committed adj. 坚定的；committee n. 委员会\n【近义词】dedication, pledge, engagement\n其余选项：A「微小的细节」(干扰项)；B「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)；C「基础」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-055",
   "bank": "english_basic",
   "type": "single",
-  "stem": "ultimately",
+  "stem": "ultimately /ˈʌltɪmətli/",
   "options": {
    "A": "最终；最后；终归",
    "B": "奋力地",
@@ -76715,14 +76715,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：ultimately = 最终；最后；终归。其余选项：B「奋力地」(干扰项)；C「令人不安地」(干扰项)；D「优雅地；超凡地」(干扰项)",
+  "explanation": "正确答案 A：ultimately = 最终；最后；终归 /ˈʌltɪmətli/\n【构词】ultimus（最后的，拉丁语）+ -ate + -ly → 最终\n【其他形式】ultimate adj. 最终的 n. 终极；ultimatum n. 最后通牒\n【近义词】finally, eventually, in the end\n其余选项：B「奋力地」(干扰项)；C「令人不安地」(干扰项)；D「优雅地；超凡地」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-056",
   "bank": "english_basic",
   "type": "single",
-  "stem": "endeavor",
+  "stem": "endeavor /ɪnˈdevə/",
   "options": {
    "A": "尊敬；崇敬",
    "B": "（尤指新的或艰苦的）努力，尝试",
@@ -76749,14 +76749,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：endeavor = （尤指新的或艰苦的）努力，尝试。其余选项：A「尊敬；崇敬」(干扰项)；C「雕像；雕塑品；雕刻品」(干扰项)；D「可能发生的事；偶发（或不测、意外）事件」(干扰项)",
+  "explanation": "正确答案 B：endeavor = （尤指新的或艰苦的）努力，尝试 /ɪnˈdevə/\n【构词】en-（使）+ devoir（义务，古法语）→ 尽力 → 努力\n【其他形式】endeavour (英)；endeavor to do 努力做；endeavor n. 努力 v. 尽力\n【近义词】attempt, effort, strive\n其余选项：A「尊敬；崇敬」(干扰项)；C「雕像；雕塑品；雕刻品」(干扰项)；D「可能发生的事；偶发（或不测、意外）事件」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-057",
   "bank": "english_basic",
   "type": "single",
-  "stem": "investigate",
+  "stem": "investigate /ɪnˈvestɪɡeɪt/",
   "options": {
    "A": "确保；使确定",
    "B": "实施；展现",
@@ -76783,14 +76783,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：investigate = 研究；调查。其余选项：A「确保；使确定」(干扰项)；B「实施；展现」(干扰项)；D「描绘；描述」(干扰项)",
+  "explanation": "正确答案 C：investigate = 研究；调查 /ɪnˈvestɪɡeɪt/\n【构词】in-（向内）+ vestigare（追踪足迹，拉丁语 vestigium '脚印'）+ -ate → 循迹追查\n【其他形式】investigation n. 调查；investigator n. 调查员；investigative adj. 调查的\n【近义词】examine, probe, explore\n其余选项：A「确保；使确定」(干扰项)；B「实施；展现」(干扰项)；D「描绘；描述」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-058",
   "bank": "english_basic",
   "type": "single",
-  "stem": "laureate",
+  "stem": "laureate /ˈlɒriət/",
   "options": {
    "A": "（工作或活动的）范围",
    "B": "证实；确认书；证明书",
@@ -76817,14 +76817,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：laureate = 获奖者；荣誉获得者。其余选项：A「（工作或活动的）范围」(干扰项)；B「证实；确认书；证明书」(干扰项)；C「星系」(干扰项)",
+  "explanation": "正确答案 D：laureate = 获奖者；荣誉获得者 /ˈlɒriət/\n【构词】laureatus（戴桂冠的，拉丁语 laurea '月桂'）+ -ate → 桂冠诗人\n【其他形式】laurel n. 月桂、桂冠；Nobel laureate 诺贝尔奖得主；poet laureate 桂冠诗人\n【近义词】honoree, poet laureate, prizewinner\n其余选项：A「（工作或活动的）范围」(干扰项)；B「证实；确认书；证明书」(干扰项)；C「星系」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-059",
   "bank": "english_basic",
   "type": "single",
-  "stem": "delve",
+  "stem": "delve /delv/",
   "options": {
    "A": "探索；探究",
    "B": "阐释；说明；澄清",
@@ -76851,14 +76851,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：delve = 探索；探究。其余选项：B「阐释；说明；澄清」(干扰项)；C「描绘；描述」(干扰项)；D「实施；展现」(干扰项)",
+  "explanation": "正确答案 A：delve = 探索；探究 /delv/\n【构词】古英语 delfan（挖）→ 挖掘 → 深入探究\n【其他形式】delve into 深入探究；delve n. 洞穴（古）；delving n. 探究\n【近义词】dig, probe, investigate\n其余选项：B「阐释；说明；澄清」(干扰项)；C「描绘；描述」(干扰项)；D「实施；展现」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-060",
   "bank": "english_basic",
   "type": "single",
-  "stem": "quest",
+  "stem": "quest /kwest/",
   "options": {
    "A": "基础",
    "B": "探索，寻找，追求（幸福等）",
@@ -76885,14 +76885,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：quest = 探索，寻找，追求（幸福等）。其余选项：A「基础」(干扰项)；C「承诺；许诺；保证」(干扰项)；D「可能发生的事；偶发（或不测、意外）事件」(干扰项)",
+  "explanation": "正确答案 B：quest = 探索，寻找，追求（幸福等） /kwest/\n【构词】quaerere（寻求，拉丁语）→ 探索、追求\n【其他形式】question n. 问题；query n. 疑问；in quest of 寻求；quest for 追求\n【近义词】search, pursuit, expedition\n其余选项：A「基础」(干扰项)；C「承诺；许诺；保证」(干扰项)；D「可能发生的事；偶发（或不测、意外）事件」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-061",
   "bank": "english_basic",
   "type": "single",
-  "stem": "ambit",
+  "stem": "ambit /ˈæmbɪt/",
   "options": {
    "A": "方面",
    "B": "丰富多彩的画面；挂毯；织锦；绣帷",
@@ -76919,14 +76919,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：ambit = （权力、影响的）范围。其余选项：A「方面」(干扰项)；B「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)；D「获奖者；荣誉获得者」(干扰项)",
+  "explanation": "正确答案 C：ambit = （权力、影响的）范围 /ˈæmbɪt/\n【构词】ambire（环绕，拉丁语）→ 环绕的范围 → 范围、界限\n【其他形式】ambit 正式用语；ambience n. 氛围；ambient adj. 周围的\n【近义词】scope, range, bounds\n其余选项：A「方面」(干扰项)；B「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)；D「获奖者；荣誉获得者」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-062",
   "bank": "english_basic",
   "type": "single",
-  "stem": "explicate",
+  "stem": "explicate /ˈeksplɪkeɪt/",
   "options": {
    "A": "支持，维护（正义等）",
    "B": "确保；使确定",
@@ -76953,14 +76953,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：explicate = 详细解释；详细分析。其余选项：A「支持，维护（正义等）」(干扰项)；B「确保；使确定」(干扰项)；C「研究；调查」(干扰项)",
+  "explanation": "正确答案 D：explicate = 详细解释；详细分析 /ˈeksplɪkeɪt/\n【构词】ex-（出）+ plicare（折叠，拉丁语）→ 把折叠的展开 → 阐释\n【其他形式】explication n. 阐释；explicit adj. 明确的（同根）；explicable adj. 可解释的\n【近义词】explain, clarify, expound\n其余选项：A「支持，维护（正义等）」(干扰项)；B「确保；使确定」(干扰项)；C「研究；调查」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-063",
   "bank": "english_basic",
   "type": "single",
-  "stem": "enact",
+  "stem": "enact /ɪˈnækt/",
   "options": {
    "A": "实施；展现",
    "B": "探索；探究",
@@ -76987,14 +76987,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：enact = 实施；展现。其余选项：B「探索；探究」(干扰项)；C「详细解释；详细分析」(干扰项)；D「确保；使确定」(干扰项)",
+  "explanation": "正确答案 A：enact = 实施；展现 /ɪˈnækt/\n【构词】en-（使）+ act（行动，拉丁语 agere）→ 使成为行动 → 制定（法律）、上演\n【其他形式】enactment n. 法规、颁布；enact a law 立法；reenact v. 重新制定、再现\n【近义词】legislate, pass, perform\n其余选项：B「探索；探究」(干扰项)；C「详细解释；详细分析」(干扰项)；D「确保；使确定」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-064",
   "bank": "english_basic",
   "type": "single",
-  "stem": "portray",
+  "stem": "portray /pɔːˈtreɪ/",
   "options": {
    "A": "支持，维护（正义等）",
    "B": "描绘；描述",
@@ -77021,14 +77021,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：portray = 描绘；描述。其余选项：A「支持，维护（正义等）」(干扰项)；C「实施；展现」(干扰项)；D「承认（属实）」(干扰项)",
+  "explanation": "正确答案 B：portray = 描绘；描述 /pɔːˈtreɪ/\n【构词】por-（向前，拉丁语 pro-）+ trahere（拉）+ -ay → 向前拉出 → 描绘\n【其他形式】portrayal n. 描绘；portrait n. 肖像；portrayer n. 描绘者\n【近义词】depict, represent, describe\n其余选项：A「支持，维护（正义等）」(干扰项)；C「实施；展现」(干扰项)；D「承认（属实）」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-065",
   "bank": "english_basic",
   "type": "single",
-  "stem": "galaxy",
+  "stem": "galaxy /ˈɡæləksi/",
   "options": {
    "A": "证实；确认书；证明书",
    "B": "基础",
@@ -77055,14 +77055,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：galaxy = 星系。其余选项：A「证实；确认书；证明书」(干扰项)；B「基础」(干扰项)；D「承诺；许诺；保证」(干扰项)",
+  "explanation": "正确答案 C：galaxy = 星系 /ˈɡæləksi/\n【构词】gala（奶，希腊语）+ -axy → 银河（乳白之路）→ 星系\n【其他形式】galactic adj. 银河的；the Galaxy 银河系；galaxies n. 星系（复数）\n【近义词】star system, Milky Way, island universe\n其余选项：A「证实；确认书；证明书」(干扰项)；B「基础」(干扰项)；D「承诺；许诺；保证」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-066",
   "bank": "english_basic",
   "type": "single",
-  "stem": "purview",
+  "stem": "purview /ˈpɜːvjuː/",
   "options": {
    "A": "微小的细节",
    "B": "基础",
@@ -77089,14 +77089,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：purview = （工作或活动的）范围。其余选项：A「微小的细节」(干扰项)；B「基础」(干扰项)；C「证实；确认书；证明书」(干扰项)",
+  "explanation": "正确答案 D：purview = （工作或活动的）范围 /ˈpɜːvjuː/\n【构词】pur-（向前）+ veoir（看，古法语 voir）+ -view → 看管范围 → 职权范围\n【其他形式】view n. 视野；review v. 复习；within the purview of 在…权限内\n【近义词】scope, remit, jurisdiction\n其余选项：A「微小的细节」(干扰项)；B「基础」(干扰项)；C「证实；确认书；证明书」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-067",
   "bank": "english_basic",
   "type": "single",
-  "stem": "symphony",
+  "stem": "symphony /ˈsɪmfəni/",
   "options": {
    "A": "交响乐；交响曲",
    "B": "获奖者；荣誉获得者",
@@ -77123,14 +77123,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：symphony = 交响乐；交响曲。其余选项：B「获奖者；荣誉获得者」(干扰项)；C「证实；确认书；证明书」(干扰项)；D「（尤指新的或艰苦的）努力，尝试」(干扰项)",
+  "explanation": "正确答案 A：symphony = 交响乐；交响曲 /ˈsɪmfəni/\n【构词】syn-（一起）+ phone（声音，希腊语）+ -y → 声音齐鸣 → 交响乐\n【其他形式】symphonic adj. 交响乐的；symphonically adv.；philharmonic adj. 爱乐的\n【近义词】concerto, orchestral work, harmony\n其余选项：B「获奖者；荣誉获得者」(干扰项)；C「证实；确认书；证明书」(干扰项)；D「（尤指新的或艰苦的）努力，尝试」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-068",
   "bank": "english_basic",
   "type": "single",
-  "stem": "sculpture",
+  "stem": "sculpture /ˈskʌlptʃə/",
   "options": {
    "A": "数学家",
    "B": "雕像；雕塑品；雕刻品",
@@ -77157,14 +77157,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：sculpture = 雕像；雕塑品；雕刻品。其余选项：A「数学家」(干扰项)；C「（权力、影响的）范围」(干扰项)；D「承诺；许诺；保证」(干扰项)",
+  "explanation": "正确答案 B：sculpture = 雕像；雕塑品；雕刻品 /ˈskʌlptʃə/\n【构词】sculpere（雕刻，拉丁语）+ -ure → 雕刻品、雕塑\n【其他形式】sculpt v. 雕刻；sculptor n. 雕塑家；sculptural adj. 雕塑的\n【近义词】statue, carving, figure\n其余选项：A「数学家」(干扰项)；C「（权力、影响的）范围」(干扰项)；D「承诺；许诺；保证」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-069",
   "bank": "english_basic",
   "type": "single",
-  "stem": "evolutionary",
+  "stem": "evolutionary /ˌiːvəˈluːʃənri/",
   "options": {
    "A": "不动摇的；坚定的；始终如一的",
    "B": "固有的；内在的；本身的",
@@ -77191,14 +77191,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：evolutionary = 进化的。其余选项：A「不动摇的；坚定的；始终如一的」(干扰项)；B「固有的；内在的；本身的」(干扰项)；D「简明的；言简意赅的」(干扰项)",
+  "explanation": "正确答案 C：evolutionary = 进化的 /ˌiːvəˈluːʃənri/\n【构词】evolutio（展开，拉丁语 volvere '卷'）+ -ary → 进化的\n【其他形式】evolve v. 进化；evolution n. 进化；evolutionarily adv. 进化上地\n【近义词】developmental, gradual, Darwinian\n其余选项：A「不动摇的；坚定的；始终如一的」(干扰项)；B「固有的；内在的；本身的」(干扰项)；D「简明的；言简意赅的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-070",
   "bank": "english_basic",
   "type": "single",
-  "stem": "confirmation",
+  "stem": "confirmation /ˌkɒnfəˈmeɪʃn/",
   "options": {
    "A": "丰富多彩的画面；挂毯；织锦；绣帷",
    "B": "可能发生的事；偶发（或不测、意外）事件",
@@ -77225,14 +77225,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：confirmation = 证实；确认书；证明书。其余选项：A「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)；B「可能发生的事；偶发（或不测、意外）事件」(干扰项)；C「坚果壳」(干扰项)",
+  "explanation": "正确答案 D：confirmation = 证实；确认书；证明书 /ˌkɒnfəˈmeɪʃn/\n【构词】con-（加强）+ firmare（使坚定，拉丁语）+ -ation → 使确定 → 确认\n【其他形式】confirm v. 确认；confirmed adj. 已证实的；confirmatory adj. 确认的\n【近义词】verification, corroboration, validation\n其余选项：A「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)；B「可能发生的事；偶发（或不测、意外）事件」(干扰项)；C「坚果壳」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-071",
   "bank": "english_basic",
   "type": "single",
-  "stem": "contingency",
+  "stem": "contingency /kənˈtɪndʒənsi/",
   "options": {
    "A": "可能发生的事；偶发（或不测、意外）事件",
    "B": "星系",
@@ -77259,14 +77259,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：contingency = 可能发生的事；偶发（或不测、意外）事件。其余选项：B「星系」(干扰项)；C「抄写员；作者」(干扰项)；D「（权力、影响的）范围」(干扰项)",
+  "explanation": "正确答案 A：contingency = 可能发生的事；偶发（或不测、意外）事件 /kənˈtɪndʒənsi/\n【构词】con-（一起）+ tangere（接触，拉丁语）+ -ency → 可能碰到的情况 → 意外事件\n【其他形式】contingent adj. 依情况而定的 n. 分遣队；contingency plan 应急预案\n【近义词】eventuality, possibility, emergency\n其余选项：B「星系」(干扰项)；C「抄写员；作者」(干扰项)；D「（权力、影响的）范围」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-072",
   "bank": "english_basic",
   "type": "single",
-  "stem": "assure",
+  "stem": "assure /əˈʃʊə/",
   "options": {
    "A": "研究；调查",
    "B": "确保；使确定",
@@ -77293,14 +77293,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：assure = 确保；使确定。其余选项：A「研究；调查」(干扰项)；C「承认（属实）」(干扰项)；D「阐释；说明；澄清」(干扰项)",
+  "explanation": "正确答案 B：assure = 确保；使确定 /əˈʃʊə/\n【构词】as-（向）+ securus（安全的，拉丁语）→ 使安心 → 保证\n【其他形式】assurance n. 保证、自信；assured adj. 确信的；reassure v. 使放心\n【近义词】guarantee, promise, convince\n其余选项：A「研究；调查」(干扰项)；C「承认（属实）」(干扰项)；D「阐释；说明；澄清」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-073",
   "bank": "english_basic",
   "type": "single",
-  "stem": "minutiae",
+  "stem": "minutiae /maɪˈnjuːʃiaɪ/",
   "options": {
    "A": "（权力、影响的）范围",
    "B": "承诺；许诺；保证",
@@ -77327,14 +77327,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：minutiae = 微小的细节。其余选项：A「（权力、影响的）范围」(干扰项)；B「承诺；许诺；保证」(干扰项)；D「尊敬；崇敬」(干扰项)",
+  "explanation": "正确答案 C：minutiae = 微小的细节 /maɪˈnjuːʃiaɪ/\n【构词】minutia（小事，拉丁语 minutus '小的'）的复数 → 细枝末节\n【其他形式】单数 minutia；minute adj. 微小的（/maɪˈnjuːt/）；diminish v. 减少\n【近义词】details, trivia, fine points\n其余选项：A「（权力、影响的）范围」(干扰项)；B「承诺；许诺；保证」(干扰项)；D「尊敬；崇敬」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-074",
   "bank": "english_basic",
   "type": "single",
-  "stem": "trillion",
+  "stem": "trillion /ˈtrɪljən/",
   "options": {
    "A": "眼花缭乱的；炫目的",
    "B": "据称的；号称的",
@@ -77361,14 +77361,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：trillion = 大量；无数。其余选项：A「眼花缭乱的；炫目的」(干扰项)；B「据称的；号称的」(干扰项)；C「争论；辩论；论战」(干扰项)",
+  "explanation": "正确答案 D：trillion = 大量；无数 /ˈtrɪljən/\n【构词】tri-（三）+ million（百万）→ 百万的三次方 → 万亿\n【其他形式】trillionth adj. 万亿分之一的；billion n. 十亿；trillionaire n. 万亿富翁\n【近义词】a thousand billion, huge number\n其余选项：A「眼花缭乱的；炫目的」(干扰项)；B「据称的；号称的」(干扰项)；C「争论；辩论；论战」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-075",
   "bank": "english_basic",
   "type": "single",
-  "stem": "scribe",
+  "stem": "scribe /skraɪb/",
   "options": {
    "A": "抄写员；作者",
    "B": "可能发生的事；偶发（或不测、意外）事件",
@@ -77395,14 +77395,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：scribe = 抄写员；作者。其余选项：B「可能发生的事；偶发（或不测、意外）事件」(干扰项)；C「探索，寻找，追求（幸福等）」(干扰项)；D「交响乐；交响曲」(干扰项)",
+  "explanation": "正确答案 A：scribe = 抄写员；作者 /skraɪb/\n【构词】scribere（写，拉丁语）→ 抄写员\n【其他形式】script n. 手稿；describe v. 描述；inscribe v. 铭刻；scribble v. 潦草书写\n【近义词】copyist, clerk, scrivener\n其余选项：B「可能发生的事；偶发（或不测、意外）事件」(干扰项)；C「探索，寻找，追求（幸福等）」(干扰项)；D「交响乐；交响曲」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-076",
   "bank": "english_basic",
   "type": "single",
-  "stem": "unravel",
+  "stem": "unravel /ʌnˈrævl/",
   "options": {
    "A": "支持，维护（正义等）",
    "B": "阐释；说明；澄清",
@@ -77429,14 +77429,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：unravel = 阐释；说明；澄清。其余选项：A「支持，维护（正义等）」(干扰项)；C「探究；盘问；追问」(干扰项)；D「确保；使确定」(干扰项)",
+  "explanation": "正确答案 B：unravel = 阐释；说明；澄清 /ʌnˈrævl/\n【构词】un-（解开）+ ravel（缠结，中古荷兰语 ravelen）→ 解开缠结 → 阐明、瓦解\n【其他形式】ravel v. 使纠缠；unraveling n.；unravelled (英) / unraveled (美)\n【近义词】untangle, solve, disentangle\n其余选项：A「支持，维护（正义等）」(干扰项)；C「探究；盘问；追问」(干扰项)；D「确保；使确定」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-077",
   "bank": "english_basic",
   "type": "single",
-  "stem": "dimension",
+  "stem": "dimension /daɪˈmenʃn/",
   "options": {
    "A": "探索，寻找，追求（幸福等）",
    "B": "微小的细节",
@@ -77463,14 +77463,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：dimension = 方面。其余选项：A「探索，寻找，追求（幸福等）」(干扰项)；B「微小的细节」(干扰项)；D「获奖者；荣誉获得者」(干扰项)",
+  "explanation": "正确答案 C：dimension = 方面 /daɪˈmenʃn/\n【构词】di-（分开）+ metiri（测量，拉丁语）+ -sion → 量出的方向 → 维度、方面\n【其他形式】dimensional adj. 维度的；three-dimensional adj. 三维的；dimensions n. 规模\n【近义词】aspect, facet, measure\n其余选项：A「探索，寻找，追求（幸福等）」(干扰项)；B「微小的细节」(干扰项)；D「获奖者；荣誉获得者」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u2-078",
   "bank": "english_basic",
   "type": "single",
-  "stem": "tapestry",
+  "stem": "tapestry /ˈtæpəstri/",
   "options": {
    "A": "探索，寻找，追求（幸福等）",
    "B": "抄写员；作者",
@@ -77497,14 +77497,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：tapestry = 丰富多彩的画面；挂毯；织锦；绣帷。其余选项：A「探索，寻找，追求（幸福等）」(干扰项)；B「抄写员；作者」(干扰项)；C「奉献；献身」(干扰项)",
+  "explanation": "正确答案 D：tapestry = 丰富多彩的画面；挂毯；织锦；绣帷 /ˈtæpəstri/\n【构词】tapis（挂毯，古法语）→ 挂毯 → 丰富多彩的画面\n【其他形式】复数 tapestries；tapester n.（罕）；tapestry of 交织的图景\n【近义词】arras, wall hanging, rich mixture\n其余选项：A「探索，寻找，追求（幸福等）」(干扰项)；B「抄写员；作者」(干扰项)；C「奉献；献身」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-079",
   "bank": "english_basic",
   "type": "single",
-  "stem": "rink",
+  "stem": "rink /rɪŋk/",
   "options": {
    "A": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
    "B": "蜂拥而至的某物",
@@ -77531,14 +77531,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：rink = 溜冰场；溜冰馆。其余选项：A「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；B「蜂拥而至的某物」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)",
+  "explanation": "正确答案 D：rink = 溜冰场；溜冰馆 /rɪŋk/\n【构词】古法语 renc（场地，源自 ring）→ 溜冰场、滑冰场\n【其他形式】rink n. 溜冰场；ice rink 冰场；skating rink 滑冰场\n【近义词】arena, ice rink, ring\n其余选项：A「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；B「蜂拥而至的某物」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-080",
   "bank": "english_basic",
   "type": "single",
-  "stem": "luminous",
+  "stem": "luminous /ˈluːmɪnəs/",
   "options": {
    "A": "发光的；发亮的",
    "B": "令人难以相信的",
@@ -77565,14 +77565,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：luminous = 发光的；发亮的。其余选项：B「令人难以相信的」(干扰项)；C「可到达的；可使用的；可见到的」(干扰项)；D「（建筑物）高层的」(干扰项)",
+  "explanation": "正确答案 A：luminous = 发光的；发亮的 /ˈluːmɪnəs/\n【构词】lumen（光，拉丁语 lumin-）+ -ous → 发光的、明亮的\n【其他形式】luminescence n. 发光；luminary n. 发光体、杰出人物；luminously adv.\n【近义词】glowing, radiant, bright\n其余选项：B「令人难以相信的」(干扰项)；C「可到达的；可使用的；可见到的」(干扰项)；D「（建筑物）高层的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-081",
   "bank": "english_basic",
   "type": "single",
-  "stem": "architectural",
+  "stem": "architectural /ˌɑːkɪˈtektʃərəl/",
   "options": {
    "A": "中心的；很重要的",
    "B": "建筑学的；建筑方面的",
@@ -77599,14 +77599,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：architectural = 建筑学的；建筑方面的。其余选项：A「中心的；很重要的」(干扰项)；C「有恶意的；恶毒的」(干扰项)；D「令人难以相信的」(干扰项)",
+  "explanation": "正确答案 B：architectural = 建筑学的；建筑方面的 /ˌɑːkɪˈtektʃərəl/\n【构词】architect（建筑师，希腊语 archi- '主' + tekton '工匠'）+ -ure + -al → 建筑的\n【其他形式】architecture n. 建筑学；architect n. 建筑师；architecturally adv.\n【近义词】structural, building-related\n其余选项：A「中心的；很重要的」(干扰项)；C「有恶意的；恶毒的」(干扰项)；D「令人难以相信的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-082",
   "bank": "english_basic",
   "type": "single",
-  "stem": "immaculate",
+  "stem": "immaculate /ɪˈmækjələt/",
   "options": {
    "A": "（建筑物）高层的",
    "B": "标志的；象征（性）的",
@@ -77633,14 +77633,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：immaculate = 特别整洁的。其余选项：A「（建筑物）高层的」(干扰项)；B「标志的；象征（性）的」(干扰项)；D「可到达的；可使用的；可见到的」(干扰项)",
+  "explanation": "正确答案 C：immaculate = 特别整洁的 /ɪˈmækjələt/\n【构词】im-（不）+ macula（斑点，拉丁语）+ -ate → 无斑点的 → 纯洁无瑕的\n【其他形式】immaculately adv. 一尘不染地；maculate v. 弄脏 adj. 有斑点的（罕）\n【近义词】spotless, pristine, flawless\n其余选项：A「（建筑物）高层的」(干扰项)；B「标志的；象征（性）的」(干扰项)；D「可到达的；可使用的；可见到的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-083",
   "bank": "english_basic",
   "type": "single",
-  "stem": "high-rise",
+  "stem": "high-rise /ˈhaɪ-raɪz/",
   "options": {
    "A": "蔓延的；杂乱无序伸展的",
    "B": "重要的；有价值的",
@@ -77667,14 +77667,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：high-rise = （建筑物）高层的。其余选项：A「蔓延的；杂乱无序伸展的」(干扰项)；B「重要的；有价值的」(干扰项)；C「考古学的；考古的」(干扰项)",
+  "explanation": "正确答案 D：high-rise = （建筑物）高层的 /ˈhaɪ-raɪz/\n【构词】high（高）+ rise（升起）→ 高层的\n【其他形式】high-rise building 高层建筑；high-rise n. 高楼；high-riser n. 住高楼者\n【近义词】tall, multi-story, skyscraper\n其余选项：A「蔓延的；杂乱无序伸展的」(干扰项)；B「重要的；有价值的」(干扰项)；C「考古学的；考古的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-084",
   "bank": "english_basic",
   "type": "single",
-  "stem": "complex",
+  "stem": "complex /ˈkɒmpleks/",
   "options": {
    "A": "（类型相似的）建筑群",
    "B": "欲做的事；待处理的问题、任务",
@@ -77701,14 +77701,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：complex = （类型相似的）建筑群。其余选项：B「欲做的事；待处理的问题、任务」(干扰项)；C「堵塞（物）；阻挡（物）」(干扰项)；D「生态系统」(干扰项)",
+  "explanation": "正确答案 A：complex = （类型相似的）建筑群 /ˈkɒmpleks/\n【构词】com-（一起）+ plectere（编织，拉丁语）→ 编织在一起 → 复杂的、综合体\n【其他形式】complexity n. 复杂性；complex n. 综合体、情结；complexly adv.\n【近义词】complicated, intricate, elaborate\n其余选项：B「欲做的事；待处理的问题、任务」(干扰项)；C「堵塞（物）；阻挡（物）」(干扰项)；D「生态系统」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-085",
   "bank": "english_basic",
   "type": "single",
-  "stem": "obstruction",
+  "stem": "obstruction /əbˈstrʌkʃn/",
   "options": {
    "A": "好斗；好战",
    "B": "堵塞（物）；阻挡（物）",
@@ -77735,14 +77735,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：obstruction = 堵塞（物）；阻挡（物）。其余选项：A「好斗；好战」(干扰项)；C「降水；降水量」(干扰项)；D「溜冰场；溜冰馆」(干扰项)",
+  "explanation": "正确答案 B：obstruction = 堵塞（物）；阻挡（物） /əbˈstrʌkʃn/\n【构词】ob-（对着）+ struere（堆建，拉丁语）+ -tion → 挡住 → 障碍、阻塞\n【其他形式】obstruct v. 阻碍；obstructive adj. 阻碍的；obstructionist n. 阻挠者\n【近义词】blockage, obstacle, hindrance\n其余选项：A「好斗；好战」(干扰项)；C「降水；降水量」(干扰项)；D「溜冰场；溜冰馆」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-086",
   "bank": "english_basic",
   "type": "single",
-  "stem": "stakeholder",
+  "stem": "stakeholder /ˈsteɪkˌhəʊldə/",
   "options": {
    "A": "涌现的事物；蜂拥而至的事物",
    "B": "地标（有助于识别所处地点的大建筑物）",
@@ -77769,14 +77769,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：stakeholder = （某组织、工程、体系等的）参与人，参与方；有权益关系者。其余选项：A「涌现的事物；蜂拥而至的事物」(干扰项)；B「地标（有助于识别所处地点的大建筑物）」(干扰项)；D「稳定（性）；稳固（性）」(干扰项)",
+  "explanation": "正确答案 C：stakeholder = （某组织、工程、体系等的）参与人，参与方；有权益关系者 /ˈsteɪkˌhəʊldə/\n【构词】stake（利益、赌注）+ holder（持有者）→ 利益相关者\n【其他形式】stake n. 股份、利害关系；shareholder n. 股东；stake out 标出\n【近义词】interested party, participant, shareholder\n其余选项：A「涌现的事物；蜂拥而至的事物」(干扰项)；B「地标（有助于识别所处地点的大建筑物）」(干扰项)；D「稳定（性）；稳固（性）」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-087",
   "bank": "english_basic",
   "type": "single",
-  "stem": "strenuously",
+  "stem": "strenuously /ˈstrenjuəsli/",
   "options": {
    "A": "永久地",
    "B": "内在地；固有地",
@@ -77803,14 +77803,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：strenuously = 奋力地。其余选项：A「永久地」(干扰项)；B「内在地；固有地」(干扰项)；C「优雅地；超凡地」(干扰项)",
+  "explanation": "正确答案 D：strenuously = 奋力地 /ˈstrenjuəsli/\n【构词】strenuus（活跃的、用力的，拉丁语）+ -ous + -ly → 费力地、竭力地\n【其他形式】strenuous adj. 费力的、奋力的；strenuousness n.；strenuously object 强烈反对\n【近义词】vigorously, arduously, earnestly\n其余选项：A「永久地」(干扰项)；B「内在地；固有地」(干扰项)；C「优雅地；超凡地」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-088",
   "bank": "english_basic",
   "type": "single",
-  "stem": "decree",
+  "stem": "decree /dɪˈkriː/",
   "options": {
    "A": "裁定；判决；颁布",
    "B": "推迟；延缓",
@@ -77837,14 +77837,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：decree = 裁定；判决；颁布。其余选项：B「推迟；延缓」(干扰项)；C「使恶化；使加剧；使加重」(干扰项)；D「使陷于危险；危及」(干扰项)",
+  "explanation": "正确答案 A：decree = 裁定；判决；颁布 /dɪˈkriː/\n【构词】decretum（法令，拉丁语 decernere '决定'）→ 法令、裁决\n【其他形式】decree v. 颁布法令 n. 法令；decretal n. 教皇敕令；by decree 依命令\n【近义词】edict, order, mandate\n其余选项：B「推迟；延缓」(干扰项)；C「使恶化；使加剧；使加重」(干扰项)；D「使陷于危险；危及」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-089",
   "bank": "english_basic",
   "type": "single",
-  "stem": "landmark",
+  "stem": "landmark /ˈlændmɑːk/",
   "options": {
    "A": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
    "B": "地标（有助于识别所处地点的大建筑物）",
@@ -77871,14 +77871,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：landmark = 地标（有助于识别所处地点的大建筑物）。其余选项：A「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)；D「溜冰场；溜冰馆」(干扰项)",
+  "explanation": "正确答案 B：landmark = 地标（有助于识别所处地点的大建筑物） /ˈlændmɑːk/\n【构词】land（土地）+ mark（标记）→ 地标 → 里程碑\n【其他形式】landmark decision 里程碑式决定；landmark n. 地标 adj. 里程碑式的\n【近义词】milestone, turning point, monument\n其余选项：A「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)；D「溜冰场；溜冰馆」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-090",
   "bank": "english_basic",
   "type": "single",
-  "stem": "permanently",
+  "stem": "permanently /ˈpɜːmənəntli/",
   "options": {
    "A": "内在地；固有地",
    "B": "奋力地",
@@ -77905,14 +77905,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：permanently = 永久地。其余选项：A「内在地；固有地」(干扰项)；B「奋力地」(干扰项)；D「不可否认地；无可争辩地」(干扰项)",
+  "explanation": "正确答案 C：permanently = 永久地 /ˈpɜːmənəntli/\n【构词】per-（贯穿）+ manere（停留，拉丁语）+ -ent + -ly → 永久地\n【其他形式】permanent adj. 永久的；permanence n. 永久；impermanent adj. 暂时的\n【近义词】forever, persistently, for good\n其余选项：A「内在地；固有地」(干扰项)；B「奋力地」(干扰项)；D「不可否认地；无可争辩地」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-091",
   "bank": "english_basic",
   "type": "single",
-  "stem": "ratify",
+  "stem": "ratify /ˈrætɪfaɪ/",
   "options": {
    "A": "困扰；威胁",
    "B": "列入清单或登记册",
@@ -77939,14 +77939,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：ratify = 正式批准；使正式生效。其余选项：A「困扰；威胁」(干扰项)；B「列入清单或登记册」(干扰项)；C「支持，拥护，赞成（信仰、政策等）」(干扰项)",
+  "explanation": "正确答案 D：ratify = 正式批准；使正式生效 /ˈrætɪfaɪ/\n【构词】ratus（确定的，拉丁语 reri '认为'）+ -ify（使）→ 使确定 → 批准\n【其他形式】ratification n. 批准；ratifier n. 批准者；ratify a treaty 批准条约\n【近义词】approve, endorse, sanction\n其余选项：A「困扰；威胁」(干扰项)；B「列入清单或登记册」(干扰项)；C「支持，拥护，赞成（信仰、政策等）」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-092",
   "bank": "english_basic",
   "type": "single",
-  "stem": "looting",
+  "stem": "looting /ˈluːtɪŋ/",
   "options": {
    "A": "（暴乱、火灾等后的）打劫，抢劫，劫掠",
    "B": "溜冰场；溜冰馆",
@@ -77973,14 +77973,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：looting = （暴乱、火灾等后的）打劫，抢劫，劫掠。其余选项：B「溜冰场；溜冰馆」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)；D「涌现的事物；蜂拥而至的事物」(干扰项)",
+  "explanation": "正确答案 A：looting = （暴乱、火灾等后的）打劫，抢劫，劫掠 /ˈluːtɪŋ/\n【构词】loot（掠夺，印地语 lūṭ '战利品'）+ -ing → 抢劫、洗劫\n【其他形式】loot v./n. 掠夺、战利品；looter n. 抢劫者；looted adj. 被洗劫的\n【近义词】plunder, pillage, raiding\n其余选项：B「溜冰场；溜冰馆」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)；D「涌现的事物；蜂拥而至的事物」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-093",
   "bank": "english_basic",
   "type": "single",
-  "stem": "inherently",
+  "stem": "inherently /ɪnˈhɪərəntli/",
   "options": {
    "A": "永久地",
    "B": "内在地；固有地",
@@ -78007,14 +78007,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：inherently = 内在地；固有地。其余选项：A「永久地」(干扰项)；C「奋力地」(干扰项)；D「不可否认地；无可争辩地」(干扰项)",
+  "explanation": "正确答案 B：inherently = 内在地；固有地 /ɪnˈhɪərəntli/\n【构词】in-（在内）+ haerere（粘附，拉丁语）+ -ent + -ly → 固有地\n【其他形式】inherent adj. 固有的；inherence n. 内在性；inhere v. 固有于（inhere in）\n【近义词】intrinsically, innately, essentially\n其余选项：A「永久地」(干扰项)；C「奋力地」(干扰项)；D「不可否认地；无可争辩地」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-094",
   "bank": "english_basic",
   "type": "single",
-  "stem": "fraught",
+  "stem": "fraught /frɔːt/",
   "options": {
    "A": "有恶意的；恶毒的",
    "B": "重要的；有价值的",
@@ -78041,14 +78041,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：fraught = 焦虑的；忧虑的；担心的。其余选项：A「有恶意的；恶毒的」(干扰项)；B「重要的；有价值的」(干扰项)；D「建筑学的；建筑方面的」(干扰项)",
+  "explanation": "正确答案 C：fraught = 焦虑的；忧虑的；担心的 /frɔːt/\n【构词】fraught 原为 freight（货物）的变体 → 满载的 → 充满…的\n【其他形式】fraught with 充满（危险等）；freighted adj. 满载的；fraught situation 紧张的局面\n【近义词】filled, laden, charged\n其余选项：A「有恶意的；恶毒的」(干扰项)；B「重要的；有价值的」(干扰项)；D「建筑学的；建筑方面的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-095",
   "bank": "english_basic",
   "type": "single",
-  "stem": "proposition",
+  "stem": "proposition /ˌprɒpəˈzɪʃn/",
   "options": {
    "A": "生态系统",
    "B": "好斗；好战",
@@ -78075,14 +78075,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：proposition = 欲做的事；待处理的问题、任务。其余选项：A「生态系统」(干扰项)；B「好斗；好战」(干扰项)；C「溜冰场；溜冰馆」(干扰项)",
+  "explanation": "正确答案 D：proposition = 欲做的事；待处理的问题、任务 /ˌprɒpəˈzɪʃn/\n【构词】pro-（向前）+ ponere（放置，拉丁语）+ -ition → 提出之物 → 主张、提议\n【其他形式】propose v. 提议；proposal n. 提案；propositional adj. 命题的\n【近义词】proposal, assertion, thesis\n其余选项：A「生态系统」(干扰项)；B「好斗；好战」(干扰项)；C「溜冰场；溜冰馆」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-096",
   "bank": "english_basic",
   "type": "single",
-  "stem": "inception",
+  "stem": "inception /ɪnˈsepʃn/",
   "options": {
    "A": "（机构、组织等的）开端，创始",
    "B": "生物多样性",
@@ -78109,14 +78109,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：inception = （机构、组织等的）开端，创始。其余选项：B「生物多样性」(干扰项)；C「生态系统」(干扰项)；D「溜冰场；溜冰馆」(干扰项)",
+  "explanation": "正确答案 A：inception = （机构、组织等的）开端，创始 /ɪnˈsepʃn/\n【构词】in-（进入）+ capere（拿，拉丁语）+ -tion → 开始 → 开端\n【其他形式】incept v.（罕）；inceptive adj. 开始的；since its inception 自其创立以来\n【近义词】beginning, start, outset\n其余选项：B「生物多样性」(干扰项)；C「生态系统」(干扰项)；D「溜冰场；溜冰馆」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-097",
   "bank": "english_basic",
   "type": "single",
-  "stem": "emblematic",
+  "stem": "emblematic /ˌembləˈmætɪk/",
   "options": {
    "A": "很大的；十分强烈的",
    "B": "标志的；象征（性）的",
@@ -78143,14 +78143,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：emblematic = 标志的；象征（性）的。其余选项：A「很大的；十分强烈的」(干扰项)；C「中心的；很重要的」(干扰项)；D「（地面或墙）泥土做的，土制的」(干扰项)",
+  "explanation": "正确答案 B：emblematic = 标志的；象征（性）的 /ˌembləˈmætɪk/\n【构词】emblem（象征，希腊语 emblema '镶嵌物'）+ -atic → 象征性的\n【其他形式】emblem n. 徽章、象征；emblematically adv.；emblematic of 象征…的\n【近义词】symbolic, representative, iconic\n其余选项：A「很大的；十分强烈的」(干扰项)；C「中心的；很重要的」(干扰项)；D「（地面或墙）泥土做的，土制的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-098",
   "bank": "english_basic",
   "type": "single",
-  "stem": "designation",
+  "stem": "designation /ˌdezɪɡˈneɪʃn/",
   "options": {
    "A": "稳定（性）；稳固（性）",
    "B": "降水；降水量",
@@ -78177,14 +78177,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：designation = 名称；头衔。其余选项：A「稳定（性）；稳固（性）」(干扰项)；B「降水；降水量」(干扰项)；D「潟湖；环礁湖」(干扰项)",
+  "explanation": "正确答案 C：designation = 名称；头衔 /ˌdezɪɡˈneɪʃn/\n【构词】de-（加强）+ signare（标记，拉丁语）+ -ation → 标明 → 命名、称号\n【其他形式】designate v. 指定、命名；designated adj. 指定的；design n. 设计\n【近义词】name, title, label\n其余选项：A「稳定（性）；稳固（性）」(干扰项)；B「降水；降水量」(干扰项)；D「潟湖；环礁湖」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-099",
   "bank": "english_basic",
   "type": "single",
-  "stem": "deluge",
+  "stem": "deluge /ˈdeljuːdʒ/",
   "options": {
    "A": "名称；头衔",
    "B": "热点；热闹场所",
@@ -78211,14 +78211,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：deluge = 涌现的事物；蜂拥而至的事物。其余选项：A「名称；头衔」(干扰项)；B「热点；热闹场所」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)",
+  "explanation": "正确答案 D：deluge = 涌现的事物；蜂拥而至的事物 /ˈdeljuːdʒ/\n【构词】diluvium（洪水，拉丁语 diluere '冲走'）+ -ge → 大洪水 → 大量涌来\n【其他形式】deluge v. 淹没、大量涌来 n. 洪水；deluged with 被…淹没；a deluge of 大量的\n【近义词】flood, torrent, inundation\n其余选项：A「名称；头衔」(干扰项)；B「热点；热闹场所」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-100",
   "bank": "english_basic",
   "type": "single",
-  "stem": "somnolent",
+  "stem": "somnolent /ˈsɒmnələnt/",
   "options": {
    "A": "安谧的；瞌睡的；困倦的",
    "B": "骇人的；令人震惊的",
@@ -78245,14 +78245,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：somnolent = 安谧的；瞌睡的；困倦的。其余选项：B「骇人的；令人震惊的」(干扰项)；C「重要的；有价值的」(干扰项)；D「焦虑的；忧虑的；担心的」(干扰项)",
+  "explanation": "正确答案 A：somnolent = 安谧的；瞌睡的；困倦的 /ˈsɒmnələnt/\n【构词】somnus（睡眠，拉丁语）+ -olent（多…的）→ 催眠的、困倦的\n【其他形式】somnolence n. 困倦；insomnia n. 失眠；somnolently adv.\n【近义词】sleepy, drowsy, soporific\n其余选项：B「骇人的；令人震惊的」(干扰项)；C「重要的；有价值的」(干扰项)；D「焦虑的；忧虑的；担心的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-101",
   "bank": "english_basic",
   "type": "single",
-  "stem": "locale",
+  "stem": "locale /ləʊˈkɑːl/",
   "options": {
    "A": "稳定（性）；稳固（性）",
    "B": "发生地点；现场",
@@ -78279,14 +78279,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：locale = 发生地点；现场。其余选项：A「稳定（性）；稳固（性）」(干扰项)；C「蜂拥而至的某物」(干扰项)；D「好斗；好战」(干扰项)",
+  "explanation": "正确答案 B：locale = 发生地点；现场 /ləʊˈkɑːl/\n【构词】locus（地方，拉丁语）+ -ale → 场所、现场\n【其他形式】local adj. 当地的；locality n. 地区；locate v. 定位；location n. 位置\n【近义词】setting, site, venue\n其余选项：A「稳定（性）；稳固（性）」(干扰项)；C「蜂拥而至的某物」(干扰项)；D「好斗；好战」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-102",
   "bank": "english_basic",
   "type": "single",
-  "stem": "accessible",
+  "stem": "accessible /əkˈsesəbl/",
   "options": {
    "A": "考古学的；考古的",
    "B": "安谧的；瞌睡的；困倦的",
@@ -78313,14 +78313,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：accessible = 可到达的；可使用的；可见到的。其余选项：A「考古学的；考古的」(干扰项)；B「安谧的；瞌睡的；困倦的」(干扰项)；D「焦虑的；忧虑的；担心的」(干扰项)",
+  "explanation": "正确答案 C：accessible = 可到达的；可使用的；可见到的 /əkˈsesəbl/\n【构词】ac-（向）+ cedere（走，拉丁语）+ -ible → 能走近的 → 可到达的、易接近的\n【其他形式】access n. 通道、使用权 v. 访问；accessibility n. 可及性；inaccessible adj. 不可及的\n【近义词】reachable, available, approachable\n其余选项：A「考古学的；考古的」(干扰项)；B「安谧的；瞌睡的；困倦的」(干扰项)；D「焦虑的；忧虑的；担心的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-103",
   "bank": "english_basic",
   "type": "single",
-  "stem": "inscribe",
+  "stem": "inscribe /ɪnˈskraɪb/",
   "options": {
    "A": "使陷于危险；危及",
    "B": "维持（生命、生存）；使稳定持续",
@@ -78347,14 +78347,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：inscribe = 列入清单或登记册。其余选项：A「使陷于危险；危及」(干扰项)；B「维持（生命、生存）；使稳定持续」(干扰项)；C「裁定；判决；颁布」(干扰项)",
+  "explanation": "正确答案 D：inscribe = 列入清单或登记册 /ɪnˈskraɪb/\n【构词】in-（在内）+ scribere（写，拉丁语）+ -e → 写进里面 → 铭刻、题写\n【其他形式】inscription n. 铭文；inscribed adj. 铭刻的；scribe n. 抄写员\n【近义词】engrave, carve, write\n其余选项：A「使陷于危险；危及」(干扰项)；B「维持（生命、生存）；使稳定持续」(干扰项)；C「裁定；判决；颁布」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-104",
   "bank": "english_basic",
   "type": "single",
-  "stem": "staggering",
+  "stem": "staggering /ˈstæɡərɪŋ/",
   "options": {
    "A": "令人难以相信的",
    "B": "焦虑的；忧虑的；担心的",
@@ -78381,14 +78381,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：staggering = 令人难以相信的。其余选项：B「焦虑的；忧虑的；担心的」(干扰项)；C「重要的；有价值的」(干扰项)；D「蔓延的；杂乱无序伸展的」(干扰项)",
+  "explanation": "正确答案 A：staggering = 令人难以相信的 /ˈstæɡərɪŋ/\n【构词】stagger（蹒跚，古诺尔斯语 stakra '摇晃'）+ -ing → 令人震惊的、蹒跚的\n【其他形式】stagger v. 摇晃、使震惊；staggered adj. 错开的、震惊的；staggeringly adv.\n【近义词】astonishing, overwhelming, stunning\n其余选项：B「焦虑的；忧虑的；担心的」(干扰项)；C「重要的；有价值的」(干扰项)；D「蔓延的；杂乱无序伸展的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-105",
   "bank": "english_basic",
   "type": "single",
-  "stem": "sustain",
+  "stem": "sustain /səˈsteɪn/",
   "options": {
    "A": "承认（某事属实、合乎逻辑等）",
    "B": "维持（生命、生存）；使稳定持续",
@@ -78415,14 +78415,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：sustain = 维持（生命、生存）；使稳定持续。其余选项：A「承认（某事属实、合乎逻辑等）」(干扰项)；C「困扰；威胁」(干扰项)；D「推迟；延缓」(干扰项)",
+  "explanation": "正确答案 B：sustain = 维持（生命、生存）；使稳定持续 /səˈsteɪn/\n【构词】sub-（下）+ tenere（保持，拉丁语）+ -ain → 在下面撑住 → 维持、支撑\n【其他形式】sustainable adj. 可持续的；sustenance n. 食物、生计；sustained adj. 持续的\n【近义词】maintain, support, uphold\n其余选项：A「承认（某事属实、合乎逻辑等）」(干扰项)；C「困扰；威胁」(干扰项)；D「推迟；延缓」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-106",
   "bank": "english_basic",
   "type": "single",
-  "stem": "concede",
+  "stem": "concede /kənˈsiːd/",
   "options": {
    "A": "使免除（不愉快的经历）；使免受（不良影响）；隔离",
    "B": "使恶化；使加剧；使加重",
@@ -78449,14 +78449,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：concede = 承认（某事属实、合乎逻辑等）。其余选项：A「使免除（不愉快的经历）；使免受（不良影响）；隔离」(干扰项)；B「使恶化；使加剧；使加重」(干扰项)；D「使陷于危险；危及」(干扰项)",
+  "explanation": "正确答案 C：concede = 承认（某事属实、合乎逻辑等） /kənˈsiːd/\n【构词】con-（完全）+ cedere（让，拉丁语）→ 完全让出 → 承认、让步\n【其他形式】concession n. 让步；concessive adj. 让步的；concede defeat 认输\n【近义词】admit, acknowledge, yield\n其余选项：A「使免除（不愉快的经历）；使免受（不良影响）；隔离」(干扰项)；B「使恶化；使加剧；使加重」(干扰项)；D「使陷于危险；危及」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-107",
   "bank": "english_basic",
   "type": "single",
-  "stem": "imperil",
+  "stem": "imperil /ɪmˈperəl/",
   "options": {
    "A": "支持，拥护，赞成（信仰、政策等）",
    "B": "困扰；威胁",
@@ -78483,14 +78483,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：imperil = 使陷于危险；危及。其余选项：A「支持，拥护，赞成（信仰、政策等）」(干扰项)；B「困扰；威胁」(干扰项)；C「推迟；延缓」(干扰项)",
+  "explanation": "正确答案 D：imperil = 使陷于危险；危及 /ɪmˈperəl/\n【构词】im-（使）+ peril（危险，拉丁语 periculum）→ 使陷危险 → 危及\n【其他形式】peril n. 危险；perilous adj. 危险的；imperiled adj. 濒危的\n【近义词】endanger, threaten, jeopardize\n其余选项：A「支持，拥护，赞成（信仰、政策等）」(干扰项)；B「困扰；威胁」(干扰项)；C「推迟；延缓」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-108",
   "bank": "english_basic",
   "type": "single",
-  "stem": "stability",
+  "stem": "stability /stəˈbɪləti/",
   "options": {
    "A": "稳定（性）；稳固（性）",
    "B": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
@@ -78517,14 +78517,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：stability = 稳定（性）；稳固（性）。其余选项：B「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；C「降水；降水量」(干扰项)；D「热点；热闹场所」(干扰项)",
+  "explanation": "正确答案 A：stability = 稳定（性）；稳固（性） /stəˈbɪləti/\n【构词】stabilis（稳固的，拉丁语 stare '站立'）+ -ity → 稳定（性）\n【其他形式】stable adj. 稳定的 n. 马厩；stabilize v. 使稳定；unstable adj. 不稳定的\n【近义词】steadiness, equilibrium, firmness\n其余选项：B「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；C「降水；降水量」(干扰项)；D「热点；热闹场所」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-109",
   "bank": "english_basic",
   "type": "single",
-  "stem": "insulate",
+  "stem": "insulate /ˈɪnsjuleɪt/",
   "options": {
    "A": "推迟；延缓",
    "B": "使免除（不愉快的经历）；使免受（不良影响）；隔离",
@@ -78551,14 +78551,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：insulate = 使免除（不愉快的经历）；使免受（不良影响）；隔离。其余选项：A「推迟；延缓」(干扰项)；C「支持，拥护，赞成（信仰、政策等）」(干扰项)；D「裁定；判决；颁布」(干扰项)",
+  "explanation": "正确答案 B：insulate = 使免除（不愉快的经历）；使免受（不良影响）；隔离 /ˈɪnsjuleɪt/\n【构词】insula（岛，拉丁语）+ -ate → 使成孤岛 → 隔离、绝缘\n【其他形式】insulation n. 绝缘、隔离；insulator n. 绝缘体；insular adj. 狭隘的、海岛的\n【近义词】isolate, shield, protect\n其余选项：A「推迟；延缓」(干扰项)；C「支持，拥护，赞成（信仰、政策等）」(干扰项)；D「裁定；判决；颁布」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-110",
   "bank": "english_basic",
   "type": "single",
-  "stem": "malevolent",
+  "stem": "malevolent /məˈlevələnt/",
   "options": {
    "A": "焦虑的；忧虑的；担心的",
    "B": "（地面或墙）泥土做的，土制的",
@@ -78585,14 +78585,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：malevolent = 有恶意的；恶毒的。其余选项：A「焦虑的；忧虑的；担心的」(干扰项)；B「（地面或墙）泥土做的，土制的」(干扰项)；D「中心的；很重要的」(干扰项)",
+  "explanation": "正确答案 C：malevolent = 有恶意的；恶毒的 /məˈlevələnt/\n【构词】male-（坏，拉丁语 male '坏地'）+ volent（意愿，velle '想要'）+ -ent → 心怀恶意的\n【其他形式】malevolence n. 恶意；malevolently adv.；benevolent adj. 仁慈的（反义）\n【近义词】malicious, spiteful, hostile\n其余选项：A「焦虑的；忧虑的；担心的」(干扰项)；B「（地面或墙）泥土做的，土制的」(干扰项)；D「中心的；很重要的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-111",
   "bank": "english_basic",
   "type": "single",
-  "stem": "belligerence",
+  "stem": "belligerence /bəˈlɪdʒərəns/",
   "options": {
    "A": "发生地点；现场",
    "B": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
@@ -78619,14 +78619,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：belligerence = 好斗；好战。其余选项：A「发生地点；现场」(干扰项)；B「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；C「地标（有助于识别所处地点的大建筑物）」(干扰项)",
+  "explanation": "正确答案 D：belligerence = 好斗；好战 /bəˈlɪdʒərəns/\n【构词】bellum（战争，拉丁语）+ gerere（进行）+ -ence → 好战 → 好斗\n【其他形式】belligerent adj. 好斗的 n. 交战国；belligerently adv. 好斗地\n【近义词】aggressiveness, hostility, combativeness\n其余选项：A「发生地点；现场」(干扰项)；B「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；C「地标（有助于识别所处地点的大建筑物）」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-112",
   "bank": "english_basic",
   "type": "single",
-  "stem": "biodiversity",
+  "stem": "biodiversity /ˌbaɪəʊdaɪˈvɜːsəti/",
   "options": {
    "A": "生物多样性",
    "B": "（机构、组织等的）开端，创始",
@@ -78653,14 +78653,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：biodiversity = 生物多样性。其余选项：B「（机构、组织等的）开端，创始」(干扰项)；C「潟湖；环礁湖」(干扰项)；D「名称；头衔」(干扰项)",
+  "explanation": "正确答案 A：biodiversity = 生物多样性 /ˌbaɪəʊdaɪˈvɜːsəti/\n【构词】bio-（生命，希腊语）+ diversity（多样性）→ 生物多样性\n【其他形式】diverse adj. 多样的；diversity n. 多样性；biodiverse adj. 生物多样的\n【近义词】biological diversity, richness of species\n其余选项：B「（机构、组织等的）开端，创始」(干扰项)；C「潟湖；环礁湖」(干扰项)；D「名称；头衔」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-113",
   "bank": "english_basic",
   "type": "single",
-  "stem": "hotspot",
+  "stem": "hotspot /ˈhɒtspɒt/",
   "options": {
    "A": "（类型相似的）建筑群",
    "B": "热点；热闹场所",
@@ -78687,14 +78687,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：hotspot = 热点；热闹场所。其余选项：A「（类型相似的）建筑群」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)；D「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)",
+  "explanation": "正确答案 B：hotspot = 热点；热闹场所 /ˈhɒtspɒt/\n【构词】hot（热的）+ spot（点）→ 热点 → 热点地区、网络热点\n【其他形式】hot spot 也分写；biodiversity hotspot 生物多样性热点；hotspot n. 热点\n【近义词】hot spot, hub, focal area\n其余选项：A「（类型相似的）建筑群」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)；D「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-114",
   "bank": "english_basic",
   "type": "single",
-  "stem": "archaeological",
+  "stem": "archaeological /ˌɑːkiəˈlɒdʒɪkl/",
   "options": {
    "A": "令人难以相信的",
    "B": "非决定性的；无定论的；不确定的",
@@ -78721,14 +78721,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：archaeological = 考古学的；考古的。其余选项：A「令人难以相信的」(干扰项)；B「非决定性的；无定论的；不确定的」(干扰项)；D「（地面或墙）泥土做的，土制的」(干扰项)",
+  "explanation": "正确答案 C：archaeological = 考古学的；考古的 /ˌɑːkiəˈlɒdʒɪkl/\n【构词】archaios（古代的，希腊语）+ -logy + -ical → 考古学的\n【其他形式】archaeology n. 考古学；archaeologist n. 考古学家；archaeologically adv.\n【近义词】antiquarian, excavation-related\n其余选项：A「令人难以相信的」(干扰项)；B「非决定性的；无定论的；不确定的」(干扰项)；D「（地面或墙）泥土做的，土制的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-115",
   "bank": "english_basic",
   "type": "single",
-  "stem": "sprawling",
+  "stem": "sprawling /ˈsprɔːlɪŋ/",
   "options": {
    "A": "有恶意的；恶毒的",
    "B": "发光的；发亮的",
@@ -78755,14 +78755,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：sprawling = 蔓延的；杂乱无序伸展的。其余选项：A「有恶意的；恶毒的」(干扰项)；B「发光的；发亮的」(干扰项)；C「标志的；象征（性）的」(干扰项)",
+  "explanation": "正确答案 D：sprawling = 蔓延的；杂乱无序伸展的 /ˈsprɔːlɪŋ/\n【构词】sprawl（四肢摊开，古英语 spreawlian）+ -ing → 蔓延的、散乱的\n【其他形式】sprawl v. 蔓延、伸开四肢；sprawling adj. 蔓延的；sprawled adj. 摊开的\n【近义词】expansive, scattered, rambling\n其余选项：A「有恶意的；恶毒的」(干扰项)；B「发光的；发亮的」(干扰项)；C「标志的；象征（性）的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-116",
   "bank": "english_basic",
   "type": "single",
-  "stem": "earthen",
+  "stem": "earthen /ˈɜːθn/",
   "options": {
    "A": "（地面或墙）泥土做的，土制的",
    "B": "焦虑的；忧虑的；担心的",
@@ -78789,14 +78789,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：earthen = （地面或墙）泥土做的，土制的。其余选项：B「焦虑的；忧虑的；担心的」(干扰项)；C「发光的；发亮的」(干扰项)；D「特别整洁的」(干扰项)",
+  "explanation": "正确答案 A：earthen = （地面或墙）泥土做的，土制的 /ˈɜːθn/\n【构词】earth（泥土）+ -en（形容词后缀，…制的）→ 泥土做的\n【其他形式】earth n. 地球、泥土；earthenware n. 陶器；earthly adj. 尘世的\n【近义词】clay, mud, terracotta\n其余选项：B「焦虑的；忧虑的；担心的」(干扰项)；C「发光的；发亮的」(干扰项)；D「特别整洁的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-117",
   "bank": "english_basic",
   "type": "single",
-  "stem": "intense",
+  "stem": "intense /ɪnˈtens/",
   "options": {
    "A": "（建筑物）高层的",
    "B": "很大的；十分强烈的",
@@ -78823,14 +78823,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：intense = 很大的；十分强烈的。其余选项：A「（建筑物）高层的」(干扰项)；C「焦虑的；忧虑的；担心的」(干扰项)；D「非决定性的；无定论的；不确定的」(干扰项)",
+  "explanation": "正确答案 B：intense = 很大的；十分强烈的 /ɪnˈtens/\n【构词】in-（加强）+ tendere（伸展，拉丁语）+ -se → 绷紧的 → 强烈的\n【其他形式】intensity n. 强度；intensify v. 加强；intensive adj. 密集的；intensely adv.\n【近义词】strong, fierce, acute\n其余选项：A「（建筑物）高层的」(干扰项)；C「焦虑的；忧虑的；担心的」(干扰项)；D「非决定性的；无定论的；不确定的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-118",
   "bank": "english_basic",
   "type": "single",
-  "stem": "precipitation",
+  "stem": "precipitation /prɪˌsɪpɪˈteɪʃn/",
   "options": {
    "A": "名称；头衔",
    "B": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
@@ -78857,14 +78857,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：precipitation = 降水；降水量。其余选项：A「名称；头衔」(干扰项)；B「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；D「生物多样性」(干扰项)",
+  "explanation": "正确答案 C：precipitation = 降水；降水量 /prɪˌsɪpɪˈteɪʃn/\n【构词】prae-（前）+ capere（落下，拉丁语）+ -ation → 从高处落下 → 降水、沉淀、仓促\n【其他形式】precipitate v. 促成、沉淀；precipitation n. 降水量；precipitous adj. 陡峭的\n【近义词】rainfall, snow, condensation\n其余选项：A「名称；头衔」(干扰项)；B「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；D「生物多样性」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-119",
   "bank": "english_basic",
   "type": "single",
-  "stem": "ecosystem",
+  "stem": "ecosystem /ˈiːkəʊˌsɪstəm/",
   "options": {
    "A": "（暴乱、火灾等后的）打劫，抢劫，劫掠",
    "B": "堵塞（物）；阻挡（物）",
@@ -78891,14 +78891,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：ecosystem = 生态系统。其余选项：A「（暴乱、火灾等后的）打劫，抢劫，劫掠」(干扰项)；B「堵塞（物）；阻挡（物）」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)",
+  "explanation": "正确答案 D：ecosystem = 生态系统 /ˈiːkəʊˌsɪstəm/\n【构词】eco-（生态，希腊语 oikos '家'）+ system（系统）→ 生态系统\n【其他形式】ecology n. 生态学；ecological adj. 生态的；ecologist n. 生态学家\n【近义词】biome, habitat, environment\n其余选项：A「（暴乱、火灾等后的）打劫，抢劫，劫掠」(干扰项)；B「堵塞（物）；阻挡（物）」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-120",
   "bank": "english_basic",
   "type": "single",
-  "stem": "defer",
+  "stem": "defer /dɪˈfɜː/",
   "options": {
    "A": "推迟；延缓",
    "B": "困扰；威胁",
@@ -78925,14 +78925,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：defer = 推迟；延缓。其余选项：B「困扰；威胁」(干扰项)；C「承认（某事属实、合乎逻辑等）」(干扰项)；D「使免除（不愉快的经历）；使免受（不良影响）；隔离」(干扰项)",
+  "explanation": "正确答案 A：defer = 推迟；延缓 /dɪˈfɜː/\n【构词】de-（向下）+ ferre（拿，拉丁语）→ 往下放 → 推迟；另一义 de- + ferre '带来' → 顺从\n【其他形式】deference n. 尊重；defer to 遵从；deferred adj. 推迟的；deferment n. 延期\n【近义词】postpone, delay, yield\n其余选项：B「困扰；威胁」(干扰项)；C「承认（某事属实、合乎逻辑等）」(干扰项)；D「使免除（不愉快的经历）；使免受（不良影响）；隔离」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-121",
   "bank": "english_basic",
   "type": "single",
-  "stem": "lagoon",
+  "stem": "lagoon /ləˈɡuːn/",
   "options": {
    "A": "地标（有助于识别所处地点的大建筑物）",
    "B": "潟湖；环礁湖",
@@ -78959,14 +78959,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：lagoon = 潟湖；环礁湖。其余选项：A「地标（有助于识别所处地点的大建筑物）」(干扰项)；C「涌现的事物；蜂拥而至的事物」(干扰项)；D「好斗；好战」(干扰项)",
+  "explanation": "正确答案 B：lagoon = 潟湖；环礁湖 /ləˈɡuːn/\n【构词】laguna（池塘，意大利语，拉丁语 lacuna '水洼'）→ 潟湖\n【其他形式】复数 lagoons；lagoonal adj. 潟湖的；lacuna n. 空白、缺漏（同源）\n【近义词】lake, pool, inlet\n其余选项：A「地标（有助于识别所处地点的大建筑物）」(干扰项)；C「涌现的事物；蜂拥而至的事物」(干扰项)；D「好斗；好战」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-122",
   "bank": "english_basic",
   "type": "single",
-  "stem": "beset",
+  "stem": "beset /bɪˈset/",
   "options": {
    "A": "使恶化；使加剧；使加重",
    "B": "正式批准；使正式生效",
@@ -78993,14 +78993,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：beset = 困扰；威胁。其余选项：A「使恶化；使加剧；使加重」(干扰项)；B「正式批准；使正式生效」(干扰项)；D「裁定；判决；颁布」(干扰项)",
+  "explanation": "正确答案 C：beset = 困扰；威胁 /bɪˈset/\n【构词】be-（加强）+ set（放置）→ 围住、困扰\n【其他形式】beset by 被…困扰；过去式/过去分词 beset；besetting adj. 困扰的\n【近义词】harass, plague, besiege\n其余选项：A「使恶化；使加剧；使加重」(干扰项)；B「正式批准；使正式生效」(干扰项)；D「裁定；判决；颁布」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-123",
   "bank": "english_basic",
   "type": "single",
-  "stem": "stupefying",
+  "stem": "stupefying /ˈstjuːpɪfaɪɪŋ/",
   "options": {
    "A": "安谧的；瞌睡的；困倦的",
    "B": "非决定性的；无定论的；不确定的",
@@ -79027,14 +79027,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：stupefying = 骇人的；令人震惊的。其余选项：A「安谧的；瞌睡的；困倦的」(干扰项)；B「非决定性的；无定论的；不确定的」(干扰项)；C「（建筑物）高层的」(干扰项)",
+  "explanation": "正确答案 D：stupefying = 骇人的；令人震惊的 /ˈstjuːpɪfaɪɪŋ/\n【构词】stupefacere（使麻木，拉丁语 stupere '发愣' + facere '做'）+ -ing → 令人目瞪口呆的\n【其他形式】stupefy v. 使惊呆；stupefaction n. 惊愕；stupor n. 昏迷、恍惚\n【近义词】astonishing, stunning, mind-blowing\n其余选项：A「安谧的；瞌睡的；困倦的」(干扰项)；B「非决定性的；无定论的；不确定的」(干扰项)；C「（建筑物）高层的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-124",
   "bank": "english_basic",
   "type": "single",
-  "stem": "exacerbate",
+  "stem": "exacerbate /ɪɡˈzæsəbeɪt/",
   "options": {
    "A": "使恶化；使加剧；使加重",
    "B": "列入清单或登记册",
@@ -79061,14 +79061,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：exacerbate = 使恶化；使加剧；使加重。其余选项：B「列入清单或登记册」(干扰项)；C「推迟；延缓」(干扰项)；D「支持，拥护，赞成（信仰、政策等）」(干扰项)",
+  "explanation": "正确答案 A：exacerbate = 使恶化；使加剧；使加重 /ɪɡˈzæsəbeɪt/\n【构词】ex-（加强）+ acerbus（苦的，拉丁语）+ -ate → 使更苦 → 加剧\n【其他形式】exacerbation n. 加剧；exacerbating adj. 使恶化的；exacerbate tensions 加剧紧张\n【近义词】worsen, aggravate, intensify\n其余选项：B「列入清单或登记册」(干扰项)；C「推迟；延缓」(干扰项)；D「支持，拥护，赞成（信仰、政策等）」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-125",
   "bank": "english_basic",
   "type": "single",
-  "stem": "avalanche",
+  "stem": "avalanche /ˈævəlɑːnʃ/",
   "options": {
    "A": "溜冰场；溜冰馆",
    "B": "蜂拥而至的某物",
@@ -79095,14 +79095,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：avalanche = 蜂拥而至的某物。其余选项：A「溜冰场；溜冰馆」(干扰项)；C「（类型相似的）建筑群」(干扰项)；D「生态系统」(干扰项)",
+  "explanation": "正确答案 B：avalanche = 蜂拥而至的某物 /ˈævəlɑːnʃ/\n【构词】avaler（向下滑，古法语）+ -anche → 雪崩 → 大量涌至\n【其他形式】avalanche of 大量的…；复数 avalanches；an avalanche of questions 铺天盖地的问题\n【近义词】snowslide, landslide, deluge\n其余选项：A「溜冰场；溜冰馆」(干扰项)；C「（类型相似的）建筑群」(干扰项)；D「生态系统」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-126",
   "bank": "english_basic",
   "type": "single",
-  "stem": "inconclusive",
+  "stem": "inconclusive /ˌɪnkənˈkluːsɪv/",
   "options": {
    "A": "重要的；有价值的",
    "B": "骇人的；令人震惊的",
@@ -79129,14 +79129,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：inconclusive = 非决定性的；无定论的；不确定的。其余选项：A「重要的；有价值的」(干扰项)；B「骇人的；令人震惊的」(干扰项)；D「令人难以相信的」(干扰项)",
+  "explanation": "正确答案 C：inconclusive = 非决定性的；无定论的；不确定的 /ˌɪnkənˈkluːsɪv/\n【构词】in-（不）+ conclude（得出结论）+ -ive → 无定论的\n【其他形式】conclude v. 得出结论；conclusive adj. 确凿的；inconclusively adv.\n【近义词】indecisive, undetermined, ambiguous\n其余选项：A「重要的；有价值的」(干扰项)；B「骇人的；令人震惊的」(干扰项)；D「令人难以相信的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-127",
   "bank": "english_basic",
   "type": "single",
-  "stem": "relevant",
+  "stem": "relevant /ˈreləvənt/",
   "options": {
    "A": "安谧的；瞌睡的；困倦的",
    "B": "特别整洁的",
@@ -79163,14 +79163,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：relevant = 重要的；有价值的。其余选项：A「安谧的；瞌睡的；困倦的」(干扰项)；B「特别整洁的」(干扰项)；C「骇人的；令人震惊的」(干扰项)",
+  "explanation": "正确答案 D：relevant = 重要的；有价值的 /ˈreləvənt/\n【构词】re-（再）+ levare（举起，拉丁语）+ -ant → 与之相关的 → 相关的\n【其他形式】relevance n. 相关性；irrelevant adj. 不相关的；relevantly adv.\n【近义词】pertinent, applicable, germane\n其余选项：A「安谧的；瞌睡的；困倦的」(干扰项)；B「特别整洁的」(干扰项)；C「骇人的；令人震惊的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-128",
   "bank": "english_basic",
   "type": "single",
-  "stem": "espouse",
+  "stem": "espouse /ɪˈspaʊz/",
   "options": {
    "A": "支持，拥护，赞成（信仰、政策等）",
    "B": "正式批准；使正式生效",
@@ -79197,14 +79197,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：espouse = 支持，拥护，赞成（信仰、政策等）。其余选项：B「正式批准；使正式生效」(干扰项)；C「使陷于危险；危及」(干扰项)；D「使恶化；使加剧；使加重」(干扰项)",
+  "explanation": "正确答案 A：espouse = 支持，拥护，赞成（信仰、政策等） /ɪˈspaʊz/\n【构词】e-（出）+ spondere（承诺，拉丁语）+ -se → 许诺 → 拥护、支持\n【其他形式】espousal n. 拥护、婚礼；spouse n. 配偶（同根）；espouse a cause 支持一项事业\n【近义词】adopt, embrace, champion\n其余选项：B「正式批准；使正式生效」(干扰项)；C「使陷于危险；危及」(干扰项)；D「使恶化；使加剧；使加重」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u3-129",
   "bank": "english_basic",
   "type": "single",
-  "stem": "focal",
+  "stem": "focal /ˈfəʊkl/",
   "options": {
    "A": "有恶意的；恶毒的",
    "B": "中心的；很重要的",
@@ -79231,14 +79231,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：focal = 中心的；很重要的。其余选项：A「有恶意的；恶毒的」(干扰项)；C「标志的；象征（性）的」(干扰项)；D「令人难以相信的」(干扰项)",
+  "explanation": "正确答案 B：focal = 中心的；很重要的 /ˈfəʊkl/\n【构词】focus（焦点，拉丁语 '炉火'）+ -al → 焦点的、核心的\n【其他形式】focus n. 焦点 v. 聚焦；focal point 焦点；focally adv.\n【近义词】central, key, pivotal\n其余选项：A「有恶意的；恶毒的」(干扰项)；C「标志的；象征（性）的」(干扰项)；D「令人难以相信的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-130",
   "bank": "english_basic",
   "type": "single",
-  "stem": "icon",
+  "stem": "icon /ˈaɪkɒn/",
   "options": {
    "A": "（具有某种气候的）地区；气候带",
    "B": "象征物；图标",
@@ -79265,14 +79265,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：icon = 象征物；图标。其余选项：A「（具有某种气候的）地区；气候带」(干扰项)；C「赤蛱蝶」(干扰项)；D「死尸；尸体」(干扰项)",
+  "explanation": "正确答案 B：icon = 象征物；图标 /ˈaɪkɒn/\n【构词】eikon（图像，希腊语）→ 圣像 → 图标、偶像\n【其他形式】iconic adj. 标志性的；iconography n. 图像学；iconoclast n. 反传统者\n【近义词】symbol, emblem, image\n其余选项：A「（具有某种气候的）地区；气候带」(干扰项)；C「赤蛱蝶」(干扰项)；D「死尸；尸体」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-131",
   "bank": "english_basic",
   "type": "single",
-  "stem": "synonymous",
+  "stem": "synonymous /sɪˈnɒnɪməs/",
   "options": {
    "A": "（达到）顶峰的",
    "B": "实利主义的；物质主义的",
@@ -79299,14 +79299,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：synonymous = 等同于…的；与…密切联系的。其余选项：A「（达到）顶峰的」(干扰项)；B「实利主义的；物质主义的」(干扰项)；D「精美的；精致的」(干扰项)",
+  "explanation": "正确答案 C：synonymous = 等同于…的；与…密切联系的 /sɪˈnɒnɪməs/\n【构词】syn-（同）+ onoma（名字，希腊语）+ -ous → 同义的\n【其他形式】synonym n. 同义词；antonym n. 反义词；synonymously adv.\n【近义词】equivalent, interchangeable, tantamount\n其余选项：A「（达到）顶峰的」(干扰项)；B「实利主义的；物质主义的」(干扰项)；D「精美的；精致的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-132",
   "bank": "english_basic",
   "type": "single",
-  "stem": "unify",
+  "stem": "unify /ˈjuːnɪfaɪ/",
   "options": {
    "A": "（鸟或昆虫）拍（翅），鼓（翼）",
    "B": "积累；（使）增长",
@@ -79333,14 +79333,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：unify = 联合；统一。其余选项：A「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)；B「积累；（使）增长」(干扰项)；C「鄙视；看不起」(干扰项)",
+  "explanation": "正确答案 D：unify = 联合；统一 /ˈjuːnɪfaɪ/\n【构词】uni-（一，拉丁语 unus）+ -fy（使）→ 统一\n【其他形式】unity n. 统一；unification n. 统一；unified adj. 统一的\n【近义词】unite, consolidate, merge\n其余选项：A「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)；B「积累；（使）增长」(干扰项)；C「鄙视；看不起」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-133",
   "bank": "english_basic",
   "type": "single",
-  "stem": "disparate",
+  "stem": "disparate /ˈdɪspərət/",
   "options": {
    "A": "迥然不同的",
    "B": "当代的",
@@ -79367,14 +79367,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：disparate = 迥然不同的。其余选项：B「当代的」(干扰项)；C「（对…）熟悉的，适应的」(干扰项)；D「千变万化的；如万花筒般的」(干扰项)",
+  "explanation": "正确答案 A：disparate = 迥然不同的 /ˈdɪspərət/\n【构词】dis-（分开）+ parare（准备，拉丁语）+ -ate → 分开准备的 → 迥然不同的\n【其他形式】disparity n. 差异；disparately adv.；disparateness n. 不同\n【近义词】different, distinct, dissimilar\n其余选项：B「当代的」(干扰项)；C「（对…）熟悉的，适应的」(干扰项)；D「千变万化的；如万花筒般的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-134",
   "bank": "english_basic",
   "type": "single",
-  "stem": "bestow",
+  "stem": "bestow /bɪˈstəʊ/",
   "options": {
    "A": "联合；统一",
    "B": "给予；授予",
@@ -79401,14 +79401,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：bestow = 给予；授予。其余选项：A「联合；统一」(干扰项)；C「积累；（使）增长」(干扰项)；D「辐射开来；向周围伸展」(干扰项)",
+  "explanation": "正确答案 B：bestow = 给予；授予 /bɪˈstəʊ/\n【构词】be-（加强）+ stow（放置，古英语 stowian）→ 放上去 → 授予、赠予\n【其他形式】bestowal n. 授予；bestow sth. on sb. 把…授予某人；bestowed adj. 授予的\n【近义词】confer, grant, present\n其余选项：A「联合；统一」(干扰项)；C「积累；（使）增长」(干扰项)；D「辐射开来；向周围伸展」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-135",
   "bank": "english_basic",
   "type": "single",
-  "stem": "hypersensitive",
+  "stem": "hypersensitive /ˌhaɪpəˈsensətɪv/",
   "options": {
    "A": "小巧的；精致的",
    "B": "（达到）顶峰的",
@@ -79435,14 +79435,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：hypersensitive = 非常敏感的。其余选项：A「小巧的；精致的」(干扰项)；B「（达到）顶峰的」(干扰项)；D「迥然不同的」(干扰项)",
+  "explanation": "正确答案 C：hypersensitive = 非常敏感的 /ˌhaɪpəˈsensətɪv/\n【构词】hyper-（过度）+ sensitive（敏感的）→ 过度敏感的\n【其他形式】hypersensitivity n. 过敏、过度敏感；hyperactive adj. 多动的；sensitive adj. 敏感的\n【近义词】overly sensitive, touchy, allergic\n其余选项：A「小巧的；精致的」(干扰项)；B「（达到）顶峰的」(干扰项)；D「迥然不同的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-136",
   "bank": "english_basic",
   "type": "single",
-  "stem": "exquisite",
+  "stem": "exquisite /ɪkˈskwɪzɪt/",
   "options": {
    "A": "迥然不同的",
    "B": "当代的",
@@ -79469,14 +79469,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：exquisite = 精美的；精致的。其余选项：A「迥然不同的」(干扰项)；B「当代的」(干扰项)；C「令人惊叹的；壮观的」(干扰项)",
+  "explanation": "正确答案 D：exquisite = 精美的；精致的 /ɪkˈskwɪzɪt/\n【构词】ex-（出）+ quaerere（寻求，拉丁语）+ -ite → 精挑细选的 → 精美的\n【其他形式】exquisitely adv. 精美地；exquisiteness n. 精致；exquisite taste 高雅的品味\n【近义词】delicate, fine, beautiful\n其余选项：A「迥然不同的」(干扰项)；B「当代的」(干扰项)；C「令人惊叹的；壮观的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-137",
   "bank": "english_basic",
   "type": "single",
-  "stem": "monarch butterfly",
+  "stem": "monarch butterfly /ˈmɒnək/",
   "options": {
    "A": "帝王蝶",
    "B": "象征物；图标",
@@ -79503,14 +79503,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：monarch butterfly = 帝王蝶。其余选项：B「象征物；图标」(干扰项)；C「专著；专题论文」(干扰项)；D「（常指坏的）预兆，兆头」(干扰项)",
+  "explanation": "正确答案 A：monarch butterfly = 帝王蝶 /ˈmɒnək/\n【构词】monarch（君主，希腊语 monos '单独' + arche '统治'）+ butterfly → 黑脉金斑蝶（帝王蝶）\n【其他形式】monarch n. 君主；monarchy n. 君主制；monarch butterfly n. 帝王蝶\n【近义词】Danaus plexippus, milkweed butterfly\n其余选项：B「象征物；图标」(干扰项)；C「专著；专题论文」(干扰项)；D「（常指坏的）预兆，兆头」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-138",
   "bank": "english_basic",
   "type": "single",
-  "stem": "alteration",
+  "stem": "alteration /ˌɔːltəˈreɪʃn/",
   "options": {
    "A": "（常指坏的）预兆，兆头",
    "B": "改变；变化",
@@ -79537,14 +79537,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：alteration = 改变；变化。其余选项：A「（常指坏的）预兆，兆头」(干扰项)；C「赤蛱蝶」(干扰项)；D「毛虫（蝴蝶或蛾的幼虫）」(干扰项)",
+  "explanation": "正确答案 B：alteration = 改变；变化 /ˌɔːltəˈreɪʃn/\n【构词】alter（改变，拉丁语 alter '另一个'）+ -ation → 改变、改动\n【其他形式】alter v. 改变；alternative adj. 可供选择的 n. 替代方案；alteration n. 改动\n【近义词】change, modification, adjustment\n其余选项：A「（常指坏的）预兆，兆头」(干扰项)；C「赤蛱蝶」(干扰项)；D「毛虫（蝴蝶或蛾的幼虫）」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-139",
   "bank": "english_basic",
   "type": "single",
-  "stem": "clime",
+  "stem": "clime /klaɪm/",
   "options": {
    "A": "赤蛱蝶",
    "B": "象征意义",
@@ -79571,14 +79571,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：clime = （具有某种气候的）地区；气候带。其余选项：A「赤蛱蝶」(干扰项)；B「象征意义」(干扰项)；D「专著；专题论文」(干扰项)",
+  "explanation": "正确答案 C：clime = （具有某种气候的）地区；气候带 /klaɪm/\n【构词】klima（气候，希腊语）+ -e → 气候、地域\n【其他形式】climate n. 气候；climatic adj. 气候的；climes n. 地区（文学用语）\n【近义词】climate, region, zone\n其余选项：A「赤蛱蝶」(干扰项)；B「象征意义」(干扰项)；D「专著；专题论文」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-140",
   "bank": "english_basic",
   "type": "single",
-  "stem": "precariousness",
+  "stem": "precariousness /prɪˈkeəriəsnəs/",
   "options": {
    "A": "象征物；图标",
    "B": "改变；变化",
@@ -79605,14 +79605,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：precariousness = 不稳定的状态；不稳定性。其余选项：A「象征物；图标」(干扰项)；B「改变；变化」(干扰项)；C「茧」(干扰项)",
+  "explanation": "正确答案 D：precariousness = 不稳定的状态；不稳定性 /prɪˈkeəriəsnəs/\n【构词】precarius（靠祈祷得来的、不稳定的，拉丁语 precari '祈求'）+ -ous + -ness → 不稳定性\n【其他形式】precarious adj. 危险的、不稳定的；precariously adv.；precariousness n.\n【近义词】instability, insecurity, fragility\n其余选项：A「象征物；图标」(干扰项)；B「改变；变化」(干扰项)；C「茧」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-141",
   "bank": "english_basic",
   "type": "single",
-  "stem": "dainty",
+  "stem": "dainty /ˈdeɪnti/",
   "options": {
    "A": "小巧的；精致的",
    "B": "壮丽的；令人赞叹的",
@@ -79639,14 +79639,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：dainty = 小巧的；精致的。其余选项：B「壮丽的；令人赞叹的」(干扰项)；C「快速飞动的」(干扰项)；D「易受惊的；反复无常的」(干扰项)",
+  "explanation": "正确答案 A：dainty = 小巧的；精致的 /ˈdeɪnti/\n【构词】deintier（精选的，古法语 digne '值得的'）+ -y → 精致的、娇小的\n【其他形式】daintily adv. 精致地；daintiness n. 精致；dainty morsel 佳肴\n【近义词】delicate, exquisite, refined\n其余选项：B「壮丽的；令人赞叹的」(干扰项)；C「快速飞动的」(干扰项)；D「易受惊的；反复无常的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-142",
   "bank": "english_basic",
   "type": "single",
-  "stem": "skittish",
+  "stem": "skittish /ˈskɪtɪʃ/",
   "options": {
    "A": "精美的；精致的",
    "B": "易受惊的；反复无常的",
@@ -79673,14 +79673,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：skittish = 易受惊的；反复无常的。其余选项：A「精美的；精致的」(干扰项)；C「实利主义的；物质主义的」(干扰项)；D「快速飞动的」(干扰项)",
+  "explanation": "正确答案 B：skittish = 易受惊的；反复无常的 /ˈskɪtɪʃ/\n【构词】skit（轻快跳跃，中古英语）+ -ish → 易惊的、轻浮的\n【其他形式】skittishly adv.；skittishness n.；skittish adj. 受惊的、多变的\n【近义词】nervous, jumpy, frisky\n其余选项：A「精美的；精致的」(干扰项)；C「实利主义的；物质主义的」(干扰项)；D「快速飞动的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-143",
   "bank": "english_basic",
   "type": "single",
-  "stem": "metamorphose",
+  "stem": "metamorphose /ˌmetəˈmɔːfəʊz/",
   "options": {
    "A": "（使）分散；散开",
    "B": "有效地利用；调动",
@@ -79707,14 +79707,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：metamorphose = 彻底改变；发生质变。其余选项：A「（使）分散；散开」(干扰项)；B「有效地利用；调动」(干扰项)；D「轻快游行；掠过」(干扰项)",
+  "explanation": "正确答案 C：metamorphose = 彻底改变；发生质变 /ˌmetəˈmɔːfəʊz/\n【构词】meta-（改变）+ morphe（形态，希腊语）+ -ose → 变形、蜕变\n【其他形式】metamorphosis n. 变态、蜕变（复数 metamorphoses）；metamorphic adj. 变质的；metamorphose into 变成\n【近义词】transform, transmute, change\n其余选项：A「（使）分散；散开」(干扰项)；B「有效地利用；调动」(干扰项)；D「轻快游行；掠过」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-144",
   "bank": "english_basic",
   "type": "single",
-  "stem": "caterpillar",
+  "stem": "caterpillar /ˈkætəpɪlə/",
   "options": {
    "A": "不稳定的状态；不稳定性",
    "B": "（帆布）画布",
@@ -79741,14 +79741,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：caterpillar = 毛虫（蝴蝶或蛾的幼虫）。其余选项：A「不稳定的状态；不稳定性」(干扰项)；B「（帆布）画布」(干扰项)；C「专著；专题论文」(干扰项)",
+  "explanation": "正确答案 D：caterpillar = 毛虫（蝴蝶或蛾的幼虫） /ˈkætəpɪlə/\n【构词】cate（猫，古法语）+ piller（毛，拉丁语 pilus）→ 多毛的猫 → 毛毛虫\n【其他形式】caterpillar n. 毛毛虫；caterpillar track 履带；复数 caterpillars\n【近义词】larva, grub, worm\n其余选项：A「不稳定的状态；不稳定性」(干扰项)；B「（帆布）画布」(干扰项)；C「专著；专题论文」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-145",
   "bank": "english_basic",
   "type": "single",
-  "stem": "flit",
+  "stem": "flit /flɪt/",
   "options": {
    "A": "轻快游行；掠过",
    "B": "使激动",
@@ -79775,14 +79775,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：flit = 轻快游行；掠过。其余选项：B「使激动」(干扰项)；C「积累；（使）增长」(干扰项)；D「联合；统一」(干扰项)",
+  "explanation": "正确答案 A：flit = 轻快游行；掠过 /flɪt/\n【构词】中古英语 flitten（飞来飞去）→ 轻快地飞、掠过\n【其他形式】flit v. 掠过、迁移 n. 掠过；过去式 flitted；flitting adj. 闪烁的\n【近义词】dart, flutter, skim\n其余选项：B「使激动」(干扰项)；C「积累；（使）增长」(干扰项)；D「联合；统一」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-146",
   "bank": "english_basic",
   "type": "single",
-  "stem": "flutter",
+  "stem": "flutter /ˈflʌtə/",
   "options": {
    "A": "（使）快速翻转；（使）迅速翻动",
    "B": "（鸟或昆虫）拍（翅），鼓（翼）",
@@ -79809,14 +79809,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：flutter = （鸟或昆虫）拍（翅），鼓（翼）。其余选项：A「（使）快速翻转；（使）迅速翻动」(干扰项)；C「给予；授予」(干扰项)；D「（使）分散；散开」(干扰项)",
+  "explanation": "正确答案 B：flutter = （鸟或昆虫）拍（翅），鼓（翼） /ˈflʌtə/\n【构词】拟声词 fl-，模仿翅膀扑动 → 扑动 → 振翅、颤动\n【其他形式】flutter v. 扑动、颤动 n. 激动；fluttering adj. 扑动的；flutters n. 颤动\n【近义词】flap, quiver, beat\n其余选项：A「（使）快速翻转；（使）迅速翻动」(干扰项)；C「给予；授予」(干扰项)；D「（使）分散；散开」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-147",
   "bank": "english_basic",
   "type": "single",
-  "stem": "instability",
+  "stem": "instability /ˌɪnstəˈbɪləti/",
   "options": {
    "A": "死尸；尸体",
    "B": "赤蛱蝶",
@@ -79843,14 +79843,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：instability = 不稳定（性）。其余选项：A「死尸；尸体」(干扰项)；B「赤蛱蝶」(干扰项)；D「改变；变化」(干扰项)",
+  "explanation": "正确答案 C：instability = 不稳定（性） /ˌɪnstəˈbɪləti/\n【构词】in-（不）+ stable（稳定的，拉丁语 stare '站立'）+ -ity → 不稳定（性）\n【其他形式】unstable adj. 不稳定的；instability n. 不稳定；stability n. 稳定\n【近义词】volatility, fragility, turbulence\n其余选项：A「死尸；尸体」(干扰项)；B「赤蛱蝶」(干扰项)；D「改变；变化」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-148",
   "bank": "english_basic",
   "type": "single",
-  "stem": "subservient",
+  "stem": "subservient /səbˈsɜːviənt/",
   "options": {
    "A": "电影的",
    "B": "当代的",
@@ -79877,14 +79877,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：subservient = 次要的；从属的。其余选项：A「电影的」(干扰项)；B「当代的」(干扰项)；C「壮丽的；令人赞叹的」(干扰项)",
+  "explanation": "正确答案 D：subservient = 次要的；从属的 /səbˈsɜːviənt/\n【构词】sub-（在下）+ servire（服务，拉丁语）+ -ent → 从属的、卑屈的\n【其他形式】subservience n. 屈从；subserviently adv.；serve v. 服务\n【近义词】subordinate, obsequious, compliant\n其余选项：A「电影的」(干扰项)；B「当代的」(干扰项)；C「壮丽的；令人赞叹的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-149",
   "bank": "english_basic",
   "type": "single",
-  "stem": "flip",
+  "stem": "flip /flɪp/",
   "options": {
    "A": "（使）快速翻转；（使）迅速翻动",
    "B": "给予；授予",
@@ -79911,14 +79911,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：flip = （使）快速翻转；（使）迅速翻动。其余选项：B「给予；授予」(干扰项)；C「联合；统一」(干扰项)；D「彻底改变；发生质变」(干扰项)",
+  "explanation": "正确答案 A：flip = （使）快速翻转；（使）迅速翻动 /flɪp/\n【构词】拟声词，模仿轻弹 → 轻抛 → 翻转\n【其他形式】flip v. 翻转、轻抛 n. 轻抛；flip side 另一面；flippant adj. 轻率的（同源）\n【近义词】turn over, flick, toss\n其余选项：B「给予；授予」(干扰项)；C「联合；统一」(干扰项)；D「彻底改变；发生质变」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-150",
   "bank": "english_basic",
   "type": "single",
-  "stem": "insubstantial",
+  "stem": "insubstantial /ˌɪnsəbˈstenʃl/",
   "options": {
    "A": "电影的",
    "B": "不坚实的；虚幻的",
@@ -79945,14 +79945,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：insubstantial = 不坚实的；虚幻的。其余选项：A「电影的」(干扰项)；C「非常敏感的」(干扰项)；D「易受惊的；反复无常的」(干扰项)",
+  "explanation": "正确答案 B：insubstantial = 不坚实的；虚幻的 /ˌɪnsəbˈstenʃl/\n【构词】in-（不）+ substantial（实质的，拉丁语 substantia '本质'）+ -al → 非实质的 → 虚幻的、单薄的\n【其他形式】substance n. 物质、实质；substantial adj. 大量的、实质的；insubstantially adv.\n【近义词】flimsy, unreal, slight\n其余选项：A「电影的」(干扰项)；C「非常敏感的」(干扰项)；D「易受惊的；反复无常的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-151",
   "bank": "english_basic",
   "type": "single",
-  "stem": "fluttering",
+  "stem": "fluttering /ˈflʌtərɪŋ/",
   "options": {
    "A": "千变万化的；如万花筒般的",
    "B": "壮丽的；令人赞叹的",
@@ -79979,14 +79979,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：fluttering = 快速飞动的。其余选项：A「千变万化的；如万花筒般的」(干扰项)；B「壮丽的；令人赞叹的」(干扰项)；D「等同于…的；与…密切联系的」(干扰项)",
+  "explanation": "正确答案 C：fluttering = 快速飞动的 /ˈflʌtərɪŋ/\n【构词】flutter（扑动）+ -ing → 振翅的、飘动的\n【其他形式】flutter v. 振翅；fluttery adj. 心神不定的；flutter n. 颤动\n【近义词】flapping, quivering, waving\n其余选项：A「千变万化的；如万花筒般的」(干扰项)；B「壮丽的；令人赞叹的」(干扰项)；D「等同于…的；与…密切联系的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-152",
   "bank": "english_basic",
   "type": "single",
-  "stem": "strikingly",
+  "stem": "strikingly /ˈstraɪkɪŋli/",
   "options": {
    "A": "不对称地；不匀称地",
    "B": "优雅地；超凡地",
@@ -80013,14 +80013,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：strikingly = 引人注目地；异乎寻常地。其余选项：A「不对称地；不匀称地」(干扰项)；B「优雅地；超凡地」(干扰项)；C「自然地；自发地」(干扰项)",
+  "explanation": "正确答案 D：strikingly = 引人注目地；异乎寻常地 /ˈstraɪkɪŋli/\n【构词】strike（打击、打动）+ -ing + -ly → 引人注目地\n【其他形式】striking adj. 显著的、引人注目的；strike v. 打击、打动；strikingly adv.\n【近义词】remarkably, noticeably, dramatically\n其余选项：A「不对称地；不匀称地」(干扰项)；B「优雅地；超凡地」(干扰项)；C「自然地；自发地」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-153",
   "bank": "english_basic",
   "type": "single",
-  "stem": "treatise",
+  "stem": "treatise /ˈtriːtɪs/",
   "options": {
    "A": "专著；专题论文",
    "B": "茧",
@@ -80047,14 +80047,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：treatise = 专著；专题论文。其余选项：B「茧」(干扰项)；C「改变；变化」(干扰项)；D「短暂；转瞬即逝」(干扰项)",
+  "explanation": "正确答案 A：treatise = 专著；专题论文 /ˈtriːtɪs/\n【构词】traiter（论述，古法语，拉丁语 tractare '处理'）+ -ise → 论文、专著\n【其他形式】treatise n. 专著；treat v. 对待、论述；treatment n. 处理、治疗\n【近义词】monograph, dissertation, essay\n其余选项：B「茧」(干扰项)；C「改变；变化」(干扰项)；D「短暂；转瞬即逝」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-154",
   "bank": "english_basic",
   "type": "single",
-  "stem": "cocoon",
+  "stem": "cocoon /kəˈkuːn/",
   "options": {
    "A": "大屠杀；残杀",
    "B": "茧",
@@ -80081,14 +80081,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：cocoon = 茧。其余选项：A「大屠杀；残杀」(干扰项)；C「（帆布）画布」(干扰项)；D「改变；变化」(干扰项)",
+  "explanation": "正确答案 B：cocoon = 茧 /kəˈkuːn/\n【构词】cocon（茧，法语，普罗旺斯语 coucoun '壳'）+ -oon → 茧 → 保护壳\n【其他形式】cocoon n. 茧 v. 包裹；cocooned adj. 被包裹的；cocooning n. 自我封闭\n【近义词】chrysalis, shell, pod\n其余选项：A「大屠杀；残杀」(干扰项)；C「（帆布）画布」(干扰项)；D「改变；变化」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-155",
   "bank": "english_basic",
   "type": "single",
-  "stem": "corpse",
+  "stem": "corpse /kɔːps/",
   "options": {
    "A": "赤蛱蝶",
    "B": "改变；变化",
@@ -80115,14 +80115,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：corpse = 死尸；尸体。其余选项：A「赤蛱蝶」(干扰项)；B「改变；变化」(干扰项)；D「不稳定的状态；不稳定性」(干扰项)",
+  "explanation": "正确答案 C：corpse = 死尸；尸体 /kɔːps/\n【构词】corpus（身体，拉丁语）+ -e → 尸体\n【其他形式】corpse n. 尸体；corporeal adj. 肉体的；corporal adj. 肉体的、下士\n【近义词】body, cadaver, remains\n其余选项：A「赤蛱蝶」(干扰项)；B「改变；变化」(干扰项)；D「不稳定的状态；不稳定性」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-156",
   "bank": "english_basic",
   "type": "single",
-  "stem": "materialistic",
+  "stem": "materialistic /məˌtɪəriəˈlɪstɪk/",
   "options": {
    "A": "快速飞动的",
    "B": "精美的；精致的",
@@ -80149,14 +80149,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：materialistic = 实利主义的；物质主义的。其余选项：A「快速飞动的」(干扰项)；B「精美的；精致的」(干扰项)；C「当代的」(干扰项)",
+  "explanation": "正确答案 D：materialistic = 实利主义的；物质主义的 /məˌtɪəriəˈlɪstɪk/\n【构词】materia（物质，拉丁语）+ -al + -istic → 唯物主义的、物质至上的\n【其他形式】material n. 材料 adj. 物质的；materialism n. 唯物主义、物质主义；materialist n. 唯物主义者\n【近义词】consumerist, acquisitive, worldly\n其余选项：A「快速飞动的」(干扰项)；B「精美的；精致的」(干扰项)；C「当代的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-157",
   "bank": "english_basic",
   "type": "single",
-  "stem": "red admiral",
+  "stem": "red admiral /ˈædmərəl/",
   "options": {
    "A": "赤蛱蝶",
    "B": "（帆布）画布",
@@ -80183,14 +80183,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：red admiral = 赤蛱蝶。其余选项：B「（帆布）画布」(干扰项)；C「象征意义」(干扰项)；D「不稳定的状态；不稳定性」(干扰项)",
+  "explanation": "正确答案 A：red admiral = 赤蛱蝶 /ˈædmərəl/\n【构词】red（红）+ admiral（海军上将，阿拉伯语 amir '统帅'）→ 红蛱蝶\n【其他形式】admiral n. 海军上将、蛱蝶；red admiral butterfly 红蛱蝶；admiralty n. 海军部\n【近义词】Vanessa atalanta, butterfly species\n其余选项：B「（帆布）画布」(干扰项)；C「象征意义」(干扰项)；D「不稳定的状态；不稳定性」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-158",
   "bank": "english_basic",
   "type": "single",
-  "stem": "accrue",
+  "stem": "accrue /əˈkruː/",
   "options": {
    "A": "轻快游行；掠过",
    "B": "积累；（使）增长",
@@ -80217,14 +80217,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：accrue = 积累；（使）增长。其余选项：A「轻快游行；掠过」(干扰项)；C「联合；统一」(干扰项)；D「转变；转换」(干扰项)",
+  "explanation": "正确答案 B：accrue = 积累；（使）增长 /əˈkruː/\n【构词】ac-（向）+ crescere（生长，拉丁语）+ -ue → 逐渐增加 → 累积\n【其他形式】accrual n. 应计、积累；accrued adj. 累积的；accrued interest 应计利息\n【近义词】accumulate, build up, amass\n其余选项：A「轻快游行；掠过」(干扰项)；C「联合；统一」(干扰项)；D「转变；转换」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-159",
   "bank": "english_basic",
   "type": "single",
-  "stem": "spectacular",
+  "stem": "spectacular /spekˈtækjələ/",
   "options": {
    "A": "等同于…的；与…密切联系的",
    "B": "电影的",
@@ -80251,14 +80251,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：spectacular = 令人惊叹的；壮观的。其余选项：A「等同于…的；与…密切联系的」(干扰项)；B「电影的」(干扰项)；D「当代的」(干扰项)",
+  "explanation": "正确答案 C：spectacular = 令人惊叹的；壮观的 /spekˈtækjələ/\n【构词】spectaculum（景象，拉丁语 spectare '观看'）+ -ar → 壮观的\n【其他形式】spectacle n. 奇观；spectacularly adv. 壮观地；spectacular n. 精彩表演\n【近义词】magnificent, breathtaking, stunning\n其余选项：A「等同于…的；与…密切联系的」(干扰项)；B「电影的」(干扰项)；D「当代的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-160",
   "bank": "english_basic",
   "type": "single",
-  "stem": "transience",
+  "stem": "transience /ˈtrænziəns/",
   "options": {
    "A": "象征意义",
    "B": "不稳定的状态；不稳定性",
@@ -80285,14 +80285,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：transience = 短暂；转瞬即逝。其余选项：A「象征意义」(干扰项)；B「不稳定的状态；不稳定性」(干扰项)；C「死尸；尸体」(干扰项)",
+  "explanation": "正确答案 D：transience = 短暂；转瞬即逝 /ˈtrænziəns/\n【构词】transire（经过，拉丁语 trans- '穿过' + ire '走'）+ -ence → 短暂、无常\n【其他形式】transient adj. 短暂的 n. 流动人口；transience n. 短暂；transitory adj. 短暂的\n【近义词】impermanence, brevity, ephemerality\n其余选项：A「象征意义」(干扰项)；B「不稳定的状态；不稳定性」(干扰项)；C「死尸；尸体」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-161",
   "bank": "english_basic",
   "type": "single",
-  "stem": "symbolism",
+  "stem": "symbolism /ˈsɪmbəlɪzəm/",
   "options": {
    "A": "象征意义",
    "B": "（常指坏的）预兆，兆头",
@@ -80319,14 +80319,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：symbolism = 象征意义。其余选项：B「（常指坏的）预兆，兆头」(干扰项)；C「帝王蝶」(干扰项)；D「不稳定（性）」(干扰项)",
+  "explanation": "正确答案 A：symbolism = 象征意义 /ˈsɪmbəlɪzəm/\n【构词】symbol（象征，希腊语 symbolon）+ -ism → 象征主义、象征意义\n【其他形式】symbol n. 象征；symbolic adj. 象征的；symbolize v. 象征\n【近义词】imagery, metaphor, signification\n其余选项：B「（常指坏的）预兆，兆头」(干扰项)；C「帝王蝶」(干扰项)；D「不稳定（性）」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-162",
   "bank": "english_basic",
   "type": "single",
-  "stem": "mutate",
+  "stem": "mutate /mjuːˈteɪt/",
   "options": {
    "A": "（鸟或昆虫）拍（翅），鼓（翼）",
    "B": "转变；转换",
@@ -80353,14 +80353,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：mutate = 转变；转换。其余选项：A「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)；C「有效地利用；调动」(干扰项)；D「辐射开来；向周围伸展」(干扰项)",
+  "explanation": "正确答案 B：mutate = 转变；转换 /mjuːˈteɪt/\n【构词】mutare（改变，拉丁语）+ -ate → 变异、突变\n【其他形式】mutation n. 突变；mutant n. 突变体；mutagen n. 诱变剂\n【近义词】alter, transform, modify\n其余选项：A「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)；C「有效地利用；调动」(干扰项)；D「辐射开来；向周围伸展」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-163",
   "bank": "english_basic",
   "type": "single",
-  "stem": "disperse",
+  "stem": "disperse /dɪˈspɜːs/",
   "options": {
    "A": "联合；统一",
    "B": "轻快游行；掠过",
@@ -80387,14 +80387,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：disperse = （使）分散；散开。其余选项：A「联合；统一」(干扰项)；B「轻快游行；掠过」(干扰项)；D「转变；转换」(干扰项)",
+  "explanation": "正确答案 C：disperse = （使）分散；散开 /dɪˈspɜːs/\n【构词】dis-（分开）+ spargere（撒，拉丁语）+ -se → 撒开 → 分散\n【其他形式】dispersion n. 分散；dispersal n. 驱散；dispersed adj. 分散的\n【近义词】scatter, spread, dissipate\n其余选项：A「联合；统一」(干扰项)；B「轻快游行；掠过」(干扰项)；D「转变；转换」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-164",
   "bank": "english_basic",
   "type": "single",
-  "stem": "asymmetrically",
+  "stem": "asymmetrically /ˌeɪsɪˈmetrɪkli/",
   "options": {
    "A": "引人注目地；异乎寻常地",
    "B": "优雅地；超凡地",
@@ -80421,14 +80421,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：asymmetrically = 不对称地；不匀称地。其余选项：A「引人注目地；异乎寻常地」(干扰项)；B「优雅地；超凡地」(干扰项)；C「自然地；自发地」(干扰项)",
+  "explanation": "正确答案 D：asymmetrically = 不对称地；不匀称地 /ˌeɪsɪˈmetrɪkli/\n【构词】a-（不）+ sym-（共同）+ metron（尺度，希腊语）+ -ical + -ly → 不对称地\n【其他形式】asymmetry n. 不对称；asymmetric adj. 不对称的；symmetry n. 对称\n【近义词】unevenly, lopsidedly, irregularly\n其余选项：A「引人注目地；异乎寻常地」(干扰项)；B「优雅地；超凡地」(干扰项)；C「自然地；自发地」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-165",
   "bank": "english_basic",
   "type": "single",
-  "stem": "canvas",
+  "stem": "canvas /ˈkænvəs/",
   "options": {
    "A": "（帆布）画布",
    "B": "茧",
@@ -80455,14 +80455,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：canvas = （帆布）画布。其余选项：B「茧」(干扰项)；C「毛虫（蝴蝶或蛾的幼虫）」(干扰项)；D「赤蛱蝶」(干扰项)",
+  "explanation": "正确答案 A：canvas = （帆布）画布 /ˈkænvəs/\n【构词】cannabis（大麻，拉丁语，canvas 原指麻布）→ 画布、帆布\n【其他形式】canvas n. 帆布、画布；canvass v. 游说、拉票（易混词）；on canvas 在画布上\n【近义词】cloth, painting surface, sailcloth\n其余选项：B「茧」(干扰项)；C「毛虫（蝴蝶或蛾的幼虫）」(干扰项)；D「赤蛱蝶」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-166",
   "bank": "english_basic",
   "type": "single",
-  "stem": "despise",
+  "stem": "despise /dɪˈspaɪz/",
   "options": {
    "A": "使激动",
    "B": "鄙视；看不起",
@@ -80489,14 +80489,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：despise = 鄙视；看不起。其余选项：A「使激动」(干扰项)；C「彻底改变；发生质变」(干扰项)；D「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)",
+  "explanation": "正确答案 B：despise = 鄙视；看不起 /dɪˈspaɪz/\n【构词】de-（向下）+ specere（看，拉丁语）+ -ise → 俯视 → 鄙视\n【其他形式】despicable adj. 可鄙的；despised adj. 被鄙视的；despite prep. 尽管（同源）\n【近义词】scorn, disdain, look down on\n其余选项：A「使激动」(干扰项)；C「彻底改变；发生质变」(干扰项)；D「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-167",
   "bank": "english_basic",
   "type": "single",
-  "stem": "massacre",
+  "stem": "massacre /ˈmæsəkə/",
   "options": {
    "A": "象征意义",
    "B": "（艺术家的）全部作品",
@@ -80523,14 +80523,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：massacre = 大屠杀；残杀。其余选项：A「象征意义」(干扰项)；B「（艺术家的）全部作品」(干扰项)；D「不稳定（性）」(干扰项)",
+  "explanation": "正确答案 C：massacre = 大屠杀；残杀 /ˈmæsəkə/\n【构词】masacre（屠宰，法语，可能源于拉丁语 matteuca '木槌'）+ -re → 大屠杀\n【其他形式】massacre v. 屠杀 n. 大屠杀；massacred adj. 被屠杀的；massacres n. 屠杀\n【近义词】slaughter, carnage, bloodbath\n其余选项：A「象征意义」(干扰项)；B「（艺术家的）全部作品」(干扰项)；D「不稳定（性）」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-168",
   "bank": "english_basic",
   "type": "single",
-  "stem": "oeuvre",
+  "stem": "oeuvre /ˈɜːvrə/",
   "options": {
    "A": "（帆布）画布",
    "B": "不稳定（性）",
@@ -80557,14 +80557,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：oeuvre = （艺术家的）全部作品。其余选项：A「（帆布）画布」(干扰项)；B「不稳定（性）」(干扰项)；C「改变；变化」(干扰项)",
+  "explanation": "正确答案 D：oeuvre = （艺术家的）全部作品 /ˈɜːvrə/\n【构词】opera（作品，拉丁语 opus '工作'）→ 全部作品\n【其他形式】oeuvre n. 作品全集（法语借词）；magnum opus 代表作；opus n. 作品（编号）\n【近义词】body of work, works, output\n其余选项：A「（帆布）画布」(干扰项)；B「不稳定（性）」(干扰项)；C「改变；变化」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-169",
   "bank": "english_basic",
   "type": "single",
-  "stem": "harbinger",
+  "stem": "harbinger /ˈhɑːbɪndʒə/",
   "options": {
    "A": "（常指坏的）预兆，兆头",
    "B": "改变；变化",
@@ -80591,14 +80591,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：harbinger = （常指坏的）预兆，兆头。其余选项：B「改变；变化」(干扰项)；C「茧」(干扰项)；D「象征意义」(干扰项)",
+  "explanation": "正确答案 A：harbinger = （常指坏的）预兆，兆头 /ˈhɑːbɪndʒə/\n【构词】harbour（营地，古法语 herberge）+ -ger（携带者）→ 先行官 → 预兆\n【其他形式】harbinger n. 预兆、先驱；harbinger of spring 春天的使者；harbingers n. 预兆\n【近义词】forerunner, precursor, omen\n其余选项：B「改变；变化」(干扰项)；C「茧」(干扰项)；D「象征意义」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-170",
   "bank": "english_basic",
   "type": "single",
-  "stem": "contemporary",
+  "stem": "contemporary /kənˈtemprəri/",
   "options": {
    "A": "实利主义的；物质主义的",
    "B": "当代的",
@@ -80625,14 +80625,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：contemporary = 当代的。其余选项：A「实利主义的；物质主义的」(干扰项)；C「迥然不同的」(干扰项)；D「电影的」(干扰项)",
+  "explanation": "正确答案 B：contemporary = 当代的 /kənˈtemprəri/\n【构词】con-（共同）+ tempus（时间，拉丁语）+ -orary → 同时代的 → 当代的\n【其他形式】contemporaneous adj. 同时期的；contemporary art 当代艺术；contemporary n. 同代人\n【近义词】modern, current, present-day\n其余选项：A「实利主义的；物质主义的」(干扰项)；C「迥然不同的」(干扰项)；D「电影的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-171",
   "bank": "english_basic",
   "type": "single",
-  "stem": "culminating",
+  "stem": "culminating /ˈkʌlmɪneɪtɪŋ/",
   "options": {
    "A": "迥然不同的",
    "B": "易受惊的；反复无常的",
@@ -80659,14 +80659,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：culminating = （达到）顶峰的。其余选项：A「迥然不同的」(干扰项)；B「易受惊的；反复无常的」(干扰项)；D「实利主义的；物质主义的」(干扰项)",
+  "explanation": "正确答案 C：culminating = （达到）顶峰的 /ˈkʌlmɪneɪtɪŋ/\n【构词】culminate（达到顶点，拉丁语 culmen '顶'）+ -ing → 达到顶点的、作为高潮的\n【其他形式】culminate v. 达到高潮（culminate in）；culmination n. 顶点；culminant adj.（罕）\n【近义词】climactic, crowning, peak\n其余选项：A「迥然不同的」(干扰项)；B「易受惊的；反复无常的」(干扰项)；D「实利主义的；物质主义的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-172",
   "bank": "english_basic",
   "type": "single",
-  "stem": "deploy",
+  "stem": "deploy /dɪˈplɔɪ/",
   "options": {
    "A": "辐射开来；向周围伸展",
    "B": "（鸟或昆虫）拍（翅），鼓（翼）",
@@ -80693,14 +80693,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：deploy = 有效地利用；调动。其余选项：A「辐射开来；向周围伸展」(干扰项)；B「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)；C「彻底改变；发生质变」(干扰项)",
+  "explanation": "正确答案 D：deploy = 有效地利用；调动 /dɪˈplɔɪ/\n【构词】dis-（分开）+ plicare（折叠，拉丁语）+ -oy → 展开 → 部署\n【其他形式】deployment n. 部署；deploy v. 部署、调动；redeploy v. 重新部署\n【近义词】station, position, arrange\n其余选项：A「辐射开来；向周围伸展」(干扰项)；B「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)；C「彻底改变；发生质变」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-173",
   "bank": "english_basic",
   "type": "single",
-  "stem": "kaleidoscopic",
+  "stem": "kaleidoscopic /kəˌlaɪdəˈskɒpɪk/",
   "options": {
    "A": "千变万化的；如万花筒般的",
    "B": "不坚实的；虚幻的",
@@ -80727,14 +80727,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：kaleidoscopic = 千变万化的；如万花筒般的。其余选项：B「不坚实的；虚幻的」(干扰项)；C「（达到）顶峰的」(干扰项)；D「小巧的；精致的」(干扰项)",
+  "explanation": "正确答案 A：kaleidoscopic = 千变万化的；如万花筒般的 /kəˌlaɪdəˈskɒpɪk/\n【构词】kaleidoscope（万花筒，希腊语 kalos '美' + eidos '形' + skopein '看'）+ -ic → 千变万化的\n【其他形式】kaleidoscope n. 万花筒；kaleidoscopically adv.；kaleidoscopic adj. 千变万化的\n【近义词】multicolored, ever-changing, varied\n其余选项：B「不坚实的；虚幻的」(干扰项)；C「（达到）顶峰的」(干扰项)；D「小巧的；精致的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-174",
   "bank": "english_basic",
   "type": "single",
-  "stem": "radiate",
+  "stem": "radiate /ˈreɪdieɪt/",
   "options": {
    "A": "联合；统一",
    "B": "辐射开来；向周围伸展",
@@ -80761,14 +80761,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：radiate = 辐射开来；向周围伸展。其余选项：A「联合；统一」(干扰项)；C「彻底改变；发生质变」(干扰项)；D「积累；（使）增长」(干扰项)",
+  "explanation": "正确答案 B：radiate = 辐射开来；向周围伸展 /ˈreɪdieɪt/\n【构词】radius（射线，拉丁语）+ -ate → 辐射、散发\n【其他形式】radiation n. 辐射；radiant adj. 光芒四射的；radiator n. 散热器\n【近义词】emit, give off, spread\n其余选项：A「联合；统一」(干扰项)；C「彻底改变；发生质变」(干扰项)；D「积累；（使）增长」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-175",
   "bank": "english_basic",
   "type": "single",
-  "stem": "cinematic",
+  "stem": "cinematic /ˌsɪnəˈmætɪk/",
   "options": {
    "A": "非常敏感的",
    "B": "精美的；精致的",
@@ -80795,14 +80795,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：cinematic = 电影的。其余选项：A「非常敏感的」(干扰项)；B「精美的；精致的」(干扰项)；D「快速飞动的」(干扰项)",
+  "explanation": "正确答案 C：cinematic = 电影的 /ˌsɪnəˈmætɪk/\n【构词】cinema（电影，希腊语 kinema '运动'）+ -ic → 电影的、电影般的\n【其他形式】cinema n. 电影院、电影；cinematography n. 电影摄影术；cinematically adv.\n【近义词】filmic, visual, dramatic\n其余选项：A「非常敏感的」(干扰项)；B「精美的；精致的」(干扰项)；D「快速飞动的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-176",
   "bank": "english_basic",
   "type": "single",
-  "stem": "sublime",
+  "stem": "sublime /səˈblaɪm/",
   "options": {
    "A": "非常敏感的",
    "B": "电影的",
@@ -80829,14 +80829,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：sublime = 壮丽的；令人赞叹的。其余选项：A「非常敏感的」(干扰项)；B「电影的」(干扰项)；C「易受惊的；反复无常的」(干扰项)",
+  "explanation": "正确答案 D：sublime = 壮丽的；令人赞叹的 /səˈblaɪm/\n【构词】sub-（向上到）+ limen（门槛，拉丁语）+ -e → 高至门楣 → 崇高的\n【其他形式】sublimity n. 崇高；sublimely adv.；the sublime n. 崇高美\n【近义词】lofty, majestic, transcendent\n其余选项：A「非常敏感的」(干扰项)；B「电影的」(干扰项)；C「易受惊的；反复无常的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-177",
   "bank": "english_basic",
   "type": "single",
-  "stem": "disconcertingly",
+  "stem": "disconcertingly /ˌdɪskənˈsɜːtɪŋli/",
   "options": {
    "A": "令人不安地",
    "B": "优雅地；超凡地",
@@ -80863,14 +80863,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：disconcertingly = 令人不安地。其余选项：B「优雅地；超凡地」(干扰项)；C「内在地；固有地」(干扰项)；D「最终；最后；终归」(干扰项)",
+  "explanation": "正确答案 A：disconcertingly = 令人不安地 /ˌdɪskənˈsɜːtɪŋli/\n【构词】dis-（不）+ concert（协调，拉丁语 conserere '联结'）+ -ing + -ly → 令人不安地\n【其他形式】disconcert v. 使不安；disconcerting adj. 令人不安的；disconcerted adj. 局促不安的\n【近义词】unsettlingly, disturbingly, unnervingly\n其余选项：B「优雅地；超凡地」(干扰项)；C「内在地；固有地」(干扰项)；D「最终；最后；终归」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-178",
   "bank": "english_basic",
   "type": "single",
-  "stem": "electrify",
+  "stem": "electrify /ɪˈlektrɪfaɪ/",
   "options": {
    "A": "彻底改变；发生质变",
    "B": "使激动",
@@ -80897,14 +80897,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：electrify = 使激动。其余选项：A「彻底改变；发生质变」(干扰项)；C「转变；转换」(干扰项)；D「给予；授予」(干扰项)",
+  "explanation": "正确答案 B：electrify = 使激动 /ɪˈlektrɪfaɪ/\n【构词】electr-（电，希腊语 elektron '琥珀'）+ -ify（使）→ 使带电 → 使激动\n【其他形式】electric adj. 电的；electricity n. 电；electrifying adj. 令人激动的\n【近义词】thrill, excite, energize\n其余选项：A「彻底改变；发生质变」(干扰项)；C「转变；转换」(干扰项)；D「给予；授予」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-179",
   "bank": "english_basic",
   "type": "single",
-  "stem": "ethereally",
+  "stem": "ethereally /ɪˈθɪəriəli/",
   "options": {
    "A": "不对称地；不匀称地",
    "B": "引人注目地；异乎寻常地",
@@ -80931,14 +80931,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：ethereally = 优雅地；超凡地。其余选项：A「不对称地；不匀称地」(干扰项)；B「引人注目地；异乎寻常地」(干扰项)；D「令人不安地」(干扰项)",
+  "explanation": "正确答案 C：ethereally = 优雅地；超凡地 /ɪˈθɪəriəli/\n【构词】ether（以太，希腊语 aither '上层空气'）+ -eal + -ly → 空灵地、飘渺地\n【其他形式】ethereal adj. 空灵的；etherealness n.；ether n. 以太、醚\n【近义词】delicately, airily, otherworldly\n其余选项：A「不对称地；不匀称地」(干扰项)；B「引人注目地；异乎寻常地」(干扰项)；D「令人不安地」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u4-180",
   "bank": "english_basic",
   "type": "single",
-  "stem": "attuned",
+  "stem": "attuned /əˈtjuːnd/",
   "options": {
    "A": "易受惊的；反复无常的",
    "B": "当代的",
@@ -80965,14 +80965,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：attuned = （对…）熟悉的，适应的。其余选项：A「易受惊的；反复无常的」(干扰项)；B「当代的」(干扰项)；C「小巧的；精致的」(干扰项)",
+  "explanation": "正确答案 D：attuned = （对…）熟悉的，适应的 /əˈtjuːnd/\n【构词】a-（向）+ tune（调音）+ -ed → 调好音的 → 适应…的、熟悉…的\n【其他形式】attune v. 使适应、使协调；attuned to 对…敏感、熟悉；tune n. 曲调 v. 调音\n【近义词】receptive, in tune with, accustomed\n其余选项：A「易受惊的；反复无常的」(干扰项)；B「当代的」(干扰项)；C「小巧的；精致的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-181",
   "bank": "english_basic",
   "type": "single",
-  "stem": "revitalization",
+  "stem": "revitalization /riːˌvaɪtəlaɪˈzeɪʃn/",
   "options": {
    "A": "（商品）运销，经销，分销",
    "B": "幸福；福利",
@@ -80999,14 +80999,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：revitalization = 新生；复兴。其余选项：A「（商品）运销，经销，分销」(干扰项)；B「幸福；福利」(干扰项)；C「刺激；激励；动机」(干扰项)",
+  "explanation": "正确答案 D：revitalization = 新生；复兴 /riːˌvaɪtəlaɪˈzeɪʃn/\n【构词】re-（重新）+ vitalis（生命的，拉丁语 vita '生命'）+ -ize + -ation → 复兴、振兴\n【其他形式】revitalize v. 使恢复活力；vital adj. 至关重要的、生命的；vitality n. 活力\n【近义词】revival, regeneration, renewal\n其余选项：A「（商品）运销，经销，分销」(干扰项)；B「幸福；福利」(干扰项)；C「刺激；激励；动机」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-182",
   "bank": "english_basic",
   "type": "single",
-  "stem": "persistent",
+  "stem": "persistent /pəˈsɪstənt/",
   "options": {
    "A": "持续存在的；继续发生的",
    "B": "分隔的；隔开的",
@@ -81033,14 +81033,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：persistent = 持续存在的；继续发生的。其余选项：B「分隔的；隔开的」(干扰项)；C「机构的」(干扰项)；D「全面的；综合性的」(干扰项)",
+  "explanation": "正确答案 A：persistent = 持续存在的；继续发生的 /pəˈsɪstənt/\n【构词】per-（贯穿）+ sistere（站立，拉丁语）+ -ent → 坚持站着的 → 坚持不懈的、持续的\n【其他形式】persist v. 坚持；persistence n. 坚持；persistently adv. 持续地\n【近义词】tenacious, continual, dogged\n其余选项：B「分隔的；隔开的」(干扰项)；C「机构的」(干扰项)；D「全面的；综合性的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-183",
   "bank": "english_basic",
   "type": "single",
-  "stem": "inevitable",
+  "stem": "inevitable /ɪnˈevɪtəbl/",
   "options": {
    "A": "有营养的；滋养的",
    "B": "不可避免的；必然（发生）的",
@@ -81067,14 +81067,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：inevitable = 不可避免的；必然（发生）的。其余选项：A「有营养的；滋养的」(干扰项)；C「整体的；全面的」(干扰项)；D「机构的」(干扰项)",
+  "explanation": "正确答案 B：inevitable = 不可避免的；必然（发生）的 /ɪnˈevɪtəbl/\n【构词】in-（不）+ evitare（避免，拉丁语）+ -able → 不可避免的\n【其他形式】evitable adj. 可避免的（罕）；inevitably adv. 必然地；inevitability n. 必然性\n【近义词】unavoidable, inescapable, certain\n其余选项：A「有营养的；滋养的」(干扰项)；C「整体的；全面的」(干扰项)；D「机构的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-184",
   "bank": "english_basic",
   "type": "single",
-  "stem": "inadequate",
+  "stem": "inadequate /ɪnˈædɪkwət/",
   "options": {
    "A": "持续存在的；继续发生的",
    "B": "多样化的",
@@ -81101,14 +81101,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：inadequate = 不充分的；不足的；不够的。其余选项：A「持续存在的；继续发生的」(干扰项)；B「多样化的」(干扰项)；D「有营养的；滋养的」(干扰项)",
+  "explanation": "正确答案 C：inadequate = 不充分的；不足的；不够的 /ɪnˈædɪkwət/\n【构词】in-（不）+ adequate（足够的，拉丁语 adaequare '使相等'）+ -ate → 不充分的\n【其他形式】adequate adj. 足够的；adequacy n. 充分；inadequacy n. 不足\n【近义词】insufficient, deficient, lacking\n其余选项：A「持续存在的；继续发生的」(干扰项)；B「多样化的」(干扰项)；D「有营养的；滋养的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-185",
   "bank": "english_basic",
   "type": "single",
-  "stem": "holistic",
+  "stem": "holistic /həʊˈlɪstɪk/",
   "options": {
    "A": "不可避免的；必然（发生）的",
    "B": "分隔的；隔开的",
@@ -81135,14 +81135,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：holistic = 整体的；全面的。其余选项：A「不可避免的；必然（发生）的」(干扰项)；B「分隔的；隔开的」(干扰项)；C「园艺（学）的」(干扰项)",
+  "explanation": "正确答案 D：holistic = 整体的；全面的 /həʊˈlɪstɪk/\n【构词】holos（整体，希腊语）+ -istic → 整体的\n【其他形式】whole adj. 全部的；holism n. 整体论；holistically adv. 整体地\n【近义词】comprehensive, integrated, all-encompassing\n其余选项：A「不可避免的；必然（发生）的」(干扰项)；B「分隔的；隔开的」(干扰项)；C「园艺（学）的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-186",
   "bank": "english_basic",
   "type": "single",
-  "stem": "leverage",
+  "stem": "leverage /ˈliːvərɪdʒ/",
   "options": {
    "A": "最大限度地利用；最优化使用",
    "B": "纠正；修正",
@@ -81169,14 +81169,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：leverage = 最大限度地利用；最优化使用。其余选项：B「纠正；修正」(干扰项)；C「促进」(干扰项)；D「群聚；聚集；（人或物的）组，群，簇」(干扰项)",
+  "explanation": "正确答案 A：leverage = 最大限度地利用；最优化使用 /ˈliːvərɪdʒ/\n【构词】lever（杠杆，拉丁语 levare '举起'）+ -age → 杠杆作用 → 影响力、利用\n【其他形式】lever n. 杠杆；leverage v. 利用 n. 杠杆、影响力；leveraged adj. 杠杆的\n【近义词】influence, advantage, grip\n其余选项：B「纠正；修正」(干扰项)；C「促进」(干扰项)；D「群聚；聚集；（人或物的）组，群，簇」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-187",
   "bank": "english_basic",
   "type": "single",
-  "stem": "comprehensive",
+  "stem": "comprehensive /ˌkɒmprɪˈhensɪv/",
   "options": {
    "A": "持续存在的；继续发生的",
    "B": "全面的；综合性的",
@@ -81203,14 +81203,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：comprehensive = 全面的；综合性的。其余选项：A「持续存在的；继续发生的」(干扰项)；C「园艺（学）的」(干扰项)；D「不充分的；不足的；不够的」(干扰项)",
+  "explanation": "正确答案 B：comprehensive = 全面的；综合性的 /ˌkɒmprɪˈhensɪv/\n【构词】com-（完全）+ prehendere（抓住，拉丁语）+ -ive → 全面抓住的 → 综合的\n【其他形式】comprehend v. 理解；comprehension n. 理解；comprehensively adv. 全面地\n【近义词】thorough, inclusive, complete\n其余选项：A「持续存在的；继续发生的」(干扰项)；C「园艺（学）的」(干扰项)；D「不充分的；不足的；不够的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-188",
   "bank": "english_basic",
   "type": "single",
-  "stem": "foster",
+  "stem": "foster /ˈfɒstə/",
   "options": {
    "A": "群聚；聚集；（人或物的）组，群，簇",
    "B": "纠正；修正",
@@ -81237,14 +81237,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：foster = 促进；鼓励；培养。其余选项：A「群聚；聚集；（人或物的）组，群，簇」(干扰项)；B「纠正；修正」(干扰项)；D「授权；给予…权力」(干扰项)",
+  "explanation": "正确答案 C：foster = 促进；鼓励；培养 /ˈfɒstə/\n【构词】fōstor（食物，古英语 '喂养'）→ 喂养 → 培养、促进\n【其他形式】foster v. 培养、寄养 adj. 寄养的；foster child 养子；fostering n. 培养\n【近义词】promote, nurture, encourage\n其余选项：A「群聚；聚集；（人或物的）组，群，簇」(干扰项)；B「纠正；修正」(干扰项)；D「授权；给予…权力」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-189",
   "bank": "english_basic",
   "type": "single",
-  "stem": "prioritize",
+  "stem": "prioritize /praɪˈɒrətaɪz/",
   "options": {
    "A": "减轻；缓和",
    "B": "促进；鼓励；培养",
@@ -81271,14 +81271,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：prioritize = 优先考虑。其余选项：A「减轻；缓和」(干扰项)；B「促进；鼓励；培养」(干扰项)；C「（使）转移；（使）迁移」(干扰项)",
+  "explanation": "正确答案 D：prioritize = 优先考虑 /praɪˈɒrətaɪz/\n【构词】prior（优先，拉丁语 '在前的'）+ -ize → 优先考虑\n【其他形式】priority n. 优先事项；prior adj. 先前的；prioritization n. 排序\n【近义词】rank, emphasize, give precedence to\n其余选项：A「减轻；缓和」(干扰项)；B「促进；鼓励；培养」(干扰项)；C「（使）转移；（使）迁移」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-190",
   "bank": "english_basic",
   "type": "single",
-  "stem": "linkage",
+  "stem": "linkage /ˈlɪŋkɪdʒ/",
   "options": {
    "A": "联系；关联；连接",
    "B": "滥伐森林",
@@ -81305,14 +81305,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：linkage = 联系；关联；连接。其余选项：B「滥伐森林」(干扰项)；C「（商品）运销，经销，分销」(干扰项)；D「刺激；激励；动机」(干扰项)",
+  "explanation": "正确答案 A：linkage = 联系；关联；连接 /ˈlɪŋkɪdʒ/\n【构词】link（连接，古诺尔斯语 hlekkr）+ -age → 联系、联动\n【其他形式】link n. 联系 v. 连接；linkage n. 联动；linked adj. 关联的\n【近义词】connection, association, coupling\n其余选项：B「滥伐森林」(干扰项)；C「（商品）运销，经销，分销」(干扰项)；D「刺激；激励；动机」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-191",
   "bank": "english_basic",
   "type": "single",
-  "stem": "symbiotic",
+  "stem": "symbiotic /ˌsɪmbaɪˈɒtɪk/",
   "options": {
    "A": "歪曲的；曲解的",
    "B": "共生的；互惠互利的",
@@ -81339,14 +81339,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：symbiotic = 共生的；互惠互利的。其余选项：A「歪曲的；曲解的」(干扰项)；C「装发动机的；机动的」(干扰项)；D「园艺（学）的」(干扰项)",
+  "explanation": "正确答案 B：symbiotic = 共生的；互惠互利的 /ˌsɪmbaɪˈɒtɪk/\n【构词】syn-（共同）+ bios（生命，希腊语）+ -tic → 共生的\n【其他形式】symbiosis n. 共生（复数 symbioses）；symbiont n. 共生体；symbiotically adv.\n【近义词】mutually beneficial, interdependent, cooperative\n其余选项：A「歪曲的；曲解的」(干扰项)；C「装发动机的；机动的」(干扰项)；D「园艺（学）的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-192",
   "bank": "english_basic",
   "type": "single",
-  "stem": "springboard",
+  "stem": "springboard /ˈsprɪŋbɔːd/",
   "options": {
    "A": "滥伐森林",
    "B": "依赖；依靠",
@@ -81373,14 +81373,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：springboard = 跳板；推动力。其余选项：A「滥伐森林」(干扰项)；B「依赖；依靠」(干扰项)；D「新生；复兴」(干扰项)",
+  "explanation": "正确答案 C：springboard = 跳板；推动力 /ˈsprɪŋbɔːd/\n【构词】spring（跳，古英语 springan）+ board（板）→ 跳板 → 跳板、起点\n【其他形式】spring v. 跳；springboard n. 跳板；a springboard for 作为…的跳板\n【近义词】launchpad, stepping stone, catalyst\n其余选项：A「滥伐森林」(干扰项)；B「依赖；依靠」(干扰项)；D「新生；复兴」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-193",
   "bank": "english_basic",
   "type": "single",
-  "stem": "facilitate",
+  "stem": "facilitate /fəˈsɪlɪteɪt/",
   "options": {
    "A": "保留；保持",
    "B": "最大限度地利用；最优化使用",
@@ -81407,14 +81407,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：facilitate = 促进。其余选项：A「保留；保持」(干扰项)；B「最大限度地利用；最优化使用」(干扰项)；C「（使）转移；（使）迁移」(干扰项)",
+  "explanation": "正确答案 D：facilitate = 促进 /fəˈsɪlɪteɪt/\n【构词】facilis（容易的，拉丁语 facere '做'）+ -ate → 使容易 → 促进\n【其他形式】facility n. 设施、能力；facilitator n. 引导者；facilitation n. 促进\n【近义词】enable, ease, promote\n其余选项：A「保留；保持」(干扰项)；B「最大限度地利用；最优化使用」(干扰项)；C「（使）转移；（使）迁移」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-194",
   "bank": "english_basic",
   "type": "single",
-  "stem": "diversified",
+  "stem": "diversified /daɪˈvɜːsɪfaɪd/",
   "options": {
    "A": "多样化的",
    "B": "不可避免的；必然（发生）的",
@@ -81441,14 +81441,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：diversified = 多样化的。其余选项：B「不可避免的；必然（发生）的」(干扰项)；C「持续存在的；继续发生的」(干扰项)；D「不充分的；不足的；不够的」(干扰项)",
+  "explanation": "正确答案 A：diversified = 多样化的 /daɪˈvɜːsɪfaɪd/\n【构词】di-（分开）+ vertere（转，拉丁语）+ -ify + -ed → 多样化的\n【其他形式】diversify v. 多样化；diversity n. 多样性；diverse adj. 多样的\n【近义词】varied, manifold, multifaceted\n其余选项：B「不可避免的；必然（发生）的」(干扰项)；C「持续存在的；继续发生的」(干扰项)；D「不充分的；不足的；不够的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-195",
   "bank": "english_basic",
   "type": "single",
-  "stem": "empower",
+  "stem": "empower /ɪmˈpaʊə/",
   "options": {
    "A": "减轻；缓和",
    "B": "授权；给予…权力",
@@ -81475,14 +81475,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：empower = 授权；给予…权力。其余选项：A「减轻；缓和」(干扰项)；C「纠正；修正」(干扰项)；D「保留；保持」(干扰项)",
+  "explanation": "正确答案 B：empower = 授权；给予…权力 /ɪmˈpaʊə/\n【构词】em-（使）+ power（力量）+ -er → 授权、赋能\n【其他形式】empowerment n. 赋权；power n. 权力；empowered adj. 被授权的\n【近义词】enable, authorize, strengthen\n其余选项：A「减轻；缓和」(干扰项)；C「纠正；修正」(干扰项)；D「保留；保持」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-196",
   "bank": "english_basic",
   "type": "single",
-  "stem": "compartmentalized",
+  "stem": "compartmentalized /ˌkɒmpɑːtˈmentlaɪzd/",
   "options": {
    "A": "园艺（学）的",
    "B": "歪曲的；曲解的",
@@ -81509,14 +81509,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：compartmentalized = 分隔的；隔开的。其余选项：A「园艺（学）的」(干扰项)；B「歪曲的；曲解的」(干扰项)；D「充满生机的；生气勃勃的」(干扰项)",
+  "explanation": "正确答案 C：compartmentalized = 分隔的；隔开的 /ˌkɒmpɑːtˈmentlaɪzd/\n【构词】compartment（隔间，拉丁语 compartiri '分隔'）+ -al + -ize + -ed → 分隔的、分门别类的\n【其他形式】compartment n. 隔间；compartmentalize v. 划分；compartmentalization n.\n【近义词】divided, segregated, sectioned\n其余选项：A「园艺（学）的」(干扰项)；B「歪曲的；曲解的」(干扰项)；D「充满生机的；生气勃勃的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-197",
   "bank": "english_basic",
   "type": "single",
-  "stem": "reliance",
+  "stem": "reliance /rɪˈlaɪəns/",
   "options": {
    "A": "公共卫生；环境卫生",
    "B": "批发",
@@ -81543,14 +81543,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：reliance = 依赖；依靠。其余选项：A「公共卫生；环境卫生」(干扰项)；B「批发」(干扰项)；C「居民；居住者」(干扰项)",
+  "explanation": "正确答案 D：reliance = 依赖；依靠 /rɪˈlaɪəns/\n【构词】re-（加强）+ lier（捆绑，古法语，拉丁语 ligare）+ -ance → 依赖\n【其他形式】rely v. 依赖（rely on）；reliable adj. 可靠的；relent v. 变温和（同根）\n【近义词】dependence, trust, confidence\n其余选项：A「公共卫生；环境卫生」(干扰项)；B「批发」(干扰项)；C「居民；居住者」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-198",
   "bank": "english_basic",
   "type": "single",
-  "stem": "undeniably",
+  "stem": "undeniably /ˌʌndɪˈnaɪəbli/",
   "options": {
    "A": "不可否认地；无可争辩地",
    "B": "永久地",
@@ -81577,14 +81577,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：undeniably = 不可否认地；无可争辩地。其余选项：B「永久地」(干扰项)；C「自然地；自发地」(干扰项)；D「奋力地」(干扰项)",
+  "explanation": "正确答案 A：undeniably = 不可否认地；无可争辩地 /ˌʌndɪˈnaɪəbli/\n【构词】un-（不）+ deny（否认，拉丁语 denegare）+ -able + -ly → 不可否认地\n【其他形式】undeniable adj. 不可否认的；deny v. 否认；denial n. 否认\n【近义词】unquestionably, indisputably, certainly\n其余选项：B「永久地」(干扰项)；C「自然地；自发地」(干扰项)；D「奋力地」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-199",
   "bank": "english_basic",
   "type": "single",
-  "stem": "nutritious",
+  "stem": "nutritious /njuːˈtrɪʃəs/",
   "options": {
    "A": "社会经济的",
    "B": "有营养的；滋养的",
@@ -81611,14 +81611,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：nutritious = 有营养的；滋养的。其余选项：A「社会经济的」(干扰项)；C「全面的；综合性的」(干扰项)；D「园艺（学）的」(干扰项)",
+  "explanation": "正确答案 B：nutritious = 有营养的；滋养的 /njuːˈtrɪʃəs/\n【构词】nutrire（滋养，拉丁语）+ -ious → 有营养的\n【其他形式】nutrition n. 营养；nutrient n. 营养素；nutritive adj. 营养的；malnutrition n. 营养不良\n【近义词】nourishing, wholesome, healthy\n其余选项：A「社会经济的」(干扰项)；C「全面的；综合性的」(干扰项)；D「园艺（学）的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-200",
   "bank": "english_basic",
   "type": "single",
-  "stem": "horticultural",
+  "stem": "horticultural /ˌhɔːtɪˈkʌltʃərəl/",
   "options": {
    "A": "机构的",
    "B": "多样化的",
@@ -81645,14 +81645,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：horticultural = 园艺（学）的。其余选项：A「机构的」(干扰项)；B「多样化的」(干扰项)；D「充满生机的；生气勃勃的」(干扰项)",
+  "explanation": "正确答案 C：horticultural = 园艺（学）的 /ˌhɔːtɪˈkʌltʃərəl/\n【构词】hortus（花园，拉丁语）+ cultura（耕作）+ -al → 园艺的\n【其他形式】horticulture n. 园艺；horticulturist n. 园艺师；agriculture n. 农业\n【近义词】gardening, agricultural, botanical\n其余选项：A「机构的」(干扰项)；B「多样化的」(干扰项)；D「充满生机的；生气勃勃的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-201",
   "bank": "english_basic",
   "type": "single",
-  "stem": "wholesaling",
+  "stem": "wholesaling /ˈhəʊlseɪlɪŋ/",
   "options": {
    "A": "获利（状况）；盈利（情况）",
    "B": "滥伐森林",
@@ -81679,14 +81679,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：wholesaling = 批发。其余选项：A「获利（状况）；盈利（情况）」(干扰项)；B「滥伐森林」(干扰项)；C「幸福；福利」(干扰项)",
+  "explanation": "正确答案 D：wholesaling = 批发 /ˈhəʊlseɪlɪŋ/\n【构词】whole（整个的，古英语 hāl）+ sale（卖）+ -ing → 整批出售 → 批发\n【其他形式】wholesale n. 批发 adj. 批发的、大规模的；wholesaler n. 批发商；retail n. 零售\n【近义词】bulk selling, distribution, wholesale trade\n其余选项：A「获利（状况）；盈利（情况）」(干扰项)；B「滥伐森林」(干扰项)；C「幸福；福利」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-202",
   "bank": "english_basic",
   "type": "single",
-  "stem": "welfare",
+  "stem": "welfare /ˈwelfeə/",
   "options": {
    "A": "幸福；福利",
    "B": "新生；复兴",
@@ -81713,14 +81713,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：welfare = 幸福；福利。其余选项：B「新生；复兴」(干扰项)；C「批发」(干扰项)；D「刺激；激励；动机」(干扰项)",
+  "explanation": "正确答案 A：welfare = 幸福；福利 /ˈwelfeə/\n【构词】well（好）+ fare（行进，古英语 faran）→ 过得好的状态 → 福利\n【其他形式】welfare n. 福利、幸福；fare v. 进展、过活；welfare state 福利国家\n【近义词】well-being, social security, benefit\n其余选项：B「新生；复兴」(干扰项)；C「批发」(干扰项)；D「刺激；激励；动机」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-203",
   "bank": "english_basic",
   "type": "single",
-  "stem": "distorted",
+  "stem": "distorted /dɪˈstɔːtɪd/",
   "options": {
    "A": "园艺（学）的",
    "B": "歪曲的；曲解的",
@@ -81747,14 +81747,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：distorted = 歪曲的；曲解的。其余选项：A「园艺（学）的」(干扰项)；C「整体的；全面的」(干扰项)；D「全面的；综合性的」(干扰项)",
+  "explanation": "正确答案 B：distorted = 歪曲的；曲解的 /dɪˈstɔːtɪd/\n【构词】dis-（分开）+ torquere（扭，拉丁语）+ -ed → 扭曲的\n【其他形式】distort v. 扭曲、歪曲；distortion n. 失真、歪曲；distortedly adv.\n【近义词】twisted, deformed, warped\n其余选项：A「园艺（学）的」(干扰项)；C「整体的；全面的」(干扰项)；D「全面的；综合性的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-204",
   "bank": "english_basic",
   "type": "single",
-  "stem": "incentive",
+  "stem": "incentive /ɪnˈsentɪv/",
   "options": {
    "A": "获利（状况）；盈利（情况）",
    "B": "新生；复兴",
@@ -81781,14 +81781,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：incentive = 刺激；激励；动机。其余选项：A「获利（状况）；盈利（情况）」(干扰项)；B「新生；复兴」(干扰项)；D「幸福；福利」(干扰项)",
+  "explanation": "正确答案 C：incentive = 刺激；激励；动机 /ɪnˈsentɪv/\n【构词】in-（进入）+ canere（唱，拉丁语）+ -ive → 鼓舞人心的 → 激励\n【其他形式】incentive n. 激励 adj. 激励的；incentivize v. 激励；incentive scheme 激励方案\n【近义词】motivation, stimulus, inducement\n其余选项：A「获利（状况）；盈利（情况）」(干扰项)；B「新生；复兴」(干扰项)；D「幸福；福利」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-205",
   "bank": "english_basic",
   "type": "single",
-  "stem": "institutional",
+  "stem": "institutional /ˌɪnstɪˈtjuːʃənl/",
   "options": {
    "A": "全面的；综合性的",
    "B": "共生的；互惠互利的",
@@ -81815,14 +81815,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：institutional = 机构的。其余选项：A「全面的；综合性的」(干扰项)；B「共生的；互惠互利的」(干扰项)；C「社会经济的」(干扰项)",
+  "explanation": "正确答案 D：institutional = 机构的 /ˌɪnstɪˈtjuːʃənl/\n【构词】institutio（制度，拉丁语 instituere '建立'）+ -al → 制度的、机构的\n【其他形式】institution n. 机构、制度；institute n. 研究所；institutionalize v. 制度化\n【近义词】organizational, systemic, established\n其余选项：A「全面的；综合性的」(干扰项)；B「共生的；互惠互利的」(干扰项)；C「社会经济的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-206",
   "bank": "english_basic",
   "type": "single",
-  "stem": "profitability",
+  "stem": "profitability /ˌprɒfɪtəˈbɪləti/",
   "options": {
    "A": "获利（状况）；盈利（情况）",
    "B": "依赖；依靠",
@@ -81849,14 +81849,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：profitability = 获利（状况）；盈利（情况）。其余选项：B「依赖；依靠」(干扰项)；C「刺激；激励；动机」(干扰项)；D「居民；居住者」(干扰项)",
+  "explanation": "正确答案 A：profitability = 获利（状况）；盈利（情况） /ˌprɒfɪtəˈbɪləti/\n【构词】profit（利润，拉丁语 profectus '进展'）+ -able + -ity → 盈利能力\n【其他形式】profit n. 利润 v. 获利；profitable adj. 有利可图的；profitably adv.\n【近义词】lucrativeness, earning power, viability\n其余选项：B「依赖；依靠」(干扰项)；C「刺激；激励；动机」(干扰项)；D「居民；居住者」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-207",
   "bank": "english_basic",
   "type": "single",
-  "stem": "transition",
+  "stem": "transition /trænˈzɪʃn/",
   "options": {
    "A": "最大限度地利用；最优化使用",
    "B": "过渡；转变",
@@ -81883,14 +81883,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：transition = 过渡；转变。其余选项：A「最大限度地利用；最优化使用」(干扰项)；C「减轻；缓和」(干扰项)；D「促进」(干扰项)",
+  "explanation": "正确答案 B：transition = 过渡；转变 /trænˈzɪʃn/\n【构词】trans-（穿过）+ ire（走，拉丁语）+ -tion → 走过 → 过渡、转变\n【其他形式】transit v. 通过 n. 运输；transitional adj. 过渡的；transitive adj. 及物的\n【近义词】changeover, shift, passage\n其余选项：A「最大限度地利用；最优化使用」(干扰项)；C「减轻；缓和」(干扰项)；D「促进」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-208",
   "bank": "english_basic",
   "type": "single",
-  "stem": "sanitation",
+  "stem": "sanitation /ˌsænɪˈteɪʃn/",
   "options": {
    "A": "（商品）运销，经销，分销",
    "B": "跳板；推动力",
@@ -81917,14 +81917,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：sanitation = 公共卫生；环境卫生。其余选项：A「（商品）运销，经销，分销」(干扰项)；B「跳板；推动力」(干扰项)；D「批发」(干扰项)",
+  "explanation": "正确答案 C：sanitation = 公共卫生；环境卫生 /ˌsænɪˈteɪʃn/\n【构词】sanitas（健康，拉丁语 sanus '健康的'）+ -ation → 卫生、环境卫生\n【其他形式】sanitary adj. 卫生的；sanitize v. 消毒；sanitation worker 环卫工人\n【近义词】hygiene, public health, cleanliness\n其余选项：A「（商品）运销，经销，分销」(干扰项)；B「跳板；推动力」(干扰项)；D「批发」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-209",
   "bank": "english_basic",
   "type": "single",
-  "stem": "cluster",
+  "stem": "cluster /ˈklʌstə/",
   "options": {
    "A": "纠正；修正",
    "B": "（使）转移；（使）迁移",
@@ -81951,14 +81951,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：cluster = 群聚；聚集；（人或物的）组，群，簇。其余选项：A「纠正；修正」(干扰项)；B「（使）转移；（使）迁移」(干扰项)；C「保留；保持」(干扰项)",
+  "explanation": "正确答案 D：cluster = 群聚；聚集；（人或物的）组，群，簇 /ˈklʌstə/\n【构词】古英语 clyster（串、簇）+ -er → 簇、群\n【其他形式】cluster n. 簇、群 v. 聚集；clustered adj. 成簇的；clustering n. 聚类\n【近义词】group, bunch, collection\n其余选项：A「纠正；修正」(干扰项)；B「（使）转移；（使）迁移」(干扰项)；C「保留；保持」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-210",
   "bank": "english_basic",
   "type": "single",
-  "stem": "transfer",
+  "stem": "transfer /trænsˈfɜː/",
   "options": {
    "A": "（使）转移；（使）迁移",
    "B": "保留；保持",
@@ -81985,14 +81985,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：transfer = （使）转移；（使）迁移。其余选项：B「保留；保持」(干扰项)；C「减轻；缓和」(干扰项)；D「纠正；修正」(干扰项)",
+  "explanation": "正确答案 A：transfer = （使）转移；（使）迁移 /trænsˈfɜː/\n【构词】trans-（穿过）+ ferre（拿，拉丁语）+ -er → 拿过去 → 转移、转让\n【其他形式】transfer v. 转移（/trænsˈfɜː(r)/）n. 转移、换乘（/ˈtrænsfɜː(r)/）；transferable adj. 可转移的\n【近义词】move, shift, convey\n其余选项：B「保留；保持」(干扰项)；C「减轻；缓和」(干扰项)；D「纠正；修正」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-211",
   "bank": "english_basic",
   "type": "single",
-  "stem": "motorized",
+  "stem": "motorized /ˈməʊtəraɪzd/",
   "options": {
    "A": "整体的；全面的",
    "B": "装发动机的；机动的",
@@ -82019,14 +82019,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：motorized = 装发动机的；机动的。其余选项：A「整体的；全面的」(干扰项)；C「社会经济的」(干扰项)；D「多样化的」(干扰项)",
+  "explanation": "正确答案 B：motorized = 装发动机的；机动的 /ˈməʊtəraɪzd/\n【构词】motor（发动机，拉丁语 movere '移动'）+ -ize + -ed → 机动的、电动的\n【其他形式】motor n. 发动机；motorize v. 使机动化；motorization n. 机动化\n【近义词】mechanized, powered, vehicular\n其余选项：A「整体的；全面的」(干扰项)；C「社会经济的」(干扰项)；D「多样化的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-212",
   "bank": "english_basic",
   "type": "single",
-  "stem": "resident",
+  "stem": "resident /ˈrezɪdənt/",
   "options": {
    "A": "幸福；福利",
    "B": "依赖；依靠",
@@ -82053,14 +82053,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：resident = 居民；居住者。其余选项：A「幸福；福利」(干扰项)；B「依赖；依靠」(干扰项)；D「刺激；激励；动机」(干扰项)",
+  "explanation": "正确答案 C：resident = 居民；居住者 /ˈrezɪdənt/\n【构词】re-（向后）+ sedere（坐，拉丁语）+ -ent → 坐下不走的人 → 居民\n【其他形式】reside v. 居住；residence n. 住所；residential adj. 居住的\n【近义词】inhabitant, dweller, local\n其余选项：A「幸福；福利」(干扰项)；B「依赖；依靠」(干扰项)；D「刺激；激励；动机」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-213",
   "bank": "english_basic",
   "type": "single",
-  "stem": "distribution",
+  "stem": "distribution /ˌdɪstrɪˈbjuːʃn/",
   "options": {
    "A": "联系；关联；连接",
    "B": "公共卫生；环境卫生",
@@ -82087,14 +82087,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：distribution = （商品）运销，经销，分销。其余选项：A「联系；关联；连接」(干扰项)；B「公共卫生；环境卫生」(干扰项)；C「居民；居住者」(干扰项)",
+  "explanation": "正确答案 D：distribution = （商品）运销，经销，分销 /ˌdɪstrɪˈbjuːʃn/\n【构词】dis-（分开）+ tribuere（给予，拉丁语）+ -tion → 分配、分布\n【其他形式】distribute v. 分配；distributor n. 经销商；distributive adj. 分配的\n【近义词】allocation, dispersal, spread\n其余选项：A「联系；关联；连接」(干扰项)；B「公共卫生；环境卫生」(干扰项)；C「居民；居住者」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-214",
   "bank": "english_basic",
   "type": "single",
-  "stem": "deforestation",
+  "stem": "deforestation /ˌdiːˌfɒrɪˈsteɪʃn/",
   "options": {
    "A": "滥伐森林",
    "B": "跳板；推动力",
@@ -82121,14 +82121,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：deforestation = 滥伐森林。其余选项：B「跳板；推动力」(干扰项)；C「联系；关联；连接」(干扰项)；D「居民；居住者」(干扰项)",
+  "explanation": "正确答案 A：deforestation = 滥伐森林 /ˌdiːˌfɒrɪˈsteɪʃn/\n【构词】de-（去除）+ forest（森林）+ -ation → 毁林、砍伐森林\n【其他形式】forest n. 森林；deforest v. 砍伐森林；afforestation n. 造林\n【近义词】clearance, logging, forest loss\n其余选项：B「跳板；推动力」(干扰项)；C「联系；关联；连接」(干扰项)；D「居民；居住者」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-215",
   "bank": "english_basic",
   "type": "single",
-  "stem": "vibrant",
+  "stem": "vibrant /ˈvaɪbrənt/",
   "options": {
    "A": "全面的；综合性的",
    "B": "充满生机的；生气勃勃的",
@@ -82155,14 +82155,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：vibrant = 充满生机的；生气勃勃的。其余选项：A「全面的；综合性的」(干扰项)；C「歪曲的；曲解的」(干扰项)；D「多样化的」(干扰项)",
+  "explanation": "正确答案 B：vibrant = 充满生机的；生气勃勃的 /ˈvaɪbrənt/\n【构词】vibrare（振动，拉丁语）+ -ant → 振动的 → 充满活力的\n【其他形式】vibrate v. 振动；vibration n. 振动；vibrancy n. 活力；vibrantly adv.\n【近义词】lively, energetic, dynamic\n其余选项：A「全面的；综合性的」(干扰项)；C「歪曲的；曲解的」(干扰项)；D「多样化的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-216",
   "bank": "english_basic",
   "type": "single",
-  "stem": "retain",
+  "stem": "retain /rɪˈteɪn/",
   "options": {
    "A": "群聚；聚集；（人或物的）组，群，簇",
    "B": "授权；给予…权力",
@@ -82189,14 +82189,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：retain = 保留；保持。其余选项：A「群聚；聚集；（人或物的）组，群，簇」(干扰项)；B「授权；给予…权力」(干扰项)；D「纠正；修正」(干扰项)",
+  "explanation": "正确答案 C：retain = 保留；保持 /rɪˈteɪn/\n【构词】re-（向后）+ tenere（持有，拉丁语）+ -ain → 保持、保留\n【其他形式】retention n. 保留；retentive adj. 记性好的；retainer n. 聘用定金\n【近义词】keep, preserve, hold onto\n其余选项：A「群聚；聚集；（人或物的）组，群，簇」(干扰项)；B「授权；给予…权力」(干扰项)；D「纠正；修正」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-217",
   "bank": "english_basic",
   "type": "single",
-  "stem": "socioeconomic",
+  "stem": "socioeconomic /ˌsəʊsiəʊˌiːkəˈnɒmɪk/",
   "options": {
    "A": "分隔的；隔开的",
    "B": "持续存在的；继续发生的",
@@ -82223,14 +82223,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：socioeconomic = 社会经济的。其余选项：A「分隔的；隔开的」(干扰项)；B「持续存在的；继续发生的」(干扰项)；C「园艺（学）的」(干扰项)",
+  "explanation": "正确答案 D：socioeconomic = 社会经济的 /ˌsəʊsiəʊˌiːkəˈnɒmɪk/\n【构词】socio-（社会的，拉丁语 socius '同伴'）+ economic（经济的）→ 社会经济的\n【其他形式】social adj. 社会的；economy n. 经济；socioeconomically adv.\n【近义词】social and economic, demographic\n其余选项：A「分隔的；隔开的」(干扰项)；B「持续存在的；继续发生的」(干扰项)；C「园艺（学）的」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-218",
   "bank": "english_basic",
   "type": "single",
-  "stem": "mitigate",
+  "stem": "mitigate /ˈmɪtɪɡeɪt/",
   "options": {
    "A": "减轻；缓和",
    "B": "优先考虑",
@@ -82257,14 +82257,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：mitigate = 减轻；缓和。其余选项：B「优先考虑」(干扰项)；C「过渡；转变」(干扰项)；D「授权；给予…权力」(干扰项)",
+  "explanation": "正确答案 A：mitigate = 减轻；缓和 /ˈmɪtɪɡeɪt/\n【构词】mitis（温和的，拉丁语）+ -igare（做）+ -ate → 使温和 → 减轻\n【其他形式】mitigation n. 缓解；mitigating adj. 减轻的；mitigator n. 缓解者\n【近义词】alleviate, lessen, reduce\n其余选项：B「优先考虑」(干扰项)；C「过渡；转变」(干扰项)；D「授权；给予…权力」(干扰项)",
   "version": 2
  },
  {
   "id": "en-b-u5-219",
   "bank": "english_basic",
   "type": "single",
-  "stem": "rectify",
+  "stem": "rectify /ˈrektɪfaɪ/",
   "options": {
    "A": "过渡；转变",
    "B": "纠正；修正",
@@ -82291,7 +82291,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：rectify = 纠正；修正。其余选项：A「过渡；转变」(干扰项)；C「群聚；聚集；（人或物的）组，群，簇」(干扰项)；D「促进；鼓励；培养」(干扰项)",
+  "explanation": "正确答案 B：rectify = 纠正；修正 /ˈrektɪfaɪ/\n【构词】rectus（直的、正确的，拉丁语）+ -ify（使）→ 使变正 → 纠正\n【其他形式】rectification n. 纠正；rectitude n. 正直；correct v. 改正（同根）\n【近义词】correct, remedy, amend\n其余选项：A「过渡；转变」(干扰项)；C「群聚；聚集；（人或物的）组，群，簇」(干扰项)；D「促进；鼓励；培养」(干扰项)",
   "version": 2
  },
  {
@@ -82325,7 +82325,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：touch on = 涉及。其余选项：A「参与讨论；（对…）发表意见」(干扰项)；B「对齐；一致」(干扰项)；D「把…因素考虑进去」(干扰项)",
+  "explanation": "正确答案 C：touch on = 涉及\n【构成】touch（触及）+ on（关于）→ 谈及、涉及\n【用法】同义：touch upon；refer to；touch on a topic 谈及话题\n【近义表达】mention, refer to, broach\n其余选项：A「参与讨论；（对…）发表意见」(干扰项)；B「对齐；一致」(干扰项)；D「把…因素考虑进去」(干扰项)",
   "version": 2
  },
  {
@@ -82359,7 +82359,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：weigh in on = 参与讨论；（对…）发表意见。其余选项：A「涉及」(干扰项)；B「（尤指长期）使遭受，使经历，使蒙受」(干扰项)；C「将要进入特定状态」(干扰项)",
+  "explanation": "正确答案 D：weigh in on = 参与讨论；（对…）发表意见\n【构成】weigh（称重）+ in（参与）+ on（关于）→ 介入发表意见\n【用法】weigh in with sth. 提出（意见）；weigh in 参加、介入\n【近义表达】comment on, chime in on, opine\n其余选项：A「涉及」(干扰项)；B「（尤指长期）使遭受，使经历，使蒙受」(干扰项)；C「将要进入特定状态」(干扰项)",
   "version": 2
  },
  {
@@ -82393,7 +82393,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：line up = 对齐；一致。其余选项：B「涉及」(干扰项)；C「将要进入特定状态」(干扰项)；D「任…处理；供…支配」(干扰项)",
+  "explanation": "正确答案 A：line up = 对齐；一致\n【构成】line（线、列）+ up（向上）→ 排成一行 → 排队\n【用法】line-up n. 阵容；line up behind 支持；a line of 一列\n【近义表达】queue, form a line, arrange in line\n其余选项：B「涉及」(干扰项)；C「将要进入特定状态」(干扰项)；D「任…处理；供…支配」(干扰项)",
   "version": 2
  },
  {
@@ -82427,7 +82427,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：subject sb. / sth. to sth. = （尤指长期）使遭受，使经历，使蒙受。其余选项：B「告诉某人做某事；吩咐」(干扰项)；C「把…因素考虑进去」(干扰项)；D「谈及；就…而言」(干扰项)",
+  "explanation": "正确答案 A：subject sb. / sth. to sth. = （尤指长期）使遭受，使经历，使蒙受\n【构成】subject（使服从，拉丁语 subicere '置于下面'）→ 使…遭受、使接受\n【用法】be subject to 易受…的；subjection n. 臣服；subjective adj. 主观的\n【近义表达】expose to, submit to, put through\n其余选项：B「告诉某人做某事；吩咐」(干扰项)；C「把…因素考虑进去」(干扰项)；D「谈及；就…而言」(干扰项)",
   "version": 2
  },
  {
@@ -82461,7 +82461,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：bid (bade bidden) sb. (to) do sth. = 告诉某人做某事；吩咐。其余选项：A「（尤指长期）使遭受，使经历，使蒙受」(干扰项)；C「把…因素考虑进去」(干扰项)；D「参与讨论；（对…）发表意见」(干扰项)",
+  "explanation": "正确答案 B：bid (bade bidden) sb. (to) do sth. = 告诉某人做某事；吩咐\n【构成】bid（命令，古英语 biddan '请求'）→ 吩咐某人做某事；过去式 bade，过去分词 bidden\n【用法】bid sb. farewell 道别；bid n. 出价 v. 投标（过去式 bid）；bidding n. 命令、投标\n【近义表达】command, order, tell\n其余选项：A「（尤指长期）使遭受，使经历，使蒙受」(干扰项)；C「把…因素考虑进去」(干扰项)；D「参与讨论；（对…）发表意见」(干扰项)",
   "version": 2
  },
  {
@@ -82495,7 +82495,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：at one's disposal = 任…处理；供…支配。其余选项：A「起源于；来自」(干扰项)；C「将要进入特定状态」(干扰项)；D「首当其冲」(干扰项)",
+  "explanation": "正确答案 B：at one's disposal = 任…处理；供…支配\n【构成】disposal（处置权，dis- '分开' + ponere '放置'）→ 供某人自由支配\n【用法】dispose v. 处理；dispose of 处理掉；at sb.'s disposal 由某人支配\n【近义表达】at one's command, available to, at one's service\n其余选项：A「起源于；来自」(干扰项)；C「将要进入特定状态」(干扰项)；D「首当其冲」(干扰项)",
   "version": 2
  },
  {
@@ -82529,7 +82529,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：factor ... into = 把…因素考虑进去。其余选项：A「涉及」(干扰项)；B「告诉某人做某事；吩咐」(干扰项)；D「起源于；来自」(干扰项)",
+  "explanation": "正确答案 C：factor ... into = 把…因素考虑进去\n【构成】factor（因素，拉丁语 facere '做'）→ 把…作为因素计入\n【用法】factor in 把…计入；factor sth. into sth.；factor n. 因素\n【近义表达】take into account, include, incorporate\n其余选项：A「涉及」(干扰项)；B「告诉某人做某事；吩咐」(干扰项)；D「起源于；来自」(干扰项)",
   "version": 2
  },
  {
@@ -82563,7 +82563,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：be steeped with = 深深浸淫；饱含（某品质）。其余选项：A「起源于；来自」(干扰项)；B「将要进入特定状态」(干扰项)；D「参与讨论；（对…）发表意见」(干扰项)",
+  "explanation": "正确答案 C：be steeped with = 深深浸淫；饱含（某品质）\n【构成】steep（浸泡，古英语 steap）+ -ed → 浸泡在…中 → 充满、浸透\n【用法】steeped in 浸透于；steep v. 浸泡 adj. 陡的；be steeped in tradition 传统深厚\n【近义表达】be saturated with, be filled with, imbued with\n其余选项：A「起源于；来自」(干扰项)；B「将要进入特定状态」(干扰项)；D「参与讨论；（对…）发表意见」(干扰项)",
   "version": 2
  },
  {
@@ -82597,7 +82597,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：stem from = 起源于；来自。其余选项：A「将要进入特定状态」(干扰项)；B「深深浸淫；饱含（某品质）」(干扰项)；C「对齐；一致」(干扰项)",
+  "explanation": "正确答案 D：stem from = 起源于；来自\n【构成】stem（茎、起源于，古英语 stefn）→ 从…长出 → 源于\n【用法】stem v. 起源于 n. 茎；stem from 源于；stem the tide 遏制潮流\n【近义表达】originate from, arise from, derive from\n其余选项：A「将要进入特定状态」(干扰项)；B「深深浸淫；饱含（某品质）」(干扰项)；C「对齐；一致」(干扰项)",
   "version": 2
  },
  {
@@ -82631,7 +82631,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：on the cusp of = 将要进入特定状态。其余选项：B「起源于；来自」(干扰项)；C「深深浸淫；饱含（某品质）」(干扰项)；D「谈及；就…而言」(干扰项)",
+  "explanation": "正确答案 A：on the cusp of = 将要进入特定状态\n【构成】cusp（尖端、交点，拉丁语 cuspis '尖头'）→ 处于…的尖端 → 即将…之际\n【用法】cusp n. 尖点、转折点；on the verge of 同义；cusp of a new era 新时代的前夕\n【近义表达】on the brink of, on the verge of, at the threshold of\n其余选项：B「起源于；来自」(干扰项)；C「深深浸淫；饱含（某品质）」(干扰项)；D「谈及；就…而言」(干扰项)",
   "version": 2
  },
  {
@@ -82665,7 +82665,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：bear suffer the brunt of = 首当其冲。其余选项：B「谈及；就…而言」(干扰项)；C「将要进入特定状态」(干扰项)；D「深深浸淫；饱含（某品质）」(干扰项)",
+  "explanation": "正确答案 A：bear suffer the brunt of = 首当其冲\n【构成】brunt（冲击力，中古英语）→ 承受…的主要冲击\n【用法】bear the brunt of 首当其冲；brunt n. 冲击；suffer the brunt 同义\n【近义表达】take the impact of, bear the main force of\n其余选项：B「谈及；就…而言」(干扰项)；C「将要进入特定状态」(干扰项)；D「深深浸淫；饱含（某品质）」(干扰项)",
   "version": 2
  },
  {
@@ -82699,14 +82699,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：in terms of = 谈及；就…而言。其余选项：A「首当其冲」(干扰项)；C「（尤指长期）使遭受，使经历，使蒙受」(干扰项)；D「深深浸淫；饱含（某品质）」(干扰项)",
+  "explanation": "正确答案 B：in terms of = 谈及；就…而言\n【构成】term（术语、条件，拉丁语 terminus '界限'）→ 就…而言\n【用法】term n. 术语、学期；in terms of 就…而言；terminology n. 术语学\n【近义表达】regarding, with respect to, as far as … is concerned\n其余选项：A「首当其冲」(干扰项)；C「（尤指长期）使遭受，使经历，使蒙受」(干扰项)；D「深深浸淫；饱含（某品质）」(干扰项)",
   "version": 2
  },
  {
   "id": "en-a-u1-001",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "眼花缭乱的；炫目的",
+  "stem": "眼花缭乱的；炫目的 /ˈdæzlɪŋ/",
   "options": {},
   "answer": [
    "dazzling"
@@ -82729,14 +82729,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "dazzling = 眼花缭乱的；炫目的（形容词） /ˈdæzlɪŋ/",
+  "explanation": "dazzling = 眼花缭乱的；炫目的（形容词） /ˈdæzlɪŋ/\n【构词】dazzle v.（使眼花）+ -ing（形容词后缀）→ 令人眼花的\n【其他形式】dazzle v. 使眼花；dazzlingly adv. 耀眼地；dazzled adj. 被眩目的\n【近义词】brilliant, stunning, spectacular",
   "version": 2
  },
  {
   "id": "en-a-u1-002",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "大堆；大群；大量",
+  "stem": "大堆；大群；大量 /əˈreɪ/",
   "options": {},
   "answer": [
    "array"
@@ -82759,14 +82759,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "array = 大堆；大群；大量（名词） /əˈreɪ/",
+  "explanation": "array = 大堆；大群；大量（名词） /əˈreɪ/\n【构词】源自古法语 areier（排列、整理）→ 排列整齐的一组 → 大堆、阵列\n【其他形式】arrayed adj. 排列好的；array v. 排列、部署\n【近义词】collection, range, assortment",
   "version": 2
  },
  {
   "id": "en-a-u1-003",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "多得数不清的；很多的",
+  "stem": "多得数不清的；很多的 /ɪˈnjuːmərəbl/",
   "options": {},
   "answer": [
    "innumerable"
@@ -82789,14 +82789,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "innumerable = 多得数不清的；很多的（形容词） /ɪˈnjuːmərəbl/",
+  "explanation": "innumerable = 多得数不清的；很多的（形容词） /ɪˈnjuːmərəbl/\n【构词】in-（不）+ numer（数，拉丁语）+ -able（可…的）→ 数不清的\n【其他形式】number n. 数字；numerous adj. 许多的；innumerably adv.\n【近义词】countless, myriad, numberless",
   "version": 2
  },
  {
   "id": "en-a-u1-004",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "据称的；号称的",
+  "stem": "据称的；号称的 /rɪˈpjuːtɪd/",
   "options": {},
   "answer": [
    "reputed"
@@ -82819,14 +82819,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "reputed = 据称的；号称的（形容词） /rɪˈpjuːtɪd/",
+  "explanation": "reputed = 据称的；号称的（形容词） /rɪˈpjuːtɪd/\n【构词】re-（反复）+ putare（认为，拉丁语）→ 被普遍认为的\n【其他形式】repute n. 名声 v. 认为；reputation n. 名誉；reputedly adv. 据说\n【近义词】supposed, alleged, believed",
   "version": 2
  },
  {
   "id": "en-a-u1-005",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "争论；辩论；论战",
+  "stem": "争论；辩论；论战 /ˈkɒntrəvɜːsi/",
   "options": {},
   "answer": [
    "controversy"
@@ -82849,14 +82849,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "controversy = 争论；辩论；论战（名词） /ˈkɒntrəvɜːsi/",
+  "explanation": "controversy = 争论；辩论；论战（名词） /ˈkɒntrəvɜːsi/\n【构词】contro-（相反）+ vers（转，拉丁语）+ -y → 各执一词 → 争论\n【其他形式】controversial adj. 有争议的；controversially adv.；controversialist n. 好争论者\n【近义词】dispute, debate, contention",
   "version": 2
  },
  {
   "id": "en-a-u1-006",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "人类学家",
+  "stem": "人类学家 /ˌænθrəˈpɒlədʒɪst/",
   "options": {},
   "answer": [
    "anthropologist"
@@ -82879,14 +82879,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "anthropologist = 人类学家（名词） /ˌænθrəˈpɒlədʒɪst/",
+  "explanation": "anthropologist = 人类学家（名词） /ˌænθrəˈpɒlədʒɪst/\n【构词】anthropo-（人类，希腊语 anthropos）+ -logy（学科）+ -ist（人）→ 人类学家\n【其他形式】anthropology n. 人类学；anthropological adj. 人类学的\n【近义词】ethnologist, social scientist",
   "version": 2
  },
  {
   "id": "en-a-u1-007",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "以实验（或经验）为依据的；经验主义的",
+  "stem": "以实验（或经验）为依据的；经验主义的 /ɪmˈpɪrɪkl/",
   "options": {},
   "answer": [
    "empirical"
@@ -82909,14 +82909,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "empirical = 以实验（或经验）为依据的；经验主义的（形容词） /ɪmˈpɪrɪkl/",
+  "explanation": "empirical = 以实验（或经验）为依据的；经验主义的（形容词） /ɪmˈpɪrɪkl/\n【构词】empeiria（经验，希腊语）+ -ical → 凭经验的、实证的\n【其他形式】empirically adv.；empiricism n. 经验主义；empiricist n. 经验主义者\n【近义词】experiential, observed, practical",
   "version": 2
  },
  {
   "id": "en-a-u1-008",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "居住；定居",
+  "stem": "居住；定居 /rɪˈzaɪd/",
   "options": {},
   "answer": [
    "reside"
@@ -82939,14 +82939,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "reside = 居住；定居（动词） /rɪˈzaɪd/",
+  "explanation": "reside = 居住；定居（动词） /rɪˈzaɪd/\n【构词】re-（向后）+ sedere（坐，拉丁语）→ 坐下不走 → 居住\n【其他形式】residence n. 住所；resident n. 居民；residential adj. 居住的\n【近义词】live, dwell, inhabit",
   "version": 2
  },
  {
   "id": "en-a-u1-009",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "澳大利亚土著的",
+  "stem": "澳大利亚土著的 /ˌæbəˈrɪdʒənl/",
   "options": {},
   "answer": [
    "aboriginal"
@@ -82969,14 +82969,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "Aboriginal = 澳大利亚土著的（形容词） /ˌæbəˈrɪdʒənl/",
+  "explanation": "Aboriginal = 澳大利亚土著的（形容词） /ˌæbəˈrɪdʒənl/\n【构词】ab-（远离，拉丁语 ab）+ origin（起源）+ -al（形容词后缀）→ 原住地的 → 土著的\n【其他形式】aborigine n. 土著居民；aboriginally adv.\n【近义词】indigenous, native, original",
   "version": 2
  },
  {
   "id": "en-a-u1-010",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "最重要的；基本的",
+  "stem": "最重要的；基本的 /ˈkɑːdɪnl/",
   "options": {},
   "answer": [
    "cardinal"
@@ -82999,14 +82999,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "cardinal = 最重要的；基本的（形容词） /ˈkɑːdɪnl/",
+  "explanation": "cardinal = 最重要的；基本的（形容词） /ˈkɑːdɪnl/\n【构词】cardin-（门轴，拉丁语 cardo）+ -al → 如门轴般关键的 → 最重要的\n【其他形式】cardinal n. 红衣主教、基数；cardinally adv.；cardinal number 基数\n【近义词】fundamental, principal, chief",
   "version": 2
  },
  {
   "id": "en-a-u1-011",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "结果；后果",
+  "stem": "结果；后果 /ˈkɒnsɪkwəns/",
   "options": {},
   "answer": [
    "consequence"
@@ -83029,14 +83029,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "consequence = 结果；后果（名词） /ˈkɒnsɪkwəns/",
+  "explanation": "consequence = 结果；后果（名词） /ˈkɒnsɪkwəns/\n【构词】con-（一起）+ sequi（跟随，拉丁语）+ -ence → 随后而来之事 → 结果\n【其他形式】consequent adj. 随之而来的；consequently adv. 因此；in consequence 结果\n【近义词】result, outcome, effect",
   "version": 2
  },
  {
   "id": "en-a-u1-012",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "有方向感的",
+  "stem": "有方向感的 /ˈɔːrientɪd/",
   "options": {},
   "answer": [
    "oriented"
@@ -83059,14 +83059,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "oriented = 有方向感的（形容词） /ˈɔːrientɪd/",
+  "explanation": "oriented = 有方向感的（形容词） /ˈɔːrientɪd/\n【构词】orient（定向）+ -ed → 有方向感的、以…为导向的\n【其他形式】orient v.；orientation n. 方向、取向；market-oriented adj. 市场导向的\n【近义词】directed, aligned, focused",
   "version": 2
  },
  {
   "id": "en-a-u1-013",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "导航的",
+  "stem": "导航的 /ˌnævɪˈɡeɪʃənl/",
   "options": {},
   "answer": [
    "navigational"
@@ -83089,14 +83089,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "navigational = 导航的（形容词） /ˌnævɪˈɡeɪʃənl/",
+  "explanation": "navigational = 导航的（形容词） /ˌnævɪˈɡeɪʃənl/\n【构词】navis（船，拉丁语）+ -igare（驱使）→ navigate（航行）+ -ional → 导航的\n【其他形式】navigate v. 导航；navigation n. 航海、导航；navigator n. 航海家\n【近义词】navigating, directional, marine",
   "version": 2
  },
  {
   "id": "en-a-u1-014",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "技艺；武艺；功绩",
+  "stem": "技艺；武艺；功绩 /fiːt/",
   "options": {},
   "answer": [
    "feat"
@@ -83119,14 +83119,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "feat = 技艺；武艺；功绩（名词） /fiːt/",
+  "explanation": "feat = 技艺；武艺；功绩（名词） /fiːt/\n【构词】源自古法语 fait（所做之事，拉丁语 factum）→ 功绩、技艺\n【其他形式】常与 accomplish/perform 搭配：a remarkable feat；feat of strength 力量的壮举\n【近义词】achievement, accomplishment, exploit",
   "version": 2
  },
  {
   "id": "en-a-u1-015",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "基础的；基本的",
+  "stem": "基础的；基本的 /ˌfʌndəˈmentl/",
   "options": {},
   "answer": [
    "fundamental"
@@ -83149,14 +83149,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "fundamental = 基础的；基本的（形容词） /ˌfʌndəˈmentl/",
+  "explanation": "fundamental = 基础的；基本的（形容词） /ˌfʌndəˈmentl/\n【构词】fundamentum（基础，拉丁语 fundus '底部'）+ -al → 基础的\n【其他形式】fundamentally adv.；fundament n. 基础；fundamentals n. 基本原则\n【近义词】basic, essential, underlying",
   "version": 2
  },
  {
   "id": "en-a-u1-016",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（知识、活动的）领域，范围，范畴",
+  "stem": "（知识、活动的）领域，范围，范畴 /dəˈmeɪn/",
   "options": {},
   "answer": [
    "domain"
@@ -83179,14 +83179,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "domain = （知识、活动的）领域，范围，范畴（名词） /dəˈmeɪn/",
+  "explanation": "domain = （知识、活动的）领域，范围，范畴（名词） /dəˈmeɪn/\n【构词】dominus（主人，拉丁语）→ 主人管辖的范围 → 领域\n【其他形式】domain name 域名；dominion n. 领土、统治；dominate v. 支配\n【近义词】field, realm, sphere",
   "version": 2
  },
  {
   "id": "en-a-u1-017",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "时间的",
+  "stem": "时间的 /ˈtempərəl/",
   "options": {},
   "answer": [
    "temporal"
@@ -83209,14 +83209,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "temporal = 时间的（形容词） /ˈtempərəl/",
+  "explanation": "temporal = 时间的（形容词） /ˈtempərəl/\n【构词】tempus（时间，拉丁语）+ -al → 时间的\n【其他形式】temporally adv.；temporality n. 时间性；temporary adj. 暂时的\n【近义词】time-related, chronological, secular",
   "version": 2
  },
  {
   "id": "en-a-u1-018",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "把（纸张等）变换位置，打乱次序",
+  "stem": "把（纸张等）变换位置，打乱次序 /ˈʃʌfl/",
   "options": {},
   "answer": [
    "shuffle"
@@ -83239,14 +83239,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "shuffle = 把（纸张等）变换位置，打乱次序（动词） /ˈʃʌfl/",
+  "explanation": "shuffle = 把（纸张等）变换位置，打乱次序（动词） /ˈʃʌfl/\n【构词】中古英语 shovelen（拖脚走），与 shove 同源 → 拖着脚 → 打乱、洗牌\n【其他形式】shuffler n.；shuffle cards 洗牌；shuffle one's feet 拖着脚走\n【近义词】mix, rearrange, jumble",
   "version": 2
  },
  {
   "id": "en-a-u1-019",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "行进；前往",
+  "stem": "行进；前往 /prəˈsiːd/",
   "options": {},
   "answer": [
    "proceed"
@@ -83269,14 +83269,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "proceed = 行进；前往（动词） /prəˈsiːd/",
+  "explanation": "proceed = 行进；前往（动词） /prəˈsiːd/\n【构词】pro-（向前）+ cedere（走，拉丁语）→ 向前走 → 行进、继续\n【其他形式】procedure n. 程序；proceeding n. 进程、诉讼；process n. 过程\n【近义词】advance, continue, move on",
   "version": 2
  },
  {
   "id": "en-a-u1-020",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "随机的；随意的",
+  "stem": "随机的；随意的 /ˈrændəm/",
   "options": {},
   "answer": [
    "random"
@@ -83299,14 +83299,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "random = 随机的；随意的（形容词） /ˈrændəm/",
+  "explanation": "random = 随机的；随意的（形容词） /ˈrændəm/\n【构词】源自古法语 randon（急速、随意），原义 '策马疾驰' → 随意的\n【其他形式】randomly adv.；randomness n.；at random 随机地\n【近义词】arbitrary, haphazard, chance",
   "version": 2
  },
  {
   "id": "en-a-u1-021",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "自然地；自发地",
+  "stem": "自然地；自发地 /spɒnˈteɪniəsli/",
   "options": {},
   "answer": [
    "spontaneously"
@@ -83329,14 +83329,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "spontaneously = 自然地；自发地（副词） /spɒnˈteɪniəsli/",
+  "explanation": "spontaneously = 自然地；自发地（副词） /spɒnˈteɪniəsli/\n【构词】sponte（自愿地，拉丁语）+ -aneous + -ly → 自发地\n【其他形式】spontaneous adj. 自发的；spontaneity n. 自发性；spontaneous combustion 自燃\n【近义词】naturally, automatically, unprompted",
   "version": 2
  },
  {
   "id": "en-a-u1-022",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "方向；目标；定向",
+  "stem": "方向；目标；定向 /ˌɔːriənˈteɪʃn/",
   "options": {},
   "answer": [
    "orientation"
@@ -83359,14 +83359,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "orientation = 方向；目标；定向（名词） /ˌɔːriənˈteɪʃn/",
+  "explanation": "orientation = 方向；目标；定向（名词） /ˌɔːriənˈteɪʃn/\n【构词】oriens（东方的，拉丁语 oriri '升起'）→ 朝向 → 定位、取向\n【其他形式】orient v. 定向；oriented adj. 有方向感的；orientate v. (英)\n【近义词】direction-finding, positioning, alignment",
   "version": 2
  },
  {
   "id": "en-a-u1-023",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "管闲事；干涉；干预",
+  "stem": "管闲事；干涉；干预 /ˈmedl/",
   "options": {},
   "answer": [
    "meddle"
@@ -83389,14 +83389,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "meddle = 管闲事；干涉；干预（动词） /ˈmedl/",
+  "explanation": "meddle = 管闲事；干涉；干预（动词） /ˈmedl/\n【构词】源自古法语 medler（混合），与 mix 同源 → 掺和 → 干涉\n【其他形式】meddler n. 爱管闲事的人；meddlesome adj. 好管闲事的；meddle in/with 干涉\n【近义词】interfere, tamper, intrude",
   "version": 2
  },
  {
   "id": "en-a-u1-024",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "知觉；感知",
+  "stem": "知觉；感知 /pəˈsepʃn/",
   "options": {},
   "answer": [
    "perception"
@@ -83419,14 +83419,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "perception = 知觉；感知（名词） /pəˈsepʃn/",
+  "explanation": "perception = 知觉；感知（名词） /pəˈsepʃn/\n【构词】per-（贯穿）+ capere（拿取，拉丁语）→ 感知 → 知觉、看法\n【其他形式】perceive v. 感知；perceptive adj. 敏锐的；perceptual adj. 知觉的\n【近义词】awareness, insight, understanding",
   "version": 2
  },
  {
   "id": "en-a-u1-025",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（相邻两者相似但起首与末尾截然不同的）连续体",
+  "stem": "（相邻两者相似但起首与末尾截然不同的）连续体 /kənˈtɪnjuəm/",
   "options": {},
   "answer": [
    "continuum"
@@ -83449,14 +83449,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "continuum = （相邻两者相似但起首与末尾截然不同的）连续体（名词） /kənˈtɪnjuəm/",
+  "explanation": "continuum = （相邻两者相似但起首与末尾截然不同的）连续体（名词） /kənˈtɪnjuəm/\n【构词】continue（连续）+ -um（拉丁语中性名词后缀）→ 连续体\n【其他形式】复数 continua；continue v. 继续；continuous adj. 连续的；continuity n. 连续性\n【近义词】continuity, spectrum, range",
   "version": 2
  },
  {
   "id": "en-a-u1-026",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "区别；辨别；区分",
+  "stem": "区别；辨别；区分 /dɪˈskrɪmɪneɪt/",
   "options": {},
   "answer": [
    "discriminate"
@@ -83479,14 +83479,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "discriminate = 区别；辨别；区分（动词） /dɪˈskrɪmɪneɪt/",
+  "explanation": "discriminate = 区别；辨别；区分（动词） /dɪˈskrɪmɪneɪt/\n【构词】dis-（分开）+ criminare（区分，拉丁语）→ 区别对待 → 歧视；辨别\n【其他形式】discrimination n. 歧视、辨别；discriminating adj. 有鉴别力的；discriminate against 歧视\n【近义词】distinguish, differentiate, tell apart",
   "version": 2
  },
  {
   "id": "en-a-u1-027",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（按法律规定等）必须的，强制的",
+  "stem": "（按法律规定等）必须的，强制的 /əˈblɪɡətəri/",
   "options": {},
   "answer": [
    "obligatory"
@@ -83509,14 +83509,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "obligatory = （按法律规定等）必须的，强制的（形容词） /əˈblɪɡətəri/",
+  "explanation": "obligatory = （按法律规定等）必须的，强制的（形容词） /əˈblɪɡətəri/\n【构词】ob-（对着）+ ligare（捆绑，拉丁语）→ 被约束的 → 强制性的\n【其他形式】obligation n. 义务；oblige v. 迫使、施恩；obligatorily adv.\n【近义词】compulsory, mandatory, required",
   "version": 2
  },
  {
   "id": "en-a-u1-028",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "无用的；不重要的",
+  "stem": "无用的；不重要的 /ˈfrɪvələs/",
   "options": {},
   "answer": [
    "frivolous"
@@ -83539,14 +83539,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "frivolous = 无用的；不重要的（形容词） /ˈfrɪvələs/",
+  "explanation": "frivolous = 无用的；不重要的（形容词） /ˈfrɪvələs/\n【构词】frivolus（轻浮的，拉丁语）+ -ous（形容词后缀）→ 轻浮的、无聊的\n【其他形式】frivolity n. 轻浮；frivolously adv.；frivolous lawsuit 无理诉讼\n【近义词】trivial, silly, superficial",
   "version": 2
  },
  {
   "id": "en-a-u1-029",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "偶然；侥幸；意外",
+  "stem": "偶然；侥幸；意外 /fluːk/",
   "options": {},
   "answer": [
    "fluke"
@@ -83569,14 +83569,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "fluke = 偶然；侥幸；意外（名词） /fluːk/",
+  "explanation": "fluke = 偶然；侥幸；意外（名词） /fluːk/\n【构词】原为台球术语 '侥幸击中'，词源不详（一说方言 fluke '比目鱼'）→ 侥幸、偶然\n【其他形式】fluky / flukey adj. 侥幸的；by a fluke 侥幸地\n【近义词】chance, accident, stroke of luck",
   "version": 2
  },
  {
   "id": "en-a-u1-030",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "下意识的；潜意识的",
+  "stem": "下意识的；潜意识的 /ˌsʌbˈkɒnʃəs/",
   "options": {},
   "answer": [
    "subconscious"
@@ -83599,14 +83599,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "subconscious = 下意识的；潜意识的（形容词） /ˌsʌbˈkɒnʃəs/",
+  "explanation": "subconscious = 下意识的；潜意识的（形容词） /ˌsʌbˈkɒnʃəs/\n【构词】sub-（在下面）+ conscious（有意识的）→ 下意识的\n【其他形式】subconsciously adv.；conscious adj. 有意识的；subconsciousness n. 潜意识\n【近义词】unconscious, subliminal, hidden",
   "version": 2
  },
  {
   "id": "en-a-u1-031",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "阳性的",
+  "stem": "阳性的 /ˈmæskjəlɪn/",
   "options": {},
   "answer": [
    "masculine"
@@ -83629,14 +83629,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "masculine = 阳性的（形容词） /ˈmæskjəlɪn/",
+  "explanation": "masculine = 阳性的（形容词） /ˈmæskjəlɪn/\n【构词】masculus（男性的，拉丁语）+ -ine（形容词后缀）→ 男性的\n【其他形式】masculinity n. 男性气质；masculinely adv.；feminine adj. 女性的（反义）\n【近义词】male, manly, virile",
   "version": 2
  },
  {
   "id": "en-a-u1-032",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "阴性的",
+  "stem": "阴性的 /ˈfemənɪn/",
   "options": {},
   "answer": [
    "feminine"
@@ -83659,14 +83659,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "feminine = 阴性的（形容词） /ˈfemənɪn/",
+  "explanation": "feminine = 阴性的（形容词） /ˈfemənɪn/\n【构词】femina（女人，拉丁语）+ -ine（形容词后缀）→ 女性的\n【其他形式】femininity n. 女性气质；feminism n. 女权主义；feminist n. 女权主义者\n【近义词】womanly, female, girlish",
   "version": 2
  },
  {
   "id": "en-a-u1-033",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词",
+  "stem": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词 /pəˈzesɪv/",
   "options": {},
   "answer": [
    "possessive"
@@ -83689,14 +83689,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "possessive = 所有格形容词（或代词等）；物主形容词（或代词等）；属有词（名词） /pəˈzesɪv/",
+  "explanation": "possessive = 所有格形容词（或代词等）；物主形容词（或代词等）；属有词（名词） /pəˈzesɪv/\n【构词】possess（拥有）+ -ive（形容词后缀）→ 占有欲强的\n【其他形式】possess v. 拥有；possession n. 拥有、财产；possessively adv.\n【近义词】jealous, controlling, proprietorial",
   "version": 2
  },
  {
   "id": "en-a-u1-034",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "数词；数字",
+  "stem": "数词；数字 /ˈnjuːmərəl/",
   "options": {},
   "answer": [
    "numeral"
@@ -83719,14 +83719,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "numeral = 数词；数字（名词） /ˈnjuːmərəl/",
+  "explanation": "numeral = 数词；数字（名词） /ˈnjuːmərəl/\n【构词】numerus（数字，拉丁语）+ -al → 数字符号\n【其他形式】number n. 数字；numerical adj. 数字的；numerous adj. 众多的\n【近义词】digit, figure, number",
   "version": 2
  },
  {
   "id": "en-a-u1-035",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "凹凸不平的；有尖突的；锯齿状的",
+  "stem": "凹凸不平的；有尖突的；锯齿状的 /ˈdʒæɡɪd/",
   "options": {},
   "answer": [
    "jagged"
@@ -83749,14 +83749,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "jagged = 凹凸不平的；有尖突的；锯齿状的（形容词） /ˈdʒæɡɪd/",
+  "explanation": "jagged = 凹凸不平的；有尖突的；锯齿状的（形容词） /ˈdʒæɡɪd/\n【构词】jag（锯齿状缺口，中古英语）+ -ed → 锯齿状的\n【其他形式】jag n. 尖突 v. 割出锯齿；jaggedly adv.；jagged edge 参差的边缘\n【近义词】serrated, ragged, uneven",
   "version": 2
  },
  {
   "id": "en-a-u1-036",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "锯齿状的",
+  "stem": "锯齿状的 /səˈreɪtɪd/",
   "options": {},
   "answer": [
    "serrated"
@@ -83779,14 +83779,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "serrated = 锯齿状的（形容词） /səˈreɪtɪd/",
+  "explanation": "serrated = 锯齿状的（形容词） /səˈreɪtɪd/\n【构词】serra（锯子，拉丁语）+ -ated → 锯齿状的\n【其他形式】serrate v. 使成锯齿状；serration n. 锯齿；serrated edge 锯齿边\n【近义词】jagged, saw-toothed, notched",
   "version": 2
  },
  {
   "id": "en-a-u1-037",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（用以比较或对比两个事实）然而，但是，尽管",
+  "stem": "（用以比较或对比两个事实）然而，但是，尽管 /ˌweərˈæz/",
   "options": {},
   "answer": [
    "whereas"
@@ -83809,14 +83809,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "whereas = （用以比较或对比两个事实）然而，但是，尽管（连词） /ˌweərˈæz/",
+  "explanation": "whereas = （用以比较或对比两个事实）然而，但是，尽管（连词） /ˌweərˈæz/\n【构词】where（哪里）+ as（如此）→ 而、然而（对比连词）\n【其他形式】while（同义连词）；whereas 引导对比从句\n【近义词】while, whilst, although",
   "version": 2
  },
  {
   "id": "en-a-u1-038",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "错综复杂的",
+  "stem": "错综复杂的 /ˈɪntrɪkət/",
   "options": {},
   "answer": [
    "intricate"
@@ -83839,14 +83839,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "intricate = 错综复杂的（形容词） /ˈɪntrɪkət/",
+  "explanation": "intricate = 错综复杂的（形容词） /ˈɪntrɪkət/\n【构词】in-（在内）+ tricae（纠缠，拉丁语 '琐碎'）→ 缠绕复杂的\n【其他形式】intricacy n. 错综复杂；intricately adv.；intricate pattern 繁复的图案\n【近义词】complex, elaborate, convoluted",
   "version": 2
  },
  {
   "id": "en-a-u1-039",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "遍布的；充斥各处的；弥漫的",
+  "stem": "遍布的；充斥各处的；弥漫的 /pəˈveɪsɪv/",
   "options": {},
   "answer": [
    "pervasive"
@@ -83869,14 +83869,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "pervasive = 遍布的；充斥各处的；弥漫的（形容词） /pəˈveɪsɪv/",
+  "explanation": "pervasive = 遍布的；充斥各处的；弥漫的（形容词） /pəˈveɪsɪv/\n【构词】per-（贯穿）+ vadere（走，拉丁语）→ 走遍各处的 → 弥漫的\n【其他形式】pervade v. 弥漫于；pervasively adv.；pervasiveness n.\n【近义词】widespread, ubiquitous, all-pervading",
   "version": 2
  },
  {
   "id": "en-a-u2-040",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "基础",
+  "stem": "基础 /ˌʌndəˈpɪnɪŋ/",
   "options": {},
   "answer": [
    "underpinning"
@@ -83899,14 +83899,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "underpinning = 基础（名词） /ˌʌndəˈpɪnɪŋ/",
+  "explanation": "underpinning = 基础（名词） /ˌʌndəˈpɪnɪŋ/\n【构词】under（在下）+ pin（钉住）+ -ing → 从下面钉住 → 支撑、基础\n【其他形式】underpin v. 支撑、巩固；underpinnings n. 基础（复数常用）\n【近义词】foundation, support, basis",
   "version": 2
  },
  {
   "id": "en-a-u2-041",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "简明的；言简意赅的",
+  "stem": "简明的；言简意赅的 /səkˈsɪŋkt/",
   "options": {},
   "answer": [
    "succinct"
@@ -83929,14 +83929,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "succinct = 简明的；言简意赅的（形容词） /səkˈsɪŋkt/",
+  "explanation": "succinct = 简明的；言简意赅的（形容词） /səkˈsɪŋkt/\n【构词】sub-（下面）+ cingere（束带，拉丁语）+ -t → 束紧的 → 简洁的\n【其他形式】succinctly adv.；succinctness n.；succinct summary 言简意赅的总结\n【近义词】concise, terse, pithy",
   "version": 2
  },
  {
   "id": "en-a-u2-042",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "坚果壳",
+  "stem": "坚果壳 /ˈnʌtʃel/",
   "options": {},
   "answer": [
    "nutshell"
@@ -83959,14 +83959,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "nutshell = 坚果壳（名词） /ˈnʌtʃel/",
+  "explanation": "nutshell = 坚果壳（名词） /ˈnʌtʃel/\n【构词】nut（坚果）+ shell（壳）→ 坚果壳 → 极小的容量 → 简而言之\n【其他形式】in a nutshell 简言之；put it in a nutshell 一言以蔽之；nutshell n. 坚果壳\n【近义词】summary, in brief, essence",
   "version": 2
  },
  {
   "id": "en-a-u2-043",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "探究；盘问；追问",
+  "stem": "探究；盘问；追问 /prəʊb/",
   "options": {},
   "answer": [
    "probe"
@@ -83989,14 +83989,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "probe = 探究；盘问；追问（动词） /prəʊb/",
+  "explanation": "probe = 探究；盘问；追问（动词） /prəʊb/\n【构词】拉丁语 probare（检验）→ 探针 → 探查\n【其他形式】probing adj. 追根究底的；probe into 深入调查；probation n. 试用期（同根）\n【近义词】investigate, examine, explore",
   "version": 2
  },
  {
   "id": "en-a-u2-044",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "数学家",
+  "stem": "数学家 /ˌmæθəməˈtɪʃn/",
   "options": {},
   "answer": [
    "mathematician"
@@ -84019,14 +84019,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "mathematician = 数学家（名词） /ˌmæθəməˈtɪʃn/",
+  "explanation": "mathematician = 数学家（名词） /ˌmæθəməˈtɪʃn/\n【构词】mathema（学问，希腊语）+ -atician（人）→ 数学家\n【其他形式】mathematics n. 数学；mathematical adj. 数学的；maths/math 缩写\n【近义词】numerical scientist, algebraist",
   "version": 2
  },
  {
   "id": "en-a-u2-045",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "承认（属实）",
+  "stem": "承认（属实） /əkˈnɒlɪdʒ/",
   "options": {},
   "answer": [
    "acknowledge"
@@ -84049,14 +84049,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "acknowledge = 承认（属实）（动词） /əkˈnɒlɪdʒ/",
+  "explanation": "acknowledge = 承认（属实）（动词） /əkˈnɒlɪdʒ/\n【构词】ac-（向）+ know（知道）+ -ledge → 承认知道 → 承认\n【其他形式】acknowledgment n. 承认、致谢；knowledge n. 知识；acknowledged adj. 公认的\n【近义词】admit, recognize, concede",
   "version": 2
  },
  {
   "id": "en-a-u2-046",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "不相关的；粗鲁无礼的",
+  "stem": "不相关的；粗鲁无礼的 /ɪmˈpɜːtɪnənt/",
   "options": {},
   "answer": [
    "impertinent"
@@ -84079,14 +84079,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "impertinent = 不相关的；粗鲁无礼的（形容词） /ɪmˈpɜːtɪnənt/",
+  "explanation": "impertinent = 不相关的；粗鲁无礼的（形容词） /ɪmˈpɜːtɪnənt/\n【构词】in-（不）+ pertinere（属于，拉丁语）+ -ent → 不相关的 → 无礼的\n【其他形式】impertinence n. 无礼；pertinent adj. 相关的、切题的；impertinently adv.\n【近义词】impudent, insolent, cheeky",
   "version": 2
  },
  {
   "id": "en-a-u2-047",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "固有的；内在的；本身的",
+  "stem": "固有的；内在的；本身的 /ɪnˈtrɪnzɪk/",
   "options": {},
   "answer": [
    "intrinsic"
@@ -84109,14 +84109,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "intrinsic = 固有的；内在的；本身的（形容词） /ɪnˈtrɪnzɪk/",
+  "explanation": "intrinsic = 固有的；内在的；本身的（形容词） /ɪnˈtrɪnzɪk/\n【构词】intrinsecus（在内部，拉丁语）+ -ic → 内在的\n【其他形式】intrinsically adv. 内在地；extrinsic adj. 外在的（反义）\n【近义词】inherent, innate, essential",
   "version": 2
  },
  {
   "id": "en-a-u2-048",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "始终；一直；重复不断地",
+  "stem": "始终；一直；重复不断地 /ˈkɒnstəntli/",
   "options": {},
   "answer": [
    "constantly"
@@ -84139,14 +84139,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "constantly = 始终；一直；重复不断地（副词） /ˈkɒnstəntli/",
+  "explanation": "constantly = 始终；一直；重复不断地（副词） /ˈkɒnstəntli/\n【构词】con-（加强）+ stare（站立，拉丁语）+ -ant + -ly → 一直站着 → 不断地\n【其他形式】constant adj. 不断的、恒定的；constancy n. 恒常；inconstant adj. 多变的\n【近义词】continually, persistently, always",
   "version": 2
  },
  {
   "id": "en-a-u2-049",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "奉献；献身",
+  "stem": "奉献；献身 /ˌdedɪˈkeɪʃn/",
   "options": {},
   "answer": [
    "dedication"
@@ -84169,14 +84169,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "dedication = 奉献；献身（名词） /ˌdedɪˈkeɪʃn/",
+  "explanation": "dedication = 奉献；献身（名词） /ˌdedɪˈkeɪʃn/\n【构词】de-（完全）+ dicare（宣告，拉丁语）+ -ation → 献身 → 奉献、专注\n【其他形式】dedicate v. 奉献；dedicated adj. 专注的；dedicatory adj. 题献的\n【近义词】devotion, commitment, devotion",
   "version": 2
  },
  {
   "id": "en-a-u2-050",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "值得赞扬（或嘉许）的",
+  "stem": "值得赞扬（或嘉许）的 /kəˈmendəbl/",
   "options": {},
   "answer": [
    "commendable"
@@ -84199,14 +84199,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "commendable = 值得赞扬（或嘉许）的（形容词） /kəˈmendəbl/",
+  "explanation": "commendable = 值得赞扬（或嘉许）的（形容词） /kəˈmendəbl/\n【构词】com-（加强）+ mandare（托付，拉丁语）→ 值得托付赞扬 → 值得称赞的\n【其他形式】commend v. 称赞、推荐；commendation n. 赞扬；commendably adv.\n【近义词】praiseworthy, admirable, laudable",
   "version": 2
  },
  {
   "id": "en-a-u2-051",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "尊敬；崇敬",
+  "stem": "尊敬；崇敬 /ˈrevərəns/",
   "options": {},
   "answer": [
    "reverence"
@@ -84229,14 +84229,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "reverence = 尊敬；崇敬（名词） /ˈrevərəns/",
+  "explanation": "reverence = 尊敬；崇敬（名词） /ˈrevərəns/\n【构词】re-（加强）+ vereri（敬畏，拉丁语）+ -ence → 敬畏\n【其他形式】revere v. 崇敬；reverent adj. 恭敬的；irreverent adj. 不恭的\n【近义词】awe, veneration, respect",
   "version": 2
  },
  {
   "id": "en-a-u2-052",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "支持，维护（正义等）",
+  "stem": "支持，维护（正义等） /ʌpˈhəʊld/",
   "options": {},
   "answer": [
    "uphold"
@@ -84259,14 +84259,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "uphold = 支持，维护（正义等）（动词） /ʌpˈhəʊld/",
+  "explanation": "uphold = 支持，维护（正义等）（动词） /ʌpˈhəʊld/\n【构词】up（向上）+ hold（握持）→ 向上托住 → 维护、支持\n【其他形式】upholder n. 拥护者；uphold the law 维护法律；过去式 upheld\n【近义词】support, sustain, defend",
   "version": 2
  },
  {
   "id": "en-a-u2-053",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "不动摇的；坚定的；始终如一的",
+  "stem": "不动摇的；坚定的；始终如一的 /ʌnˈweɪvərɪŋ/",
   "options": {},
   "answer": [
    "unwavering"
@@ -84289,14 +84289,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "unwavering = 不动摇的；坚定的；始终如一的（形容词） /ʌnˈweɪvərɪŋ/",
+  "explanation": "unwavering = 不动摇的；坚定的；始终如一的（形容词） /ʌnˈweɪvərɪŋ/\n【构词】un-（不）+ waver（摇摆，中古英语）+ -ing → 不动摇的\n【其他形式】waver v. 摇摆、犹豫；waveringly adv.；unwaveringly adv. 坚定地\n【近义词】steadfast, resolute, unswerving",
   "version": 2
  },
  {
   "id": "en-a-u2-054",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "承诺；许诺；保证",
+  "stem": "承诺；许诺；保证 /kəˈmɪtmənt/",
   "options": {},
   "answer": [
    "commitment"
@@ -84319,14 +84319,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "commitment = 承诺；许诺；保证（名词） /kəˈmɪtmənt/",
+  "explanation": "commitment = 承诺；许诺；保证（名词） /kəˈmɪtmənt/\n【构词】commit（承诺、投入）+ -ment（名词后缀）→ 承诺、投入\n【其他形式】commit v. 犯（错）、承诺；committed adj. 坚定的；committee n. 委员会\n【近义词】dedication, pledge, engagement",
   "version": 2
  },
  {
   "id": "en-a-u2-055",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "最终；最后；终归",
+  "stem": "最终；最后；终归 /ˈʌltɪmətli/",
   "options": {},
   "answer": [
    "ultimately"
@@ -84349,14 +84349,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ultimately = 最终；最后；终归（副词） /ˈʌltɪmətli/",
+  "explanation": "ultimately = 最终；最后；终归（副词） /ˈʌltɪmətli/\n【构词】ultimus（最后的，拉丁语）+ -ate + -ly → 最终\n【其他形式】ultimate adj. 最终的 n. 终极；ultimatum n. 最后通牒\n【近义词】finally, eventually, in the end",
   "version": 2
  },
  {
   "id": "en-a-u2-056",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（尤指新的或艰苦的）努力，尝试",
+  "stem": "（尤指新的或艰苦的）努力，尝试 /ɪnˈdevə/",
   "options": {},
   "answer": [
    "endeavor"
@@ -84379,14 +84379,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "endeavor = （尤指新的或艰苦的）努力，尝试（名词） /ɪnˈdevə/",
+  "explanation": "endeavor = （尤指新的或艰苦的）努力，尝试（名词） /ɪnˈdevə/\n【构词】en-（使）+ devoir（义务，古法语）→ 尽力 → 努力\n【其他形式】endeavour (英)；endeavor to do 努力做；endeavor n. 努力 v. 尽力\n【近义词】attempt, effort, strive",
   "version": 2
  },
  {
   "id": "en-a-u2-057",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "研究；调查",
+  "stem": "研究；调查 /ɪnˈvestɪɡeɪt/",
   "options": {},
   "answer": [
    "investigate"
@@ -84409,14 +84409,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "investigate = 研究；调查（动词） /ɪnˈvestɪɡeɪt/",
+  "explanation": "investigate = 研究；调查（动词） /ɪnˈvestɪɡeɪt/\n【构词】in-（向内）+ vestigare（追踪足迹，拉丁语 vestigium '脚印'）+ -ate → 循迹追查\n【其他形式】investigation n. 调查；investigator n. 调查员；investigative adj. 调查的\n【近义词】examine, probe, explore",
   "version": 2
  },
  {
   "id": "en-a-u2-058",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "获奖者；荣誉获得者",
+  "stem": "获奖者；荣誉获得者 /ˈlɒriət/",
   "options": {},
   "answer": [
    "laureate"
@@ -84439,14 +84439,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "laureate = 获奖者；荣誉获得者（名词） /ˈlɒriət/",
+  "explanation": "laureate = 获奖者；荣誉获得者（名词） /ˈlɒriət/\n【构词】laureatus（戴桂冠的，拉丁语 laurea '月桂'）+ -ate → 桂冠诗人\n【其他形式】laurel n. 月桂、桂冠；Nobel laureate 诺贝尔奖得主；poet laureate 桂冠诗人\n【近义词】honoree, poet laureate, prizewinner",
   "version": 2
  },
  {
   "id": "en-a-u2-059",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "探索；探究",
+  "stem": "探索；探究 /delv/",
   "options": {},
   "answer": [
    "delve"
@@ -84469,14 +84469,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "delve = 探索；探究（动词） /delv/",
+  "explanation": "delve = 探索；探究（动词） /delv/\n【构词】古英语 delfan（挖）→ 挖掘 → 深入探究\n【其他形式】delve into 深入探究；delve n. 洞穴（古）；delving n. 探究\n【近义词】dig, probe, investigate",
   "version": 2
  },
  {
   "id": "en-a-u2-060",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "探索，寻找，追求（幸福等）",
+  "stem": "探索，寻找，追求（幸福等） /kwest/",
   "options": {},
   "answer": [
    "quest"
@@ -84499,14 +84499,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "quest = 探索，寻找，追求（幸福等）（名词） /kwest/",
+  "explanation": "quest = 探索，寻找，追求（幸福等）（名词） /kwest/\n【构词】quaerere（寻求，拉丁语）→ 探索、追求\n【其他形式】question n. 问题；query n. 疑问；in quest of 寻求；quest for 追求\n【近义词】search, pursuit, expedition",
   "version": 2
  },
  {
   "id": "en-a-u2-061",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（权力、影响的）范围",
+  "stem": "（权力、影响的）范围 /ˈæmbɪt/",
   "options": {},
   "answer": [
    "ambit"
@@ -84529,14 +84529,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ambit = （权力、影响的）范围（名词） /ˈæmbɪt/",
+  "explanation": "ambit = （权力、影响的）范围（名词） /ˈæmbɪt/\n【构词】ambire（环绕，拉丁语）→ 环绕的范围 → 范围、界限\n【其他形式】ambit 正式用语；ambience n. 氛围；ambient adj. 周围的\n【近义词】scope, range, bounds",
   "version": 2
  },
  {
   "id": "en-a-u2-062",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "详细解释；详细分析",
+  "stem": "详细解释；详细分析 /ˈeksplɪkeɪt/",
   "options": {},
   "answer": [
    "explicate"
@@ -84559,14 +84559,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "explicate = 详细解释；详细分析（动词） /ˈeksplɪkeɪt/",
+  "explanation": "explicate = 详细解释；详细分析（动词） /ˈeksplɪkeɪt/\n【构词】ex-（出）+ plicare（折叠，拉丁语）→ 把折叠的展开 → 阐释\n【其他形式】explication n. 阐释；explicit adj. 明确的（同根）；explicable adj. 可解释的\n【近义词】explain, clarify, expound",
   "version": 2
  },
  {
   "id": "en-a-u2-063",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "实施；展现",
+  "stem": "实施；展现 /ɪˈnækt/",
   "options": {},
   "answer": [
    "enact"
@@ -84589,14 +84589,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "enact = 实施；展现（动词） /ɪˈnækt/",
+  "explanation": "enact = 实施；展现（动词） /ɪˈnækt/\n【构词】en-（使）+ act（行动，拉丁语 agere）→ 使成为行动 → 制定（法律）、上演\n【其他形式】enactment n. 法规、颁布；enact a law 立法；reenact v. 重新制定、再现\n【近义词】legislate, pass, perform",
   "version": 2
  },
  {
   "id": "en-a-u2-064",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "描绘；描述",
+  "stem": "描绘；描述 /pɔːˈtreɪ/",
   "options": {},
   "answer": [
    "portray"
@@ -84619,14 +84619,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "portray = 描绘；描述（动词） /pɔːˈtreɪ/",
+  "explanation": "portray = 描绘；描述（动词） /pɔːˈtreɪ/\n【构词】por-（向前，拉丁语 pro-）+ trahere（拉）+ -ay → 向前拉出 → 描绘\n【其他形式】portrayal n. 描绘；portrait n. 肖像；portrayer n. 描绘者\n【近义词】depict, represent, describe",
   "version": 2
  },
  {
   "id": "en-a-u2-065",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "星系",
+  "stem": "星系 /ˈɡæləksi/",
   "options": {},
   "answer": [
    "galaxy"
@@ -84649,14 +84649,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "galaxy = 星系（名词） /ˈɡæləksi/",
+  "explanation": "galaxy = 星系（名词） /ˈɡæləksi/\n【构词】gala（奶，希腊语）+ -axy → 银河（乳白之路）→ 星系\n【其他形式】galactic adj. 银河的；the Galaxy 银河系；galaxies n. 星系（复数）\n【近义词】star system, Milky Way, island universe",
   "version": 2
  },
  {
   "id": "en-a-u2-066",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（工作或活动的）范围",
+  "stem": "（工作或活动的）范围 /ˈpɜːvjuː/",
   "options": {},
   "answer": [
    "purview"
@@ -84679,14 +84679,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "purview = （工作或活动的）范围（名词） /ˈpɜːvjuː/",
+  "explanation": "purview = （工作或活动的）范围（名词） /ˈpɜːvjuː/\n【构词】pur-（向前）+ veoir（看，古法语 voir）+ -view → 看管范围 → 职权范围\n【其他形式】view n. 视野；review v. 复习；within the purview of 在…权限内\n【近义词】scope, remit, jurisdiction",
   "version": 2
  },
  {
   "id": "en-a-u2-067",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "交响乐；交响曲",
+  "stem": "交响乐；交响曲 /ˈsɪmfəni/",
   "options": {},
   "answer": [
    "symphony"
@@ -84709,14 +84709,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "symphony = 交响乐；交响曲（名词） /ˈsɪmfəni/",
+  "explanation": "symphony = 交响乐；交响曲（名词） /ˈsɪmfəni/\n【构词】syn-（一起）+ phone（声音，希腊语）+ -y → 声音齐鸣 → 交响乐\n【其他形式】symphonic adj. 交响乐的；symphonically adv.；philharmonic adj. 爱乐的\n【近义词】concerto, orchestral work, harmony",
   "version": 2
  },
  {
   "id": "en-a-u2-068",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "雕像；雕塑品；雕刻品",
+  "stem": "雕像；雕塑品；雕刻品 /ˈskʌlptʃə/",
   "options": {},
   "answer": [
    "sculpture"
@@ -84739,14 +84739,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sculpture = 雕像；雕塑品；雕刻品（名词） /ˈskʌlptʃə/",
+  "explanation": "sculpture = 雕像；雕塑品；雕刻品（名词） /ˈskʌlptʃə/\n【构词】sculpere（雕刻，拉丁语）+ -ure → 雕刻品、雕塑\n【其他形式】sculpt v. 雕刻；sculptor n. 雕塑家；sculptural adj. 雕塑的\n【近义词】statue, carving, figure",
   "version": 2
  },
  {
   "id": "en-a-u2-069",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "进化的",
+  "stem": "进化的 /ˌiːvəˈluːʃənri/",
   "options": {},
   "answer": [
    "evolutionary"
@@ -84769,14 +84769,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "evolutionary = 进化的（形容词） /ˌiːvəˈluːʃənri/",
+  "explanation": "evolutionary = 进化的（形容词） /ˌiːvəˈluːʃənri/\n【构词】evolutio（展开，拉丁语 volvere '卷'）+ -ary → 进化的\n【其他形式】evolve v. 进化；evolution n. 进化；evolutionarily adv. 进化上地\n【近义词】developmental, gradual, Darwinian",
   "version": 2
  },
  {
   "id": "en-a-u2-070",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "证实；确认书；证明书",
+  "stem": "证实；确认书；证明书 /ˌkɒnfəˈmeɪʃn/",
   "options": {},
   "answer": [
    "confirmation"
@@ -84799,14 +84799,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "confirmation = 证实；确认书；证明书（名词） /ˌkɒnfəˈmeɪʃn/",
+  "explanation": "confirmation = 证实；确认书；证明书（名词） /ˌkɒnfəˈmeɪʃn/\n【构词】con-（加强）+ firmare（使坚定，拉丁语）+ -ation → 使确定 → 确认\n【其他形式】confirm v. 确认；confirmed adj. 已证实的；confirmatory adj. 确认的\n【近义词】verification, corroboration, validation",
   "version": 2
  },
  {
   "id": "en-a-u2-071",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "可能发生的事；偶发（或不测、意外）事件",
+  "stem": "可能发生的事；偶发（或不测、意外）事件 /kənˈtɪndʒənsi/",
   "options": {},
   "answer": [
    "contingency"
@@ -84829,14 +84829,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "contingency = 可能发生的事；偶发（或不测、意外）事件（名词） /kənˈtɪndʒənsi/",
+  "explanation": "contingency = 可能发生的事；偶发（或不测、意外）事件（名词） /kənˈtɪndʒənsi/\n【构词】con-（一起）+ tangere（接触，拉丁语）+ -ency → 可能碰到的情况 → 意外事件\n【其他形式】contingent adj. 依情况而定的 n. 分遣队；contingency plan 应急预案\n【近义词】eventuality, possibility, emergency",
   "version": 2
  },
  {
   "id": "en-a-u2-072",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "确保；使确定",
+  "stem": "确保；使确定 /əˈʃʊə/",
   "options": {},
   "answer": [
    "assure"
@@ -84859,14 +84859,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "assure = 确保；使确定（动词） /əˈʃʊə/",
+  "explanation": "assure = 确保；使确定（动词） /əˈʃʊə/\n【构词】as-（向）+ securus（安全的，拉丁语）→ 使安心 → 保证\n【其他形式】assurance n. 保证、自信；assured adj. 确信的；reassure v. 使放心\n【近义词】guarantee, promise, convince",
   "version": 2
  },
  {
   "id": "en-a-u2-073",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "微小的细节",
+  "stem": "微小的细节 /maɪˈnjuːʃiaɪ/",
   "options": {},
   "answer": [
    "minutiae"
@@ -84889,14 +84889,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "minutiae = 微小的细节（名词） /maɪˈnjuːʃiaɪ/",
+  "explanation": "minutiae = 微小的细节（名词） /maɪˈnjuːʃiaɪ/\n【构词】minutia（小事，拉丁语 minutus '小的'）的复数 → 细枝末节\n【其他形式】单数 minutia；minute adj. 微小的（/maɪˈnjuːt/）；diminish v. 减少\n【近义词】details, trivia, fine points",
   "version": 2
  },
  {
   "id": "en-a-u2-074",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "大量；无数",
+  "stem": "大量；无数 /ˈtrɪljən/",
   "options": {},
   "answer": [
    "trillion"
@@ -84919,14 +84919,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "trillion = 大量；无数（数词） /ˈtrɪljən/",
+  "explanation": "trillion = 大量；无数（数词） /ˈtrɪljən/\n【构词】tri-（三）+ million（百万）→ 百万的三次方 → 万亿\n【其他形式】trillionth adj. 万亿分之一的；billion n. 十亿；trillionaire n. 万亿富翁\n【近义词】a thousand billion, huge number",
   "version": 2
  },
  {
   "id": "en-a-u2-075",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "抄写员；作者",
+  "stem": "抄写员；作者 /skraɪb/",
   "options": {},
   "answer": [
    "scribe"
@@ -84949,14 +84949,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "scribe = 抄写员；作者（名词） /skraɪb/",
+  "explanation": "scribe = 抄写员；作者（名词） /skraɪb/\n【构词】scribere（写，拉丁语）→ 抄写员\n【其他形式】script n. 手稿；describe v. 描述；inscribe v. 铭刻；scribble v. 潦草书写\n【近义词】copyist, clerk, scrivener",
   "version": 2
  },
  {
   "id": "en-a-u2-076",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "阐释；说明；澄清",
+  "stem": "阐释；说明；澄清 /ʌnˈrævl/",
   "options": {},
   "answer": [
    "unravel"
@@ -84979,14 +84979,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "unravel = 阐释；说明；澄清（动词） /ʌnˈrævl/",
+  "explanation": "unravel = 阐释；说明；澄清（动词） /ʌnˈrævl/\n【构词】un-（解开）+ ravel（缠结，中古荷兰语 ravelen）→ 解开缠结 → 阐明、瓦解\n【其他形式】ravel v. 使纠缠；unraveling n.；unravelled (英) / unraveled (美)\n【近义词】untangle, solve, disentangle",
   "version": 2
  },
  {
   "id": "en-a-u2-077",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "方面",
+  "stem": "方面 /daɪˈmenʃn/",
   "options": {},
   "answer": [
    "dimension"
@@ -85009,14 +85009,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "dimension = 方面（名词） /daɪˈmenʃn/",
+  "explanation": "dimension = 方面（名词） /daɪˈmenʃn/\n【构词】di-（分开）+ metiri（测量，拉丁语）+ -sion → 量出的方向 → 维度、方面\n【其他形式】dimensional adj. 维度的；three-dimensional adj. 三维的；dimensions n. 规模\n【近义词】aspect, facet, measure",
   "version": 2
  },
  {
   "id": "en-a-u2-078",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "丰富多彩的画面；挂毯；织锦；绣帷",
+  "stem": "丰富多彩的画面；挂毯；织锦；绣帷 /ˈtæpəstri/",
   "options": {},
   "answer": [
    "tapestry"
@@ -85039,14 +85039,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "tapestry = 丰富多彩的画面；挂毯；织锦；绣帷（名词） /ˈtæpəstri/",
+  "explanation": "tapestry = 丰富多彩的画面；挂毯；织锦；绣帷（名词） /ˈtæpəstri/\n【构词】tapis（挂毯，古法语）→ 挂毯 → 丰富多彩的画面\n【其他形式】复数 tapestries；tapester n.（罕）；tapestry of 交织的图景\n【近义词】arras, wall hanging, rich mixture",
   "version": 2
  },
  {
   "id": "en-a-u3-079",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "溜冰场；溜冰馆",
+  "stem": "溜冰场；溜冰馆 /rɪŋk/",
   "options": {},
   "answer": [
    "rink"
@@ -85069,14 +85069,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "rink = 溜冰场；溜冰馆（名词） /rɪŋk/",
+  "explanation": "rink = 溜冰场；溜冰馆（名词） /rɪŋk/\n【构词】古法语 renc（场地，源自 ring）→ 溜冰场、滑冰场\n【其他形式】rink n. 溜冰场；ice rink 冰场；skating rink 滑冰场\n【近义词】arena, ice rink, ring",
   "version": 2
  },
  {
   "id": "en-a-u3-080",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "发光的；发亮的",
+  "stem": "发光的；发亮的 /ˈluːmɪnəs/",
   "options": {},
   "answer": [
    "luminous"
@@ -85099,14 +85099,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "luminous = 发光的；发亮的（形容词） /ˈluːmɪnəs/",
+  "explanation": "luminous = 发光的；发亮的（形容词） /ˈluːmɪnəs/\n【构词】lumen（光，拉丁语 lumin-）+ -ous → 发光的、明亮的\n【其他形式】luminescence n. 发光；luminary n. 发光体、杰出人物；luminously adv.\n【近义词】glowing, radiant, bright",
   "version": 2
  },
  {
   "id": "en-a-u3-081",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "建筑学的；建筑方面的",
+  "stem": "建筑学的；建筑方面的 /ˌɑːkɪˈtektʃərəl/",
   "options": {},
   "answer": [
    "architectural"
@@ -85129,14 +85129,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "architectural = 建筑学的；建筑方面的（形容词） /ˌɑːkɪˈtektʃərəl/",
+  "explanation": "architectural = 建筑学的；建筑方面的（形容词） /ˌɑːkɪˈtektʃərəl/\n【构词】architect（建筑师，希腊语 archi- '主' + tekton '工匠'）+ -ure + -al → 建筑的\n【其他形式】architecture n. 建筑学；architect n. 建筑师；architecturally adv.\n【近义词】structural, building-related",
   "version": 2
  },
  {
   "id": "en-a-u3-082",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "特别整洁的",
+  "stem": "特别整洁的 /ɪˈmækjələt/",
   "options": {},
   "answer": [
    "immaculate"
@@ -85159,14 +85159,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "immaculate = 特别整洁的（形容词） /ɪˈmækjələt/",
+  "explanation": "immaculate = 特别整洁的（形容词） /ɪˈmækjələt/\n【构词】im-（不）+ macula（斑点，拉丁语）+ -ate → 无斑点的 → 纯洁无瑕的\n【其他形式】immaculately adv. 一尘不染地；maculate v. 弄脏 adj. 有斑点的（罕）\n【近义词】spotless, pristine, flawless",
   "version": 2
  },
  {
   "id": "en-a-u3-083",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（建筑物）高层的",
+  "stem": "（建筑物）高层的 /ˈhaɪ-raɪz/",
   "options": {},
   "answer": [
    "high-rise"
@@ -85189,14 +85189,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "high-rise = （建筑物）高层的（形容词） /ˈhaɪ-raɪz/",
+  "explanation": "high-rise = （建筑物）高层的（形容词） /ˈhaɪ-raɪz/\n【构词】high（高）+ rise（升起）→ 高层的\n【其他形式】high-rise building 高层建筑；high-rise n. 高楼；high-riser n. 住高楼者\n【近义词】tall, multi-story, skyscraper",
   "version": 2
  },
  {
   "id": "en-a-u3-084",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（类型相似的）建筑群",
+  "stem": "（类型相似的）建筑群 /ˈkɒmpleks/",
   "options": {},
   "answer": [
    "complex"
@@ -85219,14 +85219,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "complex = （类型相似的）建筑群（名词） /ˈkɒmpleks/",
+  "explanation": "complex = （类型相似的）建筑群（名词） /ˈkɒmpleks/\n【构词】com-（一起）+ plectere（编织，拉丁语）→ 编织在一起 → 复杂的、综合体\n【其他形式】complexity n. 复杂性；complex n. 综合体、情结；complexly adv.\n【近义词】complicated, intricate, elaborate",
   "version": 2
  },
  {
   "id": "en-a-u3-085",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "堵塞（物）；阻挡（物）",
+  "stem": "堵塞（物）；阻挡（物） /əbˈstrʌkʃn/",
   "options": {},
   "answer": [
    "obstruction"
@@ -85249,14 +85249,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "obstruction = 堵塞（物）；阻挡（物）（名词） /əbˈstrʌkʃn/",
+  "explanation": "obstruction = 堵塞（物）；阻挡（物）（名词） /əbˈstrʌkʃn/\n【构词】ob-（对着）+ struere（堆建，拉丁语）+ -tion → 挡住 → 障碍、阻塞\n【其他形式】obstruct v. 阻碍；obstructive adj. 阻碍的；obstructionist n. 阻挠者\n【近义词】blockage, obstacle, hindrance",
   "version": 2
  },
  {
   "id": "en-a-u3-086",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
+  "stem": "（某组织、工程、体系等的）参与人，参与方；有权益关系者 /ˈsteɪkˌhəʊldə/",
   "options": {},
   "answer": [
    "stakeholder"
@@ -85279,14 +85279,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "stakeholder = （某组织、工程、体系等的）参与人，参与方；有权益关系者（名词） /ˈsteɪkˌhəʊldə/",
+  "explanation": "stakeholder = （某组织、工程、体系等的）参与人，参与方；有权益关系者（名词） /ˈsteɪkˌhəʊldə/\n【构词】stake（利益、赌注）+ holder（持有者）→ 利益相关者\n【其他形式】stake n. 股份、利害关系；shareholder n. 股东；stake out 标出\n【近义词】interested party, participant, shareholder",
   "version": 2
  },
  {
   "id": "en-a-u3-087",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "奋力地",
+  "stem": "奋力地 /ˈstrenjuəsli/",
   "options": {},
   "answer": [
    "strenuously"
@@ -85309,14 +85309,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "strenuously = 奋力地（副词） /ˈstrenjuəsli/",
+  "explanation": "strenuously = 奋力地（副词） /ˈstrenjuəsli/\n【构词】strenuus（活跃的、用力的，拉丁语）+ -ous + -ly → 费力地、竭力地\n【其他形式】strenuous adj. 费力的、奋力的；strenuousness n.；strenuously object 强烈反对\n【近义词】vigorously, arduously, earnestly",
   "version": 2
  },
  {
   "id": "en-a-u3-088",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "裁定；判决；颁布",
+  "stem": "裁定；判决；颁布 /dɪˈkriː/",
   "options": {},
   "answer": [
    "decree"
@@ -85339,14 +85339,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "decree = 裁定；判决；颁布（动词） /dɪˈkriː/",
+  "explanation": "decree = 裁定；判决；颁布（动词） /dɪˈkriː/\n【构词】decretum（法令，拉丁语 decernere '决定'）→ 法令、裁决\n【其他形式】decree v. 颁布法令 n. 法令；decretal n. 教皇敕令；by decree 依命令\n【近义词】edict, order, mandate",
   "version": 2
  },
  {
   "id": "en-a-u3-089",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "地标（有助于识别所处地点的大建筑物）",
+  "stem": "地标（有助于识别所处地点的大建筑物） /ˈlændmɑːk/",
   "options": {},
   "answer": [
    "landmark"
@@ -85369,14 +85369,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "landmark = 地标（有助于识别所处地点的大建筑物）（名词） /ˈlændmɑːk/",
+  "explanation": "landmark = 地标（有助于识别所处地点的大建筑物）（名词） /ˈlændmɑːk/\n【构词】land（土地）+ mark（标记）→ 地标 → 里程碑\n【其他形式】landmark decision 里程碑式决定；landmark n. 地标 adj. 里程碑式的\n【近义词】milestone, turning point, monument",
   "version": 2
  },
  {
   "id": "en-a-u3-090",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "永久地",
+  "stem": "永久地 /ˈpɜːmənəntli/",
   "options": {},
   "answer": [
    "permanently"
@@ -85399,14 +85399,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "permanently = 永久地（副词） /ˈpɜːmənəntli/",
+  "explanation": "permanently = 永久地（副词） /ˈpɜːmənəntli/\n【构词】per-（贯穿）+ manere（停留，拉丁语）+ -ent + -ly → 永久地\n【其他形式】permanent adj. 永久的；permanence n. 永久；impermanent adj. 暂时的\n【近义词】forever, persistently, for good",
   "version": 2
  },
  {
   "id": "en-a-u3-091",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "正式批准；使正式生效",
+  "stem": "正式批准；使正式生效 /ˈrætɪfaɪ/",
   "options": {},
   "answer": [
    "ratify"
@@ -85429,14 +85429,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ratify = 正式批准；使正式生效（动词） /ˈrætɪfaɪ/",
+  "explanation": "ratify = 正式批准；使正式生效（动词） /ˈrætɪfaɪ/\n【构词】ratus（确定的，拉丁语 reri '认为'）+ -ify（使）→ 使确定 → 批准\n【其他形式】ratification n. 批准；ratifier n. 批准者；ratify a treaty 批准条约\n【近义词】approve, endorse, sanction",
   "version": 2
  },
  {
   "id": "en-a-u3-092",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（暴乱、火灾等后的）打劫，抢劫，劫掠",
+  "stem": "（暴乱、火灾等后的）打劫，抢劫，劫掠 /ˈluːtɪŋ/",
   "options": {},
   "answer": [
    "looting"
@@ -85459,14 +85459,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "looting = （暴乱、火灾等后的）打劫，抢劫，劫掠（名词） /ˈluːtɪŋ/",
+  "explanation": "looting = （暴乱、火灾等后的）打劫，抢劫，劫掠（名词） /ˈluːtɪŋ/\n【构词】loot（掠夺，印地语 lūṭ '战利品'）+ -ing → 抢劫、洗劫\n【其他形式】loot v./n. 掠夺、战利品；looter n. 抢劫者；looted adj. 被洗劫的\n【近义词】plunder, pillage, raiding",
   "version": 2
  },
  {
   "id": "en-a-u3-093",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "内在地；固有地",
+  "stem": "内在地；固有地 /ɪnˈhɪərəntli/",
   "options": {},
   "answer": [
    "inherently"
@@ -85489,14 +85489,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "inherently = 内在地；固有地（副词） /ɪnˈhɪərəntli/",
+  "explanation": "inherently = 内在地；固有地（副词） /ɪnˈhɪərəntli/\n【构词】in-（在内）+ haerere（粘附，拉丁语）+ -ent + -ly → 固有地\n【其他形式】inherent adj. 固有的；inherence n. 内在性；inhere v. 固有于（inhere in）\n【近义词】intrinsically, innately, essentially",
   "version": 2
  },
  {
   "id": "en-a-u3-094",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "焦虑的；忧虑的；担心的",
+  "stem": "焦虑的；忧虑的；担心的 /frɔːt/",
   "options": {},
   "answer": [
    "fraught"
@@ -85519,14 +85519,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "fraught = 焦虑的；忧虑的；担心的（形容词） /frɔːt/",
+  "explanation": "fraught = 焦虑的；忧虑的；担心的（形容词） /frɔːt/\n【构词】fraught 原为 freight（货物）的变体 → 满载的 → 充满…的\n【其他形式】fraught with 充满（危险等）；freighted adj. 满载的；fraught situation 紧张的局面\n【近义词】filled, laden, charged",
   "version": 2
  },
  {
   "id": "en-a-u3-095",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "欲做的事；待处理的问题、任务",
+  "stem": "欲做的事；待处理的问题、任务 /ˌprɒpəˈzɪʃn/",
   "options": {},
   "answer": [
    "proposition"
@@ -85549,14 +85549,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "proposition = 欲做的事；待处理的问题、任务（名词） /ˌprɒpəˈzɪʃn/",
+  "explanation": "proposition = 欲做的事；待处理的问题、任务（名词） /ˌprɒpəˈzɪʃn/\n【构词】pro-（向前）+ ponere（放置，拉丁语）+ -ition → 提出之物 → 主张、提议\n【其他形式】propose v. 提议；proposal n. 提案；propositional adj. 命题的\n【近义词】proposal, assertion, thesis",
   "version": 2
  },
  {
   "id": "en-a-u3-096",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（机构、组织等的）开端，创始",
+  "stem": "（机构、组织等的）开端，创始 /ɪnˈsepʃn/",
   "options": {},
   "answer": [
    "inception"
@@ -85579,14 +85579,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "inception = （机构、组织等的）开端，创始（名词） /ɪnˈsepʃn/",
+  "explanation": "inception = （机构、组织等的）开端，创始（名词） /ɪnˈsepʃn/\n【构词】in-（进入）+ capere（拿，拉丁语）+ -tion → 开始 → 开端\n【其他形式】incept v.（罕）；inceptive adj. 开始的；since its inception 自其创立以来\n【近义词】beginning, start, outset",
   "version": 2
  },
  {
   "id": "en-a-u3-097",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "标志的；象征（性）的",
+  "stem": "标志的；象征（性）的 /ˌembləˈmætɪk/",
   "options": {},
   "answer": [
    "emblematic"
@@ -85609,14 +85609,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "emblematic = 标志的；象征（性）的（形容词） /ˌembləˈmætɪk/",
+  "explanation": "emblematic = 标志的；象征（性）的（形容词） /ˌembləˈmætɪk/\n【构词】emblem（象征，希腊语 emblema '镶嵌物'）+ -atic → 象征性的\n【其他形式】emblem n. 徽章、象征；emblematically adv.；emblematic of 象征…的\n【近义词】symbolic, representative, iconic",
   "version": 2
  },
  {
   "id": "en-a-u3-098",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "名称；头衔",
+  "stem": "名称；头衔 /ˌdezɪɡˈneɪʃn/",
   "options": {},
   "answer": [
    "designation"
@@ -85639,14 +85639,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "designation = 名称；头衔（名词） /ˌdezɪɡˈneɪʃn/",
+  "explanation": "designation = 名称；头衔（名词） /ˌdezɪɡˈneɪʃn/\n【构词】de-（加强）+ signare（标记，拉丁语）+ -ation → 标明 → 命名、称号\n【其他形式】designate v. 指定、命名；designated adj. 指定的；design n. 设计\n【近义词】name, title, label",
   "version": 2
  },
  {
   "id": "en-a-u3-099",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "涌现的事物；蜂拥而至的事物",
+  "stem": "涌现的事物；蜂拥而至的事物 /ˈdeljuːdʒ/",
   "options": {},
   "answer": [
    "deluge"
@@ -85669,14 +85669,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "deluge = 涌现的事物；蜂拥而至的事物（名词） /ˈdeljuːdʒ/",
+  "explanation": "deluge = 涌现的事物；蜂拥而至的事物（名词） /ˈdeljuːdʒ/\n【构词】diluvium（洪水，拉丁语 diluere '冲走'）+ -ge → 大洪水 → 大量涌来\n【其他形式】deluge v. 淹没、大量涌来 n. 洪水；deluged with 被…淹没；a deluge of 大量的\n【近义词】flood, torrent, inundation",
   "version": 2
  },
  {
   "id": "en-a-u3-100",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "安谧的；瞌睡的；困倦的",
+  "stem": "安谧的；瞌睡的；困倦的 /ˈsɒmnələnt/",
   "options": {},
   "answer": [
    "somnolent"
@@ -85699,14 +85699,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "somnolent = 安谧的；瞌睡的；困倦的（形容词） /ˈsɒmnələnt/",
+  "explanation": "somnolent = 安谧的；瞌睡的；困倦的（形容词） /ˈsɒmnələnt/\n【构词】somnus（睡眠，拉丁语）+ -olent（多…的）→ 催眠的、困倦的\n【其他形式】somnolence n. 困倦；insomnia n. 失眠；somnolently adv.\n【近义词】sleepy, drowsy, soporific",
   "version": 2
  },
  {
   "id": "en-a-u3-101",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "发生地点；现场",
+  "stem": "发生地点；现场 /ləʊˈkɑːl/",
   "options": {},
   "answer": [
    "locale"
@@ -85729,14 +85729,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "locale = 发生地点；现场（名词） /ləʊˈkɑːl/",
+  "explanation": "locale = 发生地点；现场（名词） /ləʊˈkɑːl/\n【构词】locus（地方，拉丁语）+ -ale → 场所、现场\n【其他形式】local adj. 当地的；locality n. 地区；locate v. 定位；location n. 位置\n【近义词】setting, site, venue",
   "version": 2
  },
  {
   "id": "en-a-u3-102",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "可到达的；可使用的；可见到的",
+  "stem": "可到达的；可使用的；可见到的 /əkˈsesəbl/",
   "options": {},
   "answer": [
    "accessible"
@@ -85759,14 +85759,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "accessible = 可到达的；可使用的；可见到的（形容词） /əkˈsesəbl/",
+  "explanation": "accessible = 可到达的；可使用的；可见到的（形容词） /əkˈsesəbl/\n【构词】ac-（向）+ cedere（走，拉丁语）+ -ible → 能走近的 → 可到达的、易接近的\n【其他形式】access n. 通道、使用权 v. 访问；accessibility n. 可及性；inaccessible adj. 不可及的\n【近义词】reachable, available, approachable",
   "version": 2
  },
  {
   "id": "en-a-u3-103",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "列入清单或登记册",
+  "stem": "列入清单或登记册 /ɪnˈskraɪb/",
   "options": {},
   "answer": [
    "inscribe"
@@ -85789,14 +85789,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "inscribe = 列入清单或登记册（动词） /ɪnˈskraɪb/",
+  "explanation": "inscribe = 列入清单或登记册（动词） /ɪnˈskraɪb/\n【构词】in-（在内）+ scribere（写，拉丁语）+ -e → 写进里面 → 铭刻、题写\n【其他形式】inscription n. 铭文；inscribed adj. 铭刻的；scribe n. 抄写员\n【近义词】engrave, carve, write",
   "version": 2
  },
  {
   "id": "en-a-u3-104",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "令人难以相信的",
+  "stem": "令人难以相信的 /ˈstæɡərɪŋ/",
   "options": {},
   "answer": [
    "staggering"
@@ -85819,14 +85819,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "staggering = 令人难以相信的（形容词） /ˈstæɡərɪŋ/",
+  "explanation": "staggering = 令人难以相信的（形容词） /ˈstæɡərɪŋ/\n【构词】stagger（蹒跚，古诺尔斯语 stakra '摇晃'）+ -ing → 令人震惊的、蹒跚的\n【其他形式】stagger v. 摇晃、使震惊；staggered adj. 错开的、震惊的；staggeringly adv.\n【近义词】astonishing, overwhelming, stunning",
   "version": 2
  },
  {
   "id": "en-a-u3-105",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "维持（生命、生存）；使稳定持续",
+  "stem": "维持（生命、生存）；使稳定持续 /səˈsteɪn/",
   "options": {},
   "answer": [
    "sustain"
@@ -85849,14 +85849,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sustain = 维持（生命、生存）；使稳定持续（动词） /səˈsteɪn/",
+  "explanation": "sustain = 维持（生命、生存）；使稳定持续（动词） /səˈsteɪn/\n【构词】sub-（下）+ tenere（保持，拉丁语）+ -ain → 在下面撑住 → 维持、支撑\n【其他形式】sustainable adj. 可持续的；sustenance n. 食物、生计；sustained adj. 持续的\n【近义词】maintain, support, uphold",
   "version": 2
  },
  {
   "id": "en-a-u3-106",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "承认（某事属实、合乎逻辑等）",
+  "stem": "承认（某事属实、合乎逻辑等） /kənˈsiːd/",
   "options": {},
   "answer": [
    "concede"
@@ -85879,14 +85879,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "concede = 承认（某事属实、合乎逻辑等）（动词） /kənˈsiːd/",
+  "explanation": "concede = 承认（某事属实、合乎逻辑等）（动词） /kənˈsiːd/\n【构词】con-（完全）+ cedere（让，拉丁语）→ 完全让出 → 承认、让步\n【其他形式】concession n. 让步；concessive adj. 让步的；concede defeat 认输\n【近义词】admit, acknowledge, yield",
   "version": 2
  },
  {
   "id": "en-a-u3-107",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "使陷于危险；危及",
+  "stem": "使陷于危险；危及 /ɪmˈperəl/",
   "options": {},
   "answer": [
    "imperil"
@@ -85909,14 +85909,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "imperil = 使陷于危险；危及（动词） /ɪmˈperəl/",
+  "explanation": "imperil = 使陷于危险；危及（动词） /ɪmˈperəl/\n【构词】im-（使）+ peril（危险，拉丁语 periculum）→ 使陷危险 → 危及\n【其他形式】peril n. 危险；perilous adj. 危险的；imperiled adj. 濒危的\n【近义词】endanger, threaten, jeopardize",
   "version": 2
  },
  {
   "id": "en-a-u3-108",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "稳定（性）；稳固（性）",
+  "stem": "稳定（性）；稳固（性） /stəˈbɪləti/",
   "options": {},
   "answer": [
    "stability"
@@ -85939,14 +85939,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "stability = 稳定（性）；稳固（性）（名词） /stəˈbɪləti/",
+  "explanation": "stability = 稳定（性）；稳固（性）（名词） /stəˈbɪləti/\n【构词】stabilis（稳固的，拉丁语 stare '站立'）+ -ity → 稳定（性）\n【其他形式】stable adj. 稳定的 n. 马厩；stabilize v. 使稳定；unstable adj. 不稳定的\n【近义词】steadiness, equilibrium, firmness",
   "version": 2
  },
  {
   "id": "en-a-u3-109",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "使免除（不愉快的经历）；使免受（不良影响）；隔离",
+  "stem": "使免除（不愉快的经历）；使免受（不良影响）；隔离 /ˈɪnsjuleɪt/",
   "options": {},
   "answer": [
    "insulate"
@@ -85969,14 +85969,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "insulate = 使免除（不愉快的经历）；使免受（不良影响）；隔离（动词） /ˈɪnsjuleɪt/",
+  "explanation": "insulate = 使免除（不愉快的经历）；使免受（不良影响）；隔离（动词） /ˈɪnsjuleɪt/\n【构词】insula（岛，拉丁语）+ -ate → 使成孤岛 → 隔离、绝缘\n【其他形式】insulation n. 绝缘、隔离；insulator n. 绝缘体；insular adj. 狭隘的、海岛的\n【近义词】isolate, shield, protect",
   "version": 2
  },
  {
   "id": "en-a-u3-110",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "有恶意的；恶毒的",
+  "stem": "有恶意的；恶毒的 /məˈlevələnt/",
   "options": {},
   "answer": [
    "malevolent"
@@ -85999,14 +85999,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "malevolent = 有恶意的；恶毒的（形容词） /məˈlevələnt/",
+  "explanation": "malevolent = 有恶意的；恶毒的（形容词） /məˈlevələnt/\n【构词】male-（坏，拉丁语 male '坏地'）+ volent（意愿，velle '想要'）+ -ent → 心怀恶意的\n【其他形式】malevolence n. 恶意；malevolently adv.；benevolent adj. 仁慈的（反义）\n【近义词】malicious, spiteful, hostile",
   "version": 2
  },
  {
   "id": "en-a-u3-111",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "好斗；好战",
+  "stem": "好斗；好战 /bəˈlɪdʒərəns/",
   "options": {},
   "answer": [
    "belligerence"
@@ -86029,14 +86029,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "belligerence = 好斗；好战（名词） /bəˈlɪdʒərəns/",
+  "explanation": "belligerence = 好斗；好战（名词） /bəˈlɪdʒərəns/\n【构词】bellum（战争，拉丁语）+ gerere（进行）+ -ence → 好战 → 好斗\n【其他形式】belligerent adj. 好斗的 n. 交战国；belligerently adv. 好斗地\n【近义词】aggressiveness, hostility, combativeness",
   "version": 2
  },
  {
   "id": "en-a-u3-112",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "生物多样性",
+  "stem": "生物多样性 /ˌbaɪəʊdaɪˈvɜːsəti/",
   "options": {},
   "answer": [
    "biodiversity"
@@ -86059,14 +86059,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "biodiversity = 生物多样性（名词） /ˌbaɪəʊdaɪˈvɜːsəti/",
+  "explanation": "biodiversity = 生物多样性（名词） /ˌbaɪəʊdaɪˈvɜːsəti/\n【构词】bio-（生命，希腊语）+ diversity（多样性）→ 生物多样性\n【其他形式】diverse adj. 多样的；diversity n. 多样性；biodiverse adj. 生物多样的\n【近义词】biological diversity, richness of species",
   "version": 2
  },
  {
   "id": "en-a-u3-113",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "热点；热闹场所",
+  "stem": "热点；热闹场所 /ˈhɒtspɒt/",
   "options": {},
   "answer": [
    "hotspot"
@@ -86089,14 +86089,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "hotspot = 热点；热闹场所（名词） /ˈhɒtspɒt/",
+  "explanation": "hotspot = 热点；热闹场所（名词） /ˈhɒtspɒt/\n【构词】hot（热的）+ spot（点）→ 热点 → 热点地区、网络热点\n【其他形式】hot spot 也分写；biodiversity hotspot 生物多样性热点；hotspot n. 热点\n【近义词】hot spot, hub, focal area",
   "version": 2
  },
  {
   "id": "en-a-u3-114",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "考古学的；考古的",
+  "stem": "考古学的；考古的 /ˌɑːkiəˈlɒdʒɪkl/",
   "options": {},
   "answer": [
    "archaeological"
@@ -86119,14 +86119,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "archaeological = 考古学的；考古的（形容词） /ˌɑːkiəˈlɒdʒɪkl/",
+  "explanation": "archaeological = 考古学的；考古的（形容词） /ˌɑːkiəˈlɒdʒɪkl/\n【构词】archaios（古代的，希腊语）+ -logy + -ical → 考古学的\n【其他形式】archaeology n. 考古学；archaeologist n. 考古学家；archaeologically adv.\n【近义词】antiquarian, excavation-related",
   "version": 2
  },
  {
   "id": "en-a-u3-115",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "蔓延的；杂乱无序伸展的",
+  "stem": "蔓延的；杂乱无序伸展的 /ˈsprɔːlɪŋ/",
   "options": {},
   "answer": [
    "sprawling"
@@ -86149,14 +86149,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sprawling = 蔓延的；杂乱无序伸展的（形容词） /ˈsprɔːlɪŋ/",
+  "explanation": "sprawling = 蔓延的；杂乱无序伸展的（形容词） /ˈsprɔːlɪŋ/\n【构词】sprawl（四肢摊开，古英语 spreawlian）+ -ing → 蔓延的、散乱的\n【其他形式】sprawl v. 蔓延、伸开四肢；sprawling adj. 蔓延的；sprawled adj. 摊开的\n【近义词】expansive, scattered, rambling",
   "version": 2
  },
  {
   "id": "en-a-u3-116",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（地面或墙）泥土做的，土制的",
+  "stem": "（地面或墙）泥土做的，土制的 /ˈɜːθn/",
   "options": {},
   "answer": [
    "earthen"
@@ -86179,14 +86179,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "earthen = （地面或墙）泥土做的，土制的（形容词） /ˈɜːθn/",
+  "explanation": "earthen = （地面或墙）泥土做的，土制的（形容词） /ˈɜːθn/\n【构词】earth（泥土）+ -en（形容词后缀，…制的）→ 泥土做的\n【其他形式】earth n. 地球、泥土；earthenware n. 陶器；earthly adj. 尘世的\n【近义词】clay, mud, terracotta",
   "version": 2
  },
  {
   "id": "en-a-u3-117",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "很大的；十分强烈的",
+  "stem": "很大的；十分强烈的 /ɪnˈtens/",
   "options": {},
   "answer": [
    "intense"
@@ -86209,14 +86209,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "intense = 很大的；十分强烈的（形容词） /ɪnˈtens/",
+  "explanation": "intense = 很大的；十分强烈的（形容词） /ɪnˈtens/\n【构词】in-（加强）+ tendere（伸展，拉丁语）+ -se → 绷紧的 → 强烈的\n【其他形式】intensity n. 强度；intensify v. 加强；intensive adj. 密集的；intensely adv.\n【近义词】strong, fierce, acute",
   "version": 2
  },
  {
   "id": "en-a-u3-118",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "降水；降水量",
+  "stem": "降水；降水量 /prɪˌsɪpɪˈteɪʃn/",
   "options": {},
   "answer": [
    "precipitation"
@@ -86239,14 +86239,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "precipitation = 降水；降水量（名词） /prɪˌsɪpɪˈteɪʃn/",
+  "explanation": "precipitation = 降水；降水量（名词） /prɪˌsɪpɪˈteɪʃn/\n【构词】prae-（前）+ capere（落下，拉丁语）+ -ation → 从高处落下 → 降水、沉淀、仓促\n【其他形式】precipitate v. 促成、沉淀；precipitation n. 降水量；precipitous adj. 陡峭的\n【近义词】rainfall, snow, condensation",
   "version": 2
  },
  {
   "id": "en-a-u3-119",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "生态系统",
+  "stem": "生态系统 /ˈiːkəʊˌsɪstəm/",
   "options": {},
   "answer": [
    "ecosystem"
@@ -86269,14 +86269,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ecosystem = 生态系统（名词） /ˈiːkəʊˌsɪstəm/",
+  "explanation": "ecosystem = 生态系统（名词） /ˈiːkəʊˌsɪstəm/\n【构词】eco-（生态，希腊语 oikos '家'）+ system（系统）→ 生态系统\n【其他形式】ecology n. 生态学；ecological adj. 生态的；ecologist n. 生态学家\n【近义词】biome, habitat, environment",
   "version": 2
  },
  {
   "id": "en-a-u3-120",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "推迟；延缓",
+  "stem": "推迟；延缓 /dɪˈfɜː/",
   "options": {},
   "answer": [
    "defer"
@@ -86299,14 +86299,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "defer = 推迟；延缓（动词） /dɪˈfɜː/",
+  "explanation": "defer = 推迟；延缓（动词） /dɪˈfɜː/\n【构词】de-（向下）+ ferre（拿，拉丁语）→ 往下放 → 推迟；另一义 de- + ferre '带来' → 顺从\n【其他形式】deference n. 尊重；defer to 遵从；deferred adj. 推迟的；deferment n. 延期\n【近义词】postpone, delay, yield",
   "version": 2
  },
  {
   "id": "en-a-u3-121",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "潟湖；环礁湖",
+  "stem": "潟湖；环礁湖 /ləˈɡuːn/",
   "options": {},
   "answer": [
    "lagoon"
@@ -86329,14 +86329,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "lagoon = 潟湖；环礁湖（名词） /ləˈɡuːn/",
+  "explanation": "lagoon = 潟湖；环礁湖（名词） /ləˈɡuːn/\n【构词】laguna（池塘，意大利语，拉丁语 lacuna '水洼'）→ 潟湖\n【其他形式】复数 lagoons；lagoonal adj. 潟湖的；lacuna n. 空白、缺漏（同源）\n【近义词】lake, pool, inlet",
   "version": 2
  },
  {
   "id": "en-a-u3-122",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "困扰；威胁",
+  "stem": "困扰；威胁 /bɪˈset/",
   "options": {},
   "answer": [
    "beset"
@@ -86359,14 +86359,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "beset = 困扰；威胁（动词） /bɪˈset/",
+  "explanation": "beset = 困扰；威胁（动词） /bɪˈset/\n【构词】be-（加强）+ set（放置）→ 围住、困扰\n【其他形式】beset by 被…困扰；过去式/过去分词 beset；besetting adj. 困扰的\n【近义词】harass, plague, besiege",
   "version": 2
  },
  {
   "id": "en-a-u3-123",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "骇人的；令人震惊的",
+  "stem": "骇人的；令人震惊的 /ˈstjuːpɪfaɪɪŋ/",
   "options": {},
   "answer": [
    "stupefying"
@@ -86389,14 +86389,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "stupefying = 骇人的；令人震惊的（形容词） /ˈstjuːpɪfaɪɪŋ/",
+  "explanation": "stupefying = 骇人的；令人震惊的（形容词） /ˈstjuːpɪfaɪɪŋ/\n【构词】stupefacere（使麻木，拉丁语 stupere '发愣' + facere '做'）+ -ing → 令人目瞪口呆的\n【其他形式】stupefy v. 使惊呆；stupefaction n. 惊愕；stupor n. 昏迷、恍惚\n【近义词】astonishing, stunning, mind-blowing",
   "version": 2
  },
  {
   "id": "en-a-u3-124",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "使恶化；使加剧；使加重",
+  "stem": "使恶化；使加剧；使加重 /ɪɡˈzæsəbeɪt/",
   "options": {},
   "answer": [
    "exacerbate"
@@ -86419,14 +86419,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "exacerbate = 使恶化；使加剧；使加重（动词） /ɪɡˈzæsəbeɪt/",
+  "explanation": "exacerbate = 使恶化；使加剧；使加重（动词） /ɪɡˈzæsəbeɪt/\n【构词】ex-（加强）+ acerbus（苦的，拉丁语）+ -ate → 使更苦 → 加剧\n【其他形式】exacerbation n. 加剧；exacerbating adj. 使恶化的；exacerbate tensions 加剧紧张\n【近义词】worsen, aggravate, intensify",
   "version": 2
  },
  {
   "id": "en-a-u3-125",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "蜂拥而至的某物",
+  "stem": "蜂拥而至的某物 /ˈævəlɑːnʃ/",
   "options": {},
   "answer": [
    "avalanche"
@@ -86449,14 +86449,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "avalanche = 蜂拥而至的某物（名词） /ˈævəlɑːnʃ/",
+  "explanation": "avalanche = 蜂拥而至的某物（名词） /ˈævəlɑːnʃ/\n【构词】avaler（向下滑，古法语）+ -anche → 雪崩 → 大量涌至\n【其他形式】avalanche of 大量的…；复数 avalanches；an avalanche of questions 铺天盖地的问题\n【近义词】snowslide, landslide, deluge",
   "version": 2
  },
  {
   "id": "en-a-u3-126",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "非决定性的；无定论的；不确定的",
+  "stem": "非决定性的；无定论的；不确定的 /ˌɪnkənˈkluːsɪv/",
   "options": {},
   "answer": [
    "inconclusive"
@@ -86479,14 +86479,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "inconclusive = 非决定性的；无定论的；不确定的（形容词） /ˌɪnkənˈkluːsɪv/",
+  "explanation": "inconclusive = 非决定性的；无定论的；不确定的（形容词） /ˌɪnkənˈkluːsɪv/\n【构词】in-（不）+ conclude（得出结论）+ -ive → 无定论的\n【其他形式】conclude v. 得出结论；conclusive adj. 确凿的；inconclusively adv.\n【近义词】indecisive, undetermined, ambiguous",
   "version": 2
  },
  {
   "id": "en-a-u3-127",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "重要的；有价值的",
+  "stem": "重要的；有价值的 /ˈreləvənt/",
   "options": {},
   "answer": [
    "relevant"
@@ -86509,14 +86509,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "relevant = 重要的；有价值的（形容词） /ˈreləvənt/",
+  "explanation": "relevant = 重要的；有价值的（形容词） /ˈreləvənt/\n【构词】re-（再）+ levare（举起，拉丁语）+ -ant → 与之相关的 → 相关的\n【其他形式】relevance n. 相关性；irrelevant adj. 不相关的；relevantly adv.\n【近义词】pertinent, applicable, germane",
   "version": 2
  },
  {
   "id": "en-a-u3-128",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "支持，拥护，赞成（信仰、政策等）",
+  "stem": "支持，拥护，赞成（信仰、政策等） /ɪˈspaʊz/",
   "options": {},
   "answer": [
    "espouse"
@@ -86539,14 +86539,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "espouse = 支持，拥护，赞成（信仰、政策等）（动词） /ɪˈspaʊz/",
+  "explanation": "espouse = 支持，拥护，赞成（信仰、政策等）（动词） /ɪˈspaʊz/\n【构词】e-（出）+ spondere（承诺，拉丁语）+ -se → 许诺 → 拥护、支持\n【其他形式】espousal n. 拥护、婚礼；spouse n. 配偶（同根）；espouse a cause 支持一项事业\n【近义词】adopt, embrace, champion",
   "version": 2
  },
  {
   "id": "en-a-u3-129",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "中心的；很重要的",
+  "stem": "中心的；很重要的 /ˈfəʊkl/",
   "options": {},
   "answer": [
    "focal"
@@ -86569,14 +86569,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "focal = 中心的；很重要的（形容词） /ˈfəʊkl/",
+  "explanation": "focal = 中心的；很重要的（形容词） /ˈfəʊkl/\n【构词】focus（焦点，拉丁语 '炉火'）+ -al → 焦点的、核心的\n【其他形式】focus n. 焦点 v. 聚焦；focal point 焦点；focally adv.\n【近义词】central, key, pivotal",
   "version": 2
  },
  {
   "id": "en-a-u4-130",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "象征物；图标",
+  "stem": "象征物；图标 /ˈaɪkɒn/",
   "options": {},
   "answer": [
    "icon"
@@ -86599,14 +86599,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "icon = 象征物；图标（名词） /ˈaɪkɒn/",
+  "explanation": "icon = 象征物；图标（名词） /ˈaɪkɒn/\n【构词】eikon（图像，希腊语）→ 圣像 → 图标、偶像\n【其他形式】iconic adj. 标志性的；iconography n. 图像学；iconoclast n. 反传统者\n【近义词】symbol, emblem, image",
   "version": 2
  },
  {
   "id": "en-a-u4-131",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "等同于…的；与…密切联系的",
+  "stem": "等同于…的；与…密切联系的 /sɪˈnɒnɪməs/",
   "options": {},
   "answer": [
    "synonymous"
@@ -86629,14 +86629,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "synonymous = 等同于…的；与…密切联系的（形容词） /sɪˈnɒnɪməs/",
+  "explanation": "synonymous = 等同于…的；与…密切联系的（形容词） /sɪˈnɒnɪməs/\n【构词】syn-（同）+ onoma（名字，希腊语）+ -ous → 同义的\n【其他形式】synonym n. 同义词；antonym n. 反义词；synonymously adv.\n【近义词】equivalent, interchangeable, tantamount",
   "version": 2
  },
  {
   "id": "en-a-u4-132",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "联合；统一",
+  "stem": "联合；统一 /ˈjuːnɪfaɪ/",
   "options": {},
   "answer": [
    "unify"
@@ -86659,14 +86659,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "unify = 联合；统一（动词） /ˈjuːnɪfaɪ/",
+  "explanation": "unify = 联合；统一（动词） /ˈjuːnɪfaɪ/\n【构词】uni-（一，拉丁语 unus）+ -fy（使）→ 统一\n【其他形式】unity n. 统一；unification n. 统一；unified adj. 统一的\n【近义词】unite, consolidate, merge",
   "version": 2
  },
  {
   "id": "en-a-u4-133",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "迥然不同的",
+  "stem": "迥然不同的 /ˈdɪspərət/",
   "options": {},
   "answer": [
    "disparate"
@@ -86689,14 +86689,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "disparate = 迥然不同的（形容词） /ˈdɪspərət/",
+  "explanation": "disparate = 迥然不同的（形容词） /ˈdɪspərət/\n【构词】dis-（分开）+ parare（准备，拉丁语）+ -ate → 分开准备的 → 迥然不同的\n【其他形式】disparity n. 差异；disparately adv.；disparateness n. 不同\n【近义词】different, distinct, dissimilar",
   "version": 2
  },
  {
   "id": "en-a-u4-134",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "给予；授予",
+  "stem": "给予；授予 /bɪˈstəʊ/",
   "options": {},
   "answer": [
    "bestow"
@@ -86719,14 +86719,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "bestow = 给予；授予（动词） /bɪˈstəʊ/",
+  "explanation": "bestow = 给予；授予（动词） /bɪˈstəʊ/\n【构词】be-（加强）+ stow（放置，古英语 stowian）→ 放上去 → 授予、赠予\n【其他形式】bestowal n. 授予；bestow sth. on sb. 把…授予某人；bestowed adj. 授予的\n【近义词】confer, grant, present",
   "version": 2
  },
  {
   "id": "en-a-u4-135",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "非常敏感的",
+  "stem": "非常敏感的 /ˌhaɪpəˈsensətɪv/",
   "options": {},
   "answer": [
    "hypersensitive"
@@ -86749,14 +86749,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "hypersensitive = 非常敏感的（形容词） /ˌhaɪpəˈsensətɪv/",
+  "explanation": "hypersensitive = 非常敏感的（形容词） /ˌhaɪpəˈsensətɪv/\n【构词】hyper-（过度）+ sensitive（敏感的）→ 过度敏感的\n【其他形式】hypersensitivity n. 过敏、过度敏感；hyperactive adj. 多动的；sensitive adj. 敏感的\n【近义词】overly sensitive, touchy, allergic",
   "version": 2
  },
  {
   "id": "en-a-u4-136",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "精美的；精致的",
+  "stem": "精美的；精致的 /ɪkˈskwɪzɪt/",
   "options": {},
   "answer": [
    "exquisite"
@@ -86779,14 +86779,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "exquisite = 精美的；精致的（形容词） /ɪkˈskwɪzɪt/",
+  "explanation": "exquisite = 精美的；精致的（形容词） /ɪkˈskwɪzɪt/\n【构词】ex-（出）+ quaerere（寻求，拉丁语）+ -ite → 精挑细选的 → 精美的\n【其他形式】exquisitely adv. 精美地；exquisiteness n. 精致；exquisite taste 高雅的品味\n【近义词】delicate, fine, beautiful",
   "version": 2
  },
  {
   "id": "en-a-u4-137",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "帝王蝶",
+  "stem": "帝王蝶 /ˈmɒnək/",
   "options": {},
   "answer": [
    "monarch butterfly"
@@ -86809,14 +86809,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "monarch butterfly = 帝王蝶（名词） /ˈmɒnək/",
+  "explanation": "monarch butterfly = 帝王蝶（名词） /ˈmɒnək/\n【构词】monarch（君主，希腊语 monos '单独' + arche '统治'）+ butterfly → 黑脉金斑蝶（帝王蝶）\n【其他形式】monarch n. 君主；monarchy n. 君主制；monarch butterfly n. 帝王蝶\n【近义词】Danaus plexippus, milkweed butterfly",
   "version": 2
  },
  {
   "id": "en-a-u4-138",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "改变；变化",
+  "stem": "改变；变化 /ˌɔːltəˈreɪʃn/",
   "options": {},
   "answer": [
    "alteration"
@@ -86839,14 +86839,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "alteration = 改变；变化（名词） /ˌɔːltəˈreɪʃn/",
+  "explanation": "alteration = 改变；变化（名词） /ˌɔːltəˈreɪʃn/\n【构词】alter（改变，拉丁语 alter '另一个'）+ -ation → 改变、改动\n【其他形式】alter v. 改变；alternative adj. 可供选择的 n. 替代方案；alteration n. 改动\n【近义词】change, modification, adjustment",
   "version": 2
  },
  {
   "id": "en-a-u4-139",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（具有某种气候的）地区；气候带",
+  "stem": "（具有某种气候的）地区；气候带 /klaɪm/",
   "options": {},
   "answer": [
    "clime"
@@ -86869,14 +86869,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "clime = （具有某种气候的）地区；气候带（名词） /klaɪm/",
+  "explanation": "clime = （具有某种气候的）地区；气候带（名词） /klaɪm/\n【构词】klima（气候，希腊语）+ -e → 气候、地域\n【其他形式】climate n. 气候；climatic adj. 气候的；climes n. 地区（文学用语）\n【近义词】climate, region, zone",
   "version": 2
  },
  {
   "id": "en-a-u4-140",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "不稳定的状态；不稳定性",
+  "stem": "不稳定的状态；不稳定性 /prɪˈkeəriəsnəs/",
   "options": {},
   "answer": [
    "precariousness"
@@ -86899,14 +86899,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "precariousness = 不稳定的状态；不稳定性（名词） /prɪˈkeəriəsnəs/",
+  "explanation": "precariousness = 不稳定的状态；不稳定性（名词） /prɪˈkeəriəsnəs/\n【构词】precarius（靠祈祷得来的、不稳定的，拉丁语 precari '祈求'）+ -ous + -ness → 不稳定性\n【其他形式】precarious adj. 危险的、不稳定的；precariously adv.；precariousness n.\n【近义词】instability, insecurity, fragility",
   "version": 2
  },
  {
   "id": "en-a-u4-141",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "小巧的；精致的",
+  "stem": "小巧的；精致的 /ˈdeɪnti/",
   "options": {},
   "answer": [
    "dainty"
@@ -86929,14 +86929,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "dainty = 小巧的；精致的（形容词） /ˈdeɪnti/",
+  "explanation": "dainty = 小巧的；精致的（形容词） /ˈdeɪnti/\n【构词】deintier（精选的，古法语 digne '值得的'）+ -y → 精致的、娇小的\n【其他形式】daintily adv. 精致地；daintiness n. 精致；dainty morsel 佳肴\n【近义词】delicate, exquisite, refined",
   "version": 2
  },
  {
   "id": "en-a-u4-142",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "易受惊的；反复无常的",
+  "stem": "易受惊的；反复无常的 /ˈskɪtɪʃ/",
   "options": {},
   "answer": [
    "skittish"
@@ -86959,14 +86959,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "skittish = 易受惊的；反复无常的（形容词） /ˈskɪtɪʃ/",
+  "explanation": "skittish = 易受惊的；反复无常的（形容词） /ˈskɪtɪʃ/\n【构词】skit（轻快跳跃，中古英语）+ -ish → 易惊的、轻浮的\n【其他形式】skittishly adv.；skittishness n.；skittish adj. 受惊的、多变的\n【近义词】nervous, jumpy, frisky",
   "version": 2
  },
  {
   "id": "en-a-u4-143",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "彻底改变；发生质变",
+  "stem": "彻底改变；发生质变 /ˌmetəˈmɔːfəʊz/",
   "options": {},
   "answer": [
    "metamorphose"
@@ -86989,14 +86989,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "metamorphose = 彻底改变；发生质变（动词） /ˌmetəˈmɔːfəʊz/",
+  "explanation": "metamorphose = 彻底改变；发生质变（动词） /ˌmetəˈmɔːfəʊz/\n【构词】meta-（改变）+ morphe（形态，希腊语）+ -ose → 变形、蜕变\n【其他形式】metamorphosis n. 变态、蜕变（复数 metamorphoses）；metamorphic adj. 变质的；metamorphose into 变成\n【近义词】transform, transmute, change",
   "version": 2
  },
  {
   "id": "en-a-u4-144",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "毛虫（蝴蝶或蛾的幼虫）",
+  "stem": "毛虫（蝴蝶或蛾的幼虫） /ˈkætəpɪlə/",
   "options": {},
   "answer": [
    "caterpillar"
@@ -87019,14 +87019,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "caterpillar = 毛虫（蝴蝶或蛾的幼虫）（名词） /ˈkætəpɪlə/",
+  "explanation": "caterpillar = 毛虫（蝴蝶或蛾的幼虫）（名词） /ˈkætəpɪlə/\n【构词】cate（猫，古法语）+ piller（毛，拉丁语 pilus）→ 多毛的猫 → 毛毛虫\n【其他形式】caterpillar n. 毛毛虫；caterpillar track 履带；复数 caterpillars\n【近义词】larva, grub, worm",
   "version": 2
  },
  {
   "id": "en-a-u4-145",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "轻快游行；掠过",
+  "stem": "轻快游行；掠过 /flɪt/",
   "options": {},
   "answer": [
    "flit"
@@ -87049,14 +87049,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "flit = 轻快游行；掠过（动词） /flɪt/",
+  "explanation": "flit = 轻快游行；掠过（动词） /flɪt/\n【构词】中古英语 flitten（飞来飞去）→ 轻快地飞、掠过\n【其他形式】flit v. 掠过、迁移 n. 掠过；过去式 flitted；flitting adj. 闪烁的\n【近义词】dart, flutter, skim",
   "version": 2
  },
  {
   "id": "en-a-u4-146",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（鸟或昆虫）拍（翅），鼓（翼）",
+  "stem": "（鸟或昆虫）拍（翅），鼓（翼） /ˈflʌtə/",
   "options": {},
   "answer": [
    "flutter"
@@ -87079,14 +87079,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "flutter = （鸟或昆虫）拍（翅），鼓（翼）（动词） /ˈflʌtə/",
+  "explanation": "flutter = （鸟或昆虫）拍（翅），鼓（翼）（动词） /ˈflʌtə/\n【构词】拟声词 fl-，模仿翅膀扑动 → 扑动 → 振翅、颤动\n【其他形式】flutter v. 扑动、颤动 n. 激动；fluttering adj. 扑动的；flutters n. 颤动\n【近义词】flap, quiver, beat",
   "version": 2
  },
  {
   "id": "en-a-u4-147",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "不稳定（性）",
+  "stem": "不稳定（性） /ˌɪnstəˈbɪləti/",
   "options": {},
   "answer": [
    "instability"
@@ -87109,14 +87109,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "instability = 不稳定（性）（名词） /ˌɪnstəˈbɪləti/",
+  "explanation": "instability = 不稳定（性）（名词） /ˌɪnstəˈbɪləti/\n【构词】in-（不）+ stable（稳定的，拉丁语 stare '站立'）+ -ity → 不稳定（性）\n【其他形式】unstable adj. 不稳定的；instability n. 不稳定；stability n. 稳定\n【近义词】volatility, fragility, turbulence",
   "version": 2
  },
  {
   "id": "en-a-u4-148",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "次要的；从属的",
+  "stem": "次要的；从属的 /səbˈsɜːviənt/",
   "options": {},
   "answer": [
    "subservient"
@@ -87139,14 +87139,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "subservient = 次要的；从属的（形容词） /səbˈsɜːviənt/",
+  "explanation": "subservient = 次要的；从属的（形容词） /səbˈsɜːviənt/\n【构词】sub-（在下）+ servire（服务，拉丁语）+ -ent → 从属的、卑屈的\n【其他形式】subservience n. 屈从；subserviently adv.；serve v. 服务\n【近义词】subordinate, obsequious, compliant",
   "version": 2
  },
  {
   "id": "en-a-u4-149",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（使）快速翻转；（使）迅速翻动",
+  "stem": "（使）快速翻转；（使）迅速翻动 /flɪp/",
   "options": {},
   "answer": [
    "flip"
@@ -87169,14 +87169,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "flip = （使）快速翻转；（使）迅速翻动（动词） /flɪp/",
+  "explanation": "flip = （使）快速翻转；（使）迅速翻动（动词） /flɪp/\n【构词】拟声词，模仿轻弹 → 轻抛 → 翻转\n【其他形式】flip v. 翻转、轻抛 n. 轻抛；flip side 另一面；flippant adj. 轻率的（同源）\n【近义词】turn over, flick, toss",
   "version": 2
  },
  {
   "id": "en-a-u4-150",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "不坚实的；虚幻的",
+  "stem": "不坚实的；虚幻的 /ˌɪnsəbˈstenʃl/",
   "options": {},
   "answer": [
    "insubstantial"
@@ -87199,14 +87199,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "insubstantial = 不坚实的；虚幻的（形容词） /ˌɪnsəbˈstenʃl/",
+  "explanation": "insubstantial = 不坚实的；虚幻的（形容词） /ˌɪnsəbˈstenʃl/\n【构词】in-（不）+ substantial（实质的，拉丁语 substantia '本质'）+ -al → 非实质的 → 虚幻的、单薄的\n【其他形式】substance n. 物质、实质；substantial adj. 大量的、实质的；insubstantially adv.\n【近义词】flimsy, unreal, slight",
   "version": 2
  },
  {
   "id": "en-a-u4-151",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "快速飞动的",
+  "stem": "快速飞动的 /ˈflʌtərɪŋ/",
   "options": {},
   "answer": [
    "fluttering"
@@ -87229,14 +87229,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "fluttering = 快速飞动的（形容词） /ˈflʌtərɪŋ/",
+  "explanation": "fluttering = 快速飞动的（形容词） /ˈflʌtərɪŋ/\n【构词】flutter（扑动）+ -ing → 振翅的、飘动的\n【其他形式】flutter v. 振翅；fluttery adj. 心神不定的；flutter n. 颤动\n【近义词】flapping, quivering, waving",
   "version": 2
  },
  {
   "id": "en-a-u4-152",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "引人注目地；异乎寻常地",
+  "stem": "引人注目地；异乎寻常地 /ˈstraɪkɪŋli/",
   "options": {},
   "answer": [
    "strikingly"
@@ -87259,14 +87259,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "strikingly = 引人注目地；异乎寻常地（副词） /ˈstraɪkɪŋli/",
+  "explanation": "strikingly = 引人注目地；异乎寻常地（副词） /ˈstraɪkɪŋli/\n【构词】strike（打击、打动）+ -ing + -ly → 引人注目地\n【其他形式】striking adj. 显著的、引人注目的；strike v. 打击、打动；strikingly adv.\n【近义词】remarkably, noticeably, dramatically",
   "version": 2
  },
  {
   "id": "en-a-u4-153",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "专著；专题论文",
+  "stem": "专著；专题论文 /ˈtriːtɪs/",
   "options": {},
   "answer": [
    "treatise"
@@ -87289,14 +87289,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "treatise = 专著；专题论文（名词） /ˈtriːtɪs/",
+  "explanation": "treatise = 专著；专题论文（名词） /ˈtriːtɪs/\n【构词】traiter（论述，古法语，拉丁语 tractare '处理'）+ -ise → 论文、专著\n【其他形式】treatise n. 专著；treat v. 对待、论述；treatment n. 处理、治疗\n【近义词】monograph, dissertation, essay",
   "version": 2
  },
  {
   "id": "en-a-u4-154",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "茧",
+  "stem": "茧 /kəˈkuːn/",
   "options": {},
   "answer": [
    "cocoon"
@@ -87319,14 +87319,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "cocoon = 茧（名词） /kəˈkuːn/",
+  "explanation": "cocoon = 茧（名词） /kəˈkuːn/\n【构词】cocon（茧，法语，普罗旺斯语 coucoun '壳'）+ -oon → 茧 → 保护壳\n【其他形式】cocoon n. 茧 v. 包裹；cocooned adj. 被包裹的；cocooning n. 自我封闭\n【近义词】chrysalis, shell, pod",
   "version": 2
  },
  {
   "id": "en-a-u4-155",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "死尸；尸体",
+  "stem": "死尸；尸体 /kɔːps/",
   "options": {},
   "answer": [
    "corpse"
@@ -87349,14 +87349,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "corpse = 死尸；尸体（名词） /kɔːps/",
+  "explanation": "corpse = 死尸；尸体（名词） /kɔːps/\n【构词】corpus（身体，拉丁语）+ -e → 尸体\n【其他形式】corpse n. 尸体；corporeal adj. 肉体的；corporal adj. 肉体的、下士\n【近义词】body, cadaver, remains",
   "version": 2
  },
  {
   "id": "en-a-u4-156",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "实利主义的；物质主义的",
+  "stem": "实利主义的；物质主义的 /məˌtɪəriəˈlɪstɪk/",
   "options": {},
   "answer": [
    "materialistic"
@@ -87379,14 +87379,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "materialistic = 实利主义的；物质主义的（形容词） /məˌtɪəriəˈlɪstɪk/",
+  "explanation": "materialistic = 实利主义的；物质主义的（形容词） /məˌtɪəriəˈlɪstɪk/\n【构词】materia（物质，拉丁语）+ -al + -istic → 唯物主义的、物质至上的\n【其他形式】material n. 材料 adj. 物质的；materialism n. 唯物主义、物质主义；materialist n. 唯物主义者\n【近义词】consumerist, acquisitive, worldly",
   "version": 2
  },
  {
   "id": "en-a-u4-157",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "赤蛱蝶",
+  "stem": "赤蛱蝶 /ˈædmərəl/",
   "options": {},
   "answer": [
    "red admiral"
@@ -87409,14 +87409,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "red admiral = 赤蛱蝶（名词） /ˈædmərəl/",
+  "explanation": "red admiral = 赤蛱蝶（名词） /ˈædmərəl/\n【构词】red（红）+ admiral（海军上将，阿拉伯语 amir '统帅'）→ 红蛱蝶\n【其他形式】admiral n. 海军上将、蛱蝶；red admiral butterfly 红蛱蝶；admiralty n. 海军部\n【近义词】Vanessa atalanta, butterfly species",
   "version": 2
  },
  {
   "id": "en-a-u4-158",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "积累；（使）增长",
+  "stem": "积累；（使）增长 /əˈkruː/",
   "options": {},
   "answer": [
    "accrue"
@@ -87439,14 +87439,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "accrue = 积累；（使）增长（动词） /əˈkruː/",
+  "explanation": "accrue = 积累；（使）增长（动词） /əˈkruː/\n【构词】ac-（向）+ crescere（生长，拉丁语）+ -ue → 逐渐增加 → 累积\n【其他形式】accrual n. 应计、积累；accrued adj. 累积的；accrued interest 应计利息\n【近义词】accumulate, build up, amass",
   "version": 2
  },
  {
   "id": "en-a-u4-159",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "令人惊叹的；壮观的",
+  "stem": "令人惊叹的；壮观的 /spekˈtækjələ/",
   "options": {},
   "answer": [
    "spectacular"
@@ -87469,14 +87469,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "spectacular = 令人惊叹的；壮观的（形容词） /spekˈtækjələ/",
+  "explanation": "spectacular = 令人惊叹的；壮观的（形容词） /spekˈtækjələ/\n【构词】spectaculum（景象，拉丁语 spectare '观看'）+ -ar → 壮观的\n【其他形式】spectacle n. 奇观；spectacularly adv. 壮观地；spectacular n. 精彩表演\n【近义词】magnificent, breathtaking, stunning",
   "version": 2
  },
  {
   "id": "en-a-u4-160",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "短暂；转瞬即逝",
+  "stem": "短暂；转瞬即逝 /ˈtrænziəns/",
   "options": {},
   "answer": [
    "transience"
@@ -87499,14 +87499,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "transience = 短暂；转瞬即逝（名词） /ˈtrænziəns/",
+  "explanation": "transience = 短暂；转瞬即逝（名词） /ˈtrænziəns/\n【构词】transire（经过，拉丁语 trans- '穿过' + ire '走'）+ -ence → 短暂、无常\n【其他形式】transient adj. 短暂的 n. 流动人口；transience n. 短暂；transitory adj. 短暂的\n【近义词】impermanence, brevity, ephemerality",
   "version": 2
  },
  {
   "id": "en-a-u4-161",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "象征意义",
+  "stem": "象征意义 /ˈsɪmbəlɪzəm/",
   "options": {},
   "answer": [
    "symbolism"
@@ -87529,14 +87529,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "symbolism = 象征意义（名词） /ˈsɪmbəlɪzəm/",
+  "explanation": "symbolism = 象征意义（名词） /ˈsɪmbəlɪzəm/\n【构词】symbol（象征，希腊语 symbolon）+ -ism → 象征主义、象征意义\n【其他形式】symbol n. 象征；symbolic adj. 象征的；symbolize v. 象征\n【近义词】imagery, metaphor, signification",
   "version": 2
  },
  {
   "id": "en-a-u4-162",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "转变；转换",
+  "stem": "转变；转换 /mjuːˈteɪt/",
   "options": {},
   "answer": [
    "mutate"
@@ -87559,14 +87559,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "mutate = 转变；转换（动词） /mjuːˈteɪt/",
+  "explanation": "mutate = 转变；转换（动词） /mjuːˈteɪt/\n【构词】mutare（改变，拉丁语）+ -ate → 变异、突变\n【其他形式】mutation n. 突变；mutant n. 突变体；mutagen n. 诱变剂\n【近义词】alter, transform, modify",
   "version": 2
  },
  {
   "id": "en-a-u4-163",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（使）分散；散开",
+  "stem": "（使）分散；散开 /dɪˈspɜːs/",
   "options": {},
   "answer": [
    "disperse"
@@ -87589,14 +87589,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "disperse = （使）分散；散开（动词） /dɪˈspɜːs/",
+  "explanation": "disperse = （使）分散；散开（动词） /dɪˈspɜːs/\n【构词】dis-（分开）+ spargere（撒，拉丁语）+ -se → 撒开 → 分散\n【其他形式】dispersion n. 分散；dispersal n. 驱散；dispersed adj. 分散的\n【近义词】scatter, spread, dissipate",
   "version": 2
  },
  {
   "id": "en-a-u4-164",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "不对称地；不匀称地",
+  "stem": "不对称地；不匀称地 /ˌeɪsɪˈmetrɪkli/",
   "options": {},
   "answer": [
    "asymmetrically"
@@ -87619,14 +87619,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "asymmetrically = 不对称地；不匀称地（副词） /ˌeɪsɪˈmetrɪkli/",
+  "explanation": "asymmetrically = 不对称地；不匀称地（副词） /ˌeɪsɪˈmetrɪkli/\n【构词】a-（不）+ sym-（共同）+ metron（尺度，希腊语）+ -ical + -ly → 不对称地\n【其他形式】asymmetry n. 不对称；asymmetric adj. 不对称的；symmetry n. 对称\n【近义词】unevenly, lopsidedly, irregularly",
   "version": 2
  },
  {
   "id": "en-a-u4-165",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（帆布）画布",
+  "stem": "（帆布）画布 /ˈkænvəs/",
   "options": {},
   "answer": [
    "canvas"
@@ -87649,14 +87649,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "canvas = （帆布）画布（名词） /ˈkænvəs/",
+  "explanation": "canvas = （帆布）画布（名词） /ˈkænvəs/\n【构词】cannabis（大麻，拉丁语，canvas 原指麻布）→ 画布、帆布\n【其他形式】canvas n. 帆布、画布；canvass v. 游说、拉票（易混词）；on canvas 在画布上\n【近义词】cloth, painting surface, sailcloth",
   "version": 2
  },
  {
   "id": "en-a-u4-166",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "鄙视；看不起",
+  "stem": "鄙视；看不起 /dɪˈspaɪz/",
   "options": {},
   "answer": [
    "despise"
@@ -87679,14 +87679,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "despise = 鄙视；看不起（动词） /dɪˈspaɪz/",
+  "explanation": "despise = 鄙视；看不起（动词） /dɪˈspaɪz/\n【构词】de-（向下）+ specere（看，拉丁语）+ -ise → 俯视 → 鄙视\n【其他形式】despicable adj. 可鄙的；despised adj. 被鄙视的；despite prep. 尽管（同源）\n【近义词】scorn, disdain, look down on",
   "version": 2
  },
  {
   "id": "en-a-u4-167",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "大屠杀；残杀",
+  "stem": "大屠杀；残杀 /ˈmæsəkə/",
   "options": {},
   "answer": [
    "massacre"
@@ -87709,14 +87709,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "massacre = 大屠杀；残杀（名词） /ˈmæsəkə/",
+  "explanation": "massacre = 大屠杀；残杀（名词） /ˈmæsəkə/\n【构词】masacre（屠宰，法语，可能源于拉丁语 matteuca '木槌'）+ -re → 大屠杀\n【其他形式】massacre v. 屠杀 n. 大屠杀；massacred adj. 被屠杀的；massacres n. 屠杀\n【近义词】slaughter, carnage, bloodbath",
   "version": 2
  },
  {
   "id": "en-a-u4-168",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（艺术家的）全部作品",
+  "stem": "（艺术家的）全部作品 /ˈɜːvrə/",
   "options": {},
   "answer": [
    "oeuvre"
@@ -87739,14 +87739,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "oeuvre = （艺术家的）全部作品（名词） /ˈɜːvrə/",
+  "explanation": "oeuvre = （艺术家的）全部作品（名词） /ˈɜːvrə/\n【构词】opera（作品，拉丁语 opus '工作'）→ 全部作品\n【其他形式】oeuvre n. 作品全集（法语借词）；magnum opus 代表作；opus n. 作品（编号）\n【近义词】body of work, works, output",
   "version": 2
  },
  {
   "id": "en-a-u4-169",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（常指坏的）预兆，兆头",
+  "stem": "（常指坏的）预兆，兆头 /ˈhɑːbɪndʒə/",
   "options": {},
   "answer": [
    "harbinger"
@@ -87769,14 +87769,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "harbinger = （常指坏的）预兆，兆头（名词） /ˈhɑːbɪndʒə/",
+  "explanation": "harbinger = （常指坏的）预兆，兆头（名词） /ˈhɑːbɪndʒə/\n【构词】harbour（营地，古法语 herberge）+ -ger（携带者）→ 先行官 → 预兆\n【其他形式】harbinger n. 预兆、先驱；harbinger of spring 春天的使者；harbingers n. 预兆\n【近义词】forerunner, precursor, omen",
   "version": 2
  },
  {
   "id": "en-a-u4-170",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "当代的",
+  "stem": "当代的 /kənˈtemprəri/",
   "options": {},
   "answer": [
    "contemporary"
@@ -87799,14 +87799,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "contemporary = 当代的（形容词） /kənˈtemprəri/",
+  "explanation": "contemporary = 当代的（形容词） /kənˈtemprəri/\n【构词】con-（共同）+ tempus（时间，拉丁语）+ -orary → 同时代的 → 当代的\n【其他形式】contemporaneous adj. 同时期的；contemporary art 当代艺术；contemporary n. 同代人\n【近义词】modern, current, present-day",
   "version": 2
  },
  {
   "id": "en-a-u4-171",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（达到）顶峰的",
+  "stem": "（达到）顶峰的 /ˈkʌlmɪneɪtɪŋ/",
   "options": {},
   "answer": [
    "culminating"
@@ -87829,14 +87829,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "culminating = （达到）顶峰的（形容词） /ˈkʌlmɪneɪtɪŋ/",
+  "explanation": "culminating = （达到）顶峰的（形容词） /ˈkʌlmɪneɪtɪŋ/\n【构词】culminate（达到顶点，拉丁语 culmen '顶'）+ -ing → 达到顶点的、作为高潮的\n【其他形式】culminate v. 达到高潮（culminate in）；culmination n. 顶点；culminant adj.（罕）\n【近义词】climactic, crowning, peak",
   "version": 2
  },
  {
   "id": "en-a-u4-172",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "有效地利用；调动",
+  "stem": "有效地利用；调动 /dɪˈplɔɪ/",
   "options": {},
   "answer": [
    "deploy"
@@ -87859,14 +87859,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "deploy = 有效地利用；调动（动词） /dɪˈplɔɪ/",
+  "explanation": "deploy = 有效地利用；调动（动词） /dɪˈplɔɪ/\n【构词】dis-（分开）+ plicare（折叠，拉丁语）+ -oy → 展开 → 部署\n【其他形式】deployment n. 部署；deploy v. 部署、调动；redeploy v. 重新部署\n【近义词】station, position, arrange",
   "version": 2
  },
  {
   "id": "en-a-u4-173",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "千变万化的；如万花筒般的",
+  "stem": "千变万化的；如万花筒般的 /kəˌlaɪdəˈskɒpɪk/",
   "options": {},
   "answer": [
    "kaleidoscopic"
@@ -87889,14 +87889,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "kaleidoscopic = 千变万化的；如万花筒般的（形容词） /kəˌlaɪdəˈskɒpɪk/",
+  "explanation": "kaleidoscopic = 千变万化的；如万花筒般的（形容词） /kəˌlaɪdəˈskɒpɪk/\n【构词】kaleidoscope（万花筒，希腊语 kalos '美' + eidos '形' + skopein '看'）+ -ic → 千变万化的\n【其他形式】kaleidoscope n. 万花筒；kaleidoscopically adv.；kaleidoscopic adj. 千变万化的\n【近义词】multicolored, ever-changing, varied",
   "version": 2
  },
  {
   "id": "en-a-u4-174",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "辐射开来；向周围伸展",
+  "stem": "辐射开来；向周围伸展 /ˈreɪdieɪt/",
   "options": {},
   "answer": [
    "radiate"
@@ -87919,14 +87919,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "radiate = 辐射开来；向周围伸展（动词） /ˈreɪdieɪt/",
+  "explanation": "radiate = 辐射开来；向周围伸展（动词） /ˈreɪdieɪt/\n【构词】radius（射线，拉丁语）+ -ate → 辐射、散发\n【其他形式】radiation n. 辐射；radiant adj. 光芒四射的；radiator n. 散热器\n【近义词】emit, give off, spread",
   "version": 2
  },
  {
   "id": "en-a-u4-175",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "电影的",
+  "stem": "电影的 /ˌsɪnəˈmætɪk/",
   "options": {},
   "answer": [
    "cinematic"
@@ -87949,14 +87949,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "cinematic = 电影的（形容词） /ˌsɪnəˈmætɪk/",
+  "explanation": "cinematic = 电影的（形容词） /ˌsɪnəˈmætɪk/\n【构词】cinema（电影，希腊语 kinema '运动'）+ -ic → 电影的、电影般的\n【其他形式】cinema n. 电影院、电影；cinematography n. 电影摄影术；cinematically adv.\n【近义词】filmic, visual, dramatic",
   "version": 2
  },
  {
   "id": "en-a-u4-176",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "壮丽的；令人赞叹的",
+  "stem": "壮丽的；令人赞叹的 /səˈblaɪm/",
   "options": {},
   "answer": [
    "sublime"
@@ -87979,14 +87979,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sublime = 壮丽的；令人赞叹的（形容词） /səˈblaɪm/",
+  "explanation": "sublime = 壮丽的；令人赞叹的（形容词） /səˈblaɪm/\n【构词】sub-（向上到）+ limen（门槛，拉丁语）+ -e → 高至门楣 → 崇高的\n【其他形式】sublimity n. 崇高；sublimely adv.；the sublime n. 崇高美\n【近义词】lofty, majestic, transcendent",
   "version": 2
  },
  {
   "id": "en-a-u4-177",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "令人不安地",
+  "stem": "令人不安地 /ˌdɪskənˈsɜːtɪŋli/",
   "options": {},
   "answer": [
    "disconcertingly"
@@ -88009,14 +88009,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "disconcertingly = 令人不安地（副词） /ˌdɪskənˈsɜːtɪŋli/",
+  "explanation": "disconcertingly = 令人不安地（副词） /ˌdɪskənˈsɜːtɪŋli/\n【构词】dis-（不）+ concert（协调，拉丁语 conserere '联结'）+ -ing + -ly → 令人不安地\n【其他形式】disconcert v. 使不安；disconcerting adj. 令人不安的；disconcerted adj. 局促不安的\n【近义词】unsettlingly, disturbingly, unnervingly",
   "version": 2
  },
  {
   "id": "en-a-u4-178",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "使激动",
+  "stem": "使激动 /ɪˈlektrɪfaɪ/",
   "options": {},
   "answer": [
    "electrify"
@@ -88039,14 +88039,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "electrify = 使激动（动词） /ɪˈlektrɪfaɪ/",
+  "explanation": "electrify = 使激动（动词） /ɪˈlektrɪfaɪ/\n【构词】electr-（电，希腊语 elektron '琥珀'）+ -ify（使）→ 使带电 → 使激动\n【其他形式】electric adj. 电的；electricity n. 电；electrifying adj. 令人激动的\n【近义词】thrill, excite, energize",
   "version": 2
  },
  {
   "id": "en-a-u4-179",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "优雅地；超凡地",
+  "stem": "优雅地；超凡地 /ɪˈθɪəriəli/",
   "options": {},
   "answer": [
    "ethereally"
@@ -88069,14 +88069,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ethereally = 优雅地；超凡地（副词） /ɪˈθɪəriəli/",
+  "explanation": "ethereally = 优雅地；超凡地（副词） /ɪˈθɪəriəli/\n【构词】ether（以太，希腊语 aither '上层空气'）+ -eal + -ly → 空灵地、飘渺地\n【其他形式】ethereal adj. 空灵的；etherealness n.；ether n. 以太、醚\n【近义词】delicately, airily, otherworldly",
   "version": 2
  },
  {
   "id": "en-a-u4-180",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（对…）熟悉的，适应的",
+  "stem": "（对…）熟悉的，适应的 /əˈtjuːnd/",
   "options": {},
   "answer": [
    "attuned"
@@ -88099,14 +88099,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "attuned = （对…）熟悉的，适应的（形容词） /əˈtjuːnd/",
+  "explanation": "attuned = （对…）熟悉的，适应的（形容词） /əˈtjuːnd/\n【构词】a-（向）+ tune（调音）+ -ed → 调好音的 → 适应…的、熟悉…的\n【其他形式】attune v. 使适应、使协调；attuned to 对…敏感、熟悉；tune n. 曲调 v. 调音\n【近义词】receptive, in tune with, accustomed",
   "version": 2
  },
  {
   "id": "en-a-u5-181",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "新生；复兴",
+  "stem": "新生；复兴 /riːˌvaɪtəlaɪˈzeɪʃn/",
   "options": {},
   "answer": [
    "revitalization"
@@ -88129,14 +88129,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "revitalization = 新生；复兴（名词） /riːˌvaɪtəlaɪˈzeɪʃn/",
+  "explanation": "revitalization = 新生；复兴（名词） /riːˌvaɪtəlaɪˈzeɪʃn/\n【构词】re-（重新）+ vitalis（生命的，拉丁语 vita '生命'）+ -ize + -ation → 复兴、振兴\n【其他形式】revitalize v. 使恢复活力；vital adj. 至关重要的、生命的；vitality n. 活力\n【近义词】revival, regeneration, renewal",
   "version": 2
  },
  {
   "id": "en-a-u5-182",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "持续存在的；继续发生的",
+  "stem": "持续存在的；继续发生的 /pəˈsɪstənt/",
   "options": {},
   "answer": [
    "persistent"
@@ -88159,14 +88159,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "persistent = 持续存在的；继续发生的（形容词） /pəˈsɪstənt/",
+  "explanation": "persistent = 持续存在的；继续发生的（形容词） /pəˈsɪstənt/\n【构词】per-（贯穿）+ sistere（站立，拉丁语）+ -ent → 坚持站着的 → 坚持不懈的、持续的\n【其他形式】persist v. 坚持；persistence n. 坚持；persistently adv. 持续地\n【近义词】tenacious, continual, dogged",
   "version": 2
  },
  {
   "id": "en-a-u5-183",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "不可避免的；必然（发生）的",
+  "stem": "不可避免的；必然（发生）的 /ɪnˈevɪtəbl/",
   "options": {},
   "answer": [
    "inevitable"
@@ -88189,14 +88189,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "inevitable = 不可避免的；必然（发生）的（形容词） /ɪnˈevɪtəbl/",
+  "explanation": "inevitable = 不可避免的；必然（发生）的（形容词） /ɪnˈevɪtəbl/\n【构词】in-（不）+ evitare（避免，拉丁语）+ -able → 不可避免的\n【其他形式】evitable adj. 可避免的（罕）；inevitably adv. 必然地；inevitability n. 必然性\n【近义词】unavoidable, inescapable, certain",
   "version": 2
  },
  {
   "id": "en-a-u5-184",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "不充分的；不足的；不够的",
+  "stem": "不充分的；不足的；不够的 /ɪnˈædɪkwət/",
   "options": {},
   "answer": [
    "inadequate"
@@ -88219,14 +88219,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "inadequate = 不充分的；不足的；不够的（形容词） /ɪnˈædɪkwət/",
+  "explanation": "inadequate = 不充分的；不足的；不够的（形容词） /ɪnˈædɪkwət/\n【构词】in-（不）+ adequate（足够的，拉丁语 adaequare '使相等'）+ -ate → 不充分的\n【其他形式】adequate adj. 足够的；adequacy n. 充分；inadequacy n. 不足\n【近义词】insufficient, deficient, lacking",
   "version": 2
  },
  {
   "id": "en-a-u5-185",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "整体的；全面的",
+  "stem": "整体的；全面的 /həʊˈlɪstɪk/",
   "options": {},
   "answer": [
    "holistic"
@@ -88249,14 +88249,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "holistic = 整体的；全面的（形容词） /həʊˈlɪstɪk/",
+  "explanation": "holistic = 整体的；全面的（形容词） /həʊˈlɪstɪk/\n【构词】holos（整体，希腊语）+ -istic → 整体的\n【其他形式】whole adj. 全部的；holism n. 整体论；holistically adv. 整体地\n【近义词】comprehensive, integrated, all-encompassing",
   "version": 2
  },
  {
   "id": "en-a-u5-186",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "最大限度地利用；最优化使用",
+  "stem": "最大限度地利用；最优化使用 /ˈliːvərɪdʒ/",
   "options": {},
   "answer": [
    "leverage"
@@ -88279,14 +88279,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "leverage = 最大限度地利用；最优化使用（动词） /ˈliːvərɪdʒ/",
+  "explanation": "leverage = 最大限度地利用；最优化使用（动词） /ˈliːvərɪdʒ/\n【构词】lever（杠杆，拉丁语 levare '举起'）+ -age → 杠杆作用 → 影响力、利用\n【其他形式】lever n. 杠杆；leverage v. 利用 n. 杠杆、影响力；leveraged adj. 杠杆的\n【近义词】influence, advantage, grip",
   "version": 2
  },
  {
   "id": "en-a-u5-187",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "全面的；综合性的",
+  "stem": "全面的；综合性的 /ˌkɒmprɪˈhensɪv/",
   "options": {},
   "answer": [
    "comprehensive"
@@ -88309,14 +88309,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "comprehensive = 全面的；综合性的（形容词） /ˌkɒmprɪˈhensɪv/",
+  "explanation": "comprehensive = 全面的；综合性的（形容词） /ˌkɒmprɪˈhensɪv/\n【构词】com-（完全）+ prehendere（抓住，拉丁语）+ -ive → 全面抓住的 → 综合的\n【其他形式】comprehend v. 理解；comprehension n. 理解；comprehensively adv. 全面地\n【近义词】thorough, inclusive, complete",
   "version": 2
  },
  {
   "id": "en-a-u5-188",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "促进；鼓励；培养",
+  "stem": "促进；鼓励；培养 /ˈfɒstə/",
   "options": {},
   "answer": [
    "foster"
@@ -88339,14 +88339,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "foster = 促进；鼓励；培养（动词） /ˈfɒstə/",
+  "explanation": "foster = 促进；鼓励；培养（动词） /ˈfɒstə/\n【构词】fōstor（食物，古英语 '喂养'）→ 喂养 → 培养、促进\n【其他形式】foster v. 培养、寄养 adj. 寄养的；foster child 养子；fostering n. 培养\n【近义词】promote, nurture, encourage",
   "version": 2
  },
  {
   "id": "en-a-u5-189",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "优先考虑",
+  "stem": "优先考虑 /praɪˈɒrətaɪz/",
   "options": {},
   "answer": [
    "prioritize"
@@ -88369,14 +88369,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "prioritize = 优先考虑（动词） /praɪˈɒrətaɪz/",
+  "explanation": "prioritize = 优先考虑（动词） /praɪˈɒrətaɪz/\n【构词】prior（优先，拉丁语 '在前的'）+ -ize → 优先考虑\n【其他形式】priority n. 优先事项；prior adj. 先前的；prioritization n. 排序\n【近义词】rank, emphasize, give precedence to",
   "version": 2
  },
  {
   "id": "en-a-u5-190",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "联系；关联；连接",
+  "stem": "联系；关联；连接 /ˈlɪŋkɪdʒ/",
   "options": {},
   "answer": [
    "linkage"
@@ -88399,14 +88399,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "linkage = 联系；关联；连接（名词） /ˈlɪŋkɪdʒ/",
+  "explanation": "linkage = 联系；关联；连接（名词） /ˈlɪŋkɪdʒ/\n【构词】link（连接，古诺尔斯语 hlekkr）+ -age → 联系、联动\n【其他形式】link n. 联系 v. 连接；linkage n. 联动；linked adj. 关联的\n【近义词】connection, association, coupling",
   "version": 2
  },
  {
   "id": "en-a-u5-191",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "共生的；互惠互利的",
+  "stem": "共生的；互惠互利的 /ˌsɪmbaɪˈɒtɪk/",
   "options": {},
   "answer": [
    "symbiotic"
@@ -88429,14 +88429,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "symbiotic = 共生的；互惠互利的（形容词） /ˌsɪmbaɪˈɒtɪk/",
+  "explanation": "symbiotic = 共生的；互惠互利的（形容词） /ˌsɪmbaɪˈɒtɪk/\n【构词】syn-（共同）+ bios（生命，希腊语）+ -tic → 共生的\n【其他形式】symbiosis n. 共生（复数 symbioses）；symbiont n. 共生体；symbiotically adv.\n【近义词】mutually beneficial, interdependent, cooperative",
   "version": 2
  },
  {
   "id": "en-a-u5-192",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "跳板；推动力",
+  "stem": "跳板；推动力 /ˈsprɪŋbɔːd/",
   "options": {},
   "answer": [
    "springboard"
@@ -88459,14 +88459,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "springboard = 跳板；推动力（名词） /ˈsprɪŋbɔːd/",
+  "explanation": "springboard = 跳板；推动力（名词） /ˈsprɪŋbɔːd/\n【构词】spring（跳，古英语 springan）+ board（板）→ 跳板 → 跳板、起点\n【其他形式】spring v. 跳；springboard n. 跳板；a springboard for 作为…的跳板\n【近义词】launchpad, stepping stone, catalyst",
   "version": 2
  },
  {
   "id": "en-a-u5-193",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "促进",
+  "stem": "促进 /fəˈsɪlɪteɪt/",
   "options": {},
   "answer": [
    "facilitate"
@@ -88489,14 +88489,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "facilitate = 促进（动词） /fəˈsɪlɪteɪt/",
+  "explanation": "facilitate = 促进（动词） /fəˈsɪlɪteɪt/\n【构词】facilis（容易的，拉丁语 facere '做'）+ -ate → 使容易 → 促进\n【其他形式】facility n. 设施、能力；facilitator n. 引导者；facilitation n. 促进\n【近义词】enable, ease, promote",
   "version": 2
  },
  {
   "id": "en-a-u5-194",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "多样化的",
+  "stem": "多样化的 /daɪˈvɜːsɪfaɪd/",
   "options": {},
   "answer": [
    "diversified"
@@ -88519,14 +88519,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "diversified = 多样化的（形容词） /daɪˈvɜːsɪfaɪd/",
+  "explanation": "diversified = 多样化的（形容词） /daɪˈvɜːsɪfaɪd/\n【构词】di-（分开）+ vertere（转，拉丁语）+ -ify + -ed → 多样化的\n【其他形式】diversify v. 多样化；diversity n. 多样性；diverse adj. 多样的\n【近义词】varied, manifold, multifaceted",
   "version": 2
  },
  {
   "id": "en-a-u5-195",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "授权；给予…权力",
+  "stem": "授权；给予…权力 /ɪmˈpaʊə/",
   "options": {},
   "answer": [
    "empower"
@@ -88549,14 +88549,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "empower = 授权；给予…权力（动词） /ɪmˈpaʊə/",
+  "explanation": "empower = 授权；给予…权力（动词） /ɪmˈpaʊə/\n【构词】em-（使）+ power（力量）+ -er → 授权、赋能\n【其他形式】empowerment n. 赋权；power n. 权力；empowered adj. 被授权的\n【近义词】enable, authorize, strengthen",
   "version": 2
  },
  {
   "id": "en-a-u5-196",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "分隔的；隔开的",
+  "stem": "分隔的；隔开的 /ˌkɒmpɑːtˈmentlaɪzd/",
   "options": {},
   "answer": [
    "compartmentalized"
@@ -88579,14 +88579,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "compartmentalized = 分隔的；隔开的（形容词） /ˌkɒmpɑːtˈmentlaɪzd/",
+  "explanation": "compartmentalized = 分隔的；隔开的（形容词） /ˌkɒmpɑːtˈmentlaɪzd/\n【构词】compartment（隔间，拉丁语 compartiri '分隔'）+ -al + -ize + -ed → 分隔的、分门别类的\n【其他形式】compartment n. 隔间；compartmentalize v. 划分；compartmentalization n.\n【近义词】divided, segregated, sectioned",
   "version": 2
  },
  {
   "id": "en-a-u5-197",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "依赖；依靠",
+  "stem": "依赖；依靠 /rɪˈlaɪəns/",
   "options": {},
   "answer": [
    "reliance"
@@ -88609,14 +88609,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "reliance = 依赖；依靠（名词） /rɪˈlaɪəns/",
+  "explanation": "reliance = 依赖；依靠（名词） /rɪˈlaɪəns/\n【构词】re-（加强）+ lier（捆绑，古法语，拉丁语 ligare）+ -ance → 依赖\n【其他形式】rely v. 依赖（rely on）；reliable adj. 可靠的；relent v. 变温和（同根）\n【近义词】dependence, trust, confidence",
   "version": 2
  },
  {
   "id": "en-a-u5-198",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "不可否认地；无可争辩地",
+  "stem": "不可否认地；无可争辩地 /ˌʌndɪˈnaɪəbli/",
   "options": {},
   "answer": [
    "undeniably"
@@ -88639,14 +88639,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "undeniably = 不可否认地；无可争辩地（副词） /ˌʌndɪˈnaɪəbli/",
+  "explanation": "undeniably = 不可否认地；无可争辩地（副词） /ˌʌndɪˈnaɪəbli/\n【构词】un-（不）+ deny（否认，拉丁语 denegare）+ -able + -ly → 不可否认地\n【其他形式】undeniable adj. 不可否认的；deny v. 否认；denial n. 否认\n【近义词】unquestionably, indisputably, certainly",
   "version": 2
  },
  {
   "id": "en-a-u5-199",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "有营养的；滋养的",
+  "stem": "有营养的；滋养的 /njuːˈtrɪʃəs/",
   "options": {},
   "answer": [
    "nutritious"
@@ -88669,14 +88669,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "nutritious = 有营养的；滋养的（形容词） /njuːˈtrɪʃəs/",
+  "explanation": "nutritious = 有营养的；滋养的（形容词） /njuːˈtrɪʃəs/\n【构词】nutrire（滋养，拉丁语）+ -ious → 有营养的\n【其他形式】nutrition n. 营养；nutrient n. 营养素；nutritive adj. 营养的；malnutrition n. 营养不良\n【近义词】nourishing, wholesome, healthy",
   "version": 2
  },
  {
   "id": "en-a-u5-200",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "园艺（学）的",
+  "stem": "园艺（学）的 /ˌhɔːtɪˈkʌltʃərəl/",
   "options": {},
   "answer": [
    "horticultural"
@@ -88699,14 +88699,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "horticultural = 园艺（学）的（形容词） /ˌhɔːtɪˈkʌltʃərəl/",
+  "explanation": "horticultural = 园艺（学）的（形容词） /ˌhɔːtɪˈkʌltʃərəl/\n【构词】hortus（花园，拉丁语）+ cultura（耕作）+ -al → 园艺的\n【其他形式】horticulture n. 园艺；horticulturist n. 园艺师；agriculture n. 农业\n【近义词】gardening, agricultural, botanical",
   "version": 2
  },
  {
   "id": "en-a-u5-201",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "批发",
+  "stem": "批发 /ˈhəʊlseɪlɪŋ/",
   "options": {},
   "answer": [
    "wholesaling"
@@ -88729,14 +88729,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "wholesaling = 批发（名词） /ˈhəʊlseɪlɪŋ/",
+  "explanation": "wholesaling = 批发（名词） /ˈhəʊlseɪlɪŋ/\n【构词】whole（整个的，古英语 hāl）+ sale（卖）+ -ing → 整批出售 → 批发\n【其他形式】wholesale n. 批发 adj. 批发的、大规模的；wholesaler n. 批发商；retail n. 零售\n【近义词】bulk selling, distribution, wholesale trade",
   "version": 2
  },
  {
   "id": "en-a-u5-202",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "幸福；福利",
+  "stem": "幸福；福利 /ˈwelfeə/",
   "options": {},
   "answer": [
    "welfare"
@@ -88759,14 +88759,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "welfare = 幸福；福利（名词） /ˈwelfeə/",
+  "explanation": "welfare = 幸福；福利（名词） /ˈwelfeə/\n【构词】well（好）+ fare（行进，古英语 faran）→ 过得好的状态 → 福利\n【其他形式】welfare n. 福利、幸福；fare v. 进展、过活；welfare state 福利国家\n【近义词】well-being, social security, benefit",
   "version": 2
  },
  {
   "id": "en-a-u5-203",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "歪曲的；曲解的",
+  "stem": "歪曲的；曲解的 /dɪˈstɔːtɪd/",
   "options": {},
   "answer": [
    "distorted"
@@ -88789,14 +88789,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "distorted = 歪曲的；曲解的（形容词） /dɪˈstɔːtɪd/",
+  "explanation": "distorted = 歪曲的；曲解的（形容词） /dɪˈstɔːtɪd/\n【构词】dis-（分开）+ torquere（扭，拉丁语）+ -ed → 扭曲的\n【其他形式】distort v. 扭曲、歪曲；distortion n. 失真、歪曲；distortedly adv.\n【近义词】twisted, deformed, warped",
   "version": 2
  },
  {
   "id": "en-a-u5-204",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "刺激；激励；动机",
+  "stem": "刺激；激励；动机 /ɪnˈsentɪv/",
   "options": {},
   "answer": [
    "incentive"
@@ -88819,14 +88819,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "incentive = 刺激；激励；动机（名词） /ɪnˈsentɪv/",
+  "explanation": "incentive = 刺激；激励；动机（名词） /ɪnˈsentɪv/\n【构词】in-（进入）+ canere（唱，拉丁语）+ -ive → 鼓舞人心的 → 激励\n【其他形式】incentive n. 激励 adj. 激励的；incentivize v. 激励；incentive scheme 激励方案\n【近义词】motivation, stimulus, inducement",
   "version": 2
  },
  {
   "id": "en-a-u5-205",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "机构的",
+  "stem": "机构的 /ˌɪnstɪˈtjuːʃənl/",
   "options": {},
   "answer": [
    "institutional"
@@ -88849,14 +88849,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "institutional = 机构的（形容词） /ˌɪnstɪˈtjuːʃənl/",
+  "explanation": "institutional = 机构的（形容词） /ˌɪnstɪˈtjuːʃənl/\n【构词】institutio（制度，拉丁语 instituere '建立'）+ -al → 制度的、机构的\n【其他形式】institution n. 机构、制度；institute n. 研究所；institutionalize v. 制度化\n【近义词】organizational, systemic, established",
   "version": 2
  },
  {
   "id": "en-a-u5-206",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "获利（状况）；盈利（情况）",
+  "stem": "获利（状况）；盈利（情况） /ˌprɒfɪtəˈbɪləti/",
   "options": {},
   "answer": [
    "profitability"
@@ -88879,14 +88879,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "profitability = 获利（状况）；盈利（情况）（名词） /ˌprɒfɪtəˈbɪləti/",
+  "explanation": "profitability = 获利（状况）；盈利（情况）（名词） /ˌprɒfɪtəˈbɪləti/\n【构词】profit（利润，拉丁语 profectus '进展'）+ -able + -ity → 盈利能力\n【其他形式】profit n. 利润 v. 获利；profitable adj. 有利可图的；profitably adv.\n【近义词】lucrativeness, earning power, viability",
   "version": 2
  },
  {
   "id": "en-a-u5-207",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "过渡；转变",
+  "stem": "过渡；转变 /trænˈzɪʃn/",
   "options": {},
   "answer": [
    "transition"
@@ -88909,14 +88909,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "transition = 过渡；转变（动词） /trænˈzɪʃn/",
+  "explanation": "transition = 过渡；转变（动词） /trænˈzɪʃn/\n【构词】trans-（穿过）+ ire（走，拉丁语）+ -tion → 走过 → 过渡、转变\n【其他形式】transit v. 通过 n. 运输；transitional adj. 过渡的；transitive adj. 及物的\n【近义词】changeover, shift, passage",
   "version": 2
  },
  {
   "id": "en-a-u5-208",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "公共卫生；环境卫生",
+  "stem": "公共卫生；环境卫生 /ˌsænɪˈteɪʃn/",
   "options": {},
   "answer": [
    "sanitation"
@@ -88939,14 +88939,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sanitation = 公共卫生；环境卫生（名词） /ˌsænɪˈteɪʃn/",
+  "explanation": "sanitation = 公共卫生；环境卫生（名词） /ˌsænɪˈteɪʃn/\n【构词】sanitas（健康，拉丁语 sanus '健康的'）+ -ation → 卫生、环境卫生\n【其他形式】sanitary adj. 卫生的；sanitize v. 消毒；sanitation worker 环卫工人\n【近义词】hygiene, public health, cleanliness",
   "version": 2
  },
  {
   "id": "en-a-u5-209",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "群聚；聚集；（人或物的）组，群，簇",
+  "stem": "群聚；聚集；（人或物的）组，群，簇 /ˈklʌstə/",
   "options": {},
   "answer": [
    "cluster"
@@ -88969,14 +88969,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "cluster = 群聚；聚集；（人或物的）组，群，簇（动词） /ˈklʌstə/",
+  "explanation": "cluster = 群聚；聚集；（人或物的）组，群，簇（动词） /ˈklʌstə/\n【构词】古英语 clyster（串、簇）+ -er → 簇、群\n【其他形式】cluster n. 簇、群 v. 聚集；clustered adj. 成簇的；clustering n. 聚类\n【近义词】group, bunch, collection",
   "version": 2
  },
  {
   "id": "en-a-u5-210",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（使）转移；（使）迁移",
+  "stem": "（使）转移；（使）迁移 /trænsˈfɜː/",
   "options": {},
   "answer": [
    "transfer"
@@ -88999,14 +88999,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "transfer = （使）转移；（使）迁移（动词） /trænsˈfɜː/",
+  "explanation": "transfer = （使）转移；（使）迁移（动词） /trænsˈfɜː/\n【构词】trans-（穿过）+ ferre（拿，拉丁语）+ -er → 拿过去 → 转移、转让\n【其他形式】transfer v. 转移（/trænsˈfɜː(r)/）n. 转移、换乘（/ˈtrænsfɜː(r)/）；transferable adj. 可转移的\n【近义词】move, shift, convey",
   "version": 2
  },
  {
   "id": "en-a-u5-211",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "装发动机的；机动的",
+  "stem": "装发动机的；机动的 /ˈməʊtəraɪzd/",
   "options": {},
   "answer": [
    "motorized"
@@ -89029,14 +89029,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "motorized = 装发动机的；机动的（形容词） /ˈməʊtəraɪzd/",
+  "explanation": "motorized = 装发动机的；机动的（形容词） /ˈməʊtəraɪzd/\n【构词】motor（发动机，拉丁语 movere '移动'）+ -ize + -ed → 机动的、电动的\n【其他形式】motor n. 发动机；motorize v. 使机动化；motorization n. 机动化\n【近义词】mechanized, powered, vehicular",
   "version": 2
  },
  {
   "id": "en-a-u5-212",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "居民；居住者",
+  "stem": "居民；居住者 /ˈrezɪdənt/",
   "options": {},
   "answer": [
    "resident"
@@ -89059,14 +89059,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "resident = 居民；居住者（名词） /ˈrezɪdənt/",
+  "explanation": "resident = 居民；居住者（名词） /ˈrezɪdənt/\n【构词】re-（向后）+ sedere（坐，拉丁语）+ -ent → 坐下不走的人 → 居民\n【其他形式】reside v. 居住；residence n. 住所；residential adj. 居住的\n【近义词】inhabitant, dweller, local",
   "version": 2
  },
  {
   "id": "en-a-u5-213",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "（商品）运销，经销，分销",
+  "stem": "（商品）运销，经销，分销 /ˌdɪstrɪˈbjuːʃn/",
   "options": {},
   "answer": [
    "distribution"
@@ -89089,14 +89089,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "distribution = （商品）运销，经销，分销（名词） /ˌdɪstrɪˈbjuːʃn/",
+  "explanation": "distribution = （商品）运销，经销，分销（名词） /ˌdɪstrɪˈbjuːʃn/\n【构词】dis-（分开）+ tribuere（给予，拉丁语）+ -tion → 分配、分布\n【其他形式】distribute v. 分配；distributor n. 经销商；distributive adj. 分配的\n【近义词】allocation, dispersal, spread",
   "version": 2
  },
  {
   "id": "en-a-u5-214",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "滥伐森林",
+  "stem": "滥伐森林 /ˌdiːˌfɒrɪˈsteɪʃn/",
   "options": {},
   "answer": [
    "deforestation"
@@ -89119,14 +89119,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "deforestation = 滥伐森林（名词） /ˌdiːˌfɒrɪˈsteɪʃn/",
+  "explanation": "deforestation = 滥伐森林（名词） /ˌdiːˌfɒrɪˈsteɪʃn/\n【构词】de-（去除）+ forest（森林）+ -ation → 毁林、砍伐森林\n【其他形式】forest n. 森林；deforest v. 砍伐森林；afforestation n. 造林\n【近义词】clearance, logging, forest loss",
   "version": 2
  },
  {
   "id": "en-a-u5-215",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "充满生机的；生气勃勃的",
+  "stem": "充满生机的；生气勃勃的 /ˈvaɪbrənt/",
   "options": {},
   "answer": [
    "vibrant"
@@ -89149,14 +89149,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "vibrant = 充满生机的；生气勃勃的（形容词） /ˈvaɪbrənt/",
+  "explanation": "vibrant = 充满生机的；生气勃勃的（形容词） /ˈvaɪbrənt/\n【构词】vibrare（振动，拉丁语）+ -ant → 振动的 → 充满活力的\n【其他形式】vibrate v. 振动；vibration n. 振动；vibrancy n. 活力；vibrantly adv.\n【近义词】lively, energetic, dynamic",
   "version": 2
  },
  {
   "id": "en-a-u5-216",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "保留；保持",
+  "stem": "保留；保持 /rɪˈteɪn/",
   "options": {},
   "answer": [
    "retain"
@@ -89179,14 +89179,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "retain = 保留；保持（动词） /rɪˈteɪn/",
+  "explanation": "retain = 保留；保持（动词） /rɪˈteɪn/\n【构词】re-（向后）+ tenere（持有，拉丁语）+ -ain → 保持、保留\n【其他形式】retention n. 保留；retentive adj. 记性好的；retainer n. 聘用定金\n【近义词】keep, preserve, hold onto",
   "version": 2
  },
  {
   "id": "en-a-u5-217",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "社会经济的",
+  "stem": "社会经济的 /ˌsəʊsiəʊˌiːkəˈnɒmɪk/",
   "options": {},
   "answer": [
    "socioeconomic"
@@ -89209,14 +89209,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "socioeconomic = 社会经济的（形容词） /ˌsəʊsiəʊˌiːkəˈnɒmɪk/",
+  "explanation": "socioeconomic = 社会经济的（形容词） /ˌsəʊsiəʊˌiːkəˈnɒmɪk/\n【构词】socio-（社会的，拉丁语 socius '同伴'）+ economic（经济的）→ 社会经济的\n【其他形式】social adj. 社会的；economy n. 经济；socioeconomically adv.\n【近义词】social and economic, demographic",
   "version": 2
  },
  {
   "id": "en-a-u5-218",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "减轻；缓和",
+  "stem": "减轻；缓和 /ˈmɪtɪɡeɪt/",
   "options": {},
   "answer": [
    "mitigate"
@@ -89239,14 +89239,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "mitigate = 减轻；缓和（动词） /ˈmɪtɪɡeɪt/",
+  "explanation": "mitigate = 减轻；缓和（动词） /ˈmɪtɪɡeɪt/\n【构词】mitis（温和的，拉丁语）+ -igare（做）+ -ate → 使温和 → 减轻\n【其他形式】mitigation n. 缓解；mitigating adj. 减轻的；mitigator n. 缓解者\n【近义词】alleviate, lessen, reduce",
   "version": 2
  },
  {
   "id": "en-a-u5-219",
   "bank": "english_advanced",
   "type": "spell",
-  "stem": "纠正；修正",
+  "stem": "纠正；修正 /ˈrektɪfaɪ/",
   "options": {},
   "answer": [
    "rectify"
@@ -89269,14 +89269,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "rectify = 纠正；修正（动词） /ˈrektɪfaɪ/",
+  "explanation": "rectify = 纠正；修正（动词） /ˈrektɪfaɪ/\n【构词】rectus（直的、正确的，拉丁语）+ -ify（使）→ 使变正 → 纠正\n【其他形式】rectification n. 纠正；rectitude n. 正直；correct v. 改正（同根）\n【近义词】correct, remedy, amend",
   "version": 2
  },
  {
   "id": "enbo-u1-001",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "linguistic",
+  "stem": "linguistic /lɪŋˈɡwɪstɪk/",
   "options": {
    "A": "各部分密切协调的；综合的；完整统一的",
    "B": "假设的；假定的",
@@ -89303,14 +89303,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：linguistic = 语言的；语言学的。其余选项：A「各部分密切协调的；综合的；完整统一的」(干扰项)；B「假设的；假定的」(干扰项)；C「明显的；可论证的」(干扰项)",
+  "explanation": "正确答案 D：linguistic = 语言的；语言学的 /lɪŋˈɡwɪstɪk/\n【构词】lingua（舌头、语言，拉丁语）+ -istic → 语言的\n【其他形式】linguistics n. 语言学；linguist n. 语言学家；bilingual adj. 双语的\n【近义词】language-related, philological\n其余选项：A「各部分密切协调的；综合的；完整统一的」(干扰项)；B「假设的；假定的」(干扰项)；C「明显的；可论证的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-002",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "interdependent",
+  "stem": "interdependent /ˌɪntədɪˈpendənt/",
   "options": {
    "A": "（各部分）相互依存的，相互依赖的",
    "B": "假设的；假定的",
@@ -89337,14 +89337,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：interdependent = （各部分）相互依存的，相互依赖的。其余选项：B「假设的；假定的」(干扰项)；C「静止的；静态的；停滞的」(干扰项)；D「先天的；天生的；与生俱来的」(干扰项)",
+  "explanation": "正确答案 A：interdependent = （各部分）相互依存的，相互依赖的 /ˌɪntədɪˈpendənt/\n【构词】inter-（相互）+ depend（依赖）+ -ent → 相互依存的\n【其他形式】interdependence n. 相互依存；interdependency n.；independent adj. 独立的\n【近义词】mutually dependent, reciprocal, interconnected\n其余选项：B「假设的；假定的」(干扰项)；C「静止的；静态的；停滞的」(干扰项)；D「先天的；天生的；与生俱来的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-003",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "hypothetical",
+  "stem": "hypothetical /ˌhaɪpəˈθetɪkl/",
   "options": {
    "A": "语言的；语言学的",
    "B": "假设的；假定的",
@@ -89371,14 +89371,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：hypothetical = 假设的；假定的。其余选项：A「语言的；语言学的」(干扰项)；C「句法的」(干扰项)；D「哲学的」(干扰项)",
+  "explanation": "正确答案 B：hypothetical = 假设的；假定的 /ˌhaɪpəˈθetɪkl/\n【构词】hypo-（在…之下）+ thesis（放置，希腊语）+ -ical → 放在假设之下的 → 假设的\n【其他形式】hypothesis n. 假说（复数 hypotheses）；hypothetically adv. 假设地\n【近义词】theoretical, supposed, speculative\n其余选项：A「语言的；语言学的」(干扰项)；C「句法的」(干扰项)；D「哲学的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-004",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "phenomenon",
+  "stem": "phenomenon /fɪˈnɒmɪnən/",
   "options": {
    "A": "形而上学；玄学",
    "B": "属性；性质；特征",
@@ -89405,14 +89405,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：phenomenon = 现象。其余选项：A「形而上学；玄学」(干扰项)；B「属性；性质；特征」(干扰项)；D「独立存在物；实体」(干扰项)",
+  "explanation": "正确答案 C：phenomenon = 现象 /fɪˈnɒmɪnən/\n【构词】phainomenon（显现之物，希腊语 phainein '显现'）+ -on → 现象\n【其他形式】复数 phenomena；phenomenal adj. 非凡的；phenomenally adv.\n【近义词】occurrence, event, fact\n其余选项：A「形而上学；玄学」(干扰项)；B「属性；性质；特征」(干扰项)；D「独立存在物；实体」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-005",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "psychologist",
+  "stem": "psychologist /saɪˈkɒlədʒɪst/",
   "options": {
    "A": "十字路口",
    "B": "（动词的）时（态）",
@@ -89439,14 +89439,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：psychologist = 心理学家；心理学研究者。其余选项：A「十字路口」(干扰项)；B「（动词的）时（态）」(干扰项)；C「对句（相连的两行长度相等的诗句）；对联」(干扰项)",
+  "explanation": "正确答案 D：psychologist = 心理学家；心理学研究者 /saɪˈkɒlədʒɪst/\n【构词】psyche（灵魂，希腊语）+ -logy（学科）+ -ist（人）→ 心理学家\n【其他形式】psychology n. 心理学；psychological adj. 心理的；psychologically adv.\n【近义词】behavioral scientist, therapist\n其余选项：A「十字路口」(干扰项)；B「（动词的）时（态）」(干扰项)；C「对句（相连的两行长度相等的诗句）；对联」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-006",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "innate",
+  "stem": "innate /ɪˈneɪt/",
   "options": {
    "A": "先天的；天生的；与生俱来的",
    "B": "（各部分）相互依存的，相互依赖的",
@@ -89473,14 +89473,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：innate = 先天的；天生的；与生俱来的。其余选项：B「（各部分）相互依存的，相互依赖的」(干扰项)；C「明显的；可论证的」(干扰项)；D「假设的；假定的」(干扰项)",
+  "explanation": "正确答案 A：innate = 先天的；天生的；与生俱来的 /ɪˈneɪt/\n【构词】in-（在内）+ nasci（出生，拉丁语）→ 生来就有的 → 先天的\n【其他形式】innately adv.；innateness n. 先天性；innate ability 天赋\n【近义词】inborn, inherent, instinctive\n其余选项：B「（各部分）相互依存的，相互依赖的」(干扰项)；C「明显的；可论证的」(干扰项)；D「假设的；假定的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-007",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "vice versa",
+  "stem": "vice versa /ˌvaɪs ˈvɜːsə/",
   "options": {
    "A": "符合语言习惯地；使用惯用语句地；惯用地",
    "B": "反之亦然",
@@ -89507,7 +89507,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：vice versa = 反之亦然。其余选项：A「符合语言习惯地；使用惯用语句地；惯用地」(干扰项)；C「因此；由此」(干扰项)；D「无法说明；费解地」(干扰项)",
+  "explanation": "正确答案 B：vice versa = 反之亦然 /ˌvaɪs ˈvɜːsə/\n【构词】拉丁语：vice（反过来，vicis '交替'）+ versa（被转，vertere '转'）→ 反之亦然\n【其他形式】缩写 v.v.；用法：A does X, and vice versa 甲如此，反之亦然\n【近义词】conversely, the other way round, the reverse\n其余选项：A「符合语言习惯地；使用惯用语句地；惯用地」(干扰项)；C「因此；由此」(干扰项)；D「无法说明；费解地」(干扰项)",
   "version": 2
  },
  {
@@ -89541,14 +89541,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：hold true = 适用；有效。其余选项：A「成为…的证据；证明」(干扰项)；B「由…组成」(干扰项)；D「按表面意思」(干扰项)",
+  "explanation": "正确答案 C：hold true = 适用；有效\n【构成】hold（保持）+ true（真实的）→ 仍然成立、依然适用\n【用法】同义：hold good；remain valid；hold true for 对…成立\n【近义表达】remain valid, still apply, stand\n其余选项：A「成为…的证据；证明」(干扰项)；B「由…组成」(干扰项)；D「按表面意思」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-009",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "integrated",
+  "stem": "integrated /ˈɪntɪɡreɪtɪd/",
   "options": {
    "A": "隐喻的；含比喻的；比喻性的",
    "B": "简约主义的；极简抽象派艺术的；极简抽象派风格的",
@@ -89575,14 +89575,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：integrated = 各部分密切协调的；综合的；完整统一的。其余选项：A「隐喻的；含比喻的；比喻性的」(干扰项)；B「简约主义的；极简抽象派艺术的；极简抽象派风格的」(干扰项)；C「物质的；有形的；实体的」(干扰项)",
+  "explanation": "正确答案 D：integrated = 各部分密切协调的；综合的；完整统一的 /ˈɪntɪɡreɪtɪd/\n【构词】in-（不）+ tangere（触碰，拉丁语）→ 未被触碰而完整 → 整合的\n【其他形式】integrate v. 整合；integration n. 整合；integrity n. 完整、正直\n【近义词】unified, combined, holistic\n其余选项：A「隐喻的；含比喻的；比喻性的」(干扰项)；B「简约主义的；极简抽象派艺术的；极简抽象派风格的」(干扰项)；C「物质的；有形的；实体的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-010",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "constitute",
+  "stem": "constitute /ˈkɒnstɪtjuːt/",
   "options": {
    "A": "组成；构成",
    "B": "使产生，唤起，引起（感情或想象）",
@@ -89609,14 +89609,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：constitute = 组成；构成。其余选项：B「使产生，唤起，引起（感情或想象）」(干扰项)；C「（从…中）得到，获得」(干扰项)；D「象征；是…的象征；代表」(干扰项)",
+  "explanation": "正确答案 A：constitute = 组成；构成 /ˈkɒnstɪtjuːt/\n【构词】con-（一起）+ statuere（使站立，拉丁语）→ 共同立起 → 构成\n【其他形式】constitution n. 宪法、构成；constitutional adj. 宪法的；constituent n. 成分\n【近义词】comprise, form, make up\n其余选项：B「使产生，唤起，引起（感情或想象）」(干扰项)；C「（从…中）得到，获得」(干扰项)；D「象征；是…的象征；代表」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-011",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "syntactic",
+  "stem": "syntactic /sɪnˈtæktɪk/",
   "options": {
    "A": "简约主义的；极简抽象派艺术的；极简抽象派风格的",
    "B": "句法的",
@@ -89643,14 +89643,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：syntactic = 句法的。其余选项：A「简约主义的；极简抽象派艺术的；极简抽象派风格的」(干扰项)；C「隐喻的；含比喻的；比喻性的」(干扰项)；D「明显的；可论证的」(干扰项)",
+  "explanation": "正确答案 B：syntactic = 句法的 /sɪnˈtæktɪk/\n【构词】syn-（一起）+ taxis（排列，希腊语）+ -ic → 句法的\n【其他形式】syntax n. 句法；syntactically adv.；syntactic structure 句法结构\n【近义词】grammatical, structural\n其余选项：A「简约主义的；极简抽象派艺术的；极简抽象派风格的」(干扰项)；C「隐喻的；含比喻的；比喻性的」(干扰项)；D「明显的；可论证的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-012",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "inflection",
+  "stem": "inflection /ɪnˈflekʃn/",
   "options": {
    "A": "标点符号；标点符号用法",
    "B": "独立存在物；实体",
@@ -89677,14 +89677,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：inflection = （尤指词尾的）屈折变化。其余选项：A「标点符号；标点符号用法」(干扰项)；B「独立存在物；实体」(干扰项)；D「现象」(干扰项)",
+  "explanation": "正确答案 C：inflection = （尤指词尾的）屈折变化 /ɪnˈflekʃn/\n【构词】in-（向内）+ flect（弯曲，拉丁语）+ -ion → 向里弯 → 屈折变化\n【其他形式】inflect v. 屈折变化；inflectional adj. 屈折的；inflection point 拐点\n【近义词】intonation, modulation, conjugation\n其余选项：A「标点符号；标点符号用法」(干扰项)；B「独立存在物；实体」(干扰项)；D「现象」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-013",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "tense",
+  "stem": "tense /tens/",
   "options": {
    "A": "顶点；巅峰",
    "B": "现象",
@@ -89711,14 +89711,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：tense = （动词的）时（态）。其余选项：A「顶点；巅峰」(干扰项)；B「现象」(干扰项)；C「标点符号；标点符号用法」(干扰项)",
+  "explanation": "正确答案 D：tense = （动词的）时（态） /tens/\n【构词】tempus（时间，拉丁语）经古法语 tens → 时态\n【其他形式】tensed adj. 紧张的；tension n. 紧张；tensely adv. 紧张地\n【近义词】verb form, time reference\n其余选项：A「顶点；巅峰」(干扰项)；B「现象」(干扰项)；C「标点符号；标点符号用法」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-014",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "punctuation",
+  "stem": "punctuation /ˌpʌŋktʃuˈeɪʃn/",
   "options": {
    "A": "标点符号；标点符号用法",
    "B": "对句（相连的两行长度相等的诗句）；对联",
@@ -89745,14 +89745,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：punctuation = 标点符号；标点符号用法。其余选项：B「对句（相连的两行长度相等的诗句）；对联」(干扰项)；C「形而上学；玄学」(干扰项)；D「（尤指词尾的）屈折变化」(干扰项)",
+  "explanation": "正确答案 A：punctuation = 标点符号；标点符号用法 /ˌpʌŋktʃuˈeɪʃn/\n【构词】punctum（点，拉丁语 pungere '刺'）+ -ation → 加标点\n【其他形式】punctuate v. 加标点；punctuation mark 标点符号；punctuated by 不时被…打断\n【近义词】marking, pointing, punctuation marks\n其余选项：B「对句（相连的两行长度相等的诗句）；对联」(干扰项)；C「形而上学；玄学」(干扰项)；D「（尤指词尾的）屈折变化」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-015",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "couplet",
+  "stem": "couplet /ˈkʌplət/",
   "options": {
    "A": "（动词的）时（态）",
    "B": "对句（相连的两行长度相等的诗句）；对联",
@@ -89779,14 +89779,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：couplet = 对句（相连的两行长度相等的诗句）；对联。其余选项：A「（动词的）时（态）」(干扰项)；C「标点符号；标点符号用法」(干扰项)；D「十字路口」(干扰项)",
+  "explanation": "正确答案 B：couplet = 对句（相连的两行长度相等的诗句）；对联 /ˈkʌplət/\n【构词】couple（一对，拉丁语 copula '联结'）+ -et（小称后缀）→ 两行成对 → 对句\n【其他形式】couple n. 一对；couplet 两行押韵的诗句；a pair of lines\n【近义词】pair of lines, distich, verse pair\n其余选项：A「（动词的）时（态）」(干扰项)；C「标点符号；标点符号用法」(干扰项)；D「十字路口」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-016",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "inscription",
+  "stem": "inscription /ɪnˈskrɪpʃn/",
   "options": {
    "A": "标点符号；标点符号用法",
    "B": "（动词的）时（态）",
@@ -89813,14 +89813,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：inscription = （石头或金属上）刻写的文字，铭刻，碑文。其余选项：A「标点符号；标点符号用法」(干扰项)；B「（动词的）时（态）」(干扰项)；D「心理学家；心理学研究者」(干扰项)",
+  "explanation": "正确答案 C：inscription = （石头或金属上）刻写的文字，铭刻，碑文 /ɪnˈskrɪpʃn/\n【构词】in-（在内）+ scribere（写，拉丁语）+ -tion → 刻写在里面的东西 → 铭文\n【其他形式】inscribe v. 铭刻；script n. 手稿；inscriptional adj. 铭文的\n【近义词】engraving, epigraph, legend\n其余选项：A「标点符号；标点符号用法」(干扰项)；B「（动词的）时（态）」(干扰项)；D「心理学家；心理学研究者」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-017",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "crossroads",
+  "stem": "crossroads /ˈkrɒsrəʊdz/",
   "options": {
    "A": "属性；性质；特征",
    "B": "顶点；巅峰",
@@ -89847,14 +89847,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：crossroads = 十字路口。其余选项：A「属性；性质；特征」(干扰项)；B「顶点；巅峰」(干扰项)；C「（尤指词尾的）屈折变化」(干扰项)",
+  "explanation": "正确答案 D：crossroads = 十字路口 /ˈkrɒsrəʊdz/\n【构词】cross（交叉）+ roads（路，复数）→ 十字路口；比喻人生抉择关头\n【其他形式】单复同形 a crossroads；crossroad n. 交叉路；at a crossroads 处于抉择关头\n【近义词】junction, intersection, turning point\n其余选项：A「属性；性质；特征」(干扰项)；B「顶点；巅峰」(干扰项)；C「（尤指词尾的）屈折变化」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-018",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "derive",
+  "stem": "derive /dɪˈraɪv/",
   "options": {
    "A": "（从…中）得到，获得",
    "B": "想象；想出（主意、计划等）；构想",
@@ -89881,14 +89881,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：derive = （从…中）得到，获得。其余选项：B「想象；想出（主意、计划等）；构想」(干扰项)；C「组成；构成」(干扰项)；D「使产生，唤起，引起（感情或想象）」(干扰项)",
+  "explanation": "正确答案 A：derive = （从…中）得到，获得 /dɪˈraɪv/\n【构词】de-（从）+ rivus（溪流，拉丁语）→ 从源头引出 → 源于\n【其他形式】derivation n. 来源、派生；derivative n. 派生词 adj. 派生的；derive from 源于\n【近义词】originate, stem, descend\n其余选项：B「想象；想出（主意、计划等）；构想」(干扰项)；C「组成；构成」(干扰项)；D「使产生，唤起，引起（感情或想象）」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-019",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "idiomatically",
+  "stem": "idiomatically /ˌɪdiəˈmætɪkli/",
   "options": {
    "A": "反之亦然",
    "B": "符合语言习惯地；使用惯用语句地；惯用地",
@@ -89915,14 +89915,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：idiomatically = 符合语言习惯地；使用惯用语句地；惯用地。其余选项：A「反之亦然」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)；D「因此；由此」(干扰项)",
+  "explanation": "正确答案 B：idiomatically = 符合语言习惯地；使用惯用语句地；惯用地 /ˌɪdiəˈmætɪkli/\n【构词】idiom（习语，希腊语 idioma '特色表达'）+ -atic + -al + -ly → 按习语地、地道地\n【其他形式】idiomatic adj. 地道的；idiom n. 习语；idiomaticity n. 地道性\n【近义词】naturally, fluently, in a native-like way\n其余选项：A「反之亦然」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)；D「因此；由此」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-020",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "invoke",
+  "stem": "invoke /ɪnˈvəʊk/",
   "options": {
    "A": "（从…中）得到，获得",
    "B": "组成；构成",
@@ -89949,14 +89949,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：invoke = 使产生，唤起，引起（感情或想象）。其余选项：A「（从…中）得到，获得」(干扰项)；B「组成；构成」(干扰项)；D「将…理解为；将…视为」(干扰项)",
+  "explanation": "正确答案 C：invoke = 使产生，唤起，引起（感情或想象） /ɪnˈvəʊk/\n【构词】in-（向内）+ vocare（呼喊，拉丁语）→ 向内呼唤 → 援引、祈求\n【其他形式】invocation n. 援引、祈祷；invoke a law 援引法律；invoke a spirit 召神\n【近义词】cite, appeal to, call upon\n其余选项：A「（从…中）得到，获得」(干扰项)；B「组成；构成」(干扰项)；D「将…理解为；将…视为」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-021",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "demonstrable",
+  "stem": "demonstrable /dɪˈmɒnstrəbl/",
   "options": {
    "A": "先天的；天生的；与生俱来的",
    "B": "（各部分）相互依存的，相互依赖的",
@@ -89983,14 +89983,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：demonstrable = 明显的；可论证的。其余选项：A「先天的；天生的；与生俱来的」(干扰项)；B「（各部分）相互依存的，相互依赖的」(干扰项)；C「语言的；语言学的」(干扰项)",
+  "explanation": "正确答案 D：demonstrable = 明显的；可论证的 /dɪˈmɒnstrəbl/\n【构词】de-（加强）+ monstrare（指出，拉丁语）+ -able（可…的）→ 可证明的\n【其他形式】demonstrate v. 证明、演示；demonstration n. 演示、示威；demonstrably adv. 明显地\n【近义词】provable, evident, verifiable\n其余选项：A「先天的；天生的；与生俱来的」(干扰项)；B「（各部分）相互依存的，相互依赖的」(干扰项)；C「语言的；语言学的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-022",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "symbolize",
+  "stem": "symbolize /ˈsɪmbəlaɪz/",
   "options": {
    "A": "象征；是…的象征；代表",
    "B": "组成；构成",
@@ -90017,14 +90017,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：symbolize = 象征；是…的象征；代表。其余选项：B「组成；构成」(干扰项)；C「（使）加速，加快」(干扰项)；D「引诱；吸引」(干扰项)",
+  "explanation": "正确答案 A：symbolize = 象征；是…的象征；代表 /ˈsɪmbəlaɪz/\n【构词】symbol（符号，希腊语 symbolon）+ -ize（动词后缀）→ 象征\n【其他形式】symbol n. 符号；symbolic adj. 象征的；symbolism n. 象征主义\n【近义词】represent, stand for, signify\n其余选项：B「组成；构成」(干扰项)；C「（使）加速，加快」(干扰项)；D「引诱；吸引」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-023",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "metaphorical",
+  "stem": "metaphorical /ˌmetəˈfɒrɪkl/",
   "options": {
    "A": "各部分密切协调的；综合的；完整统一的",
    "B": "隐喻的；含比喻的；比喻性的",
@@ -90051,14 +90051,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：metaphorical = 隐喻的；含比喻的；比喻性的。其余选项：A「各部分密切协调的；综合的；完整统一的」(干扰项)；C「物质的；有形的；实体的」(干扰项)；D「语言的；语言学的」(干扰项)",
+  "explanation": "正确答案 B：metaphorical = 隐喻的；含比喻的；比喻性的 /ˌmetəˈfɒrɪkl/\n【构词】meta-（越过）+ phor（携带，希腊语）+ -ical → 把意义带到别处的 → 隐喻的\n【其他形式】metaphor n. 隐喻；metaphorically adv.；metaphysics n. 形而上学\n【近义词】figurative, symbolic, allegorical\n其余选项：A「各部分密切协调的；综合的；完整统一的」(干扰项)；C「物质的；有形的；实体的」(干扰项)；D「语言的；语言学的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-024",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "corporeal",
+  "stem": "corporeal /kɔːˈpɔːriəl/",
   "options": {
    "A": "明显的；可论证的",
    "B": "哲学的",
@@ -90085,14 +90085,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：corporeal = 物质的；有形的；实体的。其余选项：A「明显的；可论证的」(干扰项)；B「哲学的」(干扰项)；D「（各部分）相互依存的，相互依赖的」(干扰项)",
+  "explanation": "正确答案 C：corporeal = 物质的；有形的；实体的 /kɔːˈpɔːriəl/\n【构词】corpor-（身体，拉丁语 corpus）+ -eal（形容词后缀）→ 肉体的、有形的\n【其他形式】corpse n. 尸体；corpus n. 文集、语料库；corporal adj. 肉体的；incorporate v. 包含\n【近义词】bodily, physical, fleshly\n其余选项：A「明显的；可论证的」(干扰项)；B「哲学的」(干扰项)；D「（各部分）相互依存的，相互依赖的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-025",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "culmination",
+  "stem": "culmination /ˌkʌlmɪˈneɪʃn/",
   "options": {
    "A": "十字路口",
    "B": "形而上学；玄学",
@@ -90119,14 +90119,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：culmination = 顶点；巅峰。其余选项：A「十字路口」(干扰项)；B「形而上学；玄学」(干扰项)；C「独立存在物；实体」(干扰项)",
+  "explanation": "正确答案 D：culmination = 顶点；巅峰 /ˌkʌlmɪˈneɪʃn/\n【构词】culmin-（顶点，拉丁语 culmen '顶端'）+ -ation（名词后缀）→ 到达顶点 → 高潮\n【其他形式】culminate v. 达到顶点（culminate in）；culminating adj. 达到顶点的\n【近义词】climax, peak, zenith\n其余选项：A「十字路口」(干扰项)；B「形而上学；玄学」(干扰项)；C「独立存在物；实体」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-026",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "component",
+  "stem": "component /kəmˈpəʊnənt/",
   "options": {
    "A": "组成部分；成分；部件",
    "B": "（尤指词尾的）屈折变化",
@@ -90153,14 +90153,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：component = 组成部分；成分；部件。其余选项：B「（尤指词尾的）屈折变化」(干扰项)；C「顶点；巅峰」(干扰项)；D「（动词的）时（态）」(干扰项)",
+  "explanation": "正确答案 A：component = 组成部分；成分；部件 /kəmˈpəʊnənt/\n【构词】com-（一起）+ ponere（放置，拉丁语）+ -ent → 放在一起的部分 → 组成部分\n【其他形式】compose v. 组成；component adj. 组成的；component parts 组成部分\n【近义词】part, element, constituent\n其余选项：B「（尤指词尾的）屈折变化」(干扰项)；C「顶点；巅峰」(干扰项)；D「（动词的）时（态）」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-027",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "attribute",
+  "stem": "attribute /ˈætrɪbjuːt/",
   "options": {
    "A": "（尤指词尾的）屈折变化",
    "B": "属性；性质；特征",
@@ -90187,14 +90187,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：attribute = 属性；性质；特征。其余选项：A「（尤指词尾的）屈折变化」(干扰项)；C「独立存在物；实体」(干扰项)；D「对句（相连的两行长度相等的诗句）；对联」(干扰项)",
+  "explanation": "正确答案 B：attribute = 属性；性质；特征 /ˈætrɪbjuːt/\n【构词】at-（向）+ tribuere（给予，拉丁语）→ 赋予的特征 → 属性\n【其他形式】attribute v. 把…归因于（/əˈtrɪbjuːt/）；attribution n. 归因；attributive adj. 定语的\n【近义词】quality, feature, characteristic\n其余选项：A「（尤指词尾的）屈折变化」(干扰项)；C「独立存在物；实体」(干扰项)；D「对句（相连的两行长度相等的诗句）；对联」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-028",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "conceive",
+  "stem": "conceive /kənˈsiːv/",
   "options": {
    "A": "（从…中）得到，获得",
    "B": "使用；利用",
@@ -90221,14 +90221,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：conceive = 想象；想出（主意、计划等）；构想。其余选项：A「（从…中）得到，获得」(干扰项)；B「使用；利用」(干扰项)；D「监视；检查；跟踪调查」(干扰项)",
+  "explanation": "正确答案 C：conceive = 想象；想出（主意、计划等）；构想 /kənˈsiːv/\n【构词】con-（一起）+ capere（拿取，拉丁语）→ 把想法聚到一起 → 构思\n【其他形式】conception n. 概念、构想；conceivable adj. 可想象的；concept n. 概念\n【近义词】imagine, devise, formulate\n其余选项：A「（从…中）得到，获得」(干扰项)；B「使用；利用」(干扰项)；D「监视；检查；跟踪调查」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-029",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "static",
+  "stem": "static /ˈstætɪk/",
   "options": {
    "A": "假设的；假定的",
    "B": "语言的；语言学的",
@@ -90255,14 +90255,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：static = 静止的；静态的；停滞的。其余选项：A「假设的；假定的」(干扰项)；B「语言的；语言学的」(干扰项)；C「句法的」(干扰项)",
+  "explanation": "正确答案 D：static = 静止的；静态的；停滞的 /ˈstætɪk/\n【构词】statikos（静止的，希腊语 histanai '站立'）+ -ic → 静止的\n【其他形式】stasis n. 静止；statics n. 静力学；static electricity 静电\n【近义词】stationary, fixed, immobile\n其余选项：A「假设的；假定的」(干扰项)；B「语言的；语言学的」(干扰项)；C「句法的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-030",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "metaphysics",
+  "stem": "metaphysics /ˌmetəˈfɪzɪks/",
   "options": {
    "A": "形而上学；玄学",
    "B": "顶点；巅峰",
@@ -90289,14 +90289,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：metaphysics = 形而上学；玄学。其余选项：B「顶点；巅峰」(干扰项)；C「对句（相连的两行长度相等的诗句）；对联」(干扰项)；D「属性；性质；特征」(干扰项)",
+  "explanation": "正确答案 A：metaphysics = 形而上学；玄学 /ˌmetəˈfɪzɪks/\n【构词】meta-（之后、超越）+ physics（物理）→ 物理学之后 → 形而上学\n【其他形式】metaphysical adj. 形而上学的；metaphysician n. 形而上学家\n【近义词】ontology, philosophy of being\n其余选项：B「顶点；巅峰」(干扰项)；C「对句（相连的两行长度相等的诗句）；对联」(干扰项)；D「属性；性质；特征」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-031",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "entity",
+  "stem": "entity /ˈentəti/",
   "options": {
    "A": "组成部分；成分；部件",
    "B": "独立存在物；实体",
@@ -90323,14 +90323,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：entity = 独立存在物；实体。其余选项：A「组成部分；成分；部件」(干扰项)；C「属性；性质；特征」(干扰项)；D「现象」(干扰项)",
+  "explanation": "正确答案 B：entity = 独立存在物；实体 /ˈentəti/\n【构词】ens/ent-（存在者，拉丁语 esse '存在'）+ -ity（名词后缀）→ 独立存在的东西\n【其他形式】复数 entities；ontic adj. 实体的；ontological adj. 本体论的\n【近义词】being, organization, body\n其余选项：A「组成部分；成分；部件」(干扰项)；C「属性；性质；特征」(干扰项)；D「现象」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-032",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "minimalist",
+  "stem": "minimalist /ˈmɪnɪməlɪst/",
   "options": {
    "A": "物质的；有形的；实体的",
    "B": "句法的",
@@ -90357,14 +90357,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：minimalist = 简约主义的；极简抽象派艺术的；极简抽象派风格的。其余选项：A「物质的；有形的；实体的」(干扰项)；B「句法的」(干扰项)；D「静止的；静态的；停滞的」(干扰项)",
+  "explanation": "正确答案 C：minimalist = 简约主义的；极简抽象派艺术的；极简抽象派风格的 /ˈmɪnɪməlɪst/\n【构词】minimal（极小的）+ -ist（…主义的/者）→ 极简主义的\n【其他形式】minimalism n. 极简主义；minimal adj. 最小的；minimize v. 最小化\n【近义词】spare, pared-down, austere\n其余选项：A「物质的；有形的；实体的」(干扰项)；B「句法的」(干扰项)；D「静止的；静态的；停滞的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u1-033",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "philosophical",
+  "stem": "philosophical /ˌfɪləˈsɒfɪkl/",
   "options": {
    "A": "各部分密切协调的；综合的；完整统一的",
    "B": "假设的；假定的",
@@ -90391,7 +90391,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：philosophical = 哲学的。其余选项：A「各部分密切协调的；综合的；完整统一的」(干扰项)；B「假设的；假定的」(干扰项)；C「静止的；静态的；停滞的」(干扰项)",
+  "explanation": "正确答案 D：philosophical = 哲学的 /ˌfɪləˈsɒfɪkl/\n【构词】philosophia（爱智慧，希腊语 philo- '爱' + sophia '智慧'）+ -ical → 哲学的\n【其他形式】philosophy n. 哲学；philosopher n. 哲学家；philosophically adv.\n【近义词】thoughtful, reflective, stoical\n其余选项：A「各部分密切协调的；综合的；完整统一的」(干扰项)；B「假设的；假定的」(干扰项)；C「静止的；静态的；停滞的」(干扰项)",
   "version": 2
  },
  {
@@ -90425,7 +90425,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：be composed of = 由…组成。其余选项：B「适用；有效」(干扰项)；C「追溯」(干扰项)；D「按表面意思」(干扰项)",
+  "explanation": "正确答案 A：be composed of = 由…组成\n【构成】com-（共同）+ pose（放置，法语 poser）→ 被放在一起 → 由…组成\n【用法】compose v. 组成、创作；composition n. 构成、作文；同义：consist of\n【近义表达】consist of, be made up of, comprise\n其余选项：B「适用；有效」(干扰项)；C「追溯」(干扰项)；D「按表面意思」(干扰项)",
   "version": 2
  },
  {
@@ -90459,7 +90459,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：consist of = 由…组成。其余选项：A「适用；有效」(干扰项)；C「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；D「看到；获得」(干扰项)",
+  "explanation": "正确答案 B：consist of = 由…组成\n【构成】con-（一起）+ sistere（站立，拉丁语）→ 站在一起 → 由…组成\n【用法】consistent adj. 一致的；consistency n. 一致性；consist in 在于\n【近义表达】be composed of, be made up of, comprise\n其余选项：A「适用；有效」(干扰项)；C「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；D「看到；获得」(干扰项)",
   "version": 2
  },
  {
@@ -90493,14 +90493,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：be a testament to = 成为…的证据；证明。其余选项：A「适用；有效」(干扰项)；B「与生俱来；不可改变」(干扰项)；D「充满」(干扰项)",
+  "explanation": "正确答案 C：be a testament to = 成为…的证据；证明\n【构成】testament（遗嘱、约，拉丁语 testamentum）+ to → 是…的明证\n【用法】testify v. 证明；testimony n. 证词；同义：bear witness to\n【近义表达】be proof of, testify to, be evidence of\n其余选项：A「适用；有效」(干扰项)；B「与生俱来；不可改变」(干扰项)；D「充满」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-037",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "perspective",
+  "stem": "perspective /pəˈspektɪv/",
   "options": {
    "A": "礼节；程序；仪式",
    "B": "措辞；用语；用词",
@@ -90527,14 +90527,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：perspective = 态度；视角。其余选项：A「礼节；程序；仪式」(干扰项)；B「措辞；用语；用词」(干扰项)；D「注解者；注释者」(干扰项)",
+  "explanation": "正确答案 C：perspective = 态度；视角 /pəˈspektɪv/\n【构词】per-（贯穿）+ specere（看，拉丁语）+ -ive → 看透 → 视角、透视\n【其他形式】perspectival adj.；in perspective 正确地；perspicacious adj. 敏锐的\n【近义词】viewpoint, outlook, standpoint\n其余选项：A「礼节；程序；仪式」(干扰项)；B「措辞；用语；用词」(干扰项)；D「注解者；注释者」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-038",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "receptor",
+  "stem": "receptor /rɪˈseptə/",
   "options": {
    "A": "杂乱；杂乱的东西",
    "B": "得体的举止；有分寸的行为",
@@ -90561,14 +90561,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：receptor = 感受器。其余选项：A「杂乱；杂乱的东西」(干扰项)；B「得体的举止；有分寸的行为」(干扰项)；C「坟墓；冢」(干扰项)",
+  "explanation": "正确答案 D：receptor = 感受器 /rɪˈseptə/\n【构词】re-（回）+ capere（拿取，拉丁语）+ -or（物）→ 接收器 → 感受器\n【其他形式】receive v. 接收；reception n. 接待；receptive adj. 善于接受的\n【近义词】sensor, receiver, detector\n其余选项：A「杂乱；杂乱的东西」(干扰项)；B「得体的举止；有分寸的行为」(干扰项)；C「坟墓；冢」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-039",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "clutter",
+  "stem": "clutter /ˈklʌtə/",
   "options": {
    "A": "杂乱；杂乱的东西",
    "B": "慰藉；安慰",
@@ -90595,14 +90595,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：clutter = 杂乱；杂乱的东西。其余选项：B「慰藉；安慰」(干扰项)；C「注解者；注释者」(干扰项)；D「（艺术、文学、科学等的）研究院，学会」(干扰项)",
+  "explanation": "正确答案 A：clutter = 杂乱；杂乱的东西 /ˈklʌtə/\n【构词】与 clot（凝块）同源 → 堆成团 → 杂乱\n【其他形式】cluttered adj. 杂乱的；clutter up 堆满；clutter n. 杂乱 v. 弄乱\n【近义词】mess, jumble, disorder\n其余选项：B「慰藉；安慰」(干扰项)；C「注解者；注释者」(干扰项)；D「（艺术、文学、科学等的）研究院，学会」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-040",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "concise",
+  "stem": "concise /kənˈsaɪs/",
   "options": {
    "A": "十足的；名副其实的；不折不扣的",
    "B": "简练的；言简意赅的",
@@ -90629,14 +90629,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：concise = 简练的；言简意赅的。其余选项：A「十足的；名副其实的；不折不扣的」(干扰项)；C「匿名的；不具名的」(干扰项)；D「难忘的；值得纪念的」(干扰项)",
+  "explanation": "正确答案 B：concise = 简练的；言简意赅的 /kənˈsaɪs/\n【构词】con-（加强）+ caedere（切，拉丁语）→ 切掉多余的 → 简洁的\n【其他形式】concisely adv.；conciseness n.；concision n. 简洁\n【近义词】brief, succinct, terse\n其余选项：A「十足的；名副其实的；不折不扣的」(干扰项)；C「匿名的；不具名的」(干扰项)；D「难忘的；值得纪念的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-041",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "memorable",
+  "stem": "memorable /ˈmemərəbl/",
   "options": {
    "A": "匿名的；不具名的",
    "B": "（尤指居住在一起的人）共享的，共有的，共用的",
@@ -90663,14 +90663,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：memorable = 难忘的；值得纪念的。其余选项：A「匿名的；不具名的」(干扰项)；B「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)；D「简练的；言简意赅的」(干扰项)",
+  "explanation": "正确答案 C：memorable = 难忘的；值得纪念的 /ˈmemərəbl/\n【构词】memor（记忆的，拉丁语）+ -able（值得…的）→ 难忘的\n【其他形式】memory n. 记忆；memorize v. 记住；memorably adv.；memorandum n. 备忘录\n【近义词】unforgettable, notable, striking\n其余选项：A「匿名的；不具名的」(干扰项)；B「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)；D「简练的；言简意赅的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-042",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "articulate",
+  "stem": "articulate /ɑːˈtɪkjuleɪt/",
   "options": {
    "A": "召唤",
    "B": "减少；（使）减弱；降低",
@@ -90697,14 +90697,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：articulate = 清楚说明。其余选项：A「召唤」(干扰项)；B「减少；（使）减弱；降低」(干扰项)；C「倡导；支持」(干扰项)",
+  "explanation": "正确答案 D：articulate = 清楚说明 /ɑːˈtɪkjuleɪt/\n【构词】articulus（小关节、音节，拉丁语）+ -ate → 分节清晰地说 → 清晰表达\n【其他形式】articulation n. 发音、表达；articulate adj.（/ɑːˈtɪkjələt/）口齿清楚的；inarticulate adj. 口齿不清的\n【近义词】express, voice, pronounce\n其余选项：A「召唤」(干扰项)；B「减少；（使）减弱；降低」(干扰项)；C「倡导；支持」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-043",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "physically",
+  "stem": "physically /ˈfɪzɪkli/",
   "options": {
    "A": "身体上",
    "B": "能适应新情况地；灵活地；以可变通的方式",
@@ -90731,14 +90731,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：physically = 身体上。其余选项：B「能适应新情况地；灵活地；以可变通的方式」(干扰项)；C「令人吃惊地；非凡地」(干扰项)；D「据称；据传」(干扰项)",
+  "explanation": "正确答案 A：physically = 身体上 /ˈfɪzɪkli/\n【构词】physica（自然，希腊语 physis '自然'）+ -al + -ly → 身体上、物理上\n【其他形式】physical adj. 身体的、物理的；physics n. 物理学；physician n. 内科医生\n【近义词】bodily, materially, tangibly\n其余选项：B「能适应新情况地；灵活地；以可变通的方式」(干扰项)；C「令人吃惊地；非凡地」(干扰项)；D「据称；据传」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-044",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "summon",
+  "stem": "summon /ˈsʌmən/",
   "options": {
    "A": "（用规则条例）约束，控制，管理",
    "B": "召唤",
@@ -90765,14 +90765,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：summon = 召唤。其余选项：A「（用规则条例）约束，控制，管理」(干扰项)；C「倡导；支持」(干扰项)；D「减少；（使）减弱；降低」(干扰项)",
+  "explanation": "正确答案 B：summon = 召唤 /ˈsʌmən/\n【构词】sub-（下）+ monere（提醒，拉丁语）→ 私下提醒 → 召唤\n【其他形式】summons n. 传票；summon up 鼓起（勇气）；summoning n. 召唤\n【近义词】convene, call, muster\n其余选项：A「（用规则条例）约束，控制，管理」(干扰项)；C「倡导；支持」(干扰项)；D「减少；（使）减弱；降低」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-045",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "awaken",
+  "stem": "awaken /əˈweɪkən/",
   "options": {
    "A": "强制执行，强行实施（法律或规定）",
    "B": "（用规则条例）约束，控制，管理",
@@ -90799,14 +90799,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：awaken = 唤醒。其余选项：A「强制执行，强行实施（法律或规定）」(干扰项)；B「（用规则条例）约束，控制，管理」(干扰项)；D「纪念；怀念」(干扰项)",
+  "explanation": "正确答案 C：awaken = 唤醒 /əˈweɪkən/\n【构词】a-（加强）+ waken（醒，古英语 wacian）→ 唤醒、使觉醒\n【其他形式】awake adj. 醒着的 v. 醒来；awakening n. 觉醒；wake v. 醒来\n【近义词】rouse, stir, wake up\n其余选项：A「强制执行，强行实施（法律或规定）」(干扰项)；B「（用规则条例）约束，控制，管理」(干扰项)；D「纪念；怀念」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-046",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "perfunctory",
+  "stem": "perfunctory /pəˈfʌŋktəri/",
   "options": {
    "A": "（尤指居住在一起的人）共享的，共有的，共用的",
    "B": "难以控制的；任性的",
@@ -90833,14 +90833,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：perfunctory = 敷衍的；草率的。其余选项：A「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)；B「难以控制的；任性的」(干扰项)；C「难忘的；值得纪念的」(干扰项)",
+  "explanation": "正确答案 D：perfunctory = 敷衍的；草率的 /pəˈfʌŋktəri/\n【构词】per-（彻底）+ fungi（履行，拉丁语）+ -ory → 草草履行的 → 敷衍的\n【其他形式】perfunctorily adv. 敷衍地；perfunctoriness n. 敷衍；perfunctory inspection 例行公事的检查\n【近义词】cursory, superficial, mechanical\n其余选项：A「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)；B「难以控制的；任性的」(干扰项)；C「难忘的；值得纪念的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-047",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "ambiguity",
+  "stem": "ambiguity /ˌæmbɪˈɡjuːəti/",
   "options": {
    "A": "模糊性；不明确（的事物）",
    "B": "注解者；注释者",
@@ -90867,14 +90867,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：ambiguity = 模糊性；不明确（的事物）。其余选项：B「注解者；注释者」(干扰项)；C「得体的举止；有分寸的行为」(干扰项)；D「哀诗；挽歌」(干扰项)",
+  "explanation": "正确答案 A：ambiguity = 模糊性；不明确（的事物） /ˌæmbɪˈɡjuːəti/\n【构词】ambi-（两边）+ agere（驱动，拉丁语）→ 两边皆可 → 歧义\n【其他形式】ambiguous adj. 模棱两可的；ambiguously adv.；unambiguous adj. 明确的\n【近义词】vagueness, equivocation, uncertainty\n其余选项：B「注解者；注释者」(干扰项)；C「得体的举止；有分寸的行为」(干扰项)；D「哀诗；挽歌」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-048",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "consolation",
+  "stem": "consolation /ˌkɒnsəˈleɪʃn/",
   "options": {
    "A": "典故；间接提到；暗指",
    "B": "慰藉；安慰",
@@ -90901,14 +90901,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：consolation = 慰藉；安慰。其余选项：A「典故；间接提到；暗指」(干扰项)；C「（对古物的）发掘，挖掘」(干扰项)；D「颂词；颂文」(干扰项)",
+  "explanation": "正确答案 B：consolation = 慰藉；安慰 /ˌkɒnsəˈleɪʃn/\n【构词】con-（加强）+ solari（安慰，拉丁语）+ -ation → 安慰\n【其他形式】console v. 安慰（/kənˈsəʊl/）；consolatory adj. 安慰的；consolation prize 安慰奖\n【近义词】comfort, solace, reassurance\n其余选项：A「典故；间接提到；暗指」(干扰项)；C「（对古物的）发掘，挖掘」(干扰项)；D「颂词；颂文」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-049",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "console",
+  "stem": "console /kənˈsəʊl/",
   "options": {
    "A": "唤醒",
    "B": "减少；（使）减弱；降低",
@@ -90935,14 +90935,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：console = 安慰；慰藉。其余选项：A「唤醒」(干扰项)；B「减少；（使）减弱；降低」(干扰项)；D「纪念；怀念」(干扰项)",
+  "explanation": "正确答案 C：console = 安慰；慰藉 /kənˈsəʊl/\n【构词】con-（加强）+ solari（安慰，拉丁语）→ 安慰、抚慰\n【其他形式】console n. 控制台（/ˈkɒnsəʊl/）；consolation n. 安慰；consoling adj. 安慰的\n【近义词】comfort, soothe, reassure\n其余选项：A「唤醒」(干扰项)；B「减少；（使）减弱；降低」(干扰项)；D「纪念；怀念」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-050",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "commemorate",
+  "stem": "commemorate /kəˈmeməreɪt/",
   "options": {
    "A": "倡导；支持",
    "B": "召唤",
@@ -90969,7 +90969,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：commemorate = 纪念；怀念。其余选项：A「倡导；支持」(干扰项)；B「召唤」(干扰项)；C「调整；使一致」(干扰项)",
+  "explanation": "正确答案 D：commemorate = 纪念；怀念 /kəˈmeməreɪt/\n【构词】com-（共同）+ memorare（记忆，拉丁语）+ -ate → 共同纪念\n【其他形式】commemoration n. 纪念；commemorative adj. 纪念的；memory n. 记忆\n【近义词】honor, memorialize, celebrate\n其余选项：A「倡导；支持」(干扰项)；B「召唤」(干扰项)；C「调整；使一致」(干扰项)",
   "version": 2
  },
  {
@@ -91003,7 +91003,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：be hardwired in = 与生俱来；不可改变。其余选项：B「（对…）保持警觉的」(干扰项)；C「按表面意思」(干扰项)；D「追溯」(干扰项)",
+  "explanation": "正确答案 A：be hardwired in = 与生俱来；不可改变\n【构成】hard（硬的）+ wired（接线的）+ in → 硬连线的 → 天生根植于\n【用法】hard-wired adj. 天生的、硬接线的；hardwired into 根植于；wire n. 电线\n【近义表达】be innate in, be built into, be ingrained in\n其余选项：B「（对…）保持警觉的」(干扰项)；C「按表面意思」(干扰项)；D「追溯」(干扰项)",
   "version": 2
  },
  {
@@ -91037,7 +91037,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：by extension = 由此可推；再则。其余选项：A「追溯」(干扰项)；C「（对…）保持警觉的」(干扰项)；D「按表面意思」(干扰项)",
+  "explanation": "正确答案 B：by extension = 由此可推；再则\n【构成】extension（延伸，ex- '向外' + tendere '伸展'）+ by → 引申开来\n【用法】extend v. 延伸；extensive adj. 广泛的；extend by extension 推而广之\n【近义表达】by implication, in a broader sense, hence\n其余选项：A「追溯」(干扰项)；C「（对…）保持警觉的」(干扰项)；D「按表面意思」(干扰项)",
   "version": 2
  },
  {
@@ -91071,14 +91071,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：alert to = （对…）保持警觉的。其余选项：A「追溯」(干扰项)；B「由此可推；再则」(干扰项)；D「与生俱来；不可改变」(干扰项)",
+  "explanation": "正确答案 C：alert to = （对…）保持警觉的\n【构成】alert（警觉的，意大利语 all'erta '在高处'）+ to → 对…警觉\n【用法】be alert to sth.；alertness n. 警觉；alert v. 向…报警\n【近义表达】aware of, attentive to, watchful of\n其余选项：A「追溯」(干扰项)；B「由此可推；再则」(干扰项)；D「与生俱来；不可改变」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-054",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "antiquity",
+  "stem": "antiquity /ænˈtɪkwəti/",
   "options": {
    "A": "（基于情感的）观点，看法，情绪",
    "B": "哀诗；挽歌",
@@ -91105,14 +91105,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：antiquity = 古代（尤指古希腊和古罗马时期）。其余选项：A「（基于情感的）观点，看法，情绪」(干扰项)；B「哀诗；挽歌」(干扰项)；C「条件；环境；状况」(干扰项)",
+  "explanation": "正确答案 D：antiquity = 古代（尤指古希腊和古罗马时期） /ænˈtɪkwəti/\n【构词】antiquus（古老的，拉丁语）+ -ity → 古代、古物\n【其他形式】antique n. 古董 adj. 古老的；antiquated adj. 过时的；ancient adj. 古代的\n【近义词】ancient times, olden days, relics\n其余选项：A「（基于情感的）观点，看法，情绪」(干扰项)；B「哀诗；挽歌」(干扰项)；C「条件；环境；状况」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-055",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "anthology",
+  "stem": "anthology /ænˈθɒlədʒi/",
   "options": {
    "A": "（不同作家作品的）选集，文集",
    "B": "形象化描述；意象",
@@ -91139,14 +91139,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：anthology = （不同作家作品的）选集，文集。其余选项：B「形象化描述；意象」(干扰项)；C「（基于情感的）观点，看法，情绪」(干扰项)；D「教化；启迪；陶冶」(干扰项)",
+  "explanation": "正确答案 A：anthology = （不同作家作品的）选集，文集 /ænˈθɒlədʒi/\n【构词】anthos（花，希腊语）+ -logia（收集）→ 采集的花 → 选集\n【其他形式】anthologist n. 选编者；复数 anthologies；an anthology of poems 诗选\n【近义词】collection, compilation, treasury\n其余选项：B「形象化描述；意象」(干扰项)；C「（基于情感的）观点，看法，情绪」(干扰项)；D「教化；启迪；陶冶」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-056",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "compile",
+  "stem": "compile /kəmˈpaɪl/",
   "options": {
    "A": "倡导；支持",
    "B": "编写（书、列表、报告等）；编纂",
@@ -91173,14 +91173,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：compile = 编写（书、列表、报告等）；编纂。其余选项：A「倡导；支持」(干扰项)；C「强制执行，强行实施（法律或规定）」(干扰项)；D「调整；使一致」(干扰项)",
+  "explanation": "正确答案 B：compile = 编写（书、列表、报告等）；编纂 /kəmˈpaɪl/\n【构词】com-（一起）+ pilare（堆压，拉丁语）→ 堆到一起 → 汇编\n【其他形式】compilation n. 汇编；compiler n. 编纂者、编译器；compile a list 编列清单\n【近义词】collect, assemble, gather\n其余选项：A「倡导；支持」(干扰项)；C「强制执行，强行实施（法律或规定）」(干扰项)；D「调整；使一致」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-057",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "duplicate",
+  "stem": "duplicate /ˈdjuːplɪkət/",
   "options": {
    "A": "（基于情感的）观点，看法，情绪",
    "B": "叙事诗；史诗",
@@ -91207,14 +91207,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：duplicate = 完全一样的东西；复制品；副本。其余选项：A「（基于情感的）观点，看法，情绪」(干扰项)；B「叙事诗；史诗」(干扰项)；D「赞美诗」(干扰项)",
+  "explanation": "正确答案 C：duplicate = 完全一样的东西；复制品；副本 /ˈdjuːplɪkət/\n【构词】du-（二）+ plicare（折叠，拉丁语）→ 叠成两份 → 副本\n【其他形式】duplicate v. 复制（/ˈdjuːplɪkeɪt/）；duplication n. 复制；duplicator n. 复印机\n【近义词】copy, replica, reproduction\n其余选项：A「（基于情感的）观点，看法，情绪」(干扰项)；B「叙事诗；史诗」(干扰项)；D「赞美诗」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-058",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "ritual",
+  "stem": "ritual /ˈrɪtʃuəl/",
   "options": {
    "A": "条件；环境；状况",
    "B": "典故；间接提到；暗指",
@@ -91241,14 +91241,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：ritual = 礼节；程序；仪式。其余选项：A「条件；环境；状况」(干扰项)；B「典故；间接提到；暗指」(干扰项)；C「古代（尤指古希腊和古罗马时期）」(干扰项)",
+  "explanation": "正确答案 D：ritual = 礼节；程序；仪式 /ˈrɪtʃuəl/\n【构词】ritus（仪式，拉丁语）+ -al → 仪式的、例行公事\n【其他形式】rite n. 仪式；ritualistic adj. 仪式的；ritualize v. 使仪式化\n【近义词】ceremony, custom, routine\n其余选项：A「条件；环境；状况」(干扰项)；B「典故；间接提到；暗指」(干扰项)；C「古代（尤指古希腊和古罗马时期）」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-059",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "academy",
+  "stem": "academy /əˈkædəmi/",
   "options": {
    "A": "（艺术、文学、科学等的）研究院，学会",
    "B": "教化；启迪；陶冶",
@@ -91275,14 +91275,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：academy = （艺术、文学、科学等的）研究院，学会。其余选项：B「教化；启迪；陶冶」(干扰项)；C「得体的举止；有分寸的行为」(干扰项)；D「杂乱；杂乱的东西」(干扰项)",
+  "explanation": "正确答案 A：academy = （艺术、文学、科学等的）研究院，学会 /əˈkædəmi/\n【构词】Akademeia（柏拉图学园，希腊语地名）+ -y → 学院、学会\n【其他形式】academic adj. 学术的；academician n. 院士；academically adv.\n【近义词】institute, college, learned society\n其余选项：B「教化；启迪；陶冶」(干扰项)；C「得体的举止；有分寸的行为」(干扰项)；D「杂乱；杂乱的东西」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-060",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "epic",
+  "stem": "epic /ˈepɪk/",
   "options": {
    "A": "教化；启迪；陶冶",
    "B": "叙事诗；史诗",
@@ -91309,14 +91309,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：epic = 叙事诗；史诗。其余选项：A「教化；启迪；陶冶」(干扰项)；C「（基于情感的）观点，看法，情绪」(干扰项)；D「注释；解释；评注」(干扰项)",
+  "explanation": "正确答案 B：epic = 叙事诗；史诗 /ˈepɪk/\n【构词】epos（词、叙事诗，希腊语）+ -ic → 史诗（的）\n【其他形式】epic n. 史诗 adj. 史诗般的；epically adv.；epic poetry 史诗\n【近义词】saga, heroic poem, monumental\n其余选项：A「教化；启迪；陶冶」(干扰项)；C「（基于情感的）观点，看法，情绪」(干扰项)；D「注释；解释；评注」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-061",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "communal",
+  "stem": "communal /kəˈmjuːnl/",
   "options": {
    "A": "古代的；早期的",
    "B": "极相似的；同时发生的",
@@ -91343,14 +91343,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：communal = （尤指居住在一起的人）共享的，共有的，共用的。其余选项：A「古代的；早期的」(干扰项)；B「极相似的；同时发生的」(干扰项)；D「简单的；易懂的；坦率的」(干扰项)",
+  "explanation": "正确答案 C：communal = （尤指居住在一起的人）共享的，共有的，共用的 /kəˈmjuːnl/\n【构词】communis（共同的，拉丁语）+ -al → 公共的、群体的\n【其他形式】commune n. 公社；community n. 社区；communism n. 共产主义\n【近义词】shared, collective, public\n其余选项：A「古代的；早期的」(干扰项)；B「极相似的；同时发生的」(干扰项)；D「简单的；易懂的；坦率的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-062",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "commentary",
+  "stem": "commentary /ˈkɒməntri/",
   "options": {
    "A": "典故；间接提到；暗指",
    "B": "杂乱；杂乱的东西",
@@ -91377,14 +91377,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：commentary = 注释；解释；评注。其余选项：A「典故；间接提到；暗指」(干扰项)；B「杂乱；杂乱的东西」(干扰项)；C「（对古物的）发掘，挖掘」(干扰项)",
+  "explanation": "正确答案 D：commentary = 注释；解释；评注 /ˈkɒməntri/\n【构词】comment（评论）+ -ary（名词后缀）→ 评论、解说\n【其他形式】comment v./n. 评论；commentator n. 评论员；commentate v. 解说\n【近义词】analysis, critique, exposition\n其余选项：A「典故；间接提到；暗指」(干扰项)；B「杂乱；杂乱的东西」(干扰项)；C「（对古物的）发掘，挖掘」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-063",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "circumstance",
+  "stem": "circumstance /ˈsɜːkəmstəns/",
   "options": {
    "A": "条件；环境；状况",
    "B": "模糊性；不明确（的事物）",
@@ -91411,14 +91411,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：circumstance = 条件；环境；状况。其余选项：B「模糊性；不明确（的事物）」(干扰项)；C「典故；间接提到；暗指」(干扰项)；D「态度；视角」(干扰项)",
+  "explanation": "正确答案 A：circumstance = 条件；环境；状况 /ˈsɜːkəmstəns/\n【构词】circum-（周围）+ stantia（站立，拉丁语）+ -ance → 周围的情形 → 环境、情况\n【其他形式】circumstances n. 境况；circumstantial adj. 依情况而定的、间接的；under no circumstances 决不\n【近义词】situation, condition, context\n其余选项：B「模糊性；不明确（的事物）」(干扰项)；C「典故；间接提到；暗指」(干扰项)；D「态度；视角」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-064",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "edification",
+  "stem": "edification /ˌedɪfɪˈkeɪʃn/",
   "options": {
    "A": "礼节；程序；仪式",
    "B": "教化；启迪；陶冶",
@@ -91445,14 +91445,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：edification = 教化；启迪；陶冶。其余选项：A「礼节；程序；仪式」(干扰项)；C「细小但重要的地方；微妙之处」(干扰项)；D「感受器」(干扰项)",
+  "explanation": "正确答案 B：edification = 教化；启迪；陶冶 /ˌedɪfɪˈkeɪʃn/\n【构词】aedificare（建造，拉丁语 aedes '房屋' + facere '做'）+ -ation → 建造心灵 → 教化、启迪\n【其他形式】edify v. 教化；edifying adj. 有教益的；edifice n. 大厦\n【近义词】enlightenment, instruction, moral improvement\n其余选项：A「礼节；程序；仪式」(干扰项)；C「细小但重要的地方；微妙之处」(干扰项)；D「感受器」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-065",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "hymn",
+  "stem": "hymn /hɪm/",
   "options": {
    "A": "教化；启迪；陶冶",
    "B": "感受器",
@@ -91479,14 +91479,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：hymn = 赞美诗。其余选项：A「教化；启迪；陶冶」(干扰项)；B「感受器」(干扰项)；D「措辞；用语；用词」(干扰项)",
+  "explanation": "正确答案 C：hymn = 赞美诗 /hɪm/\n【构词】hymnos（赞歌，希腊语）→ 赞美诗、圣歌\n【其他形式】hymn n. 圣歌 v. 唱赞歌；hymnal n. 赞美诗集；hymnology n. 赞美诗学\n【近义词】anthem, song of praise, psalm\n其余选项：A「教化；启迪；陶冶」(干扰项)；B「感受器」(干扰项)；D「措辞；用语；用词」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-066",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "eulogy",
+  "stem": "eulogy /ˈjuːlədʒi/",
   "options": {
    "A": "（对古物的）发掘，挖掘",
    "B": "礼节；程序；仪式",
@@ -91513,14 +91513,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：eulogy = 颂词；颂文。其余选项：A「（对古物的）发掘，挖掘」(干扰项)；B「礼节；程序；仪式」(干扰项)；C「细小但重要的地方；微妙之处」(干扰项)",
+  "explanation": "正确答案 D：eulogy = 颂词；颂文 /ˈjuːlədʒi/\n【构词】eu-（好）+ logos（言说，希腊语）+ -y → 说好话 → 悼词、颂词\n【其他形式】eulogize v. 赞颂；eulogistic adj. 颂扬的；eulogist n. 致悼词者\n【近义词】tribute, panegyric, praise\n其余选项：A「（对古物的）发掘，挖掘」(干扰项)；B「礼节；程序；仪式」(干扰项)；C「细小但重要的地方；微妙之处」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-067",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "purportedly",
+  "stem": "purportedly /pɜːˈpɔːtɪdli/",
   "options": {
    "A": "据称；据传",
    "B": "欺骗性地；误导地",
@@ -91547,14 +91547,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：purportedly = 据称；据传。其余选项：B「欺骗性地；误导地」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)；D「因此；由此」(干扰项)",
+  "explanation": "正确答案 A：purportedly = 据称；据传 /pɜːˈpɔːtɪdli/\n【构词】pur-（向前）+ portare（携带，拉丁语）→ 声称 → 据称\n【其他形式】purport v. 声称 n. 要旨；purported adj. 据称的；purportedly adv. 据称\n【近义词】allegedly, supposedly, ostensibly\n其余选项：B「欺骗性地；误导地」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)；D「因此；由此」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-068",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "aromatic",
+  "stem": "aromatic /ˌærəˈmætɪk/",
   "options": {
    "A": "古代的；早期的",
    "B": "芳香的；有香味的",
@@ -91581,14 +91581,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：aromatic = 芳香的；有香味的。其余选项：A「古代的；早期的」(干扰项)；C「匿名的；不具名的」(干扰项)；D「十足的；名副其实的；不折不扣的」(干扰项)",
+  "explanation": "正确答案 B：aromatic = 芳香的；有香味的 /ˌærəˈmætɪk/\n【构词】aroma（香气，希腊语）+ -atic → 芳香的\n【其他形式】aroma n. 香气；aromatherapy n. 芳香疗法；aromatically adv.\n【近义词】fragrant, scented, perfumed\n其余选项：A「古代的；早期的」(干扰项)；C「匿名的；不具名的」(干扰项)；D「十足的；名副其实的；不折不扣的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-069",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "rite",
+  "stem": "rite /raɪt/",
   "options": {
    "A": "注解者；注释者",
    "B": "条件；环境；状况",
@@ -91615,14 +91615,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：rite = （宗教等的）仪式，典礼。其余选项：A「注解者；注释者」(干扰项)；B「条件；环境；状况」(干扰项)；D「措辞；用语；用词」(干扰项)",
+  "explanation": "正确答案 C：rite = （宗教等的）仪式，典礼 /raɪt/\n【构词】ritus（仪式，拉丁语）→ 仪式、典礼\n【其他形式】ritual n. 仪式 adj. 仪式的；rite of passage 成人礼；rites n. 礼仪\n【近义词】ceremony, ritual, custom\n其余选项：A「注解者；注释者」(干扰项)；B「条件；环境；状况」(干扰项)；D「措辞；用语；用词」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-070",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "regulate",
+  "stem": "regulate /ˈreɡjuleɪt/",
   "options": {
    "A": "纪念；怀念",
    "B": "调整；使一致",
@@ -91649,14 +91649,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：regulate = （用规则条例）约束，控制，管理。其余选项：A「纪念；怀念」(干扰项)；B「调整；使一致」(干扰项)；C「减少；（使）减弱；降低」(干扰项)",
+  "explanation": "正确答案 D：regulate = （用规则条例）约束，控制，管理 /ˈreɡjuleɪt/\n【构词】regula（尺子、规则，拉丁语）+ -ate → 按规则管理 → 调节\n【其他形式】regulation n. 规章；regulator n. 调节器、监管者；regulatory adj. 监管的\n【近义词】control, govern, modulate\n其余选项：A「纪念；怀念」(干扰项)；B「调整；使一致」(干扰项)；C「减少；（使）减弱；降低」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-071",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "enforce",
+  "stem": "enforce /ɪnˈfɔːs/",
   "options": {
    "A": "强制执行，强行实施（法律或规定）",
    "B": "清楚说明",
@@ -91683,14 +91683,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：enforce = 强制执行，强行实施（法律或规定）。其余选项：B「清楚说明」(干扰项)；C「唤醒」(干扰项)；D「调整；使一致」(干扰项)",
+  "explanation": "正确答案 A：enforce = 强制执行，强行实施（法律或规定） /ɪnˈfɔːs/\n【构词】en-（使）+ force（力量，拉丁语 fortis '强'）→ 使有力量 → 强制执行\n【其他形式】enforcement n. 执行；enforceable adj. 可执行的；enforcer n. 执法者\n【近义词】implement, impose, administer\n其余选项：B「清楚说明」(干扰项)；C「唤醒」(干扰项)；D「调整；使一致」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-072",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "expansive",
+  "stem": "expansive /ɪkˈspænsɪv/",
   "options": {
    "A": "简单的；易懂的；坦率的",
    "B": "广泛的；全面的",
@@ -91717,14 +91717,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：expansive = 广泛的；全面的。其余选项：A「简单的；易懂的；坦率的」(干扰项)；C「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)；D「难忘的；值得纪念的」(干扰项)",
+  "explanation": "正确答案 B：expansive = 广泛的；全面的 /ɪkˈspænsɪv/\n【构词】ex-（向外）+ pandere（展开，拉丁语）+ -ive → 向外扩展的 → 广阔的\n【其他形式】expand v. 扩张；expansion n. 扩张；expansively adv.\n【近义词】extensive, broad, wide-ranging\n其余选项：A「简单的；易懂的；坦率的」(干扰项)；C「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)；D「难忘的；值得纪念的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-073",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "archaic",
+  "stem": "archaic /ɑːˈkeɪɪk/",
   "options": {
    "A": "难忘的；值得纪念的",
    "B": "十足的；名副其实的；不折不扣的",
@@ -91751,14 +91751,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：archaic = 古代的；早期的。其余选项：A「难忘的；值得纪念的」(干扰项)；B「十足的；名副其实的；不折不扣的」(干扰项)；D「难以控制的；任性的」(干扰项)",
+  "explanation": "正确答案 C：archaic = 古代的；早期的 /ɑːˈkeɪɪk/\n【构词】archaios（古老的，希腊语 arche '开端'）+ -ic → 古体的\n【其他形式】archaism n. 古语；archaically adv.；archaic words 古语词\n【近义词】obsolete, antiquated, outmoded\n其余选项：A「难忘的；值得纪念的」(干扰项)；B「十足的；名副其实的；不折不扣的」(干扰项)；D「难以控制的；任性的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-074",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "straightforward",
+  "stem": "straightforward /ˌstreɪtˈfɔːwəd/",
   "options": {
    "A": "难忘的；值得纪念的",
    "B": "古代的；早期的",
@@ -91785,14 +91785,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：straightforward = 简单的；易懂的；坦率的。其余选项：A「难忘的；值得纪念的」(干扰项)；B「古代的；早期的」(干扰项)；C「难以控制的；任性的」(干扰项)",
+  "explanation": "正确答案 D：straightforward = 简单的；易懂的；坦率的 /ˌstreɪtˈfɔːwəd/\n【构词】straight（直的）+ forward（向前）→ 直截了当的、坦诚的\n【其他形式】straightforwardly adv.；straightforwardness n.；straightforward task 简单的任务\n【近义词】simple, direct, candid\n其余选项：A「难忘的；值得纪念的」(干扰项)；B「古代的；早期的」(干扰项)；C「难以控制的；任性的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-075",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "deceptively",
+  "stem": "deceptively /dɪˈseptɪvli/",
   "options": {
    "A": "欺骗性地；误导地",
    "B": "据称；据传",
@@ -91819,14 +91819,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：deceptively = 欺骗性地；误导地。其余选项：B「据称；据传」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)；D「身体上」(干扰项)",
+  "explanation": "正确答案 A：deceptively = 欺骗性地；误导地 /dɪˈseptɪvli/\n【构词】de-（向下）+ capere（拿取，拉丁语）→ 取走 → 欺骗 + -ive + -ly → 看似…实则不然地\n【其他形式】deceive v. 欺骗；deception n. 欺骗；deceptive adj. 有欺骗性的\n【近义词】misleadingly, falsely, seemingly\n其余选项：B「据称；据传」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)；D「身体上」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-076",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "lament",
+  "stem": "lament /ləˈment/",
   "options": {
    "A": "条件；环境；状况",
    "B": "哀诗；挽歌",
@@ -91853,14 +91853,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：lament = 哀诗；挽歌。其余选项：A「条件；环境；状况」(干扰项)；C「措辞；用语；用词」(干扰项)；D「细小但重要的地方；微妙之处」(干扰项)",
+  "explanation": "正确答案 B：lament = 哀诗；挽歌 /ləˈment/\n【构词】lamentum（悲叹，拉丁语）+ -ent → 哀叹、哀歌\n【其他形式】lament v. 哀悼 n. 哀歌；lamentable adj. 可悲的；lamentation n. 悲叹\n【近义词】mourn, bewail, deplore\n其余选项：A「条件；环境；状况」(干扰项)；C「措辞；用语；用词」(干扰项)；D「细小但重要的地方；微妙之处」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-077",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "align",
+  "stem": "align /əˈlaɪn/",
   "options": {
    "A": "纪念；怀念",
    "B": "倡导；支持",
@@ -91887,14 +91887,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：align = 调整；使一致。其余选项：A「纪念；怀念」(干扰项)；B「倡导；支持」(干扰项)；D「召唤」(干扰项)",
+  "explanation": "正确答案 C：align = 调整；使一致 /əˈlaɪn/\n【构词】a-（向）+ ligne（线，法语）→ 使成一线 → 对齐、使一致\n【其他形式】alignment n. 排列、一致；align with 与…一致；aligned adj. 对齐的\n【近义词】line up, coordinate, harmonize\n其余选项：A「纪念；怀念」(干扰项)；B「倡导；支持」(干扰项)；D「召唤」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-078",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "hence",
+  "stem": "hence /hens/",
   "options": {
    "A": "欺骗性地；误导地",
    "B": "身体上",
@@ -91921,14 +91921,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：hence = 因此；由此。其余选项：A「欺骗性地；误导地」(干扰项)；B「身体上」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)",
+  "explanation": "正确答案 D：hence = 因此；由此 /hens/\n【构词】古英语 heonan（从这里）→ 因此、从此\n【其他形式】henceforth adv. 从今以后；henceforward adv.；hence the name 因此得名\n【近义词】therefore, thus, consequently\n其余选项：A「欺骗性地；误导地」(干扰项)；B「身体上」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-079",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "diction",
+  "stem": "diction /ˈdɪkʃn/",
   "options": {
    "A": "措辞；用语；用词",
    "B": "注释；解释；评注",
@@ -91955,14 +91955,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：diction = 措辞；用语；用词。其余选项：B「注释；解释；评注」(干扰项)；C「慰藉；安慰」(干扰项)；D「诱惑力；引诱力；吸引力」(干扰项)",
+  "explanation": "正确答案 A：diction = 措辞；用语；用词 /ˈdɪkʃn/\n【构词】dicere（说，拉丁语）+ -tion → 措辞、发音\n【其他形式】dictionary n. 词典；dictate v. 口述、命令；dictum n. 格言\n【近义词】wording, phrasing, elocution\n其余选项：B「注释；解释；评注」(干扰项)；C「慰藉；安慰」(干扰项)；D「诱惑力；引诱力；吸引力」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-080",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "advocate",
+  "stem": "advocate /ˈædvəkeɪt/",
   "options": {
    "A": "（用规则条例）约束，控制，管理",
    "B": "倡导；支持",
@@ -91989,14 +91989,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：advocate = 倡导；支持。其余选项：A「（用规则条例）约束，控制，管理」(干扰项)；C「强制执行，强行实施（法律或规定）」(干扰项)；D「清楚说明」(干扰项)",
+  "explanation": "正确答案 B：advocate = 倡导；支持 /ˈædvəkeɪt/\n【构词】ad-（向）+ vocare（呼喊，拉丁语）→ 为…发声 → 提倡\n【其他形式】advocate n. 拥护者（/ˈædvəkət/）；advocacy n. 拥护；advocator n. 提倡者\n【近义词】support, champion, promote\n其余选项：A「（用规则条例）约束，控制，管理」(干扰项)；C「强制执行，强行实施（法律或规定）」(干扰项)；D「清楚说明」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-081",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "veritable",
+  "stem": "veritable /ˈverɪtəbl/",
   "options": {
    "A": "广泛的；全面的",
    "B": "简练的；言简意赅的",
@@ -92023,14 +92023,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：veritable = 十足的；名副其实的；不折不扣的。其余选项：A「广泛的；全面的」(干扰项)；B「简练的；言简意赅的」(干扰项)；D「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)",
+  "explanation": "正确答案 C：veritable = 十足的；名副其实的；不折不扣的 /ˈverɪtəbl/\n【构词】veritas（真实，拉丁语）+ -able → 名副其实的\n【其他形式】verity n. 真实；verify v. 核实；veritable 常作定语 '十足的'\n【近义词】genuine, real, true\n其余选项：A「广泛的；全面的」(干扰项)；B「简练的；言简意赅的」(干扰项)；D「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-082",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "excavation",
+  "stem": "excavation /ˌekskəˈveɪʃn/",
   "options": {
    "A": "形象化描述；意象",
    "B": "得体的举止；有分寸的行为",
@@ -92057,14 +92057,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：excavation = （对古物的）发掘，挖掘。其余选项：A「形象化描述；意象」(干扰项)；B「得体的举止；有分寸的行为」(干扰项)；C「条件；环境；状况」(干扰项)",
+  "explanation": "正确答案 D：excavation = （对古物的）发掘，挖掘 /ˌekskəˈveɪʃn/\n【构词】ex-（出）+ cavare（挖空，拉丁语 cavus '空的'）+ -ation → 挖掘 → 发掘、遗迹\n【其他形式】excavate v. 挖掘；excavator n. 挖掘机；excavation site 发掘现场\n【近义词】dig, unearthing, archaeological site\n其余选项：A「形象化描述；意象」(干扰项)；B「得体的举止；有分寸的行为」(干扰项)；C「条件；环境；状况」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-083",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "commentator",
+  "stem": "commentator /ˈkɒmənteɪtə/",
   "options": {
    "A": "注解者；注释者",
    "B": "杂乱；杂乱的东西",
@@ -92091,14 +92091,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：commentator = 注解者；注释者。其余选项：B「杂乱；杂乱的东西」(干扰项)；C「（基于情感的）观点，看法，情绪」(干扰项)；D「（不同作家作品的）选集，文集」(干扰项)",
+  "explanation": "正确答案 A：commentator = 注解者；注释者 /ˈkɒmənteɪtə/\n【构词】comment（评论）+ -ator（人）→ 评论员、解说员\n【其他形式】commentary n. 评论；commentate v. 现场解说；comment n./v. 评论\n【近义词】analyst, critic, pundit\n其余选项：B「杂乱；杂乱的东西」(干扰项)；C「（基于情感的）观点，看法，情绪」(干扰项)；D「（不同作家作品的）选集，文集」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-084",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "imagery",
+  "stem": "imagery /ˈɪmɪdʒəri/",
   "options": {
    "A": "诱惑力；引诱力；吸引力",
    "B": "形象化描述；意象",
@@ -92125,14 +92125,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：imagery = 形象化描述；意象。其余选项：A「诱惑力；引诱力；吸引力」(干扰项)；C「感受器」(干扰项)；D「哀诗；挽歌」(干扰项)",
+  "explanation": "正确答案 B：imagery = 形象化描述；意象 /ˈɪmɪdʒəri/\n【构词】image（图像，拉丁语 imago）+ -ry（集合名词后缀）→ 意象、形象化描述\n【其他形式】image n. 图像；imagine v. 想象；imaginative adj. 富有想象力的\n【近义词】figurative language, symbolism, mental pictures\n其余选项：A「诱惑力；引诱力；吸引力」(干扰项)；C「感受器」(干扰项)；D「哀诗；挽歌」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-085",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "parallel",
+  "stem": "parallel /ˈpærəlel/",
   "options": {
    "A": "难忘的；值得纪念的",
    "B": "古代的；早期的",
@@ -92159,14 +92159,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：parallel = 极相似的；同时发生的。其余选项：A「难忘的；值得纪念的」(干扰项)；B「古代的；早期的」(干扰项)；D「难以控制的；任性的」(干扰项)",
+  "explanation": "正确答案 C：parallel = 极相似的；同时发生的 /ˈpærəlel/\n【构词】para-（在旁边）+ allelos（彼此，希腊语）→ 彼此并行的 → 平行的\n【其他形式】parallel n. 平行线 v. 与…相似；parallelism n. 平行、对仗；unparalleled adj. 无与伦比的\n【近义词】analogous, comparable, alongside\n其余选项：A「难忘的；值得纪念的」(干扰项)；B「古代的；早期的」(干扰项)；D「难以控制的；任性的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-086",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "allusion",
+  "stem": "allusion /əˈluːʒn/",
   "options": {
    "A": "注释；解释；评注",
    "B": "得体的举止；有分寸的行为",
@@ -92193,14 +92193,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：allusion = 典故；间接提到；暗指。其余选项：A「注释；解释；评注」(干扰项)；B「得体的举止；有分寸的行为」(干扰项)；C「（对古物的）发掘，挖掘」(干扰项)",
+  "explanation": "正确答案 D：allusion = 典故；间接提到；暗指 /əˈluːʒn/\n【构词】ad-（向）+ ludere（玩，拉丁语）→ 暗指 → 典故\n【其他形式】allude v. 暗指（allude to）；allusive adj. 引经据典的；illusion n. 幻觉（形近）\n【近义词】reference, hint, citation\n其余选项：A「注释；解释；评注」(干扰项)；B「得体的举止；有分寸的行为」(干扰项)；C「（对古物的）发掘，挖掘」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-087",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "remarkably",
+  "stem": "remarkably /rɪˈmɑːkəbli/",
   "options": {
    "A": "令人吃惊地；非凡地",
    "B": "据称；据传",
@@ -92227,14 +92227,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：remarkably = 令人吃惊地；非凡地。其余选项：B「据称；据传」(干扰项)；C「欺骗性地；误导地」(干扰项)；D「身体上」(干扰项)",
+  "explanation": "正确答案 A：remarkably = 令人吃惊地；非凡地 /rɪˈmɑːkəbli/\n【构词】re-（加强）+ mark（标记）+ -able + -ly → 值得注意地 → 显著地\n【其他形式】remark n./v. 评论；remarkable adj. 非凡的；unremarkable adj. 平凡的\n【近义词】strikingly, notably, extraordinarily\n其余选项：B「据称；据传」(干扰项)；C「欺骗性地；误导地」(干扰项)；D「身体上」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-088",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "sentiment",
+  "stem": "sentiment /ˈsentɪmənt/",
   "options": {
    "A": "坟墓；冢",
    "B": "（基于情感的）观点，看法，情绪",
@@ -92261,14 +92261,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：sentiment = （基于情感的）观点，看法，情绪。其余选项：A「坟墓；冢」(干扰项)；C「注解者；注释者」(干扰项)；D「态度；视角」(干扰项)",
+  "explanation": "正确答案 B：sentiment = （基于情感的）观点，看法，情绪 /ˈsentɪmənt/\n【构词】sentire（感觉，拉丁语）+ -ment → 情感、观点\n【其他形式】sentimental adj. 多愁善感的；sentimentality n. 感伤；sententious adj. 说教的\n【近义词】feeling, emotion, opinion\n其余选项：A「坟墓；冢」(干扰项)；C「注解者；注释者」(干扰项)；D「态度；视角」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-089",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "tomb",
+  "stem": "tomb /tuːm/",
   "options": {
    "A": "模糊性；不明确（的事物）",
    "B": "教化；启迪；陶冶",
@@ -92295,14 +92295,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：tomb = 坟墓；冢。其余选项：A「模糊性；不明确（的事物）」(干扰项)；B「教化；启迪；陶冶」(干扰项)；D「得体的举止；有分寸的行为」(干扰项)",
+  "explanation": "正确答案 C：tomb = 坟墓；冢 /tuːm/\n【构词】tumbos（坟墓，希腊语）→ 墓、坟\n【其他形式】tombstone n. 墓碑；entomb v. 埋葬；tomb 与 tombstone 同源\n【近义词】grave, crypt, burial place\n其余选项：A「模糊性；不明确（的事物）」(干扰项)；B「教化；启迪；陶冶」(干扰项)；D「得体的举止；有分寸的行为」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-090",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "manuscript",
+  "stem": "manuscript /ˈmænjuskrɪpt/",
   "options": {
    "A": "注解者；注释者",
    "B": "注释；解释；评注",
@@ -92329,14 +92329,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：manuscript = （印刷术发明以前书籍或文献的）手写本，手抄本。其余选项：A「注解者；注释者」(干扰项)；B「注释；解释；评注」(干扰项)；C「细小但重要的地方；微妙之处」(干扰项)",
+  "explanation": "正确答案 D：manuscript = （印刷术发明以前书籍或文献的）手写本，手抄本 /ˈmænjuskrɪpt/\n【构词】manus（手，拉丁语）+ scriptum（写）→ 手写的 → 手稿\n【其他形式】manual adj. 手工的（manu-）；script n. 手稿、剧本；manuscripts n. 手稿\n【近义词】handwritten text, document, draft\n其余选项：A「注解者；注释者」(干扰项)；B「注释；解释；评注」(干扰项)；C「细小但重要的地方；微妙之处」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-091",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "allure",
+  "stem": "allure /əˈljʊə/",
   "options": {
    "A": "诱惑力；引诱力；吸引力",
    "B": "礼节；程序；仪式",
@@ -92363,14 +92363,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：allure = 诱惑力；引诱力；吸引力。其余选项：B「礼节；程序；仪式」(干扰项)；C「（宗教等的）仪式，典礼」(干扰项)；D「条件；环境；状况」(干扰项)",
+  "explanation": "正确答案 A：allure = 诱惑力；引诱力；吸引力 /əˈljʊə/\n【构词】a-（向）+ leurre（诱饵，古法语 loirre）→ 引诱 → 魅力\n【其他形式】alluring adj. 迷人的；allurement n. 诱惑物；allure of 吸引力\n【近义词】charm, attraction, appeal\n其余选项：B「礼节；程序；仪式」(干扰项)；C「（宗教等的）仪式，典礼」(干扰项)；D「条件；环境；状况」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-092",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "propriety",
+  "stem": "propriety /prəˈpraɪəti/",
   "options": {
    "A": "（对古物的）发掘，挖掘",
    "B": "得体的举止；有分寸的行为",
@@ -92397,14 +92397,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：propriety = 得体的举止；有分寸的行为。其余选项：A「（对古物的）发掘，挖掘」(干扰项)；C「（艺术、文学、科学等的）研究院，学会」(干扰项)；D「慰藉；安慰」(干扰项)",
+  "explanation": "正确答案 B：propriety = 得体的举止；有分寸的行为 /prəˈpraɪəti/\n【构词】proprius（自己的，拉丁语）+ -ety → 合宜、得体\n【其他形式】proper adj. 适当的；property n. 财产、属性；proprietor n. 业主\n【近义词】decorum, correctness, etiquette\n其余选项：A「（对古物的）发掘，挖掘」(干扰项)；C「（艺术、文学、科学等的）研究院，学会」(干扰项)；D「慰藉；安慰」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-093",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "subtlety",
+  "stem": "subtlety /ˈsʌtlti/",
   "options": {
    "A": "教化；启迪；陶冶",
    "B": "礼节；程序；仪式",
@@ -92431,14 +92431,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：subtlety = 细小但重要的地方；微妙之处。其余选项：A「教化；启迪；陶冶」(干扰项)；B「礼节；程序；仪式」(干扰项)；D「坟墓；冢」(干扰项)",
+  "explanation": "正确答案 C：subtlety = 细小但重要的地方；微妙之处 /ˈsʌtlti/\n【构词】subtle（微妙的，拉丁语 subtilis '织得细的'）+ -ty → 微妙之处\n【其他形式】subtle adj. 微妙的；subtly adv. 微妙地；复数 subtleties\n【近义词】nuance, fine distinction, delicacy\n其余选项：A「教化；启迪；陶冶」(干扰项)；B「礼节；程序；仪式」(干扰项)；D「坟墓；冢」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-094",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "anonymous",
+  "stem": "anonymous /əˈnɒnɪməs/",
   "options": {
    "A": "极相似的；同时发生的",
    "B": "简单的；易懂的；坦率的",
@@ -92465,14 +92465,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：anonymous = 匿名的；不具名的。其余选项：A「极相似的；同时发生的」(干扰项)；B「简单的；易懂的；坦率的」(干扰项)；C「敷衍的；草率的」(干扰项)",
+  "explanation": "正确答案 D：anonymous = 匿名的；不具名的 /əˈnɒnɪməs/\n【构词】an-（无）+ onoma（名字，希腊语）+ -ous → 匿名的\n【其他形式】anonymity n. 匿名；anonymously adv.；antonym n. 反义词（形近）\n【近义词】unnamed, unidentified, nameless\n其余选项：A「极相似的；同时发生的」(干扰项)；B「简单的；易懂的；坦率的」(干扰项)；C「敷衍的；草率的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-095",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "diminish",
+  "stem": "diminish /dɪˈmɪnɪʃ/",
   "options": {
    "A": "减少；（使）减弱；降低",
    "B": "编写（书、列表、报告等）；编纂",
@@ -92499,14 +92499,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：diminish = 减少；（使）减弱；降低。其余选项：B「编写（书、列表、报告等）；编纂」(干扰项)；C「纪念；怀念」(干扰项)；D「（用规则条例）约束，控制，管理」(干扰项)",
+  "explanation": "正确答案 A：diminish = 减少；（使）减弱；降低 /dɪˈmɪnɪʃ/\n【构词】di-（加强）+ minuere（减小，拉丁语）→ 使变小 → 减少\n【其他形式】diminution n. 减少；diminished adj. 减少的；diminutive adj. 小的\n【近义词】decrease, reduce, lessen\n其余选项：B「编写（书、列表、报告等）；编纂」(干扰项)；C「纪念；怀念」(干扰项)；D「（用规则条例）约束，控制，管理」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-096",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "wayward",
+  "stem": "wayward /ˈweɪwəd/",
   "options": {
    "A": "简练的；言简意赅的",
    "B": "难以控制的；任性的",
@@ -92533,14 +92533,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：wayward = 难以控制的；任性的。其余选项：A「简练的；言简意赅的」(干扰项)；C「极相似的；同时发生的」(干扰项)；D「古代的；早期的」(干扰项)",
+  "explanation": "正确答案 B：wayward = 难以控制的；任性的 /ˈweɪwəd/\n【构词】way（路）+ -ward（向…的）→ 偏离正路的 → 任性的\n【其他形式】waywardly adv.；waywardness n.；wayward child 任性的孩子\n【近义词】willful, unruly, capricious\n其余选项：A「简练的；言简意赅的」(干扰项)；C「极相似的；同时发生的」(干扰项)；D「古代的；早期的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u2-097",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "flexibly",
+  "stem": "flexibly /ˈfleksəbli/",
   "options": {
    "A": "因此；由此",
    "B": "据称；据传",
@@ -92567,7 +92567,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：flexibly = 能适应新情况地；灵活地；以可变通的方式。其余选项：A「因此；由此」(干扰项)；B「据称；据传」(干扰项)；D「欺骗性地；误导地」(干扰项)",
+  "explanation": "正确答案 C：flexibly = 能适应新情况地；灵活地；以可变通的方式 /ˈfleksəbli/\n【构词】flex（弯曲，拉丁语 flectere）+ -ible + -ly → 灵活地\n【其他形式】flexible adj. 灵活的；flexibility n. 灵活性；inflexible adj. 死板的\n【近义词】adaptably, elastically, resourcefully\n其余选项：A「因此；由此」(干扰项)；B「据称；据传」(干扰项)；D「欺骗性地；误导地」(干扰项)",
   "version": 2
  },
  {
@@ -92601,7 +92601,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：date back (to) = 追溯。其余选项：A「由此可推；再则」(干扰项)；B「按表面意思」(干扰项)；C「与生俱来；不可改变」(干扰项)",
+  "explanation": "正确答案 D：date back (to) = 追溯\n【构成】date（日期，拉丁语 data '给定'）+ back（回溯）→ 追溯到\n【用法】同义：date from；dating back to the 1980s 追溯到 20 世纪 80 年代\n【近义表达】originate in, go back to, trace back to\n其余选项：A「由此可推；再则」(干扰项)；B「按表面意思」(干扰项)；C「与生俱来；不可改变」(干扰项)",
   "version": 2
  },
  {
@@ -92635,14 +92635,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：at face value = 按表面意思。其余选项：B「（对…）保持警觉的」(干扰项)；C「由此可推；再则」(干扰项)；D「追溯」(干扰项)",
+  "explanation": "正确答案 A：at face value = 按表面意思\n【构成】face value（票面价值）→ 按字面、表面价值 → 表面看来\n【用法】take sth. at face value 照字面接受；face value n. 票面价值\n【近义表达】superficially, literally, on the surface\n其余选项：B「（对…）保持警觉的」(干扰项)；C「由此可推；再则」(干扰项)；D「追溯」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-100",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "pandemic",
+  "stem": "pandemic /pænˈdemɪk/",
   "options": {
    "A": "（全国或全球性）流行病，大流行病",
    "B": "壮观的场面",
@@ -92669,14 +92669,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：pandemic = （全国或全球性）流行病，大流行病。其余选项：B「壮观的场面」(干扰项)；C「空想家」(干扰项)；D「山脊；山脉」(干扰项)",
+  "explanation": "正确答案 A：pandemic = （全国或全球性）流行病，大流行病 /pænˈdemɪk/\n【构词】pan-（全，希腊语）+ demos（人民）+ -ic → 波及全体的 → 大流行病\n【其他形式】epidemic n. 流行病（局部）；pandemic adj. 大流行的 n. 大流行病；endemic adj. 地方性的\n【近义词】global epidemic, widespread disease\n其余选项：B「壮观的场面」(干扰项)；C「空想家」(干扰项)；D「山脊；山脉」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-101",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "noteworthy",
+  "stem": "noteworthy /ˈnəʊtˌwɜːði/",
   "options": {
    "A": "遥远的",
    "B": "值得注意的；显著的；重要的",
@@ -92703,14 +92703,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：noteworthy = 值得注意的；显著的；重要的。其余选项：A「遥远的」(干扰项)；C「热带的；来自热带的；产于热带的」(干扰项)；D「松树的」(干扰项)",
+  "explanation": "正确答案 B：noteworthy = 值得注意的；显著的；重要的 /ˈnəʊtˌwɜːði/\n【构词】note（注意）+ worthy（值得的）→ 值得注意的\n【其他形式】note n. 笔记 v. 注意；notably adv. 显著地；noteworthiness n.\n【近义词】notable, remarkable, significant\n其余选项：A「遥远的」(干扰项)；C「热带的；来自热带的；产于热带的」(干扰项)；D「松树的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-102",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "coral",
+  "stem": "coral /ˈkɒrəl/",
   "options": {
    "A": "刺绣；刺绣图案；刺绣品",
    "B": "洞察力；眼光",
@@ -92737,14 +92737,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：coral = 珊瑚。其余选项：A「刺绣；刺绣图案；刺绣品」(干扰项)；B「洞察力；眼光」(干扰项)；D「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)",
+  "explanation": "正确答案 C：coral = 珊瑚 /ˈkɒrəl/\n【构词】korallion（珊瑚，希腊语）→ 珊瑚\n【其他形式】coral reef 珊瑚礁；coralline adj. 珊瑚的；coral-colored adj. 珊瑚色的\n【近义词】reef, red-pink polyp\n其余选项：A「刺绣；刺绣图案；刺绣品」(干扰项)；B「洞察力；眼光」(干扰项)；D「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-103",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "reef",
+  "stem": "reef /riːf/",
   "options": {
    "A": "游牧部落的人",
    "B": "行为举止不拘泥成规者；放荡不羁的艺术家",
@@ -92771,14 +92771,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：reef = 礁；礁脉。其余选项：A「游牧部落的人」(干扰项)；B「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)；C「意识形态；思想体系」(干扰项)",
+  "explanation": "正确答案 D：reef = 礁；礁脉 /riːf/\n【构词】古诺尔斯语 rif（礁）→ 暗礁、珊瑚礁\n【其他形式】reef n. 礁石；coral reef 珊瑚礁；reefy adj. 多暗礁的\n【近义词】shoal, coral bank, bar\n其余选项：A「游牧部落的人」(干扰项)；B「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)；C「意识形态；思想体系」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-104",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "convention",
+  "stem": "convention /kənˈvenʃn/",
   "options": {
    "A": "（国家或首脑间的）公约，协定，协议",
    "B": "壮观的场面",
@@ -92805,14 +92805,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：convention = （国家或首脑间的）公约，协定，协议。其余选项：B「壮观的场面」(干扰项)；C「马鞍」(干扰项)；D「珊瑚」(干扰项)",
+  "explanation": "正确答案 A：convention = （国家或首脑间的）公约，协定，协议 /kənˈvenʃn/\n【构词】con-（一起）+ venire（来，拉丁语）+ -tion → 聚到一起商定 → 惯例、大会\n【其他形式】convene v. 召集；conventional adj. 传统的、常规的；unconventional adj. 非传统的\n【近义词】custom, norm, conference\n其余选项：B「壮观的场面」(干扰项)；C「马鞍」(干扰项)；D「珊瑚」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-105",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "mound",
+  "stem": "mound /maʊnd/",
   "options": {
    "A": "珊瑚",
    "B": "小山冈",
@@ -92839,14 +92839,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：mound = 小山冈。其余选项：A「珊瑚」(干扰项)；C「洞察力；眼光」(干扰项)；D「（全国或全球性）流行病，大流行病」(干扰项)",
+  "explanation": "正确答案 B：mound = 小山冈 /maʊnd/\n【构词】中古英语 mound（护堤）→ 土堆、小丘\n【其他形式】mound n. 土墩、一堆 v. 堆起；mounded adj. 堆成小丘的\n【近义词】hill, heap, knoll\n其余选项：A「珊瑚」(干扰项)；C「洞察力；眼光」(干扰项)；D「（全国或全球性）流行病，大流行病」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-106",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "delta",
+  "stem": "delta /ˈdeltə/",
   "options": {
    "A": "（全国或全球性）流行病，大流行病",
    "B": "土匪",
@@ -92873,14 +92873,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：delta = 三角洲。其余选项：A「（全国或全球性）流行病，大流行病」(干扰项)；B「土匪」(干扰项)；D「主体；大部分」(干扰项)",
+  "explanation": "正确答案 C：delta = 三角洲 /ˈdeltə/\n【构词】delta（希腊字母 Δ，三角形）→ 三角洲\n【其他形式】delta wing 三角翼；deltaic adj. 三角洲的；the Nile Delta 尼罗河三角洲\n【近义词】river mouth, alluvial plain\n其余选项：A「（全国或全球性）流行病，大流行病」(干扰项)；B「土匪」(干扰项)；D「主体；大部分」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-107",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "virtually",
+  "stem": "virtually /ˈvɜːtʃuəli/",
   "options": {
    "A": "因此；由此",
    "B": "符合语言习惯地；使用惯用语句地；惯用地",
@@ -92907,14 +92907,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：virtually = 模拟地；虚拟地。其余选项：A「因此；由此」(干扰项)；B「符合语言习惯地；使用惯用语句地；惯用地」(干扰项)；C「身体上」(干扰项)",
+  "explanation": "正确答案 D：virtually = 模拟地；虚拟地 /ˈvɜːtʃuəli/\n【构词】virtus（力量、美德，拉丁语）+ -ual + -ly → 实质上、几乎\n【其他形式】virtual adj. 虚拟的、实质上的；virtue n. 美德；virtuality n. 虚拟性\n【近义词】practically, almost, nearly\n其余选项：A「因此；由此」(干扰项)；B「符合语言习惯地；使用惯用语句地；惯用地」(干扰项)；C「身体上」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-108",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "nominate",
+  "stem": "nominate /ˈnɒmɪneɪt/",
   "options": {
    "A": "提名；推荐",
    "B": "承担；从事；负责",
@@ -92941,14 +92941,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：nominate = 提名；推荐。其余选项：B「承担；从事；负责」(干扰项)；C「交叉往返」(干扰项)；D「（吃力地）攀登，攀爬」(干扰项)",
+  "explanation": "正确答案 A：nominate = 提名；推荐 /ˈnɒmɪneɪt/\n【构词】nomen（名字，拉丁语）+ -ate → 提名、任命\n【其他形式】nomination n. 提名；nominee n. 被提名者；nominative adj. 主格的\n【近义词】propose, designate, name\n其余选项：B「承担；从事；负责」(干扰项)；C「交叉往返」(干扰项)；D「（吃力地）攀登，攀爬」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-109",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "criterion",
+  "stem": "criterion /kraɪˈtɪəriən/",
   "options": {
    "A": "（靠垫、窗帘、衣服等的）流苏，穗，缨",
    "B": "（判断的）标准",
@@ -92975,14 +92975,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：criterion = （判断的）标准。其余选项：A「（靠垫、窗帘、衣服等的）流苏，穗，缨」(干扰项)；C「礁；礁脉」(干扰项)；D「壮观的场面」(干扰项)",
+  "explanation": "正确答案 B：criterion = （判断的）标准 /kraɪˈtɪəriən/\n【构词】kriterion（判断标准，希腊语 krinein '判断'）+ -on → 标准\n【其他形式】复数 criteria（单数 criterion，勿混用）；critical adj. 批判的；critic n. 批评家\n【近义词】standard, benchmark, yardstick\n其余选项：A「（靠垫、窗帘、衣服等的）流苏，穗，缨」(干扰项)；C「礁；礁脉」(干扰项)；D「壮观的场面」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-110",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "submission",
+  "stem": "submission /səbˈmɪʃn/",
   "options": {
    "A": "群众；民众",
    "B": "（判断的）标准",
@@ -93009,14 +93009,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：submission = 提交（物）。其余选项：A「群众；民众」(干扰项)；B「（判断的）标准」(干扰项)；D「热门地方」(干扰项)",
+  "explanation": "正确答案 C：submission = 提交（物） /səbˈmɪʃn/\n【构词】sub-（下）+ mittere（送，拉丁语）+ -sion → 呈递 → 提交、服从\n【其他形式】submit v. 提交、屈服；submissive adj. 顺从的；submission n. 提交\n【近义词】presentation, surrender, compliance\n其余选项：A「群众；民众」(干扰项)；B「（判断的）标准」(干扰项)；D「热门地方」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-111",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "preempt",
+  "stem": "preempt /priˈempt/",
   "options": {
    "A": "催促；督促；鼓动",
    "B": "徜徉；闲逛；漫步",
@@ -93043,14 +93043,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：preempt = 预先制止。其余选项：A「催促；督促；鼓动」(干扰项)；B「徜徉；闲逛；漫步」(干扰项)；C「喘气」(干扰项)",
+  "explanation": "正确答案 D：preempt = 预先制止 /priˈempt/\n【构词】pre-（预先）+ emere（购买，拉丁语）+ -pt → 先买 → 先发制人\n【其他形式】preemption n. 优先购买、先发制人；preemptive adj. 先发制人的；preemptively adv.\n【近义词】forestall, take over, anticipate\n其余选项：A「催促；督促；鼓动」(干扰项)；B「徜徉；闲逛；漫步」(干扰项)；C「喘气」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-112",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "annual",
+  "stem": "annual /ˈænjuəl/",
   "options": {
    "A": "年度的；每年的；一年一次的",
    "B": "值得注意的；显著的；重要的",
@@ -93077,14 +93077,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：annual = 年度的；每年的；一年一次的。其余选项：B「值得注意的；显著的；重要的」(干扰项)；C「热带的；来自热带的；产于热带的」(干扰项)；D「（绘画、写作等手法）非写实的」(干扰项)",
+  "explanation": "正确答案 A：annual = 年度的；每年的；一年一次的 /ˈænjuəl/\n【构词】annus（年，拉丁语）+ -ual → 每年的\n【其他形式】annually adv. 每年；anniversary n. 周年纪念；annuity n. 年金\n【近义词】yearly, per annum\n其余选项：B「值得注意的；显著的；重要的」(干扰项)；C「热带的；来自热带的；产于热带的」(干扰项)；D「（绘画、写作等手法）非写实的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-113",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "monitor",
+  "stem": "monitor /ˈmɒnɪtə/",
   "options": {
    "A": "喘气",
    "B": "监视；检查；跟踪调查",
@@ -93111,14 +93111,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：monitor = 监视；检查；跟踪调查。其余选项：A「喘气」(干扰项)；C「横越；穿过」(干扰项)；D「催促；督促；鼓动」(干扰项)",
+  "explanation": "正确答案 B：monitor = 监视；检查；跟踪调查 /ˈmɒnɪtə/\n【构词】monere（提醒，拉丁语）+ -itor（人/物）→ 提醒者 → 监视、显示器\n【其他形式】monitor n. 显示器、班长 v. 监控；monitoring n. 监测；monitored adj. 受监控的\n【近义词】observe, watch, track\n其余选项：A「喘气」(干扰项)；C「横越；穿过」(干扰项)；D「催促；督促；鼓动」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-114",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "prestige",
+  "stem": "prestige /preˈstiːʒ/",
   "options": {
    "A": "礁；礁脉",
    "B": "超新星",
@@ -93145,14 +93145,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：prestige = 威信；声望；威望。其余选项：A「礁；礁脉」(干扰项)；B「超新星」(干扰项)；D「偷猎；偷捕」(干扰项)",
+  "explanation": "正确答案 C：prestige = 威信；声望；威望 /preˈstiːʒ/\n【构词】praestigium（幻术、魅力，拉丁语）+ -e → 声望、威望\n【其他形式】prestigious adj. 有声望的；prestige n. 声望；prestigiously adv.\n【近义词】reputation, status, standing\n其余选项：A「礁；礁脉」(干扰项)；B「超新星」(干扰项)；D「偷猎；偷捕」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-115",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "tropical",
+  "stem": "tropical /ˈtrɒpɪkl/",
   "options": {
    "A": "（绘画、写作等手法）非写实的",
    "B": "持续存在的；仍在进行的；不断发展的",
@@ -93179,14 +93179,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：tropical = 热带的；来自热带的；产于热带的。其余选项：A「（绘画、写作等手法）非写实的」(干扰项)；B「持续存在的；仍在进行的；不断发展的」(干扰项)；C「强劲有活力的」(干扰项)",
+  "explanation": "正确答案 D：tropical = 热带的；来自热带的；产于热带的 /ˈtrɒpɪkl/\n【构词】tropicus（回归线，希腊语 trope '转向'）+ -al → 热带的\n【其他形式】tropics n. 热带地区；tropic n. 回归线；subtropical adj. 亚热带的\n【近义词】hot, equatorial, torrid\n其余选项：A「（绘画、写作等手法）非写实的」(干扰项)；B「持续存在的；仍在进行的；不断发展的」(干扰项)；C「强劲有活力的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-116",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "ongoing",
+  "stem": "ongoing /ˈɒnˌɡəʊɪŋ/",
   "options": {
    "A": "持续存在的；仍在进行的；不断发展的",
    "B": "遥远的",
@@ -93213,14 +93213,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：ongoing = 持续存在的；仍在进行的；不断发展的。其余选项：B「遥远的」(干扰项)；C「值得注意的；显著的；重要的」(干扰项)；D「强劲有活力的」(干扰项)",
+  "explanation": "正确答案 A：ongoing = 持续存在的；仍在进行的；不断发展的 /ˈɒnˌɡəʊɪŋ/\n【构词】on（继续）+ going（进行）→ 进行中的、持续的\n【其他形式】ongoing adj. 持续的；go on 继续；ongoing debate 持续的争论\n【近义词】continuing, current, in progress\n其余选项：B「遥远的」(干扰项)；C「值得注意的；显著的；重要的」(干扰项)；D「强劲有活力的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-117",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "poaching",
+  "stem": "poaching /ˈpəʊtʃɪŋ/",
   "options": {
    "A": "礁；礁脉",
    "B": "偷猎；偷捕",
@@ -93247,14 +93247,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：poaching = 偷猎；偷捕。其余选项：A「礁；礁脉」(干扰项)；C「游牧部落的人」(干扰项)；D「背包客」(干扰项)",
+  "explanation": "正确答案 B：poaching = 偷猎；偷捕 /ˈpəʊtʃɪŋ/\n【构词】poach（侵入他人领地，古法语 pochier '口袋装'）+ -ing → 偷猎、盗捕\n【其他形式】poach v. 偷猎、盗用；poacher n. 偷猎者；poached adj. 偷猎的、水煮的\n【近义词】illegal hunting, encroachment, stealing\n其余选项：A「礁；礁脉」(干扰项)；C「游牧部落的人」(干扰项)；D「背包客」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-118",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "exploitation",
+  "stem": "exploitation /ˌeksplɔɪˈteɪʃn/",
   "options": {
    "A": "（判断的）标准",
    "B": "空想家",
@@ -93281,14 +93281,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：exploitation = 开发；利用；开采。其余选项：A「（判断的）标准」(干扰项)；B「空想家」(干扰项)；D「书法；书法字」(干扰项)",
+  "explanation": "正确答案 C：exploitation = 开发；利用；开采 /ˌeksplɔɪˈteɪʃn/\n【构词】ex-（出）+ plicare（折叠，拉丁语）+ -ation → 展开利用 → 开发、剥削\n【其他形式】exploit v. 利用、剥削；exploitable adj. 可开发的；exploitative adj. 剥削性的\n【近义词】utilization, development, abuse\n其余选项：A「（判断的）标准」(干扰项)；B「空想家」(干扰项)；D「书法；书法字」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-119",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "depict",
+  "stem": "depict /dɪˈpɪkt/",
   "options": {
    "A": "承担；从事；负责",
    "B": "催促；督促；鼓动",
@@ -93315,14 +93315,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：depict = 刻画；描述；描写。其余选项：A「承担；从事；负责」(干扰项)；B「催促；督促；鼓动」(干扰项)；C「悬；挂；吊」(干扰项)",
+  "explanation": "正确答案 D：depict = 刻画；描述；描写 /dɪˈpɪkt/\n【构词】de-（向下）+ pingere（画，拉丁语）+ -t → 画下来 → 描绘\n【其他形式】depiction n. 描绘；depictive adj. 描绘的；pictorial adj. 图画的（同根）\n【近义词】portray, represent, illustrate\n其余选项：A「承担；从事；负责」(干扰项)；B「催促；督促；鼓动」(干扰项)；C「悬；挂；吊」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-120",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "crag",
+  "stem": "crag /kræɡ/",
   "options": {
    "A": "悬崖；峭壁；绝壁",
    "B": "迷宫",
@@ -93349,14 +93349,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：crag = 悬崖；峭壁；绝壁。其余选项：B「迷宫」(干扰项)；C「与别人合不来的人；行为（或思想）怪异的人」(干扰项)；D「守护神」(干扰项)",
+  "explanation": "正确答案 A：crag = 悬崖；峭壁；绝壁 /kræɡ/\n【构词】古凯尔特语 creic（岩石）→ 峭壁、悬崖\n【其他形式】craggy adj. 多峭壁的、粗犷的；crags n. 峭壁；cragged adj. 崎岖的\n【近义词】cliff, precipice, bluff\n其余选项：B「迷宫」(干扰项)；C「与别人合不来的人；行为（或思想）怪异的人」(干扰项)；D「守护神」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-121",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "southerly",
+  "stem": "southerly /ˈsʌðəli/",
   "options": {
    "A": "持续存在的；仍在进行的；不断发展的",
    "B": "南方的；向南的；南部的",
@@ -93383,14 +93383,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：southerly = 南方的；向南的；南部的。其余选项：A「持续存在的；仍在进行的；不断发展的」(干扰项)；C「植物学的」(干扰项)；D「强劲有活力的」(干扰项)",
+  "explanation": "正确答案 B：southerly = 南方的；向南的；南部的 /ˈsʌðəli/\n【构词】south（南）+ -erly（方向的）→ 向南的、南来的\n【其他形式】southern adj. 南方的；southward adv. 向南；southerly wind 南风\n【近义词】southward, from the south\n其余选项：A「持续存在的；仍在进行的；不断发展的」(干扰项)；C「植物学的」(干扰项)；D「强劲有活力的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-122",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "maze",
+  "stem": "maze /meɪz/",
   "options": {
    "A": "（全国或全球性）流行病，大流行病",
    "B": "博学家；博学大师",
@@ -93417,14 +93417,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：maze = 迷宫。其余选项：A「（全国或全球性）流行病，大流行病」(干扰项)；B「博学家；博学大师」(干扰项)；D「植物学」(干扰项)",
+  "explanation": "正确答案 C：maze = 迷宫 /meɪz/\n【构词】中古英语 mase（使困惑）→ 迷宫 → 错综复杂\n【其他形式】maze n. 迷宫；mazy adj. 迷宫般的、错综的；amaze v. 使惊奇（同源）\n【近义词】labyrinth, network, tangle\n其余选项：A「（全国或全球性）流行病，大流行病」(干扰项)；B「博学家；博学大师」(干扰项)；D「植物学」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-123",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "cobbled",
+  "stem": "cobbled /ˈkɒbld/",
   "options": {
    "A": "年度的；每年的；一年一次的",
    "B": "根本的；潜在的；隐含的",
@@ -93451,14 +93451,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：cobbled = （空地、车行道）用小圆石铺成的。其余选项：A「年度的；每年的；一年一次的」(干扰项)；B「根本的；潜在的；隐含的」(干扰项)；C「（绘画、写作等手法）非写实的」(干扰项)",
+  "explanation": "正确答案 D：cobbled = （空地、车行道）用小圆石铺成的 /ˈkɒbld/\n【构词】cobble（鹅卵石，中古英语 cob '圆石'）+ -ed → 铺鹅卵石的\n【其他形式】cobble n. 鹅卵石 v. 铺石、草率拼凑；cobblestone n. 鹅卵石\n【近义词】paved, stone-paved, uneven\n其余选项：A「年度的；每年的；一年一次的」(干扰项)；B「根本的；潜在的；隐含的」(干扰项)；C「（绘画、写作等手法）非写实的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-124",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "blaze",
+  "stem": "blaze /bleɪz/",
   "options": {
    "A": "开辟（道路）；开创（先河）",
    "B": "悬；挂；吊",
@@ -93485,14 +93485,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：blaze = 开辟（道路）；开创（先河）。其余选项：B「悬；挂；吊」(干扰项)；C「提名；推荐」(干扰项)；D「交叉往返」(干扰项)",
+  "explanation": "正确答案 A：blaze = 开辟（道路）；开创（先河） /bleɪz/\n【构词】古英语 blæse（火焰、火把）→ 燃烧 → 熊熊燃烧、闪耀\n【其他形式】blazing adj. 炽热的、耀眼的；blaze a trail 开辟道路；ablaze adj. 着火的\n【近义词】burn, flare, flame\n其余选项：B「悬；挂；吊」(干扰项)；C「提名；推荐」(干扰项)；D「交叉往返」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-125",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "zigzag",
+  "stem": "zigzag /ˈzɪɡzæɡ/",
   "options": {
    "A": "行为举止不拘泥成规者；放荡不羁的艺术家",
    "B": "锯齿形线条（或形状）；之字形",
@@ -93519,14 +93519,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：zigzag = 锯齿形线条（或形状）；之字形。其余选项：A「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)；C「（国家或首脑间的）公约，协定，协议」(干扰项)；D「（有孔的）珠子」(干扰项)",
+  "explanation": "正确答案 B：zigzag = 锯齿形线条（或形状）；之字形 /ˈzɪɡzæɡ/\n【构词】zig（急转，法语）+ zag（急转，拟声）→ 之字形\n【其他形式】zigzag v. 曲折行进 adj. 之字形的 n. 之字形；zigzagged 过去式\n【近义词】crisscross, winding, meander\n其余选项：A「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)；C「（国家或首脑间的）公约，协定，协议」(干扰项)；D「（有孔的）珠子」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-126",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "sturdy",
+  "stem": "sturdy /ˈstɜːdi/",
   "options": {
    "A": "越来越快的",
    "B": "（工艺）精制的，改进的",
@@ -93553,14 +93553,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：sturdy = （人、动物或身体）强壮的，健壮的。其余选项：A「越来越快的」(干扰项)；B「（工艺）精制的，改进的」(干扰项)；D「值得注意的；显著的；重要的」(干扰项)",
+  "explanation": "正确答案 C：sturdy = （人、动物或身体）强壮的，健壮的 /ˈstɜːdi/\n【构词】古法语 estordi（鲁莽的、强壮的）+ -y → 结实的、坚固的\n【其他形式】sturdily adv.；sturdiness n.；比较级 sturdier；sturdy build 结实的体格\n【近义词】robust, solid, durable\n其余选项：A「越来越快的」(干扰项)；B「（工艺）精制的，改进的」(干扰项)；D「值得注意的；显著的；重要的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-127",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "pony",
+  "stem": "pony /ˈpəʊni/",
   "options": {
    "A": "金字塔形的物体（或一堆东西）",
    "B": "（有孔的）珠子",
@@ -93587,14 +93587,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：pony = 小型马；矮马。其余选项：A「金字塔形的物体（或一堆东西）」(干扰项)；B「（有孔的）珠子」(干扰项)；C「热门地方」(干扰项)",
+  "explanation": "正确答案 D：pony = 小型马；矮马 /ˈpəʊni/\n【构词】中古法语 poulenet（小马驹）+ -y → 小马\n【其他形式】pony n. 小马；ponytail n. 马尾辫；pony up 付钱（口语）\n【近义词】foal, small horse, mustang\n其余选项：A「金字塔形的物体（或一堆东西）」(干扰项)；B「（有孔的）珠子」(干扰项)；C「热门地方」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-128",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "mule",
+  "stem": "mule /mjuːl/",
   "options": {
    "A": "骡子",
    "B": "马鞍",
@@ -93621,14 +93621,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：mule = 骡子。其余选项：B「马鞍」(干扰项)；C「金字塔形的物体（或一堆东西）」(干扰项)；D「珊瑚」(干扰项)",
+  "explanation": "正确答案 A：mule = 骡子 /mjuːl/\n【构词】mulus（骡，拉丁语）→ 骡 → 顽固的人；拖鞋（另一词源）\n【其他形式】mule n. 骡；mule-headed adj. 倔强的；mulish adj. 固执的\n【近义词】hinny, stubborn person, diehard\n其余选项：B「马鞍」(干扰项)；C「金字塔形的物体（或一堆东西）」(干扰项)；D「珊瑚」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-129",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "yak",
+  "stem": "yak /jæk/",
   "options": {
    "A": "守护神",
    "B": "牦牛",
@@ -93655,14 +93655,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：yak = 牦牛。其余选项：A「守护神」(干扰项)；C「洞察力；眼光」(干扰项)；D「土匪」(干扰项)",
+  "explanation": "正确答案 B：yak = 牦牛 /jæk/\n【构词】藏语 gyag（牦牛）→ 牦牛\n【其他形式】yak n. 牦牛（复数 yaks）；yak v. 喋喋不休（另一词源）；yak wool 牦牛毛\n【近义词】bovine, long-haired ox\n其余选项：A「守护神」(干扰项)；C「洞察力；眼光」(干扰项)；D「土匪」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-130",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "far-flung",
+  "stem": "far-flung /ˌfɑːˈflʌŋ/",
   "options": {
    "A": "表意的；表意字构成的",
    "B": "值得注意的；显著的；重要的",
@@ -93689,14 +93689,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：far-flung = 遥远的。其余选项：A「表意的；表意字构成的」(干扰项)；B「值得注意的；显著的；重要的」(干扰项)；D「持续存在的；仍在进行的；不断发展的」(干扰项)",
+  "explanation": "正确答案 C：far-flung = 遥远的 /ˌfɑːˈflʌŋ/\n【构词】far（远）+ flung（被抛，fling 的过去分词）→ 抛得很远的 → 辽阔的、边远的\n【其他形式】far-flung corners 天涯海角；fling v. 扔；faraway adj. 遥远的\n【近义词】remote, widespread, distant\n其余选项：A「表意的；表意字构成的」(干扰项)；B「值得注意的；显著的；重要的」(干扰项)；D「持续存在的；仍在进行的；不断发展的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-131",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "scale",
+  "stem": "scale /skeɪl/",
   "options": {
    "A": "喘气",
    "B": "徜徉；闲逛；漫步",
@@ -93723,14 +93723,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：scale = 攀登；到达…顶点。其余选项：A「喘气」(干扰项)；B「徜徉；闲逛；漫步」(干扰项)；C「大量生产；大批涌现」(干扰项)",
+  "explanation": "正确答案 D：scale = 攀登；到达…顶点 /skeɪl/\n【构词】scala（梯子，拉丁语）→ 梯级 → 规模、刻度；鳞片（另一同源）\n【其他形式】scales n. 天平、鳞片；scale up/down 按比例放大/缩小；scaly adj. 有鳞的\n【近义词】scope, magnitude, extent\n其余选项：A「喘气」(干扰项)；B「徜徉；闲逛；漫步」(干扰项)；C「大量生产；大批涌现」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-132",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "tassel",
+  "stem": "tassel /ˈtæsl/",
   "options": {
    "A": "（靠垫、窗帘、衣服等的）流苏，穗，缨",
    "B": "小型马；矮马",
@@ -93757,14 +93757,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：tassel = （靠垫、窗帘、衣服等的）流苏，穗，缨。其余选项：B「小型马；矮马」(干扰项)；C「守护神」(干扰项)；D「珊瑚」(干扰项)",
+  "explanation": "正确答案 A：tassel = （靠垫、窗帘、衣服等的）流苏，穗，缨 /ˈtæsl/\n【构词】tassel（流苏，古法语）→ 流苏、穗\n【其他形式】tassel n. 流苏 v. 饰以流苏；tasselled adj. 有流苏的；tassels n. 流苏\n【近义词】fringe, tuft, pendant\n其余选项：B「小型马；矮马」(干扰项)；C「守护神」(干扰项)；D「珊瑚」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-133",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "bandit",
+  "stem": "bandit /ˈbændɪt/",
   "options": {
    "A": "博学家；博学大师",
    "B": "土匪",
@@ -93791,14 +93791,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：bandit = 土匪。其余选项：A「博学家；博学大师」(干扰项)；C「（国家或首脑间的）公约，协定，协议」(干扰项)；D「主体；大部分」(干扰项)",
+  "explanation": "正确答案 B：bandit = 土匪 /ˈbændɪt/\n【构词】bandire（放逐，意大利语）→ 被放逐者 → 土匪\n【其他形式】banditry n. 土匪行径；复数 bandits / banditti；armed bandit 武装匪徒\n【近义词】robber, outlaw, brigand\n其余选项：A「博学家；博学大师」(干扰项)；C「（国家或首脑间的）公约，协定，协议」(干扰项)；D「主体；大部分」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-134",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "musket",
+  "stem": "musket /ˈmʌskɪt/",
   "options": {
    "A": "（有柄有嘴的）壶，罐",
    "B": "礁；礁脉",
@@ -93825,14 +93825,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：musket = 滑膛枪；火枪。其余选项：A「（有柄有嘴的）壶，罐」(干扰项)；B「礁；礁脉」(干扰项)；D「壮观的场面」(干扰项)",
+  "explanation": "正确答案 C：musket = 滑膛枪；火枪 /ˈmʌskɪt/\n【构词】moschetto（小麻雀、弩，意大利语）→ 火枪\n【其他形式】musketeer n. 火枪手；musket n. 滑膛枪；musket ball 枪弹\n【近义词】firelock, early rifle, long gun\n其余选项：A「（有柄有嘴的）壶，罐」(干扰项)；B「礁；礁脉」(干扰项)；D「壮观的场面」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-135",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "supernova",
+  "stem": "supernova /ˌsuːpəˈnəʊvə/",
   "options": {
    "A": "迷宫",
    "B": "热门地方",
@@ -93859,14 +93859,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：supernova = 超新星。其余选项：A「迷宫」(干扰项)；B「热门地方」(干扰项)；C「书法；书法字」(干扰项)",
+  "explanation": "正确答案 D：supernova = 超新星 /ˌsuːpəˈnəʊvə/\n【构词】super-（超越）+ nova（新星，拉丁语 novus '新'）→ 超新星\n【其他形式】nova n. 新星（复数 novae/nova）；supernovae 复数；supernova remnant 超新星遗迹\n【近义词】stellar explosion, exploding star\n其余选项：A「迷宫」(干扰项)；B「热门地方」(干扰项)；C「书法；书法字」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-136",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "nomad",
+  "stem": "nomad /ˈnəʊmæd/",
   "options": {
    "A": "游牧部落的人",
    "B": "热门地方",
@@ -93893,14 +93893,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：nomad = 游牧部落的人。其余选项：B「热门地方」(干扰项)；C「（判断的）标准」(干扰项)；D「（有柄有嘴的）壶，罐」(干扰项)",
+  "explanation": "正确答案 A：nomad = 游牧部落的人 /ˈnəʊmæd/\n【构词】nomas（游牧者，希腊语 nemein '放牧'）+ -ad → 游牧民\n【其他形式】nomadic adj. 游牧的；nomadism n. 游牧生活；nomadically adv.\n【近义词】wanderer, migrant, pastoralist\n其余选项：B「热门地方」(干扰项)；C「（判断的）标准」(干扰项)；D「（有柄有嘴的）壶，罐」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-137",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "bohemian",
+  "stem": "bohemian /bəʊˈhiːmiən/",
   "options": {
    "A": "壮观的场面",
    "B": "行为举止不拘泥成规者；放荡不羁的艺术家",
@@ -93927,14 +93927,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：bohemian = 行为举止不拘泥成规者；放荡不羁的艺术家。其余选项：A「壮观的场面」(干扰项)；C「植物学」(干扰项)；D「（有柄有嘴的）壶，罐」(干扰项)",
+  "explanation": "正确答案 B：bohemian = 行为举止不拘泥成规者；放荡不羁的艺术家 /bəʊˈhiːmiən/\n【构词】Bohemia（波希米亚，今捷克地区）→ 波希米亚人 → 放荡不羁的艺术家\n【其他形式】bohemian n. 放荡不羁者 adj. 波希米亚的；bohemianism n. 放荡不羁\n【近义词】unconventional, artistic, free-spirited\n其余选项：A「壮观的场面」(干扰项)；C「植物学」(干扰项)；D「（有柄有嘴的）壶，罐」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-138",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "misfit",
+  "stem": "misfit /ˈmɪsˌfɪt/",
   "options": {
    "A": "悬崖；峭壁；绝壁",
    "B": "（有孔的）珠子",
@@ -93961,14 +93961,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：misfit = 与别人合不来的人；行为（或思想）怪异的人。其余选项：A「悬崖；峭壁；绝壁」(干扰项)；B「（有孔的）珠子」(干扰项)；D「主体；大部分」(干扰项)",
+  "explanation": "正确答案 C：misfit = 与别人合不来的人；行为（或思想）怪异的人 /ˈmɪsˌfɪt/\n【构词】mis-（错误）+ fit（适合）→ 不合身之物 → 不适应环境的人\n【其他形式】misfit n. 格格不入者；fit v. 适合；misfitting adj. 不合适的\n【近义词】nonconformist, outsider, oddball\n其余选项：A「悬崖；峭壁；绝壁」(干扰项)；B「（有孔的）珠子」(干扰项)；D「主体；大部分」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-139",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "roam",
+  "stem": "roam /rəʊm/",
   "options": {
    "A": "承担；从事；负责",
    "B": "大量生产；大批涌现",
@@ -93995,14 +93995,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：roam = 徜徉；闲逛；漫步。其余选项：A「承担；从事；负责」(干扰项)；B「大量生产；大批涌现」(干扰项)；C「分发；分配」(干扰项)",
+  "explanation": "正确答案 D：roam = 徜徉；闲逛；漫步 /rəʊm/\n【构词】中古英语 romen（漫游）→ 漫游、闲逛\n【其他形式】roam v. 漫游；roamer n. 漫游者；roaming n. 漫游（手机）；roam around 四处闲逛\n【近义词】wander, ramble, range\n其余选项：A「承担；从事；负责」(干扰项)；B「大量生产；大批涌现」(干扰项)；C「分发；分配」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-140",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "crisscross",
+  "stem": "crisscross /ˈkrɪskrɒs/",
   "options": {
    "A": "交叉往返",
    "B": "喘气",
@@ -94029,14 +94029,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：crisscross = 交叉往返。其余选项：B「喘气」(干扰项)；C「悬；挂；吊」(干扰项)；D「（吃力地）攀登，攀爬」(干扰项)",
+  "explanation": "正确答案 A：crisscross = 交叉往返 /ˈkrɪskrɒs/\n【构词】Christ's cross（基督的十字）→ 十字交叉 → 纵横交错\n【其他形式】crisscross v. 交叉往来 adj. 十字交叉的 n. 十字形；crisscrossed adj. 纵横交错的\n【近义词】intersect, cross, traverse\n其余选项：B「喘气」(干扰项)；C「悬；挂；吊」(干扰项)；D「（吃力地）攀登，攀爬」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-141",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "botany",
+  "stem": "botany /ˈbɒtəni/",
   "options": {
    "A": "威信；声望；威望",
    "B": "植物学",
@@ -94063,14 +94063,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：botany = 植物学。其余选项：A「威信；声望；威望」(干扰项)；C「小型马；矮马」(干扰项)；D「（有柄有嘴的）壶，罐」(干扰项)",
+  "explanation": "正确答案 B：botany = 植物学 /ˈbɒtəni/\n【构词】botane（植物、牧草，希腊语）+ -y（学科）→ 植物学\n【其他形式】botanical adj. 植物学的；botanist n. 植物学家；botanize v. 采集植物\n【近义词】plant science, phytology\n其余选项：A「威信；声望；威望」(干扰项)；C「小型马；矮马」(干扰项)；D「（有柄有嘴的）壶，罐」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-142",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "spawn",
+  "stem": "spawn /spɔːn/",
   "options": {
    "A": "预先制止",
    "B": "交叉往返",
@@ -94097,14 +94097,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：spawn = 大量生产；大批涌现。其余选项：A「预先制止」(干扰项)；B「交叉往返」(干扰项)；D「攀登；到达…顶点」(干扰项)",
+  "explanation": "正确答案 C：spawn = 大量生产；大批涌现 /spɔːn/\n【构词】古法语 espandre（散开，拉丁语 expandere）+ -awn → 产卵 → 大量产生\n【其他形式】spawn n. 卵 v. 产卵、催生；spawning n. 产卵；spawner n. 产卵者\n【近义词】breed, generate, produce\n其余选项：A「预先制止」(干扰项)；B「交叉往返」(干扰项)；D「攀登；到达…顶点」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-143",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "undertake",
+  "stem": "undertake /ˌʌndəˈteɪk/",
   "options": {
    "A": "大量生产；大批涌现",
    "B": "提名；推荐",
@@ -94131,14 +94131,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：undertake = 承担；从事；负责。其余选项：A「大量生产；大批涌现」(干扰项)；B「提名；推荐」(干扰项)；C「分发；分配」(干扰项)",
+  "explanation": "正确答案 D：undertake = 承担；从事；负责 /ˌʌndəˈteɪk/\n【构词】under（在下）+ take（拿）→ 承担、着手\n【其他形式】undertaking n. 事业、承诺；undertaker n. 殡葬承办人；过去式 undertook\n【近义词】assume, tackle, embark on\n其余选项：A「大量生产；大批涌现」(干扰项)；B「提名；推荐」(干扰项)；C「分发；分配」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-144",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "traverse",
+  "stem": "traverse /trəˈvɜːs/",
   "options": {
    "A": "横越；穿过",
    "B": "攀登；到达…顶点",
@@ -94165,14 +94165,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：traverse = 横越；穿过。其余选项：B「攀登；到达…顶点」(干扰项)；C「交叉往返」(干扰项)；D「徜徉；闲逛；漫步」(干扰项)",
+  "explanation": "正确答案 A：traverse = 横越；穿过 /trəˈvɜːs/\n【构词】tra-（穿过，拉丁语 trans-）+ versare（转，versus '转'）+ -e → 横穿 → 穿越\n【其他形式】traverse v. 横穿 n. 横越；traversal n. 遍历；transverse adj. 横向的\n【近义词】cross, span, navigate\n其余选项：B「攀登；到达…顶点」(干扰项)；C「交叉往返」(干扰项)；D「徜徉；闲逛；漫步」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-145",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "clamber",
+  "stem": "clamber /ˈklæmbə/",
   "options": {
    "A": "喘气",
    "B": "（吃力地）攀登，攀爬",
@@ -94199,14 +94199,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：clamber = （吃力地）攀登，攀爬。其余选项：A「喘气」(干扰项)；C「使用；利用」(干扰项)；D「催促；督促；鼓动」(干扰项)",
+  "explanation": "正确答案 B：clamber = （吃力地）攀登，攀爬 /ˈklæmbə/\n【构词】中古英语 clambren（攀爬），与 climb 同源 → 手脚并用地爬\n【其他形式】clamber over/up 攀爬；clambering n.；clamber v. 攀爬\n【近义词】climb, scramble, scale\n其余选项：A「喘气」(干扰项)；C「使用；利用」(干扰项)；D「催促；督促；鼓动」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-146",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "jug",
+  "stem": "jug /dʒʌɡ/",
   "options": {
    "A": "偷猎；偷捕",
    "B": "主体；大部分",
@@ -94233,14 +94233,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：jug = （有柄有嘴的）壶，罐。其余选项：A「偷猎；偷捕」(干扰项)；B「主体；大部分」(干扰项)；D「珊瑚」(干扰项)",
+  "explanation": "正确答案 C：jug = （有柄有嘴的）壶，罐 /dʒʌɡ/\n【构词】中古英语 jugge（女子名 Joan 的昵称）→ 罐、壶\n【其他形式】jug n. 罐 v. 用罐装；jugful n. 一罐；milk jug 奶罐\n【近义词】pitcher, container, pot\n其余选项：A「偷猎；偷捕」(干扰项)；B「主体；大部分」(干扰项)；D「珊瑚」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-147",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "patron saint",
+  "stem": "patron saint /ˌpeɪtrən ˈseɪnt/",
   "options": {
    "A": "书法；书法字",
    "B": "偷猎；偷捕",
@@ -94267,14 +94267,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：patron saint = 守护神。其余选项：A「书法；书法字」(干扰项)；B「偷猎；偷捕」(干扰项)；C「意识形态；思想体系」(干扰项)",
+  "explanation": "正确答案 D：patron saint = 守护神 /ˌpeɪtrən ˈseɪnt/\n【构词】patron（保护人，拉丁语 patronus）+ saint（圣人）→ 守护圣人\n【其他形式】patronage n. 资助、光顾；patronize v. 光顾、以恩人自居；patron n. 顾客、赞助人\n【近义词】guardian saint, protector, tutelary figure\n其余选项：A「书法；书法字」(干扰项)；B「偷猎；偷捕」(干扰项)；C「意识形态；思想体系」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-148",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "backpacker",
+  "stem": "backpacker /ˈbækˌpækə/",
   "options": {
    "A": "背包客",
    "B": "小型马；矮马",
@@ -94301,14 +94301,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：backpacker = 背包客。其余选项：B「小型马；矮马」(干扰项)；C「三角洲」(干扰项)；D「提交（物）」(干扰项)",
+  "explanation": "正确答案 A：backpacker = 背包客 /ˈbækˌpækə/\n【构词】back（背）+ pack（包）+ -er（人）→ 背包客\n【其他形式】backpack n. 背包 v. 背包旅行；backpacking n. 徒步旅行\n【近义词】traveler, trekker, hiker\n其余选项：B「小型马；矮马」(干扰项)；C「三角洲」(干扰项)；D「提交（物）」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-149",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "bead",
+  "stem": "bead /biːd/",
   "options": {
    "A": "刺绣；刺绣图案；刺绣品",
    "B": "（有孔的）珠子",
@@ -94335,14 +94335,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：bead = （有孔的）珠子。其余选项：A「刺绣；刺绣图案；刺绣品」(干扰项)；C「滑膛枪；火枪」(干扰项)；D「开发；利用；开采」(干扰项)",
+  "explanation": "正确答案 B：bead = （有孔的）珠子 /biːd/\n【构词】古英语 gebed（祈祷）→ 念珠 → 珠子\n【其他形式】beaded adj. 珠状的；beads of sweat 汗珠；beady adj. 圆亮的\n【近义词】drop, globule, pearl\n其余选项：A「刺绣；刺绣图案；刺绣品」(干扰项)；C「滑膛枪；火枪」(干扰项)；D「开发；利用；开采」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-150",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "prod",
+  "stem": "prod /prɒd/",
   "options": {
    "A": "分发；分配",
    "B": "开辟（道路）；开创（先河）",
@@ -94369,14 +94369,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：prod = 催促；督促；鼓动。其余选项：A「分发；分配」(干扰项)；B「开辟（道路）；开创（先河）」(干扰项)；D「刻画；描述；描写」(干扰项)",
+  "explanation": "正确答案 C：prod = 催促；督促；鼓动 /prɒd/\n【构词】中古英语 prodden（刺）→ 刺棒 → 戳、督促\n【其他形式】prod v. 戳、促使 n. 刺棒；prod sb. into doing 促使某人做；prodding n. 督促\n【近义词】poke, nudge, spur\n其余选项：A「分发；分配」(干扰项)；B「开辟（道路）；开创（先河）」(干扰项)；D「刻画；描述；描写」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-151",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "sling",
+  "stem": "sling /slɪŋ/",
   "options": {
    "A": "使用；利用",
    "B": "横越；穿过",
@@ -94403,14 +94403,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：sling = 挂；吊。其余选项：A「使用；利用」(干扰项)；B「横越；穿过」(干扰项)；C「（吃力地）攀登，攀爬」(干扰项)",
+  "explanation": "正确答案 D：sling = 挂；吊 /slɪŋ/\n【构词】古诺尔斯语 slyngva（投掷）→ 投石带 → 吊带、悬挂\n【其他形式】sling v. 扔、悬挂 n. 吊索；slingback n. 后空鞋；过去式 slung\n【近义词】hang, suspend, throw\n其余选项：A「使用；利用」(干扰项)；B「横越；穿过」(干扰项)；C「（吃力地）攀登，攀爬」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-152",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "saddle",
+  "stem": "saddle /ˈsædl/",
   "options": {
    "A": "马鞍",
    "B": "珊瑚",
@@ -94437,14 +94437,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：saddle = 马鞍。其余选项：B「珊瑚」(干扰项)；C「土匪」(干扰项)；D「（判断的）标准」(干扰项)",
+  "explanation": "正确答案 A：saddle = 马鞍 /ˈsædl/\n【构词】古英语 sadol（鞍）→ 马鞍 → 使承担\n【其他形式】saddle n. 鞍 v. 给…装鞍、使承担；saddlebag n. 鞍袋；saddled with 背负着\n【近义词】seat, harness, burden\n其余选项：B「珊瑚」(干扰项)；C「土匪」(干扰项)；D「（判断的）标准」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-153",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "iconoclast",
+  "stem": "iconoclast /aɪˈkɒnəklæst/",
   "options": {
    "A": "锯齿形线条（或形状）；之字形",
    "B": "批评传统信仰（或习俗、思想）的人；反传统者",
@@ -94471,14 +94471,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：iconoclast = 批评传统信仰（或习俗、思想）的人；反传统者。其余选项：A「锯齿形线条（或形状）；之字形」(干扰项)；C「植物学」(干扰项)；D「（靠垫、窗帘、衣服等的）流苏，穗，缨」(干扰项)",
+  "explanation": "正确答案 B：iconoclast = 批评传统信仰（或习俗、思想）的人；反传统者 /aɪˈkɒnəklæst/\n【构词】eikon（图像，希腊语）+ klastes（破坏者，klan '打破'）→ 破坏圣像者 → 反传统者\n【其他形式】iconoclasm n. 反传统；iconoclastic adj. 反传统的；icon n. 圣像、偶像\n【近义词】dissenter, rebel, contrarian\n其余选项：A「锯齿形线条（或形状）；之字形」(干扰项)；C「植物学」(干扰项)；D「（靠垫、窗帘、衣服等的）流苏，穗，缨」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-154",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "bulk",
+  "stem": "bulk /bʌlk/",
   "options": {
    "A": "土匪",
    "B": "威信；声望；威望",
@@ -94505,14 +94505,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：bulk = 主体；大部分。其余选项：A「土匪」(干扰项)；B「威信；声望；威望」(干扰项)；D「与别人合不来的人；行为（或思想）怪异的人」(干扰项)",
+  "explanation": "正确答案 C：bulk = 主体；大部分 /bʌlk/\n【构词】古诺尔斯语 bulki（船货）→ 大批量 → 大部分、体积\n【其他形式】bulky adj. 庞大的；in bulk 大批量地；the bulk of 大部分\n【近义词】majority, mass, volume\n其余选项：A「土匪」(干扰项)；B「威信；声望；威望」(干扰项)；D「与别人合不来的人；行为（或思想）怪异的人」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-155",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "polymath",
+  "stem": "polymath /ˈpɒlimæθ/",
   "options": {
    "A": "（有柄有嘴的）壶，罐",
    "B": "超新星",
@@ -94539,14 +94539,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：polymath = 博学家；博学大师。其余选项：A「（有柄有嘴的）壶，罐」(干扰项)；B「超新星」(干扰项)；C「小山冈」(干扰项)",
+  "explanation": "正确答案 D：polymath = 博学家；博学大师 /ˈpɒlimæθ/\n【构词】poly-（多，希腊语）+ math（学问，mathein '学习'）→ 博学多才者\n【其他形式】polymathy n. 博学；polymathic adj. 博学的；polyhistor n. 博学者\n【近义词】Renaissance man, savant, erudite scholar\n其余选项：A「（有柄有嘴的）壶，罐」(干扰项)；B「超新星」(干扰项)；C「小山冈」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-156",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "botanical",
+  "stem": "botanical /bəˈtænɪkl/",
   "options": {
    "A": "植物学的",
    "B": "南方的；向南的；南部的",
@@ -94573,14 +94573,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：botanical = 植物学的。其余选项：B「南方的；向南的；南部的」(干扰项)；C「年度的；每年的；一年一次的」(干扰项)；D「（工艺）精制的，改进的」(干扰项)",
+  "explanation": "正确答案 A：botanical = 植物学的 /bəˈtænɪkl/\n【构词】botane（牧草、植物，希腊语）+ -ical → 植物学的\n【其他形式】botany n. 植物学；botanist n. 植物学家；botanically adv.\n【近义词】plant-related, floral\n其余选项：B「南方的；向南的；南部的」(干扰项)；C「年度的；每年的；一年一次的」(干扰项)；D「（工艺）精制的，改进的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-157",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "ideographic",
+  "stem": "ideographic /ˌɪdiəˈɡræfɪk/",
   "options": {
    "A": "宏伟的；华而不实的",
    "B": "表意的；表意字构成的",
@@ -94607,14 +94607,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：ideographic = 表意的；表意字构成的。其余选项：A「宏伟的；华而不实的」(干扰项)；C「（绘画、写作等手法）非写实的」(干扰项)；D「（工艺）精制的，改进的」(干扰项)",
+  "explanation": "正确答案 B：ideographic = 表意的；表意字构成的 /ˌɪdiəˈɡræfɪk/\n【构词】idea（观念，希腊语）+ graphein（写）+ -ic → 表意的（文字）\n【其他形式】ideograph n. 表意文字；ideography n. 表意文字学；ideogram n. 表意符号\n【近义词】pictographic, logographic, character-based\n其余选项：A「宏伟的；华而不实的」(干扰项)；C「（绘画、写作等手法）非写实的」(干扰项)；D「（工艺）精制的，改进的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-158",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "utopian",
+  "stem": "utopian /juːˈtəʊpiən/",
   "options": {
    "A": "小型马；矮马",
    "B": "刺绣；刺绣图案；刺绣品",
@@ -94641,14 +94641,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：utopian = 空想家。其余选项：A「小型马；矮马」(干扰项)；B「刺绣；刺绣图案；刺绣品」(干扰项)；D「书法；书法字」(干扰项)",
+  "explanation": "正确答案 C：utopian = 空想家 /juːˈtəʊpiən/\n【构词】Utopia（乌托邦，托马斯·莫尔所创，希腊语 ou '无' + topos '地方'）+ -an → 乌托邦式的\n【其他形式】utopia n. 乌托邦；dystopia n. 反乌托邦；utopianism n. 乌托邦主义\n【近义词】idealistic, visionary, perfect\n其余选项：A「小型马；矮马」(干扰项)；B「刺绣；刺绣图案；刺绣品」(干扰项)；D「书法；书法字」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-159",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "distribute",
+  "stem": "distribute /dɪˈstrɪbjuːt/",
   "options": {
    "A": "提名；推荐",
    "B": "开辟（道路）；开创（先河）",
@@ -94675,14 +94675,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：distribute = 分发；分配。其余选项：A「提名；推荐」(干扰项)；B「开辟（道路）；开创（先河）」(干扰项)；C「交叉往返」(干扰项)",
+  "explanation": "正确答案 D：distribute = 分发；分配 /dɪˈstrɪbjuːt/\n【构词】dis-（分开）+ tribuere（给予，拉丁语）+ -e → 分开给 → 分发、分布\n【其他形式】distribution n. 分布、分配；distributor n. 经销商、分配器；distributive adj. 分配的\n【近义词】hand out, allocate, spread\n其余选项：A「提名；推荐」(干扰项)；B「开辟（道路）；开创（先河）」(干扰项)；C「交叉往返」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-160",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "mecca",
+  "stem": "mecca /ˈmekə/",
   "options": {
    "A": "热门地方",
    "B": "书法；书法字",
@@ -94709,14 +94709,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：mecca = 热门地方。其余选项：B「书法；书法字」(干扰项)；C「小山冈」(干扰项)；D「与别人合不来的人；行为（或思想）怪异的人」(干扰项)",
+  "explanation": "正确答案 A：mecca = 热门地方 /ˈmekə/\n【构词】Mecca（麦加，伊斯兰教圣地）→ 圣地 → 向往之地、中心\n【其他形式】mecca n. 圣地、热门去处（小写通用化）；pilgrimage n. 朝圣\n【近义词】hub, capital, magnet\n其余选项：B「书法；书法字」(干扰项)；C「小山冈」(干扰项)；D「与别人合不来的人；行为（或思想）怪异的人」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-161",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "huff",
+  "stem": "huff /hʌf/",
   "options": {
    "A": "使用；利用",
    "B": "喘气",
@@ -94743,14 +94743,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：huff = 喘气。其余选项：A「使用；利用」(干扰项)；C「大量生产；大批涌现」(干扰项)；D「悬；挂；吊」(干扰项)",
+  "explanation": "正确答案 B：huff = 喘气 /hʌf/\n【构词】拟声词，模仿呼气声 → 气呼呼 → 恼怒\n【其他形式】in a huff 气冲冲地；huffy adj. 易怒的；huff and puff 气喘吁吁\n【近义词】fuss, temper, sulk\n其余选项：A「使用；利用」(干扰项)；C「大量生产；大批涌现」(干扰项)；D「悬；挂；吊」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-162",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "piney",
+  "stem": "piney /ˈpaɪni/",
   "options": {
    "A": "遥远的",
    "B": "越来越快的",
@@ -94777,14 +94777,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：piney = 松树的。其余选项：A「遥远的」(干扰项)；B「越来越快的」(干扰项)；D「（工艺）精制的，改进的」(干扰项)",
+  "explanation": "正确答案 C：piney = 松树的 /ˈpaɪni/\n【构词】pine（松树）+ -y（形容词后缀）→ 松树成林的、松木气味的\n【其他形式】pine n. 松树 v. 渴望（pine for）；pinewood n. 松木；piney woods 松林\n【近义词】pine-covered, resinous, wooded\n其余选项：A「遥远的」(干扰项)；B「越来越快的」(干扰项)；D「（工艺）精制的，改进的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-163",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "ridge",
+  "stem": "ridge /rɪdʒ/",
   "options": {
    "A": "珊瑚",
    "B": "洞察力；眼光",
@@ -94811,14 +94811,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：ridge = 山脊；山脉。其余选项：A「珊瑚」(干扰项)；B「洞察力；眼光」(干扰项)；C「金字塔形的物体（或一堆东西）」(干扰项)",
+  "explanation": "正确答案 D：ridge = 山脊；山脉 /rɪdʒ/\n【构词】古英语 hrycg（脊背）→ 山脊、脊\n【其他形式】ridge n. 山脊、屋脊；ridgeline n. 山脊线；ridged adj. 有脊的\n【近义词】crest, spine, range\n其余选项：A「珊瑚」(干扰项)；B「洞察力；眼光」(干扰项)；C「金字塔形的物体（或一堆东西）」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-164",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "pyramid",
+  "stem": "pyramid /ˈpɪrəmɪd/",
   "options": {
    "A": "金字塔形的物体（或一堆东西）",
    "B": "偷猎；偷捕",
@@ -94845,14 +94845,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：pyramid = 金字塔形的物体（或一堆东西）。其余选项：B「偷猎；偷捕」(干扰项)；C「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)；D「空想家」(干扰项)",
+  "explanation": "正确答案 A：pyramid = 金字塔形的物体（或一堆东西） /ˈpɪrəmɪd/\n【构词】pyramis（金字塔，希腊语）+ -id → 金字塔、锥体\n【其他形式】pyramidal adj. 金字塔形的；pyramid scheme 传销；pyramids n. 金字塔群\n【近义词】cone, monument, ziggurat\n其余选项：B「偷猎；偷捕」(干扰项)；C「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)；D「空想家」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-165",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "suspend",
+  "stem": "suspend /səˈspend/",
   "options": {
    "A": "大量生产；大批涌现",
    "B": "悬；挂；吊",
@@ -94879,14 +94879,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：suspend = 悬；挂；吊。其余选项：A「大量生产；大批涌现」(干扰项)；C「刻画；描述；描写」(干扰项)；D「横越；穿过」(干扰项)",
+  "explanation": "正确答案 B：suspend = 悬；挂；吊 /səˈspend/\n【构词】sub-（下）+ pendere（悬挂，拉丁语）+ -d → 挂起 → 暂停、悬挂\n【其他形式】suspension n. 暂停、悬架；suspender n. 吊带；suspended adj. 暂停的\n【近义词】halt, pause, hang\n其余选项：A「大量生产；大批涌现」(干扰项)；C「刻画；描述；描写」(干扰项)；D「横越；穿过」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-166",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "sinewy",
+  "stem": "sinewy /ˈsɪnjuːi/",
   "options": {
    "A": "松树的",
    "B": "值得注意的；显著的；重要的",
@@ -94913,14 +94913,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：sinewy = 强劲有活力的。其余选项：A「松树的」(干扰项)；B「值得注意的；显著的；重要的」(干扰项)；D「（绘画、写作等手法）非写实的」(干扰项)",
+  "explanation": "正确答案 C：sinewy = 强劲有活力的 /ˈsɪnjuːi/\n【构词】sinew（肌腱，古英语 sinu）+ -y → 肌腱强健的 → 结实的\n【其他形式】sinew n. 肌腱、力量；sinewy adj. 强壮的；sinews n. 肌肉\n【近义词】tough, wiry, muscular\n其余选项：A「松树的」(干扰项)；B「值得注意的；显著的；重要的」(干扰项)；D「（绘画、写作等手法）非写实的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-167",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "utilize",
+  "stem": "utilize /ˈjuːtɪlaɪz/",
   "options": {
    "A": "刻画；描述；描写",
    "B": "交叉往返",
@@ -94947,14 +94947,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：utilize = 使用；利用。其余选项：A「刻画；描述；描写」(干扰项)；B「交叉往返」(干扰项)；C「提名；推荐」(干扰项)",
+  "explanation": "正确答案 D：utilize = 使用；利用 /ˈjuːtɪlaɪz/\n【构词】utilis（有用的，拉丁语 uti '使用'）+ -ize → 利用\n【其他形式】utilization n. 利用；utility n. 效用、公用事业；utilitarian adj. 功利的\n【近义词】use, employ, exploit\n其余选项：A「刻画；描述；描写」(干扰项)；B「交叉往返」(干扰项)；C「提名；推荐」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-168",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "(the) masses",
+  "stem": "(the) masses /ˈmæsɪz/",
   "options": {
    "A": "群众；民众",
    "B": "意识形态；思想体系",
@@ -94981,14 +94981,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：(the) masses = 群众；民众。其余选项：B「意识形态；思想体系」(干扰项)；C「提交（物）」(干扰项)；D「（判断的）标准」(干扰项)",
+  "explanation": "正确答案 A：(the) masses = 群众；民众 /ˈmæsɪz/\n【构词】mass（大量、群众，拉丁语 massa '团块'）→ 民众、大众\n【其他形式】mass n. 大量、群众；massive adj. 巨大的；the masses 普通民众\n【近义词】the public, common people, populace\n其余选项：B「意识形态；思想体系」(干扰项)；C「提交（物）」(干扰项)；D「（判断的）标准」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-169",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "ideology",
+  "stem": "ideology /ˌaɪdiˈɒlədʒi/",
   "options": {
    "A": "守护神",
    "B": "意识形态；思想体系",
@@ -95015,14 +95015,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：ideology = 意识形态；思想体系。其余选项：A「守护神」(干扰项)；C「书法；书法字」(干扰项)；D「开发；利用；开采」(干扰项)",
+  "explanation": "正确答案 B：ideology = 意识形态；思想体系 /ˌaɪdiˈɒlədʒi/\n【构词】idea（观念，希腊语）+ -logy（学说）→ 意识形态\n【其他形式】ideological adj. 意识形态的；ideologue n. 理论家、空想家；ideologically adv.\n【近义词】doctrine, belief system, creed\n其余选项：A「守护神」(干扰项)；C「书法；书法字」(干扰项)；D「开发；利用；开采」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-170",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "underlying",
+  "stem": "underlying /ˌʌndəˈlaɪɪŋ/",
   "options": {
    "A": "越来越快的",
    "B": "持续存在的；仍在进行的；不断发展的",
@@ -95049,14 +95049,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：underlying = 根本的；潜在的；隐含的。其余选项：A「越来越快的」(干扰项)；B「持续存在的；仍在进行的；不断发展的」(干扰项)；D「值得注意的；显著的；重要的」(干扰项)",
+  "explanation": "正确答案 C：underlying = 根本的；潜在的；隐含的 /ˌʌndəˈlaɪɪŋ/\n【构词】under（在下）+ lie（躺）+ -ing → 位于下方的 → 潜在的、根本的\n【其他形式】underlie v. 构成…的基础；underlying adj. 潜在的；underlay 过去式\n【近义词】fundamental, basic, latent\n其余选项：A「越来越快的」(干扰项)；B「持续存在的；仍在进行的；不断发展的」(干扰项)；D「值得注意的；显著的；重要的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-171",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "calligraphy",
+  "stem": "calligraphy /kəˈlɪɡrəfi/",
   "options": {
    "A": "骡子",
    "B": "牦牛",
@@ -95083,14 +95083,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：calligraphy = 书法；书法字。其余选项：A「骡子」(干扰项)；B「牦牛」(干扰项)；C「礁；礁脉」(干扰项)",
+  "explanation": "正确答案 D：calligraphy = 书法；书法字 /kəˈlɪɡrəfi/\n【构词】kallos（美，希腊语）+ graphein（写）+ -y → 美的书写 → 书法\n【其他形式】calligrapher n. 书法家；calligraphic adj. 书法的；calligraphically adv.\n【近义词】handwriting art, penmanship\n其余选项：A「骡子」(干扰项)；B「牦牛」(干扰项)；C「礁；礁脉」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-172",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "refined",
+  "stem": "refined /rɪˈfaɪnd/",
   "options": {
    "A": "（工艺）精制的，改进的",
    "B": "表意的；表意字构成的",
@@ -95117,14 +95117,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：refined = （工艺）精制的，改进的。其余选项：B「表意的；表意字构成的」(干扰项)；C「松树的」(干扰项)；D「植物学的」(干扰项)",
+  "explanation": "正确答案 A：refined = （工艺）精制的，改进的 /rɪˈfaɪnd/\n【构词】re-（加强）+ fin（精炼，法语 raffiner）+ -ed → 精炼的 → 优雅的\n【其他形式】refine v. 精炼、改进；refinement n. 精炼、优雅；refinery n. 精炼厂\n【近义词】elegant, polished, cultured\n其余选项：B「表意的；表意字构成的」(干扰项)；C「松树的」(干扰项)；D「植物学的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-173",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "stylized",
+  "stem": "stylized /ˈstaɪlaɪzd/",
   "options": {
    "A": "植物学的",
    "B": "（绘画、写作等手法）非写实的",
@@ -95151,14 +95151,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：stylized = （绘画、写作等手法）非写实的。其余选项：A「植物学的」(干扰项)；C「持续存在的；仍在进行的；不断发展的」(干扰项)；D「表意的；表意字构成的」(干扰项)",
+  "explanation": "正确答案 B：stylized = （绘画、写作等手法）非写实的 /ˈstaɪlaɪzd/\n【构词】style（风格，拉丁语 stilus '笔'）+ -ize + -ed → 程式化的、风格化的\n【其他形式】style n. 风格 v. 设计；stylish adj. 时髦的；stylization n. 程式化\n【近义词】stylised, conventionalized, decorative\n其余选项：A「植物学的」(干扰项)；C「持续存在的；仍在进行的；不断发展的」(干扰项)；D「表意的；表意字构成的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-174",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "embroidery",
+  "stem": "embroidery /ɪmˈbrɔɪdəri/",
   "options": {
    "A": "热门地方",
    "B": "山脊；山脉",
@@ -95185,14 +95185,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：embroidery = 刺绣；刺绣图案；刺绣品。其余选项：A「热门地方」(干扰项)；B「山脊；山脉」(干扰项)；D「偷猎；偷捕」(干扰项)",
+  "explanation": "正确答案 C：embroidery = 刺绣；刺绣图案；刺绣品 /ɪmˈbrɔɪdəri/\n【构词】em-（使）+ broder（绣，古法语）+ -y → 刺绣（品）\n【其他形式】embroider v. 刺绣、添油加醋；embroidered adj. 绣花的；embroidery n. 刺绣\n【近义词】needlework, stitching, decoration\n其余选项：A「热门地方」(干扰项)；B「山脊；山脉」(干扰项)；D「偷猎；偷捕」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-175",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "insight",
+  "stem": "insight /ˈɪnsaɪt/",
   "options": {
    "A": "骡子",
    "B": "珊瑚",
@@ -95219,14 +95219,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：insight = 洞察力；眼光。其余选项：A「骡子」(干扰项)；B「珊瑚」(干扰项)；C「意识形态；思想体系」(干扰项)",
+  "explanation": "正确答案 D：insight = 洞察力；眼光 /ˈɪnsaɪt/\n【构词】in（向内）+ sight（看）→ 看进去 → 洞察力\n【其他形式】insightful adj. 有洞察力的；insightfully adv.；sight n. 视力\n【近义词】understanding, perception, intuition\n其余选项：A「骡子」(干扰项)；B「珊瑚」(干扰项)；C「意识形态；思想体系」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-176",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "manifest",
+  "stem": "manifest /ˈmænɪfest/",
   "options": {
    "A": "显现；使人注意到",
    "B": "喘气",
@@ -95253,14 +95253,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：manifest = 显现；使人注意到。其余选项：B「喘气」(干扰项)；C「催促；督促；鼓动」(干扰项)；D「预先制止」(干扰项)",
+  "explanation": "正确答案 A：manifest = 显现；使人注意到 /ˈmænɪfest/\n【构词】manus（手，拉丁语）+ festus（击打）+ -est → 用手可触的 → 显现、表明\n【其他形式】manifestation n. 表现；manifesto n. 宣言；manifestly adv. 显然\n【近义词】display, reveal, demonstrate\n其余选项：B「喘气」(干扰项)；C「催促；督促；鼓动」(干扰项)；D「预先制止」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-177",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "exponential",
+  "stem": "exponential /ˌekspəˈnenʃl/",
   "options": {
    "A": "根本的；潜在的；隐含的",
    "B": "越来越快的",
@@ -95287,14 +95287,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：exponential = 越来越快的。其余选项：A「根本的；潜在的；隐含的」(干扰项)；C「松树的」(干扰项)；D「宏伟的；华而不实的」(干扰项)",
+  "explanation": "正确答案 B：exponential = 越来越快的 /ˌekspəˈnenʃl/\n【构词】ex-（出）+ ponere（放置，拉丁语）+ -ent + -ial → 指数式的\n【其他形式】exponent n. 指数、倡导者；exponentially adv. 指数地；exponentiation n. 乘方\n【近义词】rapid, geometric, accelerating\n其余选项：A「根本的；潜在的；隐含的」(干扰项)；C「松树的」(干扰项)；D「宏伟的；华而不实的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-178",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "grandiose",
+  "stem": "grandiose /ˈɡrændiəʊs/",
   "options": {
    "A": "热带的；来自热带的；产于热带的",
    "B": "（人、动物或身体）强壮的，健壮的",
@@ -95321,14 +95321,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：grandiose = 宏伟的；华而不实的。其余选项：A「热带的；来自热带的；产于热带的」(干扰项)；B「（人、动物或身体）强壮的，健壮的」(干扰项)；D「强劲有活力的」(干扰项)",
+  "explanation": "正确答案 C：grandiose = 宏伟的；华而不实的 /ˈɡrændiəʊs/\n【构词】grandis（大的，拉丁语）+ -iose（形容词后缀，含贬义）→ 夸大的\n【其他形式】grand adj. 宏伟的；grandiosity n. 浮夸；grandiose plan 浮夸的计划\n【近义词】grand, ambitious, pretentious\n其余选项：A「热带的；来自热带的；产于热带的」(干扰项)；B「（人、动物或身体）强壮的，健壮的」(干扰项)；D「强劲有活力的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u3-179",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "spectacle",
+  "stem": "spectacle /ˈspektəkl/",
   "options": {
    "A": "背包客",
    "B": "空想家",
@@ -95355,7 +95355,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：spectacle = 壮观的场面。其余选项：A「背包客」(干扰项)；B「空想家」(干扰项)；C「开发；利用；开采」(干扰项)",
+  "explanation": "正确答案 D：spectacle = 壮观的场面 /ˈspektəkl/\n【构词】spectare（观看，拉丁语）+ -acle（名词后缀）→ 供观看之物 → 奇观\n【其他形式】spectacular adj. 壮观的；spectator n. 观众；spectacles n. 眼镜\n【近义词】sight, show, marvel\n其余选项：A「背包客」(干扰项)；B「空想家」(干扰项)；C「开发；利用；开采」(干扰项)",
   "version": 2
  },
  {
@@ -95389,7 +95389,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：in the service of = 为…服务。其余选项：B「看到；获得」(干扰项)；C「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；D「充满」(干扰项)",
+  "explanation": "正确答案 A：in the service of = 为…服务\n【构成】service（服务，拉丁语 servire '服侍'）→ 为…服务、为了…的目的\n【用法】serve v. 服务；service n. 服务；in service to 同义\n【近义表达】for the sake of, for the purpose of, in aid of\n其余选项：B「看到；获得」(干扰项)；C「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；D「充满」(干扰项)",
   "version": 2
  },
  {
@@ -95423,7 +95423,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：make money off (of) sth. = 从…中赚钱。其余选项：A「看到；获得」(干扰项)；C「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；D「充分展现最佳素质；公平对待」(干扰项)",
+  "explanation": "正确答案 B：make money off (of) sth. = 从…中赚钱\n【构成】make（赚）+ money（钱）+ off（从…）→ 靠…赚钱\n【用法】make money from 同义；make a fortune 发财；off of 口语加强\n【近义表达】profit from, capitalize on, earn from\n其余选项：A「看到；获得」(干扰项)；C「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；D「充分展现最佳素质；公平对待」(干扰项)",
   "version": 2
  },
  {
@@ -95457,14 +95457,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：lay one's eyes / hands on = 看到；获得。其余选项：A「为…服务」(干扰项)；B「从…中赚钱」(干扰项)；D「成为…的证据；证明」(干扰项)",
+  "explanation": "正确答案 C：lay one's eyes / hands on = 看到；获得\n【构成】lay（放）+ eyes/hands + on → 亲眼看到 / 亲手拿到\n【用法】set eyes on 同义；lay hands on 抓住、弄到；lay v. 放置\n【近义表达】see, catch sight of, get hold of\n其余选项：A「为…服务」(干扰项)；B「从…中赚钱」(干扰项)；D「成为…的证据；证明」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-183",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "vigorously",
+  "stem": "vigorously /ˈvɪɡərəsli/",
   "options": {
    "A": "无法说明；费解地",
    "B": "格外地；特别地",
@@ -95491,14 +95491,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：vigorously = 积极地；有活力地。其余选项：A「无法说明；费解地」(干扰项)；B「格外地；特别地」(干扰项)；D「模拟地；虚拟地」(干扰项)",
+  "explanation": "正确答案 C：vigorously = 积极地；有活力地 /ˈvɪɡərəsli/\n【构词】vigor（活力，拉丁语 vigere '强健'）+ -ous + -ly → 精力充沛地、有力地\n【其他形式】vigorous adj. 有力的；vigor n. 活力；invigorate v. 使充满活力\n【近义词】energetically, forcefully, strenuously\n其余选项：A「无法说明；费解地」(干扰项)；B「格外地；特别地」(干扰项)；D「模拟地；虚拟地」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-184",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "glee",
+  "stem": "glee /ɡliː/",
   "options": {
    "A": "创新；革新；新观念",
    "B": "菊花",
@@ -95525,14 +95525,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：glee = 高兴；欢喜。其余选项：A「创新；革新；新观念」(干扰项)；B「菊花」(干扰项)；C「部分」(干扰项)",
+  "explanation": "正确答案 D：glee = 高兴；欢喜 /ɡliː/\n【构词】古英语 gléo（欢乐、音乐）→ 欢欣、幸灾乐祸的快乐\n【其他形式】gleeful adj. 欢欣的；gleefully adv. 幸灾乐祸地；glee club 合唱团\n【近义词】delight, joy, mirth\n其余选项：A「创新；革新；新观念」(干扰项)；B「菊花」(干扰项)；C「部分」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-185",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "reluctance",
+  "stem": "reluctance /rɪˈlʌktəns/",
   "options": {
    "A": "勉强；不情愿",
    "B": "创新；革新；新观念",
@@ -95559,14 +95559,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：reluctance = 勉强；不情愿。其余选项：B「创新；革新；新观念」(干扰项)；C「菊花」(干扰项)；D「（彻底的）变化」(干扰项)",
+  "explanation": "正确答案 A：reluctance = 勉强；不情愿 /rɪˈlʌktəns/\n【构词】re-（向后）+ luctari（挣扎，拉丁语）+ -ance → 不愿 → 勉强\n【其他形式】reluctant adj. 不情愿的；reluctantly adv. 勉强地；reluctance n. 不情愿\n【近义词】hesitation, unwillingness, disinclination\n其余选项：B「创新；革新；新观念」(干扰项)；C「菊花」(干扰项)；D「（彻底的）变化」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-186",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "innovation",
+  "stem": "innovation /ˌɪnəˈveɪʃn/",
   "options": {
    "A": "脆弱；易碎（性）",
    "B": "创新；革新；新观念",
@@ -95593,14 +95593,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：innovation = 创新；革新；新观念。其余选项：A「脆弱；易碎（性）」(干扰项)；C「喧嚷；吵闹声」(干扰项)；D「（彻底的）变化」(干扰项)",
+  "explanation": "正确答案 B：innovation = 创新；革新；新观念 /ˌɪnəˈveɪʃn/\n【构词】in-（进入）+ novus（新的，拉丁语）+ -ation → 新事物 → 创新\n【其他形式】innovate v. 创新；innovative adj. 创新的；innovator n. 创新者\n【近义词】novelty, invention, breakthrough\n其余选项：A「脆弱；易碎（性）」(干扰项)；C「喧嚷；吵闹声」(干扰项)；D「（彻底的）变化」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-187",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "primal",
+  "stem": "primal /ˈpraɪml/",
   "options": {
    "A": "冥想的；沉思的",
    "B": "（对以后的发展）有重大意义的，影响深远的",
@@ -95627,14 +95627,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：primal = 原始的；最初的；本能的。其余选项：A「冥想的；沉思的」(干扰项)；B「（对以后的发展）有重大意义的，影响深远的」(干扰项)；D「粗略的」(干扰项)",
+  "explanation": "正确答案 C：primal = 原始的；最初的；本能的 /ˈpraɪml/\n【构词】primus（第一的，拉丁语）+ -al → 原始的、最初的\n【其他形式】prime adj. 首要的；primary adj. 主要的；primal instinct 本能\n【近义词】primitive, original, fundamental\n其余选项：A「冥想的；沉思的」(干扰项)；B「（对以后的发展）有重大意义的，影响深远的」(干扰项)；D「粗略的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-188",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "mechanism",
+  "stem": "mechanism /ˈmekənɪzəm/",
   "options": {
    "A": "勉强；不情愿",
    "B": "高兴；欢喜",
@@ -95661,14 +95661,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：mechanism = 方法；机制。其余选项：A「勉强；不情愿」(干扰项)；B「高兴；欢喜」(干扰项)；C「菊花」(干扰项)",
+  "explanation": "正确答案 D：mechanism = 方法；机制 /ˈmekənɪzəm/\n【构词】mechane（机械，希腊语）+ -ism（体系）→ 机制、机械装置\n【其他形式】mechanical adj. 机械的；mechanize v. 机械化；mechanism n. 机制\n【近义词】device, machinery, process\n其余选项：A「勉强；不情愿」(干扰项)；B「高兴；欢喜」(干扰项)；C「菊花」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-189",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "hieroglyphics",
+  "stem": "hieroglyphics /ˌhaɪərəˈɡlɪfɪks/",
   "options": {
    "A": "象形文字",
    "B": "脆弱；易碎（性）",
@@ -95695,14 +95695,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：hieroglyphics = 象形文字。其余选项：B「脆弱；易碎（性）」(干扰项)；C「习性；言谈举止」(干扰项)；D「融合；结合」(干扰项)",
+  "explanation": "正确答案 A：hieroglyphics = 象形文字 /ˌhaɪərəˈɡlɪfɪks/\n【构词】hieros（神圣的，希腊语）+ glyphikos（雕刻的）+ -s → 神圣雕刻 → 象形文字\n【其他形式】hieroglyph n. 象形文字；hieroglyphic adj. 象形文字的；hieroglyphically adv.\n【近义词】pictographs, glyphs, symbols\n其余选项：B「脆弱；易碎（性）」(干扰项)；C「习性；言谈举止」(干扰项)；D「融合；结合」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-190",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "fragility",
+  "stem": "fragility /frəˈdʒɪləti/",
   "options": {
    "A": "约定的条件；规定",
    "B": "脆弱；易碎（性）",
@@ -95729,14 +95729,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：fragility = 脆弱；易碎（性）。其余选项：A「约定的条件；规定」(干扰项)；C「部分」(干扰项)；D「（彻底的）变化」(干扰项)",
+  "explanation": "正确答案 B：fragility = 脆弱；易碎（性） /frəˈdʒɪləti/\n【构词】fragilis（易碎的，拉丁语 frangere '打破'）+ -ity → 脆弱（性）\n【其他形式】fragile adj. 易碎的、脆弱的；fragment n. 碎片；fragility n. 脆弱\n【近义词】delicacy, frailty, brittleness\n其余选项：A「约定的条件；规定」(干扰项)；C「部分」(干扰项)；D「（彻底的）变化」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-191",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "subtle",
+  "stem": "subtle /ˈsʌtl/",
   "options": {
    "A": "合适的；恰当的",
    "B": "（对以后的发展）有重大意义的，影响深远的",
@@ -95763,14 +95763,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：subtle = 不易察觉的；微妙的。其余选项：A「合适的；恰当的」(干扰项)；B「（对以后的发展）有重大意义的，影响深远的」(干扰项)；D「本体论的；实体论的」(干扰项)",
+  "explanation": "正确答案 C：subtle = 不易察觉的；微妙的 /ˈsʌtl/\n【构词】subtilis（精细的，拉丁语 sub- '下' + tela '织机'）+ -e → 织得细的 → 微妙的\n【其他形式】subtly adv. 微妙地；subtlety n. 微妙、微妙之处；subtleness n.\n【近义词】delicate, understated, nuanced\n其余选项：A「合适的；恰当的」(干扰项)；B「（对以后的发展）有重大意义的，影响深远的」(干扰项)；D「本体论的；实体论的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-192",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "simplistic",
+  "stem": "simplistic /sɪmˈplɪstɪk/",
   "options": {
    "A": "敏锐的；深刻的",
    "B": "冥想的；沉思的",
@@ -95797,14 +95797,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：simplistic = （把问题、局面等）过分简单化的。其余选项：A「敏锐的；深刻的」(干扰项)；B「冥想的；沉思的」(干扰项)；C「有生产力的；有生殖力的」(干扰项)",
+  "explanation": "正确答案 D：simplistic = （把问题、局面等）过分简单化的 /sɪmˈplɪstɪk/\n【构词】simple（简单，拉丁语 simplus）+ -istic（带贬义）→ 过于简单化的\n【其他形式】simple adj. 简单的；simplify v. 简化；simplicity n. 简单；simplistically adv.\n【近义词】oversimplified, naive, reductive\n其余选项：A「敏锐的；深刻的」(干扰项)；B「冥想的；沉思的」(干扰项)；C「有生产力的；有生殖力的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-193",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "mannerism",
+  "stem": "mannerism /ˈmænərɪzəm/",
   "options": {
    "A": "习性；言谈举止",
    "B": "微观世界；缩影",
@@ -95831,14 +95831,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：mannerism = 习性；言谈举止。其余选项：B「微观世界；缩影」(干扰项)；C「勉强；不情愿」(干扰项)；D「限制；约束」(干扰项)",
+  "explanation": "正确答案 A：mannerism = 习性；言谈举止 /ˈmænərɪzəm/\n【构词】manner（方式，拉丁语 manus '手'）+ -ism → 习惯性动作 → 怪癖、程式化风格\n【其他形式】manner n. 方式、举止；mannerisms n. 习惯动作；mannerist n. 风格主义者\n【近义词】quirk, idiosyncrasy, affectation\n其余选项：B「微观世界；缩影」(干扰项)；C「勉强；不情愿」(干扰项)；D「限制；约束」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-194",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "constraint",
+  "stem": "constraint /kənˈstreɪnt/",
   "options": {
    "A": "微观世界；缩影",
    "B": "限制；约束",
@@ -95865,14 +95865,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：constraint = 限制；约束。其余选项：A「微观世界；缩影」(干扰项)；C「菊花」(干扰项)；D「创新；革新；新观念」(干扰项)",
+  "explanation": "正确答案 B：constraint = 限制；约束 /kənˈstreɪnt/\n【构词】con-（一起）+ stringere（捆绑，拉丁语）+ -t → 约束 → 限制\n【其他形式】constrain v. 约束；constrained adj. 勉强的、受约束的；constraint n. 限制条件\n【近义词】restriction, limitation, restraint\n其余选项：A「微观世界；缩影」(干扰项)；C「菊花」(干扰项)；D「创新；革新；新观念」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-195",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "appropriate",
+  "stem": "appropriate /əˈprəʊpri-ət/",
   "options": {
    "A": "粗略的",
    "B": "先前的；较早的",
@@ -95899,14 +95899,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：appropriate = 合适的；恰当的。其余选项：A「粗略的」(干扰项)；B「先前的；较早的」(干扰项)；D「（对以后的发展）有重大意义的，影响深远的」(干扰项)",
+  "explanation": "正确答案 C：appropriate = 合适的；恰当的 /əˈprəʊpri-ət/\n【构词】ad-（向）+ proprius（自己的，拉丁语）+ -ate → 归于己用 → 恰当的；挪用\n【其他形式】appropriate adj. 恰当的（/əˈprəʊpriət/）v. 拨用（/əˈprəʊprieɪt/）；appropriation n. 拨款、挪用\n【近义词】suitable, fitting, apt\n其余选项：A「粗略的」(干扰项)；B「先前的；较早的」(干扰项)；D「（对以后的发展）有重大意义的，影响深远的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-196",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "accelerate",
+  "stem": "accelerate /əkˈseləreɪt/",
   "options": {
    "A": "融合；合并",
    "B": "冥想；沉思",
@@ -95933,14 +95933,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：accelerate = （使）加速，加快。其余选项：A「融合；合并」(干扰项)；B「冥想；沉思」(干扰项)；C「强制执行，强行实施（法律或规定）」(干扰项)",
+  "explanation": "正确答案 D：accelerate = （使）加速，加快 /əkˈseləreɪt/\n【构词】ac-（向）+ celer（快的，拉丁语 celerare '加速'）+ -ate → 加速\n【其他形式】acceleration n. 加速度、加速；accelerator n. 油门、加速器；accelerated adj. 加速的\n【近义词】speed up, hasten, quicken\n其余选项：A「融合；合并」(干扰项)；B「冥想；沉思」(干扰项)；C「强制执行，强行实施（法律或规定）」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-197",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "prior",
+  "stem": "prior /ˈpraɪə/",
   "options": {
    "A": "先前的；较早的",
    "B": "不可或缺的；必需的",
@@ -95967,14 +95967,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：prior = 先前的；较早的。其余选项：B「不可或缺的；必需的」(干扰项)；C「合适的；恰当的」(干扰项)；D「不易察觉的；微妙的」(干扰项)",
+  "explanation": "正确答案 A：prior = 先前的；较早的 /ˈpraɪə/\n【构词】prius（在前，拉丁语）+ -or → 先前的、优先的\n【其他形式】priority n. 优先；prior to 在…之前；prioritize v. 优先考虑\n【近义词】previous, preceding, earlier\n其余选项：B「不可或缺的；必需的」(干扰项)；C「合适的；恰当的」(干扰项)；D「不易察觉的；微妙的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-198",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "acute",
+  "stem": "acute /əˈkjuːt/",
   "options": {
    "A": "冥想的；沉思的",
    "B": "敏锐的；深刻的",
@@ -96001,14 +96001,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：acute = 敏锐的；深刻的。其余选项：A「冥想的；沉思的」(干扰项)；C「有生产力的；有生殖力的」(干扰项)；D「概念的；观念的」(干扰项)",
+  "explanation": "正确答案 B：acute = 敏锐的；深刻的 /əˈkjuːt/\n【构词】acus（针，拉丁语）+ -te → 尖锐的 → 敏锐的、急性的\n【其他形式】acutely adv. 敏锐地、剧烈地；acuteness n. 敏锐；acute pain 剧痛\n【近义词】sharp, severe, keen\n其余选项：A「冥想的；沉思的」(干扰项)；C「有生产力的；有生殖力的」(干扰项)；D「概念的；观念的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-199",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "stipulation",
+  "stem": "stipulation /ˌstɪpjuˈleɪʃn/",
   "options": {
    "A": "（彻底的）变化",
    "B": "方法；机制",
@@ -96035,7 +96035,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：stipulation = 约定的条件；规定。其余选项：A「（彻底的）变化」(干扰项)；B「方法；机制」(干扰项)；D「勉强；不情愿」(干扰项)",
+  "explanation": "正确答案 C：stipulation = 约定的条件；规定 /ˌstɪpjuˈleɪʃn/\n【构词】stipulari（约定，拉丁语）+ -ation → 规定、约定\n【其他形式】stipulate v. 规定；stipulated adj. 规定的；stipulation n. 条款\n【近义词】condition, requirement, provision\n其余选项：A「（彻底的）变化」(干扰项)；B「方法；机制」(干扰项)；D「勉强；不情愿」(干扰项)",
   "version": 2
  },
  {
@@ -96069,7 +96069,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：pertain to = 与…相关；关于。其余选项：A「成立；出现」(干扰项)；B「由此可推；再则」(干扰项)；C「追溯」(干扰项)",
+  "explanation": "正确答案 D：pertain to = 与…相关；关于\n【构成】per-（完全）+ tenere（持有，拉丁语）+ -ain → 属于、关于\n【用法】pertain v. 属于、适用（pertain to）；pertinent adj. 相关的；pertinently adv.\n【近义表达】relate to, concern, apply to\n其余选项：A「成立；出现」(干扰项)；B「由此可推；再则」(干扰项)；C「追溯」(干扰项)",
   "version": 2
  },
  {
@@ -96103,14 +96103,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：lay the groundwork for = 为…打下基础。其余选项：B「成立；出现」(干扰项)；C「与生俱来；不可改变」(干扰项)；D「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)",
+  "explanation": "正确答案 A：lay the groundwork for = 为…打下基础\n【构成】groundwork（地基，ground '地面' + work '工作'）→ 为…打下基础\n【用法】ground n. 地面、基础；lay the foundation for 同义；groundwork n. 基础工作\n【近义表达】pave the way for, prepare the ground for\n其余选项：B「成立；出现」(干扰项)；C「与生俱来；不可改变」(干扰项)；D「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-202",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "meld",
+  "stem": "meld /meld/",
   "options": {
    "A": "冥想；沉思",
    "B": "融合；合并",
@@ -96137,14 +96137,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：meld = 融合；合并。其余选项：A「冥想；沉思」(干扰项)；C「使具有，注入（某特性）」(干扰项)；D「（使）加速，加快」(干扰项)",
+  "explanation": "正确答案 B：meld = 融合；合并 /meld/\n【构词】可能源自 melt（融化）+ weld（焊接）的混合 → 融合\n【其他形式】meld v. 融合 n. 融合；melded adj. 融合的；meld into 融为\n【近义词】merge, blend, combine\n其余选项：A「冥想；沉思」(干扰项)；C「使具有，注入（某特性）」(干扰项)；D「（使）加速，加快」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-203",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "notably",
+  "stem": "notably /ˈnəʊtəbli/",
   "options": {
    "A": "积极地；有活力地",
    "B": "无法说明；费解地",
@@ -96171,14 +96171,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：notably = 格外地；特别地。其余选项：A「积极地；有活力地」(干扰项)；B「无法说明；费解地」(干扰项)；D「身体上」(干扰项)",
+  "explanation": "正确答案 C：notably = 格外地；特别地 /ˈnəʊtəbli/\n【构词】notabilis（值得注意的，拉丁语 notare '标记'）+ -ly → 显著地、尤其\n【其他形式】notable adj. 显著的 n. 名人；note v. 注意；notably adv. 尤其\n【近义词】particularly, especially, remarkably\n其余选项：A「积极地；有活力地」(干扰项)；B「无法说明；费解地」(干扰项)；D「身体上」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-204",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "seminal",
+  "stem": "seminal /ˈsemɪnl/",
   "options": {
    "A": "（把问题、局面等）过分简单化的",
    "B": "合适的；恰当的",
@@ -96205,14 +96205,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：seminal = （对以后的发展）有重大意义的，影响深远的。其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；B「合适的；恰当的」(干扰项)；C「不可或缺的；必需的」(干扰项)",
+  "explanation": "正确答案 D：seminal = （对以后的发展）有重大意义的，影响深远的 /ˈsemɪnl/\n【构词】semen（种子，拉丁语）+ -al → 种子的 → 开创性的\n【其他形式】seminal adj. 开创性的；semen n. 种子、精液；disseminate v. 传播（同根）\n【近义词】influential, groundbreaking, pioneering\n其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；B「合适的；恰当的」(干扰项)；C「不可或缺的；必需的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-205",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "racket",
+  "stem": "racket /ˈrækɪt/",
   "options": {
    "A": "喧嚷；吵闹声",
    "B": "宇宙论",
@@ -96239,14 +96239,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：racket = 喧嚷；吵闹声。其余选项：B「宇宙论」(干扰项)；C「方法；机制」(干扰项)；D「（彻底的）变化」(干扰项)",
+  "explanation": "正确答案 A：racket = 喧嚷；吵闹声 /ˈrækɪt/\n【构词】拟声词，模仿喧闹声 → 喧哗、吵闹；球拍（阿拉伯语 raha '手掌'，另一源）\n【其他形式】racket n. 喧闹、球拍；racketeer n. 敲诈者；rackety adj. 喧闹的\n【近义词】din, noise, uproar\n其余选项：B「宇宙论」(干扰项)；C「方法；机制」(干扰项)；D「（彻底的）变化」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-206",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "chrysanthemum",
+  "stem": "chrysanthemum /krɪˈsænθəməm/",
   "options": {
    "A": "限制；约束",
    "B": "菊花",
@@ -96273,14 +96273,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：chrysanthemum = 菊花。其余选项：A「限制；约束」(干扰项)；C「习性；言谈举止」(干扰项)；D「脆弱；易碎（性）」(干扰项)",
+  "explanation": "正确答案 B：chrysanthemum = 菊花 /krɪˈsænθəməm/\n【构词】chrysos（金，希腊语）+ anthemon（花）+ -um → 金色的花 → 菊花\n【其他形式】chrysanthemum n. 菊花（复数 chrysanthemums）；chrysanthemum tea 菊花茶；mum n. 菊花（口语）\n【近义词】mum, daisy-family flower\n其余选项：A「限制；约束」(干扰项)；C「习性；言谈举止」(干扰项)；D「脆弱；易碎（性）」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-207",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "scroll",
+  "stem": "scroll /skrəʊl/",
   "options": {
    "A": "（彻底的）变化",
    "B": "勉强；不情愿",
@@ -96307,14 +96307,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：scroll = （供书写的）长卷纸，卷轴。其余选项：A「（彻底的）变化」(干扰项)；B「勉强；不情愿」(干扰项)；D「方法；机制」(干扰项)",
+  "explanation": "正确答案 C：scroll = （供书写的）长卷纸，卷轴 /skrəʊl/\n【构词】escroe（卷轴，古法语 '卷'）+ -oll → 卷轴 → 滚动\n【其他形式】scroll n. 卷轴 v. 滚动；scroll down 向下滚动；scrolling n. 滚动\n【近义词】roll, parchment, move down\n其余选项：A「（彻底的）变化」(干扰项)；B「勉强；不情愿」(干扰项)；D「方法；机制」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-208",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "cursory",
+  "stem": "cursory /ˈkɜːsəri/",
   "options": {
    "A": "有生产力的；有生殖力的",
    "B": "冥想的；沉思的",
@@ -96341,14 +96341,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：cursory = 粗略的。其余选项：A「有生产力的；有生殖力的」(干扰项)；B「冥想的；沉思的」(干扰项)；C「合适的；恰当的」(干扰项)",
+  "explanation": "正确答案 D：cursory = 粗略的 /ˈkɜːsəri/\n【构词】cursor（奔跑者，拉丁语 currere '跑'）+ -ory → 匆匆的 → 粗略的\n【其他形式】cursorily adv. 草率地；cursory glance 匆匆一瞥；cursiveness n.\n【近义词】hasty, superficial, perfunctory\n其余选项：A「有生产力的；有生殖力的」(干扰项)；B「冥想的；沉思的」(干扰项)；C「合适的；恰当的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-209",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "conceptual",
+  "stem": "conceptual /kənˈseptʃuəl/",
   "options": {
    "A": "概念的；观念的",
    "B": "粗略的",
@@ -96375,14 +96375,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：conceptual = 概念的；观念的。其余选项：B「粗略的」(干扰项)；C「冥想的；沉思的」(干扰项)；D「（对以后的发展）有重大意义的，影响深远的」(干扰项)",
+  "explanation": "正确答案 A：conceptual = 概念的；观念的 /kənˈseptʃuəl/\n【构词】concept（概念，拉丁语 concipere '抓住'）+ -ual → 概念的\n【其他形式】concept n. 概念；conceive v. 构思；conceptually adv. 概念上\n【近义词】theoretical, abstract, notional\n其余选项：B「粗略的」(干扰项)；C「冥想的；沉思的」(干扰项)；D「（对以后的发展）有重大意义的，影响深远的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-210",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "cosmology",
+  "stem": "cosmology /kɒzˈmɒlədʒi/",
   "options": {
    "A": "喧嚷；吵闹声",
    "B": "宇宙论",
@@ -96409,14 +96409,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：cosmology = 宇宙论。其余选项：A「喧嚷；吵闹声」(干扰项)；C「象形文字」(干扰项)；D「融合；结合」(干扰项)",
+  "explanation": "正确答案 B：cosmology = 宇宙论 /kɒzˈmɒlədʒi/\n【构词】cosmos（宇宙，希腊语 kosmos '秩序'）+ -logy（学科）→ 宇宙学\n【其他形式】cosmic adj. 宇宙的；cosmologist n. 宇宙学家；cosmogony n. 宇宙起源学\n【近义词】study of the universe, astrophysics\n其余选项：A「喧嚷；吵闹声」(干扰项)；C「象形文字」(干扰项)；D「融合；结合」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-211",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "inexplicably",
+  "stem": "inexplicably /ˌɪnɪkˈsplɪkəbli/",
   "options": {
    "A": "格外地；特别地",
    "B": "积极地；有活力地",
@@ -96443,14 +96443,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：inexplicably = 无法说明；费解地。其余选项：A「格外地；特别地」(干扰项)；B「积极地；有活力地」(干扰项)；D「模拟地；虚拟地」(干扰项)",
+  "explanation": "正确答案 C：inexplicably = 无法说明；费解地 /ˌɪnɪkˈsplɪkəbli/\n【构词】in-（不）+ ex-（出）+ plicare（折叠，拉丁语）+ -able + -ly → 无法解释地\n【其他形式】inexplicable adj. 无法解释的；explain v. 解释；explicable adj. 可解释的\n【近义词】unaccountably, mysteriously, unexplainably\n其余选项：A「格外地；特别地」(干扰项)；B「积极地；有活力地」(干扰项)；D「模拟地；虚拟地」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-212",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "generative",
+  "stem": "generative /ˈdʒenərətɪv/",
   "options": {
    "A": "（对以后的发展）有重大意义的，影响深远的",
    "B": "不可或缺的；必需的",
@@ -96477,14 +96477,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：generative = 有生产力的；有生殖力的。其余选项：A「（对以后的发展）有重大意义的，影响深远的」(干扰项)；B「不可或缺的；必需的」(干扰项)；C「先前的；较早的」(干扰项)",
+  "explanation": "正确答案 D：generative = 有生产力的；有生殖力的 /ˈdʒenərətɪv/\n【构词】generare（产生，拉丁语 genus '种族'）+ -ive → 生成的、有生产力的\n【其他形式】generate v. 产生；generation n. 一代、产生；generative AI 生成式人工智能\n【近义词】productive, creative, procreative\n其余选项：A「（对以后的发展）有重大意义的，影响深远的」(干扰项)；B「不可或缺的；必需的」(干扰项)；C「先前的；较早的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-213",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "transformation",
+  "stem": "transformation /ˌtrænsfəˈmeɪʃn/",
   "options": {
    "A": "（彻底的）变化",
    "B": "勉强；不情愿",
@@ -96511,14 +96511,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：transformation = （彻底的）变化。其余选项：B「勉强；不情愿」(干扰项)；C「（供书写的）长卷纸，卷轴」(干扰项)；D「脆弱；易碎（性）」(干扰项)",
+  "explanation": "正确答案 A：transformation = （彻底的）变化 /ˌtrænsfəˈmeɪʃn/\n【构词】trans-（转变）+ forma（形状，拉丁语）+ -ation → 转变、改造\n【其他形式】transform v. 转变；transformative adj. 有变革力的；transformer n. 变压器\n【近义词】change, conversion, metamorphosis\n其余选项：B「勉强；不情愿」(干扰项)；C「（供书写的）长卷纸，卷轴」(干扰项)；D「脆弱；易碎（性）」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-214",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "void",
+  "stem": "void /vɔɪd/",
   "options": {
    "A": "限制；约束",
    "B": "空白；空虚",
@@ -96545,14 +96545,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：void = 空白；空虚。其余选项：A「限制；约束」(干扰项)；C「创新；革新；新观念」(干扰项)；D「脆弱；易碎（性）」(干扰项)",
+  "explanation": "正确答案 B：void = 空白；空虚 /vɔɪd/\n【构词】vocivus（空的，拉丁语 vacare '空'）+ -id → 空白 → 无效的、虚空\n【其他形式】void adj. 无效的、空的 n. 虚空 v. 使无效；avoid v. 避开（同根）；devoid adj. 缺乏的\n【近义词】empty, invalid, vacant\n其余选项：A「限制；约束」(干扰项)；C「创新；革新；新观念」(干扰项)；D「脆弱；易碎（性）」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-215",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "burgeon",
+  "stem": "burgeon /ˈbɜːdʒən/",
   "options": {
    "A": "使…合并；结合",
    "B": "使具有，注入（某特性）",
@@ -96579,14 +96579,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：burgeon = 迅速生长；快速发展。其余选项：A「使…合并；结合」(干扰项)；B「使具有，注入（某特性）」(干扰项)；D「融合；合并」(干扰项)",
+  "explanation": "正确答案 C：burgeon = 迅速生长；快速发展 /ˈbɜːdʒən/\n【构词】burgo（芽，古法语 burjon）+ -eon → 发芽 → 迅速发展\n【其他形式】burgeoning adj. 迅速发展的；burgeon v. 萌芽、激增；burgeoned 过去式\n【近义词】flourish, boom, mushroom\n其余选项：A「使…合并；结合」(干扰项)；B「使具有，注入（某特性）」(干扰项)；D「融合；合并」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-216",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "ontological",
+  "stem": "ontological /ˌɒntəˈlɒdʒɪkl/",
   "options": {
    "A": "敏锐的；深刻的",
    "B": "不易察觉的；微妙的",
@@ -96613,14 +96613,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：ontological = 本体论的；实体论的。其余选项：A「敏锐的；深刻的」(干扰项)；B「不易察觉的；微妙的」(干扰项)；C「根深蒂固的；难以根除的」(干扰项)",
+  "explanation": "正确答案 D：ontological = 本体论的；实体论的 /ˌɒntəˈlɒdʒɪkl/\n【构词】ontos（存在，希腊语 'being'）+ -logy + -ical → 本体论的\n【其他形式】ontology n. 本体论；ontological adj. 本体论的；ontically adv.\n【近义词】metaphysical, existential, fundamental\n其余选项：A「敏锐的；深刻的」(干扰项)；B「不易察觉的；微妙的」(干扰项)；C「根深蒂固的；难以根除的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-217",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "infuse",
+  "stem": "infuse /ɪnˈfjuːz/",
   "options": {
    "A": "使具有，注入（某特性）",
    "B": "融合；合并",
@@ -96647,14 +96647,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：infuse = 使具有，注入（某特性）。其余选项：B「融合；合并」(干扰项)；C「迅速生长；快速发展」(干扰项)；D「冥想；沉思」(干扰项)",
+  "explanation": "正确答案 A：infuse = 使具有，注入（某特性） /ɪnˈfjuːz/\n【构词】in-（进入）+ fundere（倒，拉丁语）+ -use → 倒入 → 注入、浸渍\n【其他形式】infusion n. 注入、浸泡；infused adj. 浸渍的；infuse sth. into 注入\n【近义词】instill, inject, imbue\n其余选项：B「融合；合并」(干扰项)；C「迅速生长；快速发展」(干扰项)；D「冥想；沉思」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-218",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "portion",
+  "stem": "portion /ˈpɔːʃn/",
   "options": {
    "A": "（彻底的）变化",
    "B": "部分",
@@ -96681,14 +96681,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：portion = 部分。其余选项：A「（彻底的）变化」(干扰项)；C「方法；机制」(干扰项)；D「微观世界；缩影」(干扰项)",
+  "explanation": "正确答案 B：portion = 部分 /ˈpɔːʃn/\n【构词】portio（份额，拉丁语）+ -ion → 部分、一份\n【其他形式】portion n. 部分 v. 分配；proportion n. 比例；portion out 分配\n【近义词】part, share, segment\n其余选项：A「（彻底的）变化」(干扰项)；C「方法；机制」(干扰项)；D「微观世界；缩影」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-219",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "integral",
+  "stem": "integral /ˈɪntɪɡrəl/",
   "options": {
    "A": "（把问题、局面等）过分简单化的",
    "B": "本体论的；实体论的",
@@ -96715,14 +96715,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：integral = 不可或缺的；必需的。其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；B「本体论的；实体论的」(干扰项)；D「原始的；最初的；本能的」(干扰项)",
+  "explanation": "正确答案 C：integral = 不可或缺的；必需的 /ˈɪntɪɡrəl/\n【构词】integer（完整的，拉丁语 in- '不' + tangere '触碰'）+ -al → 完整的 → 不可或缺的\n【其他形式】integrate v. 整合；integrity n. 完整、正直；integral to 对…不可或缺\n【近义词】essential, intrinsic, indispensable\n其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；B「本体论的；实体论的」(干扰项)；D「原始的；最初的；本能的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-220",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "meditate",
+  "stem": "meditate /ˈmedɪteɪt/",
   "options": {
    "A": "迅速生长；快速发展",
    "B": "融合；合并",
@@ -96749,14 +96749,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：meditate = 冥想；沉思。其余选项：A「迅速生长；快速发展」(干扰项)；B「融合；合并」(干扰项)；C「使具有，注入（某特性）」(干扰项)",
+  "explanation": "正确答案 D：meditate = 冥想；沉思 /ˈmedɪteɪt/\n【构词】meditari（沉思，拉丁语 medius '中间'）+ -ate → 思考 → 冥想\n【其他形式】meditation n. 冥想；meditative adj. 沉思的；meditator n. 冥想者\n【近义词】contemplate, ponder, reflect\n其余选项：A「迅速生长；快速发展」(干扰项)；B「融合；合并」(干扰项)；C「使具有，注入（某特性）」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-221",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "merge",
+  "stem": "merge /mɜːdʒ/",
   "options": {
    "A": "使…合并；结合",
    "B": "迅速生长；快速发展",
@@ -96783,14 +96783,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：merge = 使…合并；结合。其余选项：B「迅速生长；快速发展」(干扰项)；C「冥想；沉思」(干扰项)；D「改善；加强」(干扰项)",
+  "explanation": "正确答案 A：merge = 使…合并；结合 /mɜːdʒ/\n【构词】mergere（浸入，拉丁语）+ -e → 汇入 → 合并\n【其他形式】merger n. 合并；merging adj. 合并的；emerge v. 浮现（同根）；submerge v. 淹没\n【近义词】combine, unite, fuse\n其余选项：B「迅速生长；快速发展」(干扰项)；C「冥想；沉思」(干扰项)；D「改善；加强」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-222",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "microcosm",
+  "stem": "microcosm /ˈmaɪkrəʊkɒzəm/",
   "options": {
    "A": "方法；机制",
    "B": "微观世界；缩影",
@@ -96817,14 +96817,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：microcosm = 微观世界；缩影。其余选项：A「方法；机制」(干扰项)；C「勉强；不情愿」(干扰项)；D「高兴；欢喜」(干扰项)",
+  "explanation": "正确答案 B：microcosm = 微观世界；缩影 /ˈmaɪkrəʊkɒzəm/\n【构词】micro-（微小）+ kosmos（宇宙，希腊语）→ 微观世界、缩影\n【其他形式】macrocosm n. 宏观世界（反义）；microcosmic adj. 微观的；cosmos n. 宇宙\n【近义词】miniature, epitome, world in miniature\n其余选项：A「方法；机制」(干扰项)；C「勉强；不情愿」(干扰项)；D「高兴；欢喜」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-223",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "meditative",
+  "stem": "meditative /ˈmedɪtətɪv/",
   "options": {
    "A": "（把问题、局面等）过分简单化的",
    "B": "本体论的；实体论的",
@@ -96851,14 +96851,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：meditative = 冥想的；沉思的。其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；B「本体论的；实体论的」(干扰项)；D「原始的；最初的；本能的」(干扰项)",
+  "explanation": "正确答案 C：meditative = 冥想的；沉思的 /ˈmedɪtətɪv/\n【构词】meditate（冥想）+ -ive → 冥想的、沉思的\n【其他形式】meditation n. 冥想；meditate v. 沉思；meditatively adv.\n【近义词】contemplative, reflective, pensive\n其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；B「本体论的；实体论的」(干扰项)；D「原始的；最初的；本能的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-224",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "ingrained",
+  "stem": "ingrained /ɪnˈɡreɪnd/",
   "options": {
    "A": "不易察觉的；微妙的",
    "B": "粗略的",
@@ -96885,14 +96885,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：ingrained = 根深蒂固的；难以根除的。其余选项：A「不易察觉的；微妙的」(干扰项)；B「粗略的」(干扰项)；C「有生产力的；有生殖力的」(干扰项)",
+  "explanation": "正确答案 D：ingrained = 根深蒂固的；难以根除的 /ɪnˈɡreɪnd/\n【构词】in-（在内）+ grain（纹理、谷粒）+ -ed → 深入纹理的 → 根深蒂固的\n【其他形式】grain n. 谷粒、纹理；engrain v. 使根深蒂固（变体）；ingrained adj. 根深蒂固的\n【近义词】deep-seated, entrenched, inveterate\n其余选项：A「不易察觉的；微妙的」(干扰项)；B「粗略的」(干扰项)；C「有生产力的；有生殖力的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-225",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "integration",
+  "stem": "integration /ˌɪntɪˈɡreɪʃn/",
   "options": {
    "A": "融合；结合",
    "B": "习性；言谈举止",
@@ -96919,14 +96919,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：integration = 融合；结合。其余选项：B「习性；言谈举止」(干扰项)；C「勉强；不情愿」(干扰项)；D「（供书写的）长卷纸，卷轴」(干扰项)",
+  "explanation": "正确答案 A：integration = 融合；结合 /ˌɪntɪˈɡreɪʃn/\n【构词】in-（不）+ tangere（触碰，拉丁语）+ -ation → 使完整 → 整合\n【其他形式】integrate v. 整合；integrated adj. 综合的；disintegration n. 瓦解\n【近义词】combination, unification, incorporation\n其余选项：B「习性；言谈举止」(干扰项)；C「勉强；不情愿」(干扰项)；D「（供书写的）长卷纸，卷轴」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u4-226",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "inexhaustible",
+  "stem": "inexhaustible /ˌɪnɪɡˈzɔːstəbl/",
   "options": {
    "A": "（把问题、局面等）过分简单化的",
    "B": "用之不竭的；无穷无尽的",
@@ -96953,7 +96953,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：inexhaustible = 用之不竭的；无穷无尽的。其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；C「粗略的」(干扰项)；D「根深蒂固的；难以根除的」(干扰项)",
+  "explanation": "正确答案 B：inexhaustible = 用之不竭的；无穷无尽的 /ˌɪnɪɡˈzɔːstəbl/\n【构词】in-（不）+ exhaust（耗尽，拉丁语 exhaurire）+ -ible（可…的）→ 用不完的\n【其他形式】exhaust v. 耗尽；exhaustible adj. 可耗尽的；inexhaustibly adv.\n【近义词】limitless, endless, abundant\n其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；C「粗略的」(干扰项)；D「根深蒂固的；难以根除的」(干扰项)",
   "version": 2
  },
  {
@@ -96987,14 +96987,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：come into existence = 成立；出现。其余选项：A「与…相关；关于」(干扰项)；B「为…打下基础」(干扰项)；D「与生俱来；不可改变」(干扰项)",
+  "explanation": "正确答案 C：come into existence = 成立；出现\n【构成】existence（存在，拉丁语 existere '出现'）→ 开始存在、产生\n【用法】exist v. 存在；existent adj. 存在的；come into being 同义\n【近义表达】emerge, arise, be created\n其余选项：A「与…相关；关于」(干扰项)；B「为…打下基础」(干扰项)；D「与生俱来；不可改变」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-228",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "undernourished",
+  "stem": "undernourished /ˌʌndəˈnʌrɪʃt/",
   "options": {
    "A": "被边缘化的；被排斥的",
    "B": "清澈的；透明的",
@@ -97021,14 +97021,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：undernourished = 营养不良的。其余选项：A「被边缘化的；被排斥的」(干扰项)；B「清澈的；透明的」(干扰项)；D「神圣的；神的」(干扰项)",
+  "explanation": "正确答案 C：undernourished = 营养不良的 /ˌʌndəˈnʌrɪʃt/\n【构词】under-（不足）+ nourish（滋养，拉丁语 nutrire）+ -ed → 营养不良的\n【其他形式】nourish v. 滋养；nourishment n. 营养品；malnourished adj. 营养不良的\n【近义词】malnourished, underfed, starving\n其余选项：A「被边缘化的；被排斥的」(干扰项)；B「清澈的；透明的」(干扰项)；D「神圣的；神的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-229",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "asymmetry",
+  "stem": "asymmetry /eɪˈsɪmətri/",
   "options": {
    "A": "宁静；安宁",
    "B": "规则；规章",
@@ -97055,14 +97055,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：asymmetry = 不对称。其余选项：A「宁静；安宁」(干扰项)；B「规则；规章」(干扰项)；C「重建；改造」(干扰项)",
+  "explanation": "正确答案 D：asymmetry = 不对称 /eɪˈsɪmətri/\n【构词】a-（不）+ sym-（共同）+ metron（尺度，希腊语）+ -y → 不对称\n【其他形式】asymmetric adj. 不对称的；asymmetrically adv.；symmetry n. 对称\n【近义词】imbalance, unevenness, irregularity\n其余选项：A「宁静；安宁」(干扰项)；B「规则；规章」(干扰项)；C「重建；改造」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-230",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "incur",
+  "stem": "incur /ɪnˈkɜː/",
   "options": {
    "A": "引致，带来（成本、花费等）；蒙受",
    "B": "保护；保卫",
@@ -97089,14 +97089,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：incur = 引致，带来（成本、花费等）；蒙受。其余选项：B「保护；保卫」(干扰项)；C「重新分配；再分配」(干扰项)；D「将…理解为；将…视为」(干扰项)",
+  "explanation": "正确答案 A：incur = 引致，带来（成本、花费等）；蒙受 /ɪnˈkɜː/\n【构词】in-（进入）+ currere（跑，拉丁语）→ 跑进 → 招致、蒙受\n【其他形式】incur v. 招致；过去式 incurred；incursion n. 入侵；occur v. 发生（同根）\n【近义词】suffer, bring upon oneself, sustain\n其余选项：B「保护；保卫」(干扰项)；C「重新分配；再分配」(干扰项)；D「将…理解为；将…视为」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-231",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "volume",
+  "stem": "volume /ˈvɒljuːm/",
   "options": {
    "A": "公平；公正",
    "B": "量；额",
@@ -97123,14 +97123,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：volume = 量；额。其余选项：A「公平；公正」(干扰项)；C「指导方针；指导原则；准则」(干扰项)；D「庄园；地产」(干扰项)",
+  "explanation": "正确答案 B：volume = 量；额 /ˈvɒljuːm/\n【构词】volumen（卷，拉丁语 volvere '卷'）+ -e → 卷册 → 体积、音量\n【其他形式】voluminous adj. 庞大的；volume n. 卷、音量、体积；volumetric adj. 容积的\n【近义词】capacity, bulk, loudness\n其余选项：A「公平；公正」(干扰项)；C「指导方针；指导原则；准则」(干扰项)；D「庄园；地产」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-232",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "equity",
+  "stem": "equity /ˈekwəti/",
   "options": {
    "A": "转折点；分水岭",
    "B": "出版；发行",
@@ -97157,14 +97157,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：equity = 公平；公正。其余选项：A「转折点；分水岭」(干扰项)；B「出版；发行」(干扰项)；D「创业（精神）；企业家精神」(干扰项)",
+  "explanation": "正确答案 C：equity = 公平；公正 /ˈekwəti/\n【构词】aequus（平等的，拉丁语）+ -ity → 公平、股权\n【其他形式】equal adj. 平等的；equitable adj. 公平的；inequity n. 不公平\n【近义词】fairness, justice, ownership share\n其余选项：A「转折点；分水岭」(干扰项)；B「出版；发行」(干扰项)；D「创业（精神）；企业家精神」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-233",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "smallholder",
+  "stem": "smallholder /ˈsmɔːlˌhəʊldə/",
   "options": {
    "A": "矛盾；不一致",
    "B": "公平；公正",
@@ -97191,14 +97191,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：smallholder = 小农场主；小农业经营者。其余选项：A「矛盾；不一致」(干扰项)；B「公平；公正」(干扰项)；C「污水管；下水道」(干扰项)",
+  "explanation": "正确答案 D：smallholder = 小农场主；小农业经营者 /ˈsmɔːlˌhəʊldə/\n【构词】small（小的）+ holder（持有者）→ 小农、小地块持有者\n【其他形式】smallholding n. 小农场；hold v. 持有；householder n. 户主\n【近义词】small farmer, peasant, small-scale farmer\n其余选项：A「矛盾；不一致」(干扰项)；B「公平；公正」(干扰项)；C「污水管；下水道」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-234",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "marginalized",
+  "stem": "marginalized /ˈmɑːdʒɪnəlaɪzd/",
   "options": {
    "A": "被边缘化的；被排斥的",
    "B": "根本的；彻底的；完全的",
@@ -97225,14 +97225,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：marginalized = 被边缘化的；被排斥的。其余选项：B「根本的；彻底的；完全的」(干扰项)；C「繁荣的；兴旺的」(干扰项)；D「审美的」(干扰项)",
+  "explanation": "正确答案 A：marginalized = 被边缘化的；被排斥的 /ˈmɑːdʒɪnəlaɪzd/\n【构词】margin（边缘，拉丁语 margo）+ -al + -ize + -ed → 被边缘化的\n【其他形式】margin n. 边缘；marginal adj. 边缘的、微小的；marginalize v. 边缘化\n【近义词】excluded, sidelined, disadvantaged\n其余选项：B「根本的；彻底的；完全的」(干扰项)；C「繁荣的；兴旺的」(干扰项)；D「审美的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-235",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "agribusiness",
+  "stem": "agribusiness /ˈæɡriˌbɪznəs/",
   "options": {
    "A": "规则；规章",
    "B": "农业综合企业；农业综合经营",
@@ -97259,14 +97259,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：agribusiness = 农业综合企业；农业综合经营。其余选项：A「规则；规章」(干扰项)；C「庄园；地产」(干扰项)；D「档案；档案馆；档案室」(干扰项)",
+  "explanation": "正确答案 B：agribusiness = 农业综合企业；农业综合经营 /ˈæɡriˌbɪznəs/\n【构词】agri-（农业，拉丁语 ager '田地'）+ business（商业）→ 农业综合企业\n【其他形式】agriculture n. 农业；agrarian adj. 农业的；agribusiness n. 农业企业\n【近义词】agro-industry, farming enterprise\n其余选项：A「规则；规章」(干扰项)；C「庄园；地产」(干扰项)；D「档案；档案馆；档案室」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-236",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "creditworthiness",
+  "stem": "creditworthiness /ˈkredɪtˌwɜːðinəs/",
   "options": {
    "A": "农业综合企业；农业综合经营",
    "B": "小农场主；小农业经营者",
@@ -97293,14 +97293,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：creditworthiness = 信誉；信用。其余选项：A「农业综合企业；农业综合经营」(干扰项)；B「小农场主；小农业经营者」(干扰项)；D「重建；改造」(干扰项)",
+  "explanation": "正确答案 C：creditworthiness = 信誉；信用 /ˈkredɪtˌwɜːðinəs/\n【构词】credit（信用，拉丁语 credere '相信'）+ worthy（值得）+ -ness → 信用度\n【其他形式】credit n. 信用、学分；credible adj. 可信的；creditworthy adj. 信誉良好的\n【近义词】solvency, financial reliability\n其余选项：A「农业综合企业；农业综合经营」(干扰项)；B「小农场主；小农业经营者」(干扰项)；D「重建；改造」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-237",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "sufficient",
+  "stem": "sufficient /səˈfɪʃnt/",
   "options": {
    "A": "繁荣的；兴旺的",
    "B": "神圣的；神的",
@@ -97327,14 +97327,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：sufficient = 足够的；充足的。其余选项：A「繁荣的；兴旺的」(干扰项)；B「神圣的；神的」(干扰项)；C「使精神振奋的」(干扰项)",
+  "explanation": "正确答案 D：sufficient = 足够的；充足的 /səˈfɪʃnt/\n【构词】sub-（向上）+ facere（做，拉丁语）+ -ent → 做到位的 → 足够的\n【其他形式】suffice v. 足够；sufficiency n. 充足；insufficient adj. 不足的\n【近义词】adequate, ample, enough\n其余选项：A「繁荣的；兴旺的」(干扰项)；B「神圣的；神的」(干扰项)；C「使精神振奋的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-238",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "governance",
+  "stem": "governance /ˈɡʌvənəns/",
   "options": {
    "A": "管理；治理",
    "B": "档案；档案馆；档案室",
@@ -97361,14 +97361,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：governance = 管理；治理。其余选项：B「档案；档案馆；档案室」(干扰项)；C「基础设施；基础建设」(干扰项)；D「指导方针；指导原则；准则」(干扰项)",
+  "explanation": "正确答案 A：governance = 管理；治理 /ˈɡʌvənəns/\n【构词】gubernare（掌舵，希腊语 kybernan）+ -ance → 治理\n【其他形式】govern v. 统治、支配；government n. 政府；governor n. 州长、董事\n【近义词】administration, management, oversight\n其余选项：B「档案；档案馆；档案室」(干扰项)；C「基础设施；基础建设」(干扰项)；D「指导方针；指导原则；准则」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-239",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "tempt",
+  "stem": "tempt /tempt/",
   "options": {
    "A": "将…理解为；将…视为",
    "B": "引诱；吸引",
@@ -97395,14 +97395,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：tempt = 引诱；吸引。其余选项：A「将…理解为；将…视为」(干扰项)；C「包围；围住」(干扰项)；D「改善；加强」(干扰项)",
+  "explanation": "正确答案 B：tempt = 引诱；吸引 /tempt/\n【构词】temptare（试探，拉丁语 tendere '伸展'）→ 试探 → 诱惑\n【其他形式】temptation n. 诱惑；tempting adj. 诱人的；tempted adj. 动心的\n【近义词】entice, lure, attract\n其余选项：A「将…理解为；将…视为」(干扰项)；C「包围；围住」(干扰项)；D「改善；加强」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-240",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "infrastructure",
+  "stem": "infrastructure /ˈɪnfrəˌstrʌktʃə/",
   "options": {
    "A": "污水管；下水道",
    "B": "量；额",
@@ -97429,14 +97429,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：infrastructure = 基础设施；基础建设。其余选项：A「污水管；下水道」(干扰项)；B「量；额」(干扰项)；D「管理；治理」(干扰项)",
+  "explanation": "正确答案 C：infrastructure = 基础设施；基础建设 /ˈɪnfrəˌstrʌktʃə/\n【构词】infra-（在下）+ structure（结构，拉丁语 struere '建造'）+ -ure → 基础设施\n【其他形式】structure n. 结构；infrastructural adj. 基础设施的；superstructure n. 上层建筑\n【近义词】facilities, framework, foundation\n其余选项：A「污水管；下水道」(干扰项)；B「量；额」(干扰项)；D「管理；治理」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-241",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "innovative",
+  "stem": "innovative /ˈɪnəvətɪv/",
   "options": {
    "A": "清澈的；透明的",
    "B": "赤贫的",
@@ -97463,14 +97463,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：innovative = 引进新思想的；采用新方法的；革新的。其余选项：A「清澈的；透明的」(干扰项)；B「赤贫的」(干扰项)；C「营养不良的」(干扰项)",
+  "explanation": "正确答案 D：innovative = 引进新思想的；采用新方法的；革新的 /ˈɪnəvətɪv/\n【构词】in-（进入）+ novus（新的，拉丁语）+ -ative → 创新的\n【其他形式】innovate v. 创新；innovation n. 创新；innovator n. 创新者\n【近义词】creative, original, inventive\n其余选项：A「清澈的；透明的」(干扰项)；B「赤贫的」(干扰项)；C「营养不良的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-242",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "entrepreneurship",
+  "stem": "entrepreneurship /ˌɒntrəprəˈnɜːʃɪp/",
   "options": {
    "A": "创业（精神）；企业家精神",
    "B": "规则；规章",
@@ -97497,14 +97497,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：entrepreneurship = 创业（精神）；企业家精神。其余选项：B「规则；规章」(干扰项)；C「重建；改造」(干扰项)；D「宁静；安宁」(干扰项)",
+  "explanation": "正确答案 A：entrepreneurship = 创业（精神）；企业家精神 /ˌɒntrəprəˈnɜːʃɪp/\n【构词】entrepreneur（企业家，法语 entreprendre '承担'）+ -ship → 创业精神\n【其他形式】entrepreneur n. 企业家；entrepreneurial adj. 创业的；enterprise n. 企业\n【近义词】enterprise, initiative, venture creation\n其余选项：B「规则；规章」(干扰项)；C「重建；改造」(干扰项)；D「宁静；安宁」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-243",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "estate",
+  "stem": "estate /ɪˈsteɪt/",
   "options": {
    "A": "商品",
    "B": "庄园；地产",
@@ -97531,14 +97531,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：estate = 庄园；地产。其余选项：A「商品」(干扰项)；C「规则；规章」(干扰项)；D「农业综合企业；农业综合经营」(干扰项)",
+  "explanation": "正确答案 B：estate = 庄园；地产 /ɪˈsteɪt/\n【构词】status（状态，拉丁语 stare '站立'）经古法语 estat → 地产、遗产\n【其他形式】estate n. 房地产、遗产；real estate 房地产；estate agent 房产中介\n【近义词】property, land, holdings\n其余选项：A「商品」(干扰项)；C「规则；规章」(干扰项)；D「农业综合企业；农业综合经营」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-244",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "laconic",
+  "stem": "laconic /ləˈkɒnɪk/",
   "options": {
    "A": "足够的；充足的",
    "B": "营养不良的",
@@ -97565,14 +97565,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：laconic = 简洁的；言简意赅的。其余选项：A「足够的；充足的」(干扰项)；B「营养不良的」(干扰项)；D「前所未有的；史无前例的」(干扰项)",
+  "explanation": "正确答案 C：laconic = 简洁的；言简意赅的 /ləˈkɒnɪk/\n【构词】Lakon（拉科尼亚，斯巴达地区）+ -ic → 斯巴达人式的 → 言简意赅的\n【其他形式】laconically adv.；laconicism n.；laconism n. 简洁的言辞\n【近义词】terse, concise, brief\n其余选项：A「足够的；充足的」(干扰项)；B「营养不良的」(干扰项)；D「前所未有的；史无前例的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-245",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "enclose",
+  "stem": "enclose /ɪnˈkləʊz/",
   "options": {
    "A": "调和；协调",
    "B": "重新分配；再分配",
@@ -97599,14 +97599,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：enclose = 包围；围住。其余选项：A「调和；协调」(干扰项)；B「重新分配；再分配」(干扰项)；C「摧毁；拆除」(干扰项)",
+  "explanation": "正确答案 D：enclose = 包围；围住 /ɪnˈkləʊz/\n【构词】en-（使）+ close（关闭）+ -e → 围住、附上\n【其他形式】enclosure n. 围场、附件；enclosed adj. 封闭的、随信附上的；close v. 关闭\n【近义词】surround, contain, wrap\n其余选项：A「调和；协调」(干扰项)；B「重新分配；再分配」(干扰项)；C「摧毁；拆除」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-246",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "sacred",
+  "stem": "sacred /ˈseɪkrɪd/",
   "options": {
    "A": "神圣的；神的",
    "B": "无形的",
@@ -97633,14 +97633,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：sacred = 神圣的；神的。其余选项：B「无形的」(干扰项)；C「前所未有的；史无前例的」(干扰项)；D「严格的；缜密的」(干扰项)",
+  "explanation": "正确答案 A：sacred = 神圣的；神的 /ˈseɪkrɪd/\n【构词】sacer（神圣的，拉丁语）+ -ed → 神圣的\n【其他形式】sacredly adv.；sacredness n.；sacrifice n. 牺牲（同根）；desecrate v. 亵渎\n【近义词】holy, divine, hallowed\n其余选项：B「无形的」(干扰项)；C「前所未有的；史无前例的」(干扰项)；D「严格的；缜密的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-247",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "prefecture",
+  "stem": "prefecture /ˈpriːfektʃuə/",
   "options": {
    "A": "不对称",
    "B": "地方行政区域；省；县",
@@ -97667,14 +97667,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：prefecture = 地方行政区域；省；县。其余选项：A「不对称」(干扰项)；C「量；额」(干扰项)；D「（建筑物的）摧毁，拆除」(干扰项)",
+  "explanation": "正确答案 B：prefecture = 地方行政区域；省；县 /ˈpriːfektʃuə/\n【构词】prae-（在前）+ facere（做，拉丁语）+ -ure → 长官治理 → 府、县\n【其他形式】prefect n. 长官、省长；prefectural adj. 府的；fecture n.（罕）\n【近义词】administrative district, province, county\n其余选项：A「不对称」(干扰项)；C「量；额」(干扰项)；D「（建筑物的）摧毁，拆除」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-248",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "watershed",
+  "stem": "watershed /ˈwɔːtəʃed/",
   "options": {
    "A": "指导方针；指导原则；准则",
    "B": "商品",
@@ -97701,14 +97701,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：watershed = 转折点；分水岭。其余选项：A「指导方针；指导原则；准则」(干扰项)；B「商品」(干扰项)；D「创业（精神）；企业家精神」(干扰项)",
+  "explanation": "正确答案 C：watershed = 转折点；分水岭 /ˈwɔːtəʃed/\n【构词】water（水）+ shed（分开，古英语 sceadan '分开'）→ 分水岭 → 转折点\n【其他形式】watershed n. 分水岭、转折点；shed v. 流下、分开；watershed moment 转折时刻\n【近义词】turning point, divide, drainage basin\n其余选项：A「指导方针；指导原则；准则」(干扰项)；B「商品」(干扰项)；D「创业（精神）；企业家精神」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-249",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "radical",
+  "stem": "radical /ˈrædɪkl/",
   "options": {
    "A": "前所未有的；史无前例的",
    "B": "被边缘化的；被排斥的",
@@ -97735,14 +97735,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：radical = 根本的；彻底的；完全的。其余选项：A「前所未有的；史无前例的」(干扰项)；B「被边缘化的；被排斥的」(干扰项)；C「赤贫的」(干扰项)",
+  "explanation": "正确答案 D：radical = 根本的；彻底的；完全的 /ˈrædɪkl/\n【构词】radix（根，拉丁语 radic-）+ -al → 根部的 → 根本的、激进的\n【其他形式】radically adv. 根本地；radicalism n. 激进主义；radicle n. 胚根\n【近义词】fundamental, extreme, revolutionary\n其余选项：A「前所未有的；史无前例的」(干扰项)；B「被边缘化的；被排斥的」(干扰项)；C「赤贫的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-250",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "unbalanced",
+  "stem": "unbalanced /ˌʌnˈbælənst/",
   "options": {
    "A": "不平衡的",
    "B": "清澈的；透明的",
@@ -97769,14 +97769,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：unbalanced = 不平衡的。其余选项：B「清澈的；透明的」(干扰项)；C「繁荣的；兴旺的」(干扰项)；D「被边缘化的；被排斥的」(干扰项)",
+  "explanation": "正确答案 A：unbalanced = 不平衡的 /ˌʌnˈbælənst/\n【构词】un-（不）+ balance（平衡，拉丁语 bilanx '双盘'）+ -ed → 失衡的、不稳定的\n【其他形式】balance n. 平衡 v. 使平衡；imbalance n. 失衡；unbalanced adj. 失衡的\n【近义词】lopsided, uneven, unstable\n其余选项：B「清澈的；透明的」(干扰项)；C「繁荣的；兴旺的」(干扰项)；D「被边缘化的；被排斥的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-251",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "contradiction",
+  "stem": "contradiction /ˌkɒntrəˈdɪkʃn/",
   "options": {
    "A": "公平；公正",
    "B": "矛盾；不一致",
@@ -97803,14 +97803,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：contradiction = 矛盾；不一致。其余选项：A「公平；公正」(干扰项)；C「遗产」(干扰项)；D「出版；发行」(干扰项)",
+  "explanation": "正确答案 B：contradiction = 矛盾；不一致 /ˌkɒntrəˈdɪkʃn/\n【构词】contra-（相反）+ dicere（说，拉丁语）+ -tion → 说反话 → 矛盾\n【其他形式】contradict v. 反驳、相矛盾；contradictory adj. 矛盾的；contradictorily adv.\n【近义词】inconsistency, conflict, paradox\n其余选项：A「公平；公正」(干扰项)；C「遗产」(干扰项)；D「出版；发行」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-252",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "sewer",
+  "stem": "sewer /ˈsjuːə/",
   "options": {
    "A": "商品",
    "B": "（建筑物的）摧毁，拆除",
@@ -97837,14 +97837,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：sewer = 污水管；下水道。其余选项：A「商品」(干扰项)；B「（建筑物的）摧毁，拆除」(干扰项)；D「公平；公正」(干扰项)",
+  "explanation": "正确答案 C：sewer = 污水管；下水道 /ˈsjuːə/\n【构词】sew（下水道，古英语 seower，拉丁语 exire '流出'）+ -er → 下水道\n【其他形式】sewer n. 下水道；sewerage n. 排水系统；sewage n. 污水\n【近义词】drain, conduit, waste pipe\n其余选项：A「商品」(干扰项)；B「（建筑物的）摧毁，拆除」(干扰项)；D「公平；公正」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-253",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "alleviate",
+  "stem": "alleviate /əˈliːvieɪt/",
   "options": {
    "A": "引诱；吸引",
    "B": "担保；保证",
@@ -97871,14 +97871,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：alleviate = 减轻，缓解（痛苦等）。其余选项：A「引诱；吸引」(干扰项)；B「担保；保证」(干扰项)；C「改善；加强」(干扰项)",
+  "explanation": "正确答案 D：alleviate = 减轻，缓解（痛苦等） /əˈliːvieɪt/\n【构词】ad-（向）+ levis（轻的，拉丁语）+ -ate → 使变轻 → 减轻\n【其他形式】alleviation n. 缓解；alleviate v. 减轻；elevate v. 抬高（同根）\n【近义词】relieve, ease, mitigate\n其余选项：A「引诱；吸引」(干扰项)；B「担保；保证」(干扰项)；C「改善；加强」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-254",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "impoverished",
+  "stem": "impoverished /ɪmˈpɒvərɪʃt/",
   "options": {
    "A": "赤贫的",
    "B": "清澈的；透明的",
@@ -97905,14 +97905,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：impoverished = 赤贫的。其余选项：B「清澈的；透明的」(干扰项)；C「简洁的；言简意赅的」(干扰项)；D「足够的；充足的」(干扰项)",
+  "explanation": "正确答案 A：impoverished = 赤贫的 /ɪmˈpɒvərɪʃt/\n【构词】im-（进入）+ pover（贫穷，拉丁语 pauper）+ -ish + -ed → 使贫穷的 → 贫困的\n【其他形式】impoverish v. 使贫穷；poverty n. 贫穷；impoverishment n. 贫困化\n【近义词】poor, destitute, needy\n其余选项：B「清澈的；透明的」(干扰项)；C「简洁的；言简意赅的」(干扰项)；D「足够的；充足的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-255",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "redistribute",
+  "stem": "redistribute /ˌriːdɪˈstrɪbjuːt/",
   "options": {
    "A": "保护；保卫",
    "B": "重新分配；再分配",
@@ -97939,14 +97939,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：redistribute = 重新分配；再分配。其余选项：A「保护；保卫」(干扰项)；C「减轻，缓解（痛苦等）」(干扰项)；D「包围；围住」(干扰项)",
+  "explanation": "正确答案 B：redistribute = 重新分配；再分配 /ˌriːdɪˈstrɪbjuːt/\n【构词】re-（重新）+ distribute（分配，拉丁语 distribuere）+ -e → 重新分配\n【其他形式】distribution n. 分配；redistribution n. 再分配；redistributive adj. 再分配的\n【近义词】reallocate, share out, reapportion\n其余选项：A「保护；保卫」(干扰项)；C「减轻，缓解（痛苦等）」(干扰项)；D「包围；围住」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-256",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "pastoral",
+  "stem": "pastoral /ˈpɑːstərəl/",
   "options": {
    "A": "独特的；特别的；有特色的",
    "B": "清澈的；透明的",
@@ -97973,14 +97973,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：pastoral = 田园式的。其余选项：A「独特的；特别的；有特色的」(干扰项)；B「清澈的；透明的」(干扰项)；D「根本的；彻底的；完全的」(干扰项)",
+  "explanation": "正确答案 C：pastoral = 田园式的 /ˈpɑːstərəl/\n【构词】pastor（牧人，拉丁语 pascere '放牧'）+ -al → 田园的、牧歌式的\n【其他形式】pasture n. 牧场；pastor n. 牧师；pastoralism n. 畜牧生活\n【近义词】rural, idyllic, bucolic\n其余选项：A「独特的；特别的；有特色的」(干扰项)；B「清澈的；透明的」(干扰项)；D「根本的；彻底的；完全的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-257",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "archive",
+  "stem": "archive /ˈɑːkaɪv/",
   "options": {
    "A": "小村庄",
    "B": "地方行政区域；省；县",
@@ -98007,14 +98007,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：archive = 档案；档案馆；档案室。其余选项：A「小村庄」(干扰项)；B「地方行政区域；省；县」(干扰项)；C「矛盾；不一致」(干扰项)",
+  "explanation": "正确答案 D：archive = 档案；档案馆；档案室 /ˈɑːkaɪv/\n【构词】archivum（档案，希腊语 archeion '官署'）+ -e → 档案、存档\n【其他形式】archive n. 档案 v. 存档；archival adj. 档案的；archivist n. 档案管理员\n【近义词】record, repository, collection\n其余选项：A「小村庄」(干扰项)；B「地方行政区域；省；县」(干扰项)；C「矛盾；不一致」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-258",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "legacy",
+  "stem": "legacy /ˈleɡəsi/",
   "options": {
    "A": "遗产",
    "B": "基础设施；基础建设",
@@ -98041,14 +98041,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：legacy = 遗产。其余选项：B「基础设施；基础建设」(干扰项)；C「（建筑物的）摧毁，拆除」(干扰项)；D「矛盾；不一致」(干扰项)",
+  "explanation": "正确答案 A：legacy = 遗产 /ˈleɡəsi/\n【构词】legatus（使者、遗嘱，拉丁语 legare '遗赠'）+ -acy → 遗产、遗留\n【其他形式】legacy n. 遗产、传承；legate n. 使节；legator n. 遗赠人\n【近义词】heritage, inheritance, bequest\n其余选项：B「基础设施；基础建设」(干扰项)；C「（建筑物的）摧毁，拆除」(干扰项)；D「矛盾；不一致」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-259",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "encompass",
+  "stem": "encompass /ɪnˈkʌmpəs/",
   "options": {
    "A": "调和；协调",
    "B": "包括；包含",
@@ -98075,14 +98075,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：encompass = 包括；包含。其余选项：A「调和；协调」(干扰项)；C「摧毁；拆除」(干扰项)；D「保护；保卫」(干扰项)",
+  "explanation": "正确答案 B：encompass = 包括；包含 /ɪnˈkʌmpəs/\n【构词】en-（使）+ compass（范围，拉丁语 passus '步'）→ 包围 → 包含\n【其他形式】compass n. 罗盘、范围；encompass v. 包含、环绕；encompassing adj. 包罗万象的\n【近义词】include, cover, embrace\n其余选项：A「调和；协调」(干扰项)；C「摧毁；拆除」(干扰项)；D「保护；保卫」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-260",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "publication",
+  "stem": "publication /ˌpʌblɪˈkeɪʃn/",
   "options": {
    "A": "遗产",
    "B": "庄园；地产",
@@ -98109,14 +98109,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：publication = 出版；发行。其余选项：A「遗产」(干扰项)；B「庄园；地产」(干扰项)；D「农业综合企业；农业综合经营」(干扰项)",
+  "explanation": "正确答案 C：publication = 出版；发行 /ˌpʌblɪˈkeɪʃn/\n【构词】publicus（公开的，拉丁语）+ -ation → 公布 → 出版物、发表\n【其他形式】publish v. 出版、发表；public adj. 公开的；publicize v. 宣传\n【近义词】release, issue, journal article\n其余选项：A「遗产」(干扰项)；B「庄园；地产」(干扰项)；D「农业综合企业；农业综合经营」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-261",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "rigorous",
+  "stem": "rigorous /ˈrɪɡərəs/",
   "options": {
    "A": "繁荣的；兴旺的",
    "B": "清澈的；透明的",
@@ -98143,14 +98143,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：rigorous = 严格的；缜密的。其余选项：A「繁荣的；兴旺的」(干扰项)；B「清澈的；透明的」(干扰项)；C「引进新思想的；采用新方法的；革新的」(干扰项)",
+  "explanation": "正确答案 D：rigorous = 严格的；缜密的 /ˈrɪɡərəs/\n【构词】rigor（僵硬、严格，拉丁语 rigere '僵硬'）+ -ous → 严格的、严谨的\n【其他形式】rigorously adv. 严谨地；rigor n. 严格、严酷；rigour (英)\n【近义词】strict, thorough, meticulous\n其余选项：A「繁荣的；兴旺的」(干扰项)；B「清澈的；透明的」(干扰项)；C「引进新思想的；采用新方法的；革新的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-262",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "intangible",
+  "stem": "intangible /ɪnˈtændʒəbl/",
   "options": {
    "A": "无形的",
    "B": "邮政的；邮寄的",
@@ -98177,14 +98177,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：intangible = 无形的。其余选项：B「邮政的；邮寄的」(干扰项)；C「田园式的」(干扰项)；D「被边缘化的；被排斥的」(干扰项)",
+  "explanation": "正确答案 A：intangible = 无形的 /ɪnˈtændʒəbl/\n【构词】in-（不）+ tangere（触碰，拉丁语）+ -ible → 不可触摸的 → 无形的\n【其他形式】tangible adj. 有形的；intangible assets 无形资产；intangibility n. 无形性\n【近义词】abstract, invisible, untouchable\n其余选项：B「邮政的；邮寄的」(干扰项)；C「田园式的」(干扰项)；D「被边缘化的；被排斥的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-263",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "guideline",
+  "stem": "guideline /ˈɡaɪdlaɪn/",
   "options": {
    "A": "基础设施；基础建设",
    "B": "指导方针；指导原则；准则",
@@ -98211,14 +98211,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：guideline = 指导方针；指导原则；准则。其余选项：A「基础设施；基础建设」(干扰项)；C「樟脑」(干扰项)；D「出版；发行」(干扰项)",
+  "explanation": "正确答案 B：guideline = 指导方针；指导原则；准则 /ˈɡaɪdlaɪn/\n【构词】guide（引导，日耳曼语 wit '知道'）+ line（线）→ 指导方针\n【其他形式】guide v. 引导 n. 指南；guidance n. 指导；guidelines n. 准则\n【近义词】rule, standard, recommendation\n其余选项：A「基础设施；基础建设」(干扰项)；C「樟脑」(干扰项)；D「出版；发行」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-264",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "regulation",
+  "stem": "regulation /ˌreɡjuˈleɪʃn/",
   "options": {
    "A": "量；额",
    "B": "小村庄",
@@ -98245,14 +98245,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：regulation = 规则；规章。其余选项：A「量；额」(干扰项)；B「小村庄」(干扰项)；D「重建；改造」(干扰项)",
+  "explanation": "正确答案 C：regulation = 规则；规章 /ˌreɡjuˈleɪʃn/\n【构词】regula（规则，拉丁语）+ -ation → 规章、管理\n【其他形式】regulate v. 管理、调节；regulatory adj. 监管的；regulator n. 监管机构\n【近义词】rule, directive, control\n其余选项：A「量；额」(干扰项)；B「小村庄」(干扰项)；D「重建；改造」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-265",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "panoramic",
+  "stem": "panoramic /ˌpænəˈræmɪk/",
   "options": {
    "A": "相互补充的；相辅相成的",
    "B": "邮政的；邮寄的",
@@ -98279,14 +98279,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：panoramic = 全景的；远景的。其余选项：A「相互补充的；相辅相成的」(干扰项)；B「邮政的；邮寄的」(干扰项)；C「神圣的；神的」(干扰项)",
+  "explanation": "正确答案 D：panoramic = 全景的；远景的 /ˌpænəˈræmɪk/\n【构词】pan-（全部）+ horama（景象，希腊语）+ -ic → 全景的\n【其他形式】panorama n. 全景；panoramic view 全景视野；panoramically adv.\n【近义词】wide-angle, sweeping, scenic\n其余选项：A「相互补充的；相辅相成的」(干扰项)；B「邮政的；邮寄的」(干扰项)；C「神圣的；神的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-266",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "postal",
+  "stem": "postal /ˈpəʊstl/",
   "options": {
    "A": "邮政的；邮寄的",
    "B": "独特的；特别的；有特色的",
@@ -98313,14 +98313,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：postal = 邮政的；邮寄的。其余选项：B「独特的；特别的；有特色的」(干扰项)；C「神圣的；神的」(干扰项)；D「被边缘化的；被排斥的」(干扰项)",
+  "explanation": "正确答案 A：postal = 邮政的；邮寄的 /ˈpəʊstl/\n【构词】post（邮驿，意大利语 posta '驿站'）+ -al → 邮政的\n【其他形式】post n. 邮件、岗位 v. 邮寄；postage n. 邮资；postman n. 邮递员\n【近义词】mail-related, courier\n其余选项：B「独特的；特别的；有特色的」(干扰项)；C「神圣的；神的」(干扰项)；D「被边缘化的；被排斥的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-267",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "demolition",
+  "stem": "demolition /ˌdeməˈlɪʃn/",
   "options": {
    "A": "不对称",
    "B": "（建筑物的）摧毁，拆除",
@@ -98347,14 +98347,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：demolition = （建筑物的）摧毁，拆除。其余选项：A「不对称」(干扰项)；C「小农场主；小农业经营者」(干扰项)；D「创业（精神）；企业家精神」(干扰项)",
+  "explanation": "正确答案 B：demolition = （建筑物的）摧毁，拆除 /ˌdeməˈlɪʃn/\n【构词】de-（向下）+ moliri（建造，拉丁语）+ -tion → 拆除、毁坏\n【其他形式】demolish v. 拆毁；demolition n. 拆除；demolition derby 撞车赛\n【近义词】destruction, razing, teardown\n其余选项：A「不对称」(干扰项)；C「小农场主；小农业经营者」(干扰项)；D「创业（精神）；企业家精神」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-268",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "reconstruction",
+  "stem": "reconstruction /ˌriːkənˈstrʌkʃn/",
   "options": {
    "A": "宁静；安宁",
    "B": "樟脑",
@@ -98381,14 +98381,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：reconstruction = 重建；改造。其余选项：A「宁静；安宁」(干扰项)；B「樟脑」(干扰项)；D「出版；发行」(干扰项)",
+  "explanation": "正确答案 C：reconstruction = 重建；改造 /ˌriːkənˈstrʌkʃn/\n【构词】re-（重新）+ con-（一起）+ struere（建造，拉丁语）+ -tion → 重建\n【其他形式】reconstruct v. 重建；reconstruction n. 重建；reconstructive adj. 重建的\n【近义词】rebuilding, restoration, renovation\n其余选项：A「宁静；安宁」(干扰项)；B「樟脑」(干扰项)；D「出版；发行」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-269",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "bolster",
+  "stem": "bolster /ˈbəʊlstə/",
   "options": {
    "A": "将…理解为；将…视为",
    "B": "担保；保证",
@@ -98415,14 +98415,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：bolster = 改善；加强。其余选项：A「将…理解为；将…视为」(干扰项)；B「担保；保证」(干扰项)；C「引诱；吸引」(干扰项)",
+  "explanation": "正确答案 D：bolster = 改善；加强 /ˈbəʊlstə/\n【构词】bolster（长枕，古英语）→ 垫枕 → 支撑、加强\n【其他形式】bolster v. 支持、加强 n. 长枕；bolstered adj. 加强的；bolster up 支持\n【近义词】strengthen, reinforce, boost\n其余选项：A「将…理解为；将…视为」(干扰项)；B「担保；保证」(干扰项)；C「引诱；吸引」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-270",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "guarantee",
+  "stem": "guarantee /ˌɡærənˈtiː/",
   "options": {
    "A": "担保；保证",
    "B": "重新分配；再分配",
@@ -98449,14 +98449,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：guarantee = 担保；保证。其余选项：B「重新分配；再分配」(干扰项)；C「引诱；吸引」(干扰项)；D「调和；协调」(干扰项)",
+  "explanation": "正确答案 A：guarantee = 担保；保证 /ˌɡærənˈtiː/\n【构词】garant（保证人，古法语 warant '担保'）+ -ee → 担保、保证\n【其他形式】guarantee v. 保证 n. 担保；guarantor n. 保证人；guaranteed adj. 有保证的\n【近义词】ensure, warrant, assure\n其余选项：B「重新分配；再分配」(干扰项)；C「引诱；吸引」(干扰项)；D「调和；协调」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-271",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "safeguard",
+  "stem": "safeguard /ˈseɪfɡɑːd/",
   "options": {
    "A": "将…理解为；将…视为",
    "B": "保护；保卫",
@@ -98483,14 +98483,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：safeguard = 保护；保卫。其余选项：A「将…理解为；将…视为」(干扰项)；C「摧毁；拆除」(干扰项)；D「引致，带来（成本、花费等）；蒙受」(干扰项)",
+  "explanation": "正确答案 B：safeguard = 保护；保卫 /ˈseɪfɡɑːd/\n【构词】safe（安全的）+ guard（守卫）→ 保护、保障措施\n【其他形式】safeguard n. 保障措施 v. 保护；guard n. 警卫 v. 守卫；safeguarded adj. 受保护的\n【近义词】protect, shield, defend\n其余选项：A「将…理解为；将…视为」(干扰项)；C「摧毁；拆除」(干扰项)；D「引致，带来（成本、花费等）；蒙受」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-272",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "demolish",
+  "stem": "demolish /dɪˈmɒlɪʃ/",
   "options": {
    "A": "担保；保证",
    "B": "引致，带来（成本、花费等）；蒙受",
@@ -98517,14 +98517,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：demolish = 摧毁；拆除。其余选项：A「担保；保证」(干扰项)；B「引致，带来（成本、花费等）；蒙受」(干扰项)；D「包围；围住」(干扰项)",
+  "explanation": "正确答案 C：demolish = 摧毁；拆除 /dɪˈmɒlɪʃ/\n【构词】de-（向下）+ moliri（建造，拉丁语 moles '建筑'）+ -ish → 拆毁\n【其他形式】demolition n. 拆除；demolish v. 拆毁、驳倒；demolished adj. 被拆毁的\n【近义词】tear down, destroy, raze\n其余选项：A「担保；保证」(干扰项)；B「引致，带来（成本、花费等）；蒙受」(干扰项)；D「包围；围住」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-273",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "hamlet",
+  "stem": "hamlet /ˈhæmlət/",
   "options": {
    "A": "管理；治理",
    "B": "农业综合企业；农业综合经营",
@@ -98551,14 +98551,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：hamlet = 小村庄。其余选项：A「管理；治理」(干扰项)；B「农业综合企业；农业综合经营」(干扰项)；C「宁静；安宁」(干扰项)",
+  "explanation": "正确答案 D：hamlet = 小村庄 /ˈhæmlət/\n【构词】ham（村庄，古英语 hām '家'）+ -let（小）→ 小村庄\n【其他形式】hamlet n. 小村；home n. 家；village n. 村庄（更大）\n【近义词】village, small settlement, dorf\n其余选项：A「管理；治理」(干扰项)；B「农业综合企业；农业综合经营」(干扰项)；C「宁静；安宁」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-274",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "distinctive",
+  "stem": "distinctive /dɪˈstɪŋktɪv/",
   "options": {
    "A": "独特的；特别的；有特色的",
    "B": "邮政的；邮寄的",
@@ -98585,14 +98585,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：distinctive = 独特的；特别的；有特色的。其余选项：B「邮政的；邮寄的」(干扰项)；C「足够的；充足的」(干扰项)；D「繁荣的；兴旺的」(干扰项)",
+  "explanation": "正确答案 A：distinctive = 独特的；特别的；有特色的 /dɪˈstɪŋktɪv/\n【构词】dis-（分开）+ stinguere（刺、区分，拉丁语）+ -ive → 有特色的 → 独特的\n【其他形式】distinct adj. 明显的、不同的；distinguish v. 区分；distinctiveness n.\n【近义词】characteristic, unique, distinguishing\n其余选项：B「邮政的；邮寄的」(干扰项)；C「足够的；充足的」(干扰项)；D「繁荣的；兴旺的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-275",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "perceive",
+  "stem": "perceive /pəˈsiːv/",
   "options": {
    "A": "担保；保证",
    "B": "将…理解为；将…视为",
@@ -98619,14 +98619,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：perceive = 将…理解为；将…视为。其余选项：A「担保；保证」(干扰项)；C「调和；协调」(干扰项)；D「包括；包含」(干扰项)",
+  "explanation": "正确答案 B：perceive = 将…理解为；将…视为 /pəˈsiːv/\n【构词】per-（完全）+ capere（拿取，拉丁语）+ -eive → 完全抓住 → 感知、认为\n【其他形式】perception n. 感知、看法；perceptive adj. 敏锐的；perceived adj. 感知的\n【近义词】notice, discern, view\n其余选项：A「担保；保证」(干扰项)；C「调和；协调」(干扰项)；D「包括；包含」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-276",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "commodity",
+  "stem": "commodity /kəˈmɒdəti/",
   "options": {
    "A": "宁静；安宁",
    "B": "农业综合企业；农业综合经营",
@@ -98653,14 +98653,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：commodity = 商品。其余选项：A「宁静；安宁」(干扰项)；B「农业综合企业；农业综合经营」(干扰项)；D「规则；规章」(干扰项)",
+  "explanation": "正确答案 C：commodity = 商品 /kəˈmɒdəti/\n【构词】commoditas（便利、商品，拉丁语 commodus '方便的'）+ -ity → 商品\n【其他形式】commodity n. 商品；commodities n. 大宗商品；commodify v. 商品化\n【近义词】goods, product, merchandise\n其余选项：A「宁静；安宁」(干扰项)；B「农业综合企业；农业综合经营」(干扰项)；D「规则；规章」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-277",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "complementary",
+  "stem": "complementary /ˌkɒmplɪˈmentri/",
   "options": {
    "A": "独特的；特别的；有特色的",
    "B": "无形的",
@@ -98687,14 +98687,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：complementary = 相互补充的；相辅相成的。其余选项：A「独特的；特别的；有特色的」(干扰项)；B「无形的」(干扰项)；C「被边缘化的；被排斥的」(干扰项)",
+  "explanation": "正确答案 D：complementary = 相互补充的；相辅相成的 /ˌkɒmplɪˈmentri/\n【构词】complement（补充，拉丁语 complere '填满'）+ -ary → 互补的\n【其他形式】complement n./v. 补充；complementarity n. 互补性；compliment n. 赞美（易混）\n【近义词】supplementary, matching, reciprocal\n其余选项：A「独特的；特别的；有特色的」(干扰项)；B「无形的」(干扰项)；C「被边缘化的；被排斥的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-278",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "aesthetic",
+  "stem": "aesthetic /iːsˈθetɪk/",
   "options": {
    "A": "审美的",
    "B": "简洁的；言简意赅的",
@@ -98721,14 +98721,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：aesthetic = 审美的。其余选项：B「简洁的；言简意赅的」(干扰项)；C「足够的；充足的」(干扰项)；D「根本的；彻底的；完全的」(干扰项)",
+  "explanation": "正确答案 A：aesthetic = 审美的 /iːsˈθetɪk/\n【构词】aisthetikos（感知的，希腊语 aisthanesthai '感觉'）+ -ic → 美学的、审美的\n【其他形式】aesthetics n. 美学；aesthete n. 审美家；anaesthetic n. 麻醉剂（同根）\n【近义词】artistic, tasteful, beautiful\n其余选项：B「简洁的；言简意赅的」(干扰项)；C「足够的；充足的」(干扰项)；D「根本的；彻底的；完全的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-279",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "unprecedented",
+  "stem": "unprecedented /ʌnˈpresɪdentɪd/",
   "options": {
    "A": "严格的；缜密的",
    "B": "前所未有的；史无前例的",
@@ -98755,14 +98755,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：unprecedented = 前所未有的；史无前例的。其余选项：A「严格的；缜密的」(干扰项)；C「审美的」(干扰项)；D「邮政的；邮寄的」(干扰项)",
+  "explanation": "正确答案 B：unprecedented = 前所未有的；史无前例的 /ʌnˈpresɪdentɪd/\n【构词】un-（无）+ precedent（先例，拉丁语 praecedere '先走'）+ -ed → 史无前例的\n【其他形式】precedent n. 先例；precede v. 在前；unprecedentedly adv.\n【近义词】unparalleled, record-breaking, novel\n其余选项：A「严格的；缜密的」(干扰项)；C「审美的」(干扰项)；D「邮政的；邮寄的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-280",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "reconcile",
+  "stem": "reconcile /ˈrekənsaɪl/",
   "options": {
    "A": "包括；包含",
    "B": "保护；保卫",
@@ -98789,14 +98789,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：reconcile = 调和；协调。其余选项：A「包括；包含」(干扰项)；B「保护；保卫」(干扰项)；D「引致，带来（成本、花费等）；蒙受」(干扰项)",
+  "explanation": "正确答案 C：reconcile = 调和；协调 /ˈrekənsaɪl/\n【构词】re-（重新）+ conciliare（使和解，拉丁语 concilium '会议'）+ -ile → 使重归于好 → 调和\n【其他形式】reconciliation n. 和解；reconcilable adj. 可调和的；reconcile with 与…和解\n【近义词】harmonize, resolve, restore\n其余选项：A「包括；包含」(干扰项)；B「保护；保卫」(干扰项)；D「引致，带来（成本、花费等）；蒙受」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-281",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "camphor",
+  "stem": "camphor /ˈkæmfə/",
   "options": {
    "A": "地方行政区域；省；县",
    "B": "庄园；地产",
@@ -98823,14 +98823,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：camphor = 樟脑。其余选项：A「地方行政区域；省；县」(干扰项)；B「庄园；地产」(干扰项)；C「规则；规章」(干扰项)",
+  "explanation": "正确答案 D：camphor = 樟脑 /ˈkæmfə/\n【构词】karpoura（樟脑，梵语/阿拉伯语 kafur）+ -or → 樟脑\n【其他形式】camphor n. 樟脑；camphor tree 樟树；camphorated adj. 含樟脑的\n【近义词】moth repellent, aromatic compound\n其余选项：A「地方行政区域；省；县」(干扰项)；B「庄园；地产」(干扰项)；C「规则；规章」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-282",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "lucid",
+  "stem": "lucid /ˈluːsɪd/",
   "options": {
    "A": "清澈的；透明的",
    "B": "审美的",
@@ -98857,14 +98857,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：lucid = 清澈的；透明的。其余选项：B「审美的」(干扰项)；C「简洁的；言简意赅的」(干扰项)；D「不平衡的」(干扰项)",
+  "explanation": "正确答案 A：lucid = 清澈的；透明的 /ˈluːsɪd/\n【构词】lux（光，拉丁语 luc-）+ -id → 明亮的 → 清晰的\n【其他形式】lucidity n. 清晰；lucidly adv.；translucent adj. 半透明的（同根）\n【近义词】clear, coherent, intelligible\n其余选项：B「审美的」(干扰项)；C「简洁的；言简意赅的」(干扰项)；D「不平衡的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-283",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "lush",
+  "stem": "lush /lʌʃ/",
   "options": {
    "A": "审美的",
    "B": "葱郁的；草木茂盛的",
@@ -98891,14 +98891,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：lush = 葱郁的；草木茂盛的。其余选项：A「审美的」(干扰项)；C「神圣的；神的」(干扰项)；D「无形的」(干扰项)",
+  "explanation": "正确答案 B：lush = 葱郁的；草木茂盛的 /lʌʃ/\n【构词】lasche（松弛、多汁的，古法语）+ -h → 茂盛的\n【其他形式】lushly adv.；lushness n.；lush vegetation 茂盛的植被\n【近义词】verdant, luxuriant, abundant\n其余选项：A「审美的」(干扰项)；C「神圣的；神的」(干扰项)；D「无形的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-284",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "invigorating",
+  "stem": "invigorating /ɪnˈvɪɡəreɪtɪŋ/",
   "options": {
    "A": "严格的；缜密的",
    "B": "被边缘化的；被排斥的",
@@ -98925,14 +98925,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：invigorating = 使精神振奋的。其余选项：A「严格的；缜密的」(干扰项)；B「被边缘化的；被排斥的」(干扰项)；D「相互补充的；相辅相成的」(干扰项)",
+  "explanation": "正确答案 C：invigorating = 使精神振奋的 /ɪnˈvɪɡəreɪtɪŋ/\n【构词】in-（使）+ vigor（活力，拉丁语）+ -ate + -ing → 令人振奋的\n【其他形式】invigorate v. 使充满活力；vigorous adj. 精力充沛的；vigor n. 活力\n【近义词】refreshing, energizing, stimulating\n其余选项：A「严格的；缜密的」(干扰项)；B「被边缘化的；被排斥的」(干扰项)；D「相互补充的；相辅相成的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-285",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "prosperous",
+  "stem": "prosperous /ˈprɒspərəs/",
   "options": {
    "A": "严格的；缜密的",
    "B": "足够的；充足的",
@@ -98959,14 +98959,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：prosperous = 繁荣的；兴旺的。其余选项：A「严格的；缜密的」(干扰项)；B「足够的；充足的」(干扰项)；C「赤贫的」(干扰项)",
+  "explanation": "正确答案 D：prosperous = 繁荣的；兴旺的 /ˈprɒspərəs/\n【构词】pro-（向前）+ sperare（希望，拉丁语）+ -ous → 有前途的 → 繁荣的\n【其他形式】prosper v. 繁荣；prosperity n. 繁荣；prosperously adv.\n【近义词】thriving, flourishing, successful\n其余选项：A「严格的；缜密的」(干扰项)；B「足够的；充足的」(干扰项)；C「赤贫的」(干扰项)",
   "version": 2
  },
  {
   "id": "enbo-u5-286",
   "bank": "english_basic_other",
   "type": "single",
-  "stem": "tranquility",
+  "stem": "tranquility /træŋˈkwɪləti/",
   "options": {
    "A": "宁静；安宁",
    "B": "（建筑物的）摧毁，拆除",
@@ -98993,7 +98993,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 A：tranquility = 宁静；安宁。其余选项：B「（建筑物的）摧毁，拆除」(干扰项)；C「庄园；地产」(干扰项)；D「基础设施；基础建设」(干扰项)",
+  "explanation": "正确答案 A：tranquility = 宁静；安宁 /træŋˈkwɪləti/\n【构词】tranquillus（平静的，拉丁语）+ -ity → 宁静、平静\n【其他形式】tranquil adj. 宁静的；tranquilly adv.；tranquilize v. 使镇静\n【近义词】calm, serenity, peace\n其余选项：B「（建筑物的）摧毁，拆除」(干扰项)；C「庄园；地产」(干扰项)；D「基础设施；基础建设」(干扰项)",
   "version": 2
  },
  {
@@ -99027,7 +99027,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 B：do justice to = 充分展现最佳素质；公平对待。其余选项：A「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；C「由…组成」(干扰项)；D「与生俱来；不可改变」(干扰项)",
+  "explanation": "正确答案 B：do justice to = 充分展现最佳素质；公平对待\n【构成】justice（公正，拉丁语 justus '公正'）→ 公正地对待 → 充分展现…的好\n【用法】do justice to sth. 恰当展现；justice n. 正义；justify v. 证明…有理\n【近义表达】do full credit to, make the most of, show to advantage\n其余选项：A「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；C「由…组成」(干扰项)；D「与生俱来；不可改变」(干扰项)",
   "version": 2
  },
  {
@@ -99061,7 +99061,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 C：be brimming with = 充满。其余选项：A「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；B「为…打下基础」(干扰项)；D「由…组成」(干扰项)",
+  "explanation": "正确答案 C：be brimming with = 充满\n【构成】brim（边缘，中古英语 brimme）+ -ing → 满到边缘 → 充满\n【用法】brim v. 装满 n. 边沿；brimming adj. 满溢的；brim with 充满\n【近义表达】be full of, overflow with, teem with\n其余选项：A「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；B「为…打下基础」(干扰项)；D「由…组成」(干扰项)",
   "version": 2
  },
  {
@@ -99095,14 +99095,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "正确答案 D：extend to = （范围）涉及；（距离）延伸；（时间）延续。其余选项：A「充分展现最佳素质；公平对待」(干扰项)；B「充满」(干扰项)；C「由…组成」(干扰项)",
+  "explanation": "正确答案 D：extend to = （范围）涉及；（距离）延伸；（时间）延续\n【构成】ex-（向外）+ tendere（伸展，拉丁语）+ -d → 延伸到\n【用法】extend v. 延伸、扩大；extension n. 延伸；extensive adj. 广泛的\n【近义表达】reach, stretch to, apply to\n其余选项：A「充分展现最佳素质；公平对待」(干扰项)；B「充满」(干扰项)；C「由…组成」(干扰项)",
   "version": 2
  },
  {
   "id": "enao-u1-001",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "语言的；语言学的",
+  "stem": "语言的；语言学的 /lɪŋˈɡwɪstɪk/",
   "options": {},
   "answer": [
    "linguistic"
@@ -99125,14 +99125,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "linguistic = 语言的；语言学的（形容词） /lɪŋˈɡwɪstɪk/",
+  "explanation": "linguistic = 语言的；语言学的（形容词） /lɪŋˈɡwɪstɪk/\n【构词】lingua（舌头、语言，拉丁语）+ -istic → 语言的\n【其他形式】linguistics n. 语言学；linguist n. 语言学家；bilingual adj. 双语的\n【近义词】language-related, philological",
   "version": 2
  },
  {
   "id": "enao-u1-002",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（各部分）相互依存的，相互依赖的",
+  "stem": "（各部分）相互依存的，相互依赖的 /ˌɪntədɪˈpendənt/",
   "options": {},
   "answer": [
    "interdependent"
@@ -99155,14 +99155,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "interdependent = （各部分）相互依存的，相互依赖的（形容词） /ˌɪntədɪˈpendənt/",
+  "explanation": "interdependent = （各部分）相互依存的，相互依赖的（形容词） /ˌɪntədɪˈpendənt/\n【构词】inter-（相互）+ depend（依赖）+ -ent → 相互依存的\n【其他形式】interdependence n. 相互依存；interdependency n.；independent adj. 独立的\n【近义词】mutually dependent, reciprocal, interconnected",
   "version": 2
  },
  {
   "id": "enao-u1-003",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "假设的；假定的",
+  "stem": "假设的；假定的 /ˌhaɪpəˈθetɪkl/",
   "options": {},
   "answer": [
    "hypothetical"
@@ -99185,14 +99185,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "hypothetical = 假设的；假定的（形容词） /ˌhaɪpəˈθetɪkl/",
+  "explanation": "hypothetical = 假设的；假定的（形容词） /ˌhaɪpəˈθetɪkl/\n【构词】hypo-（在…之下）+ thesis（放置，希腊语）+ -ical → 放在假设之下的 → 假设的\n【其他形式】hypothesis n. 假说（复数 hypotheses）；hypothetically adv. 假设地\n【近义词】theoretical, supposed, speculative",
   "version": 2
  },
  {
   "id": "enao-u1-004",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "现象",
+  "stem": "现象 /fɪˈnɒmɪnən/",
   "options": {},
   "answer": [
    "phenomenon"
@@ -99215,14 +99215,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "phenomenon = 现象（名词） /fɪˈnɒmɪnən/",
+  "explanation": "phenomenon = 现象（名词） /fɪˈnɒmɪnən/\n【构词】phainomenon（显现之物，希腊语 phainein '显现'）+ -on → 现象\n【其他形式】复数 phenomena；phenomenal adj. 非凡的；phenomenally adv.\n【近义词】occurrence, event, fact",
   "version": 2
  },
  {
   "id": "enao-u1-005",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "心理学家；心理学研究者",
+  "stem": "心理学家；心理学研究者 /saɪˈkɒlədʒɪst/",
   "options": {},
   "answer": [
    "psychologist"
@@ -99245,14 +99245,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "psychologist = 心理学家；心理学研究者（名词） /saɪˈkɒlədʒɪst/",
+  "explanation": "psychologist = 心理学家；心理学研究者（名词） /saɪˈkɒlədʒɪst/\n【构词】psyche（灵魂，希腊语）+ -logy（学科）+ -ist（人）→ 心理学家\n【其他形式】psychology n. 心理学；psychological adj. 心理的；psychologically adv.\n【近义词】behavioral scientist, therapist",
   "version": 2
  },
  {
   "id": "enao-u1-006",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "先天的；天生的；与生俱来的",
+  "stem": "先天的；天生的；与生俱来的 /ɪˈneɪt/",
   "options": {},
   "answer": [
    "innate"
@@ -99275,14 +99275,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "innate = 先天的；天生的；与生俱来的（形容词） /ɪˈneɪt/",
+  "explanation": "innate = 先天的；天生的；与生俱来的（形容词） /ɪˈneɪt/\n【构词】in-（在内）+ nasci（出生，拉丁语）→ 生来就有的 → 先天的\n【其他形式】innately adv.；innateness n. 先天性；innate ability 天赋\n【近义词】inborn, inherent, instinctive",
   "version": 2
  },
  {
   "id": "enao-u1-007",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "反之亦然",
+  "stem": "反之亦然 /ˌvaɪs ˈvɜːsə/",
   "options": {},
   "answer": [
    "vice versa"
@@ -99305,14 +99305,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "vice versa = 反之亦然（副词） /ˌvaɪs ˈvɜːsə/",
+  "explanation": "vice versa = 反之亦然（副词） /ˌvaɪs ˈvɜːsə/\n【构词】拉丁语：vice（反过来，vicis '交替'）+ versa（被转，vertere '转'）→ 反之亦然\n【其他形式】缩写 v.v.；用法：A does X, and vice versa 甲如此，反之亦然\n【近义词】conversely, the other way round, the reverse",
   "version": 2
  },
  {
   "id": "enao-u1-008",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "各部分密切协调的；综合的；完整统一的",
+  "stem": "各部分密切协调的；综合的；完整统一的 /ˈɪntɪɡreɪtɪd/",
   "options": {},
   "answer": [
    "integrated"
@@ -99335,14 +99335,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "integrated = 各部分密切协调的；综合的；完整统一的（形容词） /ˈɪntɪɡreɪtɪd/",
+  "explanation": "integrated = 各部分密切协调的；综合的；完整统一的（形容词） /ˈɪntɪɡreɪtɪd/\n【构词】in-（不）+ tangere（触碰，拉丁语）→ 未被触碰而完整 → 整合的\n【其他形式】integrate v. 整合；integration n. 整合；integrity n. 完整、正直\n【近义词】unified, combined, holistic",
   "version": 2
  },
  {
   "id": "enao-u1-009",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "组成；构成",
+  "stem": "组成；构成 /ˈkɒnstɪtjuːt/",
   "options": {},
   "answer": [
    "constitute"
@@ -99365,14 +99365,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "constitute = 组成；构成（动词） /ˈkɒnstɪtjuːt/",
+  "explanation": "constitute = 组成；构成（动词） /ˈkɒnstɪtjuːt/\n【构词】con-（一起）+ statuere（使站立，拉丁语）→ 共同立起 → 构成\n【其他形式】constitution n. 宪法、构成；constitutional adj. 宪法的；constituent n. 成分\n【近义词】comprise, form, make up",
   "version": 2
  },
  {
   "id": "enao-u1-010",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "句法的",
+  "stem": "句法的 /sɪnˈtæktɪk/",
   "options": {},
   "answer": [
    "syntactic"
@@ -99395,14 +99395,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "syntactic = 句法的（形容词） /sɪnˈtæktɪk/",
+  "explanation": "syntactic = 句法的（形容词） /sɪnˈtæktɪk/\n【构词】syn-（一起）+ taxis（排列，希腊语）+ -ic → 句法的\n【其他形式】syntax n. 句法；syntactically adv.；syntactic structure 句法结构\n【近义词】grammatical, structural",
   "version": 2
  },
  {
   "id": "enao-u1-011",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（尤指词尾的）屈折变化",
+  "stem": "（尤指词尾的）屈折变化 /ɪnˈflekʃn/",
   "options": {},
   "answer": [
    "inflection"
@@ -99425,14 +99425,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "inflection = （尤指词尾的）屈折变化（名词） /ɪnˈflekʃn/",
+  "explanation": "inflection = （尤指词尾的）屈折变化（名词） /ɪnˈflekʃn/\n【构词】in-（向内）+ flect（弯曲，拉丁语）+ -ion → 向里弯 → 屈折变化\n【其他形式】inflect v. 屈折变化；inflectional adj. 屈折的；inflection point 拐点\n【近义词】intonation, modulation, conjugation",
   "version": 2
  },
  {
   "id": "enao-u1-012",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（动词的）时（态）",
+  "stem": "（动词的）时（态） /tens/",
   "options": {},
   "answer": [
    "tense"
@@ -99455,14 +99455,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "tense = （动词的）时（态）（名词） /tens/",
+  "explanation": "tense = （动词的）时（态）（名词） /tens/\n【构词】tempus（时间，拉丁语）经古法语 tens → 时态\n【其他形式】tensed adj. 紧张的；tension n. 紧张；tensely adv. 紧张地\n【近义词】verb form, time reference",
   "version": 2
  },
  {
   "id": "enao-u1-013",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "标点符号；标点符号用法",
+  "stem": "标点符号；标点符号用法 /ˌpʌŋktʃuˈeɪʃn/",
   "options": {},
   "answer": [
    "punctuation"
@@ -99485,14 +99485,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "punctuation = 标点符号；标点符号用法（名词） /ˌpʌŋktʃuˈeɪʃn/",
+  "explanation": "punctuation = 标点符号；标点符号用法（名词） /ˌpʌŋktʃuˈeɪʃn/\n【构词】punctum（点，拉丁语 pungere '刺'）+ -ation → 加标点\n【其他形式】punctuate v. 加标点；punctuation mark 标点符号；punctuated by 不时被…打断\n【近义词】marking, pointing, punctuation marks",
   "version": 2
  },
  {
   "id": "enao-u1-014",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "对句（相连的两行长度相等的诗句）；对联",
+  "stem": "对句（相连的两行长度相等的诗句）；对联 /ˈkʌplət/",
   "options": {},
   "answer": [
    "couplet"
@@ -99515,14 +99515,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "couplet = 对句（相连的两行长度相等的诗句）；对联（名词） /ˈkʌplət/",
+  "explanation": "couplet = 对句（相连的两行长度相等的诗句）；对联（名词） /ˈkʌplət/\n【构词】couple（一对，拉丁语 copula '联结'）+ -et（小称后缀）→ 两行成对 → 对句\n【其他形式】couple n. 一对；couplet 两行押韵的诗句；a pair of lines\n【近义词】pair of lines, distich, verse pair",
   "version": 2
  },
  {
   "id": "enao-u1-015",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（石头或金属上）刻写的文字，铭刻，碑文",
+  "stem": "（石头或金属上）刻写的文字，铭刻，碑文 /ɪnˈskrɪpʃn/",
   "options": {},
   "answer": [
    "inscription"
@@ -99545,14 +99545,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "inscription = （石头或金属上）刻写的文字，铭刻，碑文（名词） /ɪnˈskrɪpʃn/",
+  "explanation": "inscription = （石头或金属上）刻写的文字，铭刻，碑文（名词） /ɪnˈskrɪpʃn/\n【构词】in-（在内）+ scribere（写，拉丁语）+ -tion → 刻写在里面的东西 → 铭文\n【其他形式】inscribe v. 铭刻；script n. 手稿；inscriptional adj. 铭文的\n【近义词】engraving, epigraph, legend",
   "version": 2
  },
  {
   "id": "enao-u1-016",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "十字路口",
+  "stem": "十字路口 /ˈkrɒsrəʊdz/",
   "options": {},
   "answer": [
    "crossroads"
@@ -99575,14 +99575,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "crossroads = 十字路口（名词） /ˈkrɒsrəʊdz/",
+  "explanation": "crossroads = 十字路口（名词） /ˈkrɒsrəʊdz/\n【构词】cross（交叉）+ roads（路，复数）→ 十字路口；比喻人生抉择关头\n【其他形式】单复同形 a crossroads；crossroad n. 交叉路；at a crossroads 处于抉择关头\n【近义词】junction, intersection, turning point",
   "version": 2
  },
  {
   "id": "enao-u1-017",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（从…中）得到，获得",
+  "stem": "（从…中）得到，获得 /dɪˈraɪv/",
   "options": {},
   "answer": [
    "derive"
@@ -99605,14 +99605,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "derive = （从…中）得到，获得（动词） /dɪˈraɪv/",
+  "explanation": "derive = （从…中）得到，获得（动词） /dɪˈraɪv/\n【构词】de-（从）+ rivus（溪流，拉丁语）→ 从源头引出 → 源于\n【其他形式】derivation n. 来源、派生；derivative n. 派生词 adj. 派生的；derive from 源于\n【近义词】originate, stem, descend",
   "version": 2
  },
  {
   "id": "enao-u1-018",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "符合语言习惯地；使用惯用语句地；惯用地",
+  "stem": "符合语言习惯地；使用惯用语句地；惯用地 /ˌɪdiəˈmætɪkli/",
   "options": {},
   "answer": [
    "idiomatically"
@@ -99635,14 +99635,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "idiomatically = 符合语言习惯地；使用惯用语句地；惯用地（副词） /ˌɪdiəˈmætɪkli/",
+  "explanation": "idiomatically = 符合语言习惯地；使用惯用语句地；惯用地（副词） /ˌɪdiəˈmætɪkli/\n【构词】idiom（习语，希腊语 idioma '特色表达'）+ -atic + -al + -ly → 按习语地、地道地\n【其他形式】idiomatic adj. 地道的；idiom n. 习语；idiomaticity n. 地道性\n【近义词】naturally, fluently, in a native-like way",
   "version": 2
  },
  {
   "id": "enao-u1-019",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "使产生，唤起，引起（感情或想象）",
+  "stem": "使产生，唤起，引起（感情或想象） /ɪnˈvəʊk/",
   "options": {},
   "answer": [
    "invoke"
@@ -99665,14 +99665,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "invoke = 使产生，唤起，引起（感情或想象）（动词） /ɪnˈvəʊk/",
+  "explanation": "invoke = 使产生，唤起，引起（感情或想象）（动词） /ɪnˈvəʊk/\n【构词】in-（向内）+ vocare（呼喊，拉丁语）→ 向内呼唤 → 援引、祈求\n【其他形式】invocation n. 援引、祈祷；invoke a law 援引法律；invoke a spirit 召神\n【近义词】cite, appeal to, call upon",
   "version": 2
  },
  {
   "id": "enao-u1-020",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "明显的；可论证的",
+  "stem": "明显的；可论证的 /dɪˈmɒnstrəbl/",
   "options": {},
   "answer": [
    "demonstrable"
@@ -99695,14 +99695,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "demonstrable = 明显的；可论证的（形容词） /dɪˈmɒnstrəbl/",
+  "explanation": "demonstrable = 明显的；可论证的（形容词） /dɪˈmɒnstrəbl/\n【构词】de-（加强）+ monstrare（指出，拉丁语）+ -able（可…的）→ 可证明的\n【其他形式】demonstrate v. 证明、演示；demonstration n. 演示、示威；demonstrably adv. 明显地\n【近义词】provable, evident, verifiable",
   "version": 2
  },
  {
   "id": "enao-u1-021",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "象征；是…的象征；代表",
+  "stem": "象征；是…的象征；代表 /ˈsɪmbəlaɪz/",
   "options": {},
   "answer": [
    "symbolize"
@@ -99725,14 +99725,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "symbolize = 象征；是…的象征；代表（动词） /ˈsɪmbəlaɪz/",
+  "explanation": "symbolize = 象征；是…的象征；代表（动词） /ˈsɪmbəlaɪz/\n【构词】symbol（符号，希腊语 symbolon）+ -ize（动词后缀）→ 象征\n【其他形式】symbol n. 符号；symbolic adj. 象征的；symbolism n. 象征主义\n【近义词】represent, stand for, signify",
   "version": 2
  },
  {
   "id": "enao-u1-022",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "隐喻的；含比喻的；比喻性的",
+  "stem": "隐喻的；含比喻的；比喻性的 /ˌmetəˈfɒrɪkl/",
   "options": {},
   "answer": [
    "metaphorical"
@@ -99755,14 +99755,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "metaphorical = 隐喻的；含比喻的；比喻性的（形容词） /ˌmetəˈfɒrɪkl/",
+  "explanation": "metaphorical = 隐喻的；含比喻的；比喻性的（形容词） /ˌmetəˈfɒrɪkl/\n【构词】meta-（越过）+ phor（携带，希腊语）+ -ical → 把意义带到别处的 → 隐喻的\n【其他形式】metaphor n. 隐喻；metaphorically adv.；metaphysics n. 形而上学\n【近义词】figurative, symbolic, allegorical",
   "version": 2
  },
  {
   "id": "enao-u1-023",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "物质的；有形的；实体的",
+  "stem": "物质的；有形的；实体的 /kɔːˈpɔːriəl/",
   "options": {},
   "answer": [
    "corporeal"
@@ -99785,14 +99785,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "corporeal = 物质的；有形的；实体的（形容词） /kɔːˈpɔːriəl/",
+  "explanation": "corporeal = 物质的；有形的；实体的（形容词） /kɔːˈpɔːriəl/\n【构词】corpor-（身体，拉丁语 corpus）+ -eal（形容词后缀）→ 肉体的、有形的\n【其他形式】corpse n. 尸体；corpus n. 文集、语料库；corporal adj. 肉体的；incorporate v. 包含\n【近义词】bodily, physical, fleshly",
   "version": 2
  },
  {
   "id": "enao-u1-024",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "顶点；巅峰",
+  "stem": "顶点；巅峰 /ˌkʌlmɪˈneɪʃn/",
   "options": {},
   "answer": [
    "culmination"
@@ -99815,14 +99815,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "culmination = 顶点；巅峰（名词） /ˌkʌlmɪˈneɪʃn/",
+  "explanation": "culmination = 顶点；巅峰（名词） /ˌkʌlmɪˈneɪʃn/\n【构词】culmin-（顶点，拉丁语 culmen '顶端'）+ -ation（名词后缀）→ 到达顶点 → 高潮\n【其他形式】culminate v. 达到顶点（culminate in）；culminating adj. 达到顶点的\n【近义词】climax, peak, zenith",
   "version": 2
  },
  {
   "id": "enao-u1-025",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "组成部分；成分；部件",
+  "stem": "组成部分；成分；部件 /kəmˈpəʊnənt/",
   "options": {},
   "answer": [
    "component"
@@ -99845,14 +99845,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "component = 组成部分；成分；部件（名词） /kəmˈpəʊnənt/",
+  "explanation": "component = 组成部分；成分；部件（名词） /kəmˈpəʊnənt/\n【构词】com-（一起）+ ponere（放置，拉丁语）+ -ent → 放在一起的部分 → 组成部分\n【其他形式】compose v. 组成；component adj. 组成的；component parts 组成部分\n【近义词】part, element, constituent",
   "version": 2
  },
  {
   "id": "enao-u1-026",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "属性；性质；特征",
+  "stem": "属性；性质；特征 /ˈætrɪbjuːt/",
   "options": {},
   "answer": [
    "attribute"
@@ -99875,14 +99875,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "attribute = 属性；性质；特征（名词） /ˈætrɪbjuːt/",
+  "explanation": "attribute = 属性；性质；特征（名词） /ˈætrɪbjuːt/\n【构词】at-（向）+ tribuere（给予，拉丁语）→ 赋予的特征 → 属性\n【其他形式】attribute v. 把…归因于（/əˈtrɪbjuːt/）；attribution n. 归因；attributive adj. 定语的\n【近义词】quality, feature, characteristic",
   "version": 2
  },
  {
   "id": "enao-u1-027",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "想象；想出（主意、计划等）；构想",
+  "stem": "想象；想出（主意、计划等）；构想 /kənˈsiːv/",
   "options": {},
   "answer": [
    "conceive"
@@ -99905,14 +99905,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "conceive = 想象；想出（主意、计划等）；构想（动词） /kənˈsiːv/",
+  "explanation": "conceive = 想象；想出（主意、计划等）；构想（动词） /kənˈsiːv/\n【构词】con-（一起）+ capere（拿取，拉丁语）→ 把想法聚到一起 → 构思\n【其他形式】conception n. 概念、构想；conceivable adj. 可想象的；concept n. 概念\n【近义词】imagine, devise, formulate",
   "version": 2
  },
  {
   "id": "enao-u1-028",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "静止的；静态的；停滞的",
+  "stem": "静止的；静态的；停滞的 /ˈstætɪk/",
   "options": {},
   "answer": [
    "static"
@@ -99935,14 +99935,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "static = 静止的；静态的；停滞的（形容词） /ˈstætɪk/",
+  "explanation": "static = 静止的；静态的；停滞的（形容词） /ˈstætɪk/\n【构词】statikos（静止的，希腊语 histanai '站立'）+ -ic → 静止的\n【其他形式】stasis n. 静止；statics n. 静力学；static electricity 静电\n【近义词】stationary, fixed, immobile",
   "version": 2
  },
  {
   "id": "enao-u1-029",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "形而上学；玄学",
+  "stem": "形而上学；玄学 /ˌmetəˈfɪzɪks/",
   "options": {},
   "answer": [
    "metaphysics"
@@ -99965,14 +99965,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "metaphysics = 形而上学；玄学（名词） /ˌmetəˈfɪzɪks/",
+  "explanation": "metaphysics = 形而上学；玄学（名词） /ˌmetəˈfɪzɪks/\n【构词】meta-（之后、超越）+ physics（物理）→ 物理学之后 → 形而上学\n【其他形式】metaphysical adj. 形而上学的；metaphysician n. 形而上学家\n【近义词】ontology, philosophy of being",
   "version": 2
  },
  {
   "id": "enao-u1-030",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "独立存在物；实体",
+  "stem": "独立存在物；实体 /ˈentəti/",
   "options": {},
   "answer": [
    "entity"
@@ -99995,14 +99995,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "entity = 独立存在物；实体（名词） /ˈentəti/",
+  "explanation": "entity = 独立存在物；实体（名词） /ˈentəti/\n【构词】ens/ent-（存在者，拉丁语 esse '存在'）+ -ity（名词后缀）→ 独立存在的东西\n【其他形式】复数 entities；ontic adj. 实体的；ontological adj. 本体论的\n【近义词】being, organization, body",
   "version": 2
  },
  {
   "id": "enao-u1-031",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "简约主义的；极简抽象派艺术的；极简抽象派风格的",
+  "stem": "简约主义的；极简抽象派艺术的；极简抽象派风格的 /ˈmɪnɪməlɪst/",
   "options": {},
   "answer": [
    "minimalist"
@@ -100025,14 +100025,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "minimalist = 简约主义的；极简抽象派艺术的；极简抽象派风格的（形容词） /ˈmɪnɪməlɪst/",
+  "explanation": "minimalist = 简约主义的；极简抽象派艺术的；极简抽象派风格的（形容词） /ˈmɪnɪməlɪst/\n【构词】minimal（极小的）+ -ist（…主义的/者）→ 极简主义的\n【其他形式】minimalism n. 极简主义；minimal adj. 最小的；minimize v. 最小化\n【近义词】spare, pared-down, austere",
   "version": 2
  },
  {
   "id": "enao-u1-032",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "哲学的",
+  "stem": "哲学的 /ˌfɪləˈsɒfɪkl/",
   "options": {},
   "answer": [
    "philosophical"
@@ -100055,14 +100055,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "philosophical = 哲学的（形容词） /ˌfɪləˈsɒfɪkl/",
+  "explanation": "philosophical = 哲学的（形容词） /ˌfɪləˈsɒfɪkl/\n【构词】philosophia（爱智慧，希腊语 philo- '爱' + sophia '智慧'）+ -ical → 哲学的\n【其他形式】philosophy n. 哲学；philosopher n. 哲学家；philosophically adv.\n【近义词】thoughtful, reflective, stoical",
   "version": 2
  },
  {
   "id": "enao-u2-033",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "态度；视角",
+  "stem": "态度；视角 /pəˈspektɪv/",
   "options": {},
   "answer": [
    "perspective"
@@ -100085,14 +100085,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "perspective = 态度；视角（名词） /pəˈspektɪv/",
+  "explanation": "perspective = 态度；视角（名词） /pəˈspektɪv/\n【构词】per-（贯穿）+ specere（看，拉丁语）+ -ive → 看透 → 视角、透视\n【其他形式】perspectival adj.；in perspective 正确地；perspicacious adj. 敏锐的\n【近义词】viewpoint, outlook, standpoint",
   "version": 2
  },
  {
   "id": "enao-u2-034",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "感受器",
+  "stem": "感受器 /rɪˈseptə/",
   "options": {},
   "answer": [
    "receptor"
@@ -100115,14 +100115,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "receptor = 感受器（名词） /rɪˈseptə/",
+  "explanation": "receptor = 感受器（名词） /rɪˈseptə/\n【构词】re-（回）+ capere（拿取，拉丁语）+ -or（物）→ 接收器 → 感受器\n【其他形式】receive v. 接收；reception n. 接待；receptive adj. 善于接受的\n【近义词】sensor, receiver, detector",
   "version": 2
  },
  {
   "id": "enao-u2-035",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "杂乱；杂乱的东西",
+  "stem": "杂乱；杂乱的东西 /ˈklʌtə/",
   "options": {},
   "answer": [
    "clutter"
@@ -100145,14 +100145,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "clutter = 杂乱；杂乱的东西（名词） /ˈklʌtə/",
+  "explanation": "clutter = 杂乱；杂乱的东西（名词） /ˈklʌtə/\n【构词】与 clot（凝块）同源 → 堆成团 → 杂乱\n【其他形式】cluttered adj. 杂乱的；clutter up 堆满；clutter n. 杂乱 v. 弄乱\n【近义词】mess, jumble, disorder",
   "version": 2
  },
  {
   "id": "enao-u2-036",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "简练的；言简意赅的",
+  "stem": "简练的；言简意赅的 /kənˈsaɪs/",
   "options": {},
   "answer": [
    "concise"
@@ -100175,14 +100175,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "concise = 简练的；言简意赅的（形容词） /kənˈsaɪs/",
+  "explanation": "concise = 简练的；言简意赅的（形容词） /kənˈsaɪs/\n【构词】con-（加强）+ caedere（切，拉丁语）→ 切掉多余的 → 简洁的\n【其他形式】concisely adv.；conciseness n.；concision n. 简洁\n【近义词】brief, succinct, terse",
   "version": 2
  },
  {
   "id": "enao-u2-037",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "难忘的；值得纪念的",
+  "stem": "难忘的；值得纪念的 /ˈmemərəbl/",
   "options": {},
   "answer": [
    "memorable"
@@ -100205,14 +100205,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "memorable = 难忘的；值得纪念的（形容词） /ˈmemərəbl/",
+  "explanation": "memorable = 难忘的；值得纪念的（形容词） /ˈmemərəbl/\n【构词】memor（记忆的，拉丁语）+ -able（值得…的）→ 难忘的\n【其他形式】memory n. 记忆；memorize v. 记住；memorably adv.；memorandum n. 备忘录\n【近义词】unforgettable, notable, striking",
   "version": 2
  },
  {
   "id": "enao-u2-038",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "清楚说明",
+  "stem": "清楚说明 /ɑːˈtɪkjuleɪt/",
   "options": {},
   "answer": [
    "articulate"
@@ -100235,14 +100235,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "articulate = 清楚说明（动词） /ɑːˈtɪkjuleɪt/",
+  "explanation": "articulate = 清楚说明（动词） /ɑːˈtɪkjuleɪt/\n【构词】articulus（小关节、音节，拉丁语）+ -ate → 分节清晰地说 → 清晰表达\n【其他形式】articulation n. 发音、表达；articulate adj.（/ɑːˈtɪkjələt/）口齿清楚的；inarticulate adj. 口齿不清的\n【近义词】express, voice, pronounce",
   "version": 2
  },
  {
   "id": "enao-u2-039",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "身体上",
+  "stem": "身体上 /ˈfɪzɪkli/",
   "options": {},
   "answer": [
    "physically"
@@ -100265,14 +100265,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "physically = 身体上（副词） /ˈfɪzɪkli/",
+  "explanation": "physically = 身体上（副词） /ˈfɪzɪkli/\n【构词】physica（自然，希腊语 physis '自然'）+ -al + -ly → 身体上、物理上\n【其他形式】physical adj. 身体的、物理的；physics n. 物理学；physician n. 内科医生\n【近义词】bodily, materially, tangibly",
   "version": 2
  },
  {
   "id": "enao-u2-040",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "召唤",
+  "stem": "召唤 /ˈsʌmən/",
   "options": {},
   "answer": [
    "summon"
@@ -100295,14 +100295,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "summon = 召唤（动词） /ˈsʌmən/",
+  "explanation": "summon = 召唤（动词） /ˈsʌmən/\n【构词】sub-（下）+ monere（提醒，拉丁语）→ 私下提醒 → 召唤\n【其他形式】summons n. 传票；summon up 鼓起（勇气）；summoning n. 召唤\n【近义词】convene, call, muster",
   "version": 2
  },
  {
   "id": "enao-u2-041",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "唤醒",
+  "stem": "唤醒 /əˈweɪkən/",
   "options": {},
   "answer": [
    "awaken"
@@ -100325,14 +100325,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "awaken = 唤醒（动词） /əˈweɪkən/",
+  "explanation": "awaken = 唤醒（动词） /əˈweɪkən/\n【构词】a-（加强）+ waken（醒，古英语 wacian）→ 唤醒、使觉醒\n【其他形式】awake adj. 醒着的 v. 醒来；awakening n. 觉醒；wake v. 醒来\n【近义词】rouse, stir, wake up",
   "version": 2
  },
  {
   "id": "enao-u2-042",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "敷衍的；草率的",
+  "stem": "敷衍的；草率的 /pəˈfʌŋktəri/",
   "options": {},
   "answer": [
    "perfunctory"
@@ -100355,14 +100355,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "perfunctory = 敷衍的；草率的（形容词） /pəˈfʌŋktəri/",
+  "explanation": "perfunctory = 敷衍的；草率的（形容词） /pəˈfʌŋktəri/\n【构词】per-（彻底）+ fungi（履行，拉丁语）+ -ory → 草草履行的 → 敷衍的\n【其他形式】perfunctorily adv. 敷衍地；perfunctoriness n. 敷衍；perfunctory inspection 例行公事的检查\n【近义词】cursory, superficial, mechanical",
   "version": 2
  },
  {
   "id": "enao-u2-043",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "模糊性；不明确（的事物）",
+  "stem": "模糊性；不明确（的事物） /ˌæmbɪˈɡjuːəti/",
   "options": {},
   "answer": [
    "ambiguity"
@@ -100385,14 +100385,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ambiguity = 模糊性；不明确（的事物）（名词） /ˌæmbɪˈɡjuːəti/",
+  "explanation": "ambiguity = 模糊性；不明确（的事物）（名词） /ˌæmbɪˈɡjuːəti/\n【构词】ambi-（两边）+ agere（驱动，拉丁语）→ 两边皆可 → 歧义\n【其他形式】ambiguous adj. 模棱两可的；ambiguously adv.；unambiguous adj. 明确的\n【近义词】vagueness, equivocation, uncertainty",
   "version": 2
  },
  {
   "id": "enao-u2-044",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "慰藉；安慰",
+  "stem": "慰藉；安慰 /ˌkɒnsəˈleɪʃn/",
   "options": {},
   "answer": [
    "consolation"
@@ -100415,14 +100415,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "consolation = 慰藉；安慰（名词） /ˌkɒnsəˈleɪʃn/",
+  "explanation": "consolation = 慰藉；安慰（名词） /ˌkɒnsəˈleɪʃn/\n【构词】con-（加强）+ solari（安慰，拉丁语）+ -ation → 安慰\n【其他形式】console v. 安慰（/kənˈsəʊl/）；consolatory adj. 安慰的；consolation prize 安慰奖\n【近义词】comfort, solace, reassurance",
   "version": 2
  },
  {
   "id": "enao-u2-045",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "安慰；慰藉",
+  "stem": "安慰；慰藉 /kənˈsəʊl/",
   "options": {},
   "answer": [
    "console"
@@ -100445,14 +100445,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "console = 安慰；慰藉（动词） /kənˈsəʊl/",
+  "explanation": "console = 安慰；慰藉（动词） /kənˈsəʊl/\n【构词】con-（加强）+ solari（安慰，拉丁语）→ 安慰、抚慰\n【其他形式】console n. 控制台（/ˈkɒnsəʊl/）；consolation n. 安慰；consoling adj. 安慰的\n【近义词】comfort, soothe, reassure",
   "version": 2
  },
  {
   "id": "enao-u2-046",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "纪念；怀念",
+  "stem": "纪念；怀念 /kəˈmeməreɪt/",
   "options": {},
   "answer": [
    "commemorate"
@@ -100475,14 +100475,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "commemorate = 纪念；怀念（动词） /kəˈmeməreɪt/",
+  "explanation": "commemorate = 纪念；怀念（动词） /kəˈmeməreɪt/\n【构词】com-（共同）+ memorare（记忆，拉丁语）+ -ate → 共同纪念\n【其他形式】commemoration n. 纪念；commemorative adj. 纪念的；memory n. 记忆\n【近义词】honor, memorialize, celebrate",
   "version": 2
  },
  {
   "id": "enao-u2-047",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "古代（尤指古希腊和古罗马时期）",
+  "stem": "古代（尤指古希腊和古罗马时期） /ænˈtɪkwəti/",
   "options": {},
   "answer": [
    "antiquity"
@@ -100505,14 +100505,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "antiquity = 古代（尤指古希腊和古罗马时期）（名词） /ænˈtɪkwəti/",
+  "explanation": "antiquity = 古代（尤指古希腊和古罗马时期）（名词） /ænˈtɪkwəti/\n【构词】antiquus（古老的，拉丁语）+ -ity → 古代、古物\n【其他形式】antique n. 古董 adj. 古老的；antiquated adj. 过时的；ancient adj. 古代的\n【近义词】ancient times, olden days, relics",
   "version": 2
  },
  {
   "id": "enao-u2-048",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（不同作家作品的）选集，文集",
+  "stem": "（不同作家作品的）选集，文集 /ænˈθɒlədʒi/",
   "options": {},
   "answer": [
    "anthology"
@@ -100535,14 +100535,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "anthology = （不同作家作品的）选集，文集（名词） /ænˈθɒlədʒi/",
+  "explanation": "anthology = （不同作家作品的）选集，文集（名词） /ænˈθɒlədʒi/\n【构词】anthos（花，希腊语）+ -logia（收集）→ 采集的花 → 选集\n【其他形式】anthologist n. 选编者；复数 anthologies；an anthology of poems 诗选\n【近义词】collection, compilation, treasury",
   "version": 2
  },
  {
   "id": "enao-u2-049",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "编写（书、列表、报告等）；编纂",
+  "stem": "编写（书、列表、报告等）；编纂 /kəmˈpaɪl/",
   "options": {},
   "answer": [
    "compile"
@@ -100565,14 +100565,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "compile = 编写（书、列表、报告等）；编纂（动词） /kəmˈpaɪl/",
+  "explanation": "compile = 编写（书、列表、报告等）；编纂（动词） /kəmˈpaɪl/\n【构词】com-（一起）+ pilare（堆压，拉丁语）→ 堆到一起 → 汇编\n【其他形式】compilation n. 汇编；compiler n. 编纂者、编译器；compile a list 编列清单\n【近义词】collect, assemble, gather",
   "version": 2
  },
  {
   "id": "enao-u2-050",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "完全一样的东西；复制品；副本",
+  "stem": "完全一样的东西；复制品；副本 /ˈdjuːplɪkət/",
   "options": {},
   "answer": [
    "duplicate"
@@ -100595,14 +100595,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "duplicate = 完全一样的东西；复制品；副本（名词） /ˈdjuːplɪkət/",
+  "explanation": "duplicate = 完全一样的东西；复制品；副本（名词） /ˈdjuːplɪkət/\n【构词】du-（二）+ plicare（折叠，拉丁语）→ 叠成两份 → 副本\n【其他形式】duplicate v. 复制（/ˈdjuːplɪkeɪt/）；duplication n. 复制；duplicator n. 复印机\n【近义词】copy, replica, reproduction",
   "version": 2
  },
  {
   "id": "enao-u2-051",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "礼节；程序；仪式",
+  "stem": "礼节；程序；仪式 /ˈrɪtʃuəl/",
   "options": {},
   "answer": [
    "ritual"
@@ -100625,14 +100625,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ritual = 礼节；程序；仪式（名词） /ˈrɪtʃuəl/",
+  "explanation": "ritual = 礼节；程序；仪式（名词） /ˈrɪtʃuəl/\n【构词】ritus（仪式，拉丁语）+ -al → 仪式的、例行公事\n【其他形式】rite n. 仪式；ritualistic adj. 仪式的；ritualize v. 使仪式化\n【近义词】ceremony, custom, routine",
   "version": 2
  },
  {
   "id": "enao-u2-052",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（艺术、文学、科学等的）研究院，学会",
+  "stem": "（艺术、文学、科学等的）研究院，学会 /əˈkædəmi/",
   "options": {},
   "answer": [
    "academy"
@@ -100655,14 +100655,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "academy = （艺术、文学、科学等的）研究院，学会（名词） /əˈkædəmi/",
+  "explanation": "academy = （艺术、文学、科学等的）研究院，学会（名词） /əˈkædəmi/\n【构词】Akademeia（柏拉图学园，希腊语地名）+ -y → 学院、学会\n【其他形式】academic adj. 学术的；academician n. 院士；academically adv.\n【近义词】institute, college, learned society",
   "version": 2
  },
  {
   "id": "enao-u2-053",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "叙事诗；史诗",
+  "stem": "叙事诗；史诗 /ˈepɪk/",
   "options": {},
   "answer": [
    "epic"
@@ -100685,14 +100685,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "epic = 叙事诗；史诗（名词） /ˈepɪk/",
+  "explanation": "epic = 叙事诗；史诗（名词） /ˈepɪk/\n【构词】epos（词、叙事诗，希腊语）+ -ic → 史诗（的）\n【其他形式】epic n. 史诗 adj. 史诗般的；epically adv.；epic poetry 史诗\n【近义词】saga, heroic poem, monumental",
   "version": 2
  },
  {
   "id": "enao-u2-054",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（尤指居住在一起的人）共享的，共有的，共用的",
+  "stem": "（尤指居住在一起的人）共享的，共有的，共用的 /kəˈmjuːnl/",
   "options": {},
   "answer": [
    "communal"
@@ -100715,14 +100715,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "communal = （尤指居住在一起的人）共享的，共有的，共用的（形容词） /kəˈmjuːnl/",
+  "explanation": "communal = （尤指居住在一起的人）共享的，共有的，共用的（形容词） /kəˈmjuːnl/\n【构词】communis（共同的，拉丁语）+ -al → 公共的、群体的\n【其他形式】commune n. 公社；community n. 社区；communism n. 共产主义\n【近义词】shared, collective, public",
   "version": 2
  },
  {
   "id": "enao-u2-055",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "注释；解释；评注",
+  "stem": "注释；解释；评注 /ˈkɒməntri/",
   "options": {},
   "answer": [
    "commentary"
@@ -100745,14 +100745,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "commentary = 注释；解释；评注（名词） /ˈkɒməntri/",
+  "explanation": "commentary = 注释；解释；评注（名词） /ˈkɒməntri/\n【构词】comment（评论）+ -ary（名词后缀）→ 评论、解说\n【其他形式】comment v./n. 评论；commentator n. 评论员；commentate v. 解说\n【近义词】analysis, critique, exposition",
   "version": 2
  },
  {
   "id": "enao-u2-056",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "条件；环境；状况",
+  "stem": "条件；环境；状况 /ˈsɜːkəmstəns/",
   "options": {},
   "answer": [
    "circumstance"
@@ -100775,14 +100775,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "circumstance = 条件；环境；状况（名词） /ˈsɜːkəmstəns/",
+  "explanation": "circumstance = 条件；环境；状况（名词） /ˈsɜːkəmstəns/\n【构词】circum-（周围）+ stantia（站立，拉丁语）+ -ance → 周围的情形 → 环境、情况\n【其他形式】circumstances n. 境况；circumstantial adj. 依情况而定的、间接的；under no circumstances 决不\n【近义词】situation, condition, context",
   "version": 2
  },
  {
   "id": "enao-u2-057",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "教化；启迪；陶冶",
+  "stem": "教化；启迪；陶冶 /ˌedɪfɪˈkeɪʃn/",
   "options": {},
   "answer": [
    "edification"
@@ -100805,14 +100805,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "edification = 教化；启迪；陶冶（名词） /ˌedɪfɪˈkeɪʃn/",
+  "explanation": "edification = 教化；启迪；陶冶（名词） /ˌedɪfɪˈkeɪʃn/\n【构词】aedificare（建造，拉丁语 aedes '房屋' + facere '做'）+ -ation → 建造心灵 → 教化、启迪\n【其他形式】edify v. 教化；edifying adj. 有教益的；edifice n. 大厦\n【近义词】enlightenment, instruction, moral improvement",
   "version": 2
  },
  {
   "id": "enao-u2-058",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "赞美诗",
+  "stem": "赞美诗 /hɪm/",
   "options": {},
   "answer": [
    "hymn"
@@ -100835,14 +100835,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "hymn = 赞美诗（名词） /hɪm/",
+  "explanation": "hymn = 赞美诗（名词） /hɪm/\n【构词】hymnos（赞歌，希腊语）→ 赞美诗、圣歌\n【其他形式】hymn n. 圣歌 v. 唱赞歌；hymnal n. 赞美诗集；hymnology n. 赞美诗学\n【近义词】anthem, song of praise, psalm",
   "version": 2
  },
  {
   "id": "enao-u2-059",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "颂词；颂文",
+  "stem": "颂词；颂文 /ˈjuːlədʒi/",
   "options": {},
   "answer": [
    "eulogy"
@@ -100865,14 +100865,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "eulogy = 颂词；颂文（名词） /ˈjuːlədʒi/",
+  "explanation": "eulogy = 颂词；颂文（名词） /ˈjuːlədʒi/\n【构词】eu-（好）+ logos（言说，希腊语）+ -y → 说好话 → 悼词、颂词\n【其他形式】eulogize v. 赞颂；eulogistic adj. 颂扬的；eulogist n. 致悼词者\n【近义词】tribute, panegyric, praise",
   "version": 2
  },
  {
   "id": "enao-u2-060",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "据称；据传",
+  "stem": "据称；据传 /pɜːˈpɔːtɪdli/",
   "options": {},
   "answer": [
    "purportedly"
@@ -100895,14 +100895,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "purportedly = 据称；据传（副词） /pɜːˈpɔːtɪdli/",
+  "explanation": "purportedly = 据称；据传（副词） /pɜːˈpɔːtɪdli/\n【构词】pur-（向前）+ portare（携带，拉丁语）→ 声称 → 据称\n【其他形式】purport v. 声称 n. 要旨；purported adj. 据称的；purportedly adv. 据称\n【近义词】allegedly, supposedly, ostensibly",
   "version": 2
  },
  {
   "id": "enao-u2-061",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "芳香的；有香味的",
+  "stem": "芳香的；有香味的 /ˌærəˈmætɪk/",
   "options": {},
   "answer": [
    "aromatic"
@@ -100925,14 +100925,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "aromatic = 芳香的；有香味的（形容词） /ˌærəˈmætɪk/",
+  "explanation": "aromatic = 芳香的；有香味的（形容词） /ˌærəˈmætɪk/\n【构词】aroma（香气，希腊语）+ -atic → 芳香的\n【其他形式】aroma n. 香气；aromatherapy n. 芳香疗法；aromatically adv.\n【近义词】fragrant, scented, perfumed",
   "version": 2
  },
  {
   "id": "enao-u2-062",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（宗教等的）仪式，典礼",
+  "stem": "（宗教等的）仪式，典礼 /raɪt/",
   "options": {},
   "answer": [
    "rite"
@@ -100955,14 +100955,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "rite = （宗教等的）仪式，典礼（名词） /raɪt/",
+  "explanation": "rite = （宗教等的）仪式，典礼（名词） /raɪt/\n【构词】ritus（仪式，拉丁语）→ 仪式、典礼\n【其他形式】ritual n. 仪式 adj. 仪式的；rite of passage 成人礼；rites n. 礼仪\n【近义词】ceremony, ritual, custom",
   "version": 2
  },
  {
   "id": "enao-u2-063",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（用规则条例）约束，控制，管理",
+  "stem": "（用规则条例）约束，控制，管理 /ˈreɡjuleɪt/",
   "options": {},
   "answer": [
    "regulate"
@@ -100985,14 +100985,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "regulate = （用规则条例）约束，控制，管理（动词） /ˈreɡjuleɪt/",
+  "explanation": "regulate = （用规则条例）约束，控制，管理（动词） /ˈreɡjuleɪt/\n【构词】regula（尺子、规则，拉丁语）+ -ate → 按规则管理 → 调节\n【其他形式】regulation n. 规章；regulator n. 调节器、监管者；regulatory adj. 监管的\n【近义词】control, govern, modulate",
   "version": 2
  },
  {
   "id": "enao-u2-064",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "强制执行，强行实施（法律或规定）",
+  "stem": "强制执行，强行实施（法律或规定） /ɪnˈfɔːs/",
   "options": {},
   "answer": [
    "enforce"
@@ -101015,14 +101015,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "enforce = 强制执行，强行实施（法律或规定）（动词） /ɪnˈfɔːs/",
+  "explanation": "enforce = 强制执行，强行实施（法律或规定）（动词） /ɪnˈfɔːs/\n【构词】en-（使）+ force（力量，拉丁语 fortis '强'）→ 使有力量 → 强制执行\n【其他形式】enforcement n. 执行；enforceable adj. 可执行的；enforcer n. 执法者\n【近义词】implement, impose, administer",
   "version": 2
  },
  {
   "id": "enao-u2-065",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "广泛的；全面的",
+  "stem": "广泛的；全面的 /ɪkˈspænsɪv/",
   "options": {},
   "answer": [
    "expansive"
@@ -101045,14 +101045,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "expansive = 广泛的；全面的（形容词） /ɪkˈspænsɪv/",
+  "explanation": "expansive = 广泛的；全面的（形容词） /ɪkˈspænsɪv/\n【构词】ex-（向外）+ pandere（展开，拉丁语）+ -ive → 向外扩展的 → 广阔的\n【其他形式】expand v. 扩张；expansion n. 扩张；expansively adv.\n【近义词】extensive, broad, wide-ranging",
   "version": 2
  },
  {
   "id": "enao-u2-066",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "古代的；早期的",
+  "stem": "古代的；早期的 /ɑːˈkeɪɪk/",
   "options": {},
   "answer": [
    "archaic"
@@ -101075,14 +101075,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "archaic = 古代的；早期的（形容词） /ɑːˈkeɪɪk/",
+  "explanation": "archaic = 古代的；早期的（形容词） /ɑːˈkeɪɪk/\n【构词】archaios（古老的，希腊语 arche '开端'）+ -ic → 古体的\n【其他形式】archaism n. 古语；archaically adv.；archaic words 古语词\n【近义词】obsolete, antiquated, outmoded",
   "version": 2
  },
  {
   "id": "enao-u2-067",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "简单的；易懂的；坦率的",
+  "stem": "简单的；易懂的；坦率的 /ˌstreɪtˈfɔːwəd/",
   "options": {},
   "answer": [
    "straightforward"
@@ -101105,14 +101105,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "straightforward = 简单的；易懂的；坦率的（形容词） /ˌstreɪtˈfɔːwəd/",
+  "explanation": "straightforward = 简单的；易懂的；坦率的（形容词） /ˌstreɪtˈfɔːwəd/\n【构词】straight（直的）+ forward（向前）→ 直截了当的、坦诚的\n【其他形式】straightforwardly adv.；straightforwardness n.；straightforward task 简单的任务\n【近义词】simple, direct, candid",
   "version": 2
  },
  {
   "id": "enao-u2-068",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "欺骗性地；误导地",
+  "stem": "欺骗性地；误导地 /dɪˈseptɪvli/",
   "options": {},
   "answer": [
    "deceptively"
@@ -101135,14 +101135,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "deceptively = 欺骗性地；误导地（副词） /dɪˈseptɪvli/",
+  "explanation": "deceptively = 欺骗性地；误导地（副词） /dɪˈseptɪvli/\n【构词】de-（向下）+ capere（拿取，拉丁语）→ 取走 → 欺骗 + -ive + -ly → 看似…实则不然地\n【其他形式】deceive v. 欺骗；deception n. 欺骗；deceptive adj. 有欺骗性的\n【近义词】misleadingly, falsely, seemingly",
   "version": 2
  },
  {
   "id": "enao-u2-069",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "哀诗；挽歌",
+  "stem": "哀诗；挽歌 /ləˈment/",
   "options": {},
   "answer": [
    "lament"
@@ -101165,14 +101165,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "lament = 哀诗；挽歌（名词） /ləˈment/",
+  "explanation": "lament = 哀诗；挽歌（名词） /ləˈment/\n【构词】lamentum（悲叹，拉丁语）+ -ent → 哀叹、哀歌\n【其他形式】lament v. 哀悼 n. 哀歌；lamentable adj. 可悲的；lamentation n. 悲叹\n【近义词】mourn, bewail, deplore",
   "version": 2
  },
  {
   "id": "enao-u2-070",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "调整；使一致",
+  "stem": "调整；使一致 /əˈlaɪn/",
   "options": {},
   "answer": [
    "align"
@@ -101195,14 +101195,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "align = 调整；使一致（动词） /əˈlaɪn/",
+  "explanation": "align = 调整；使一致（动词） /əˈlaɪn/\n【构词】a-（向）+ ligne（线，法语）→ 使成一线 → 对齐、使一致\n【其他形式】alignment n. 排列、一致；align with 与…一致；aligned adj. 对齐的\n【近义词】line up, coordinate, harmonize",
   "version": 2
  },
  {
   "id": "enao-u2-071",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "因此；由此",
+  "stem": "因此；由此 /hens/",
   "options": {},
   "answer": [
    "hence"
@@ -101225,14 +101225,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "hence = 因此；由此（副词） /hens/",
+  "explanation": "hence = 因此；由此（副词） /hens/\n【构词】古英语 heonan（从这里）→ 因此、从此\n【其他形式】henceforth adv. 从今以后；henceforward adv.；hence the name 因此得名\n【近义词】therefore, thus, consequently",
   "version": 2
  },
  {
   "id": "enao-u2-072",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "措辞；用语；用词",
+  "stem": "措辞；用语；用词 /ˈdɪkʃn/",
   "options": {},
   "answer": [
    "diction"
@@ -101255,14 +101255,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "diction = 措辞；用语；用词（名词） /ˈdɪkʃn/",
+  "explanation": "diction = 措辞；用语；用词（名词） /ˈdɪkʃn/\n【构词】dicere（说，拉丁语）+ -tion → 措辞、发音\n【其他形式】dictionary n. 词典；dictate v. 口述、命令；dictum n. 格言\n【近义词】wording, phrasing, elocution",
   "version": 2
  },
  {
   "id": "enao-u2-073",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "倡导；支持",
+  "stem": "倡导；支持 /ˈædvəkeɪt/",
   "options": {},
   "answer": [
    "advocate"
@@ -101285,14 +101285,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "advocate = 倡导；支持（动词） /ˈædvəkeɪt/",
+  "explanation": "advocate = 倡导；支持（动词） /ˈædvəkeɪt/\n【构词】ad-（向）+ vocare（呼喊，拉丁语）→ 为…发声 → 提倡\n【其他形式】advocate n. 拥护者（/ˈædvəkət/）；advocacy n. 拥护；advocator n. 提倡者\n【近义词】support, champion, promote",
   "version": 2
  },
  {
   "id": "enao-u2-074",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "十足的；名副其实的；不折不扣的",
+  "stem": "十足的；名副其实的；不折不扣的 /ˈverɪtəbl/",
   "options": {},
   "answer": [
    "veritable"
@@ -101315,14 +101315,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "veritable = 十足的；名副其实的；不折不扣的（形容词） /ˈverɪtəbl/",
+  "explanation": "veritable = 十足的；名副其实的；不折不扣的（形容词） /ˈverɪtəbl/\n【构词】veritas（真实，拉丁语）+ -able → 名副其实的\n【其他形式】verity n. 真实；verify v. 核实；veritable 常作定语 '十足的'\n【近义词】genuine, real, true",
   "version": 2
  },
  {
   "id": "enao-u2-075",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（对古物的）发掘，挖掘",
+  "stem": "（对古物的）发掘，挖掘 /ˌekskəˈveɪʃn/",
   "options": {},
   "answer": [
    "excavation"
@@ -101345,14 +101345,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "excavation = （对古物的）发掘，挖掘（名词） /ˌekskəˈveɪʃn/",
+  "explanation": "excavation = （对古物的）发掘，挖掘（名词） /ˌekskəˈveɪʃn/\n【构词】ex-（出）+ cavare（挖空，拉丁语 cavus '空的'）+ -ation → 挖掘 → 发掘、遗迹\n【其他形式】excavate v. 挖掘；excavator n. 挖掘机；excavation site 发掘现场\n【近义词】dig, unearthing, archaeological site",
   "version": 2
  },
  {
   "id": "enao-u2-076",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "注解者；注释者",
+  "stem": "注解者；注释者 /ˈkɒmənteɪtə/",
   "options": {},
   "answer": [
    "commentator"
@@ -101375,14 +101375,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "commentator = 注解者；注释者（名词） /ˈkɒmənteɪtə/",
+  "explanation": "commentator = 注解者；注释者（名词） /ˈkɒmənteɪtə/\n【构词】comment（评论）+ -ator（人）→ 评论员、解说员\n【其他形式】commentary n. 评论；commentate v. 现场解说；comment n./v. 评论\n【近义词】analyst, critic, pundit",
   "version": 2
  },
  {
   "id": "enao-u2-077",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "形象化描述；意象",
+  "stem": "形象化描述；意象 /ˈɪmɪdʒəri/",
   "options": {},
   "answer": [
    "imagery"
@@ -101405,14 +101405,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "imagery = 形象化描述；意象（名词） /ˈɪmɪdʒəri/",
+  "explanation": "imagery = 形象化描述；意象（名词） /ˈɪmɪdʒəri/\n【构词】image（图像，拉丁语 imago）+ -ry（集合名词后缀）→ 意象、形象化描述\n【其他形式】image n. 图像；imagine v. 想象；imaginative adj. 富有想象力的\n【近义词】figurative language, symbolism, mental pictures",
   "version": 2
  },
  {
   "id": "enao-u2-078",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "极相似的；同时发生的",
+  "stem": "极相似的；同时发生的 /ˈpærəlel/",
   "options": {},
   "answer": [
    "parallel"
@@ -101435,14 +101435,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "parallel = 极相似的；同时发生的（形容词） /ˈpærəlel/",
+  "explanation": "parallel = 极相似的；同时发生的（形容词） /ˈpærəlel/\n【构词】para-（在旁边）+ allelos（彼此，希腊语）→ 彼此并行的 → 平行的\n【其他形式】parallel n. 平行线 v. 与…相似；parallelism n. 平行、对仗；unparalleled adj. 无与伦比的\n【近义词】analogous, comparable, alongside",
   "version": 2
  },
  {
   "id": "enao-u2-079",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "典故；间接提到；暗指",
+  "stem": "典故；间接提到；暗指 /əˈluːʒn/",
   "options": {},
   "answer": [
    "allusion"
@@ -101465,14 +101465,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "allusion = 典故；间接提到；暗指（名词） /əˈluːʒn/",
+  "explanation": "allusion = 典故；间接提到；暗指（名词） /əˈluːʒn/\n【构词】ad-（向）+ ludere（玩，拉丁语）→ 暗指 → 典故\n【其他形式】allude v. 暗指（allude to）；allusive adj. 引经据典的；illusion n. 幻觉（形近）\n【近义词】reference, hint, citation",
   "version": 2
  },
  {
   "id": "enao-u2-080",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "令人吃惊地；非凡地",
+  "stem": "令人吃惊地；非凡地 /rɪˈmɑːkəbli/",
   "options": {},
   "answer": [
    "remarkably"
@@ -101495,14 +101495,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "remarkably = 令人吃惊地；非凡地（副词） /rɪˈmɑːkəbli/",
+  "explanation": "remarkably = 令人吃惊地；非凡地（副词） /rɪˈmɑːkəbli/\n【构词】re-（加强）+ mark（标记）+ -able + -ly → 值得注意地 → 显著地\n【其他形式】remark n./v. 评论；remarkable adj. 非凡的；unremarkable adj. 平凡的\n【近义词】strikingly, notably, extraordinarily",
   "version": 2
  },
  {
   "id": "enao-u2-081",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（基于情感的）观点，看法，情绪",
+  "stem": "（基于情感的）观点，看法，情绪 /ˈsentɪmənt/",
   "options": {},
   "answer": [
    "sentiment"
@@ -101525,14 +101525,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sentiment = （基于情感的）观点，看法，情绪（名词） /ˈsentɪmənt/",
+  "explanation": "sentiment = （基于情感的）观点，看法，情绪（名词） /ˈsentɪmənt/\n【构词】sentire（感觉，拉丁语）+ -ment → 情感、观点\n【其他形式】sentimental adj. 多愁善感的；sentimentality n. 感伤；sententious adj. 说教的\n【近义词】feeling, emotion, opinion",
   "version": 2
  },
  {
   "id": "enao-u2-082",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "坟墓；冢",
+  "stem": "坟墓；冢 /tuːm/",
   "options": {},
   "answer": [
    "tomb"
@@ -101555,14 +101555,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "tomb = 坟墓；冢（名词） /tuːm/",
+  "explanation": "tomb = 坟墓；冢（名词） /tuːm/\n【构词】tumbos（坟墓，希腊语）→ 墓、坟\n【其他形式】tombstone n. 墓碑；entomb v. 埋葬；tomb 与 tombstone 同源\n【近义词】grave, crypt, burial place",
   "version": 2
  },
  {
   "id": "enao-u2-083",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（印刷术发明以前书籍或文献的）手写本，手抄本",
+  "stem": "（印刷术发明以前书籍或文献的）手写本，手抄本 /ˈmænjuskrɪpt/",
   "options": {},
   "answer": [
    "manuscript"
@@ -101585,14 +101585,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "manuscript = （印刷术发明以前书籍或文献的）手写本，手抄本（名词） /ˈmænjuskrɪpt/",
+  "explanation": "manuscript = （印刷术发明以前书籍或文献的）手写本，手抄本（名词） /ˈmænjuskrɪpt/\n【构词】manus（手，拉丁语）+ scriptum（写）→ 手写的 → 手稿\n【其他形式】manual adj. 手工的（manu-）；script n. 手稿、剧本；manuscripts n. 手稿\n【近义词】handwritten text, document, draft",
   "version": 2
  },
  {
   "id": "enao-u2-084",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "诱惑力；引诱力；吸引力",
+  "stem": "诱惑力；引诱力；吸引力 /əˈljʊə/",
   "options": {},
   "answer": [
    "allure"
@@ -101615,14 +101615,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "allure = 诱惑力；引诱力；吸引力（名词） /əˈljʊə/",
+  "explanation": "allure = 诱惑力；引诱力；吸引力（名词） /əˈljʊə/\n【构词】a-（向）+ leurre（诱饵，古法语 loirre）→ 引诱 → 魅力\n【其他形式】alluring adj. 迷人的；allurement n. 诱惑物；allure of 吸引力\n【近义词】charm, attraction, appeal",
   "version": 2
  },
  {
   "id": "enao-u2-085",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "得体的举止；有分寸的行为",
+  "stem": "得体的举止；有分寸的行为 /prəˈpraɪəti/",
   "options": {},
   "answer": [
    "propriety"
@@ -101645,14 +101645,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "propriety = 得体的举止；有分寸的行为（名词） /prəˈpraɪəti/",
+  "explanation": "propriety = 得体的举止；有分寸的行为（名词） /prəˈpraɪəti/\n【构词】proprius（自己的，拉丁语）+ -ety → 合宜、得体\n【其他形式】proper adj. 适当的；property n. 财产、属性；proprietor n. 业主\n【近义词】decorum, correctness, etiquette",
   "version": 2
  },
  {
   "id": "enao-u2-086",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "细小但重要的地方；微妙之处",
+  "stem": "细小但重要的地方；微妙之处 /ˈsʌtlti/",
   "options": {},
   "answer": [
    "subtlety"
@@ -101675,14 +101675,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "subtlety = 细小但重要的地方；微妙之处（名词） /ˈsʌtlti/",
+  "explanation": "subtlety = 细小但重要的地方；微妙之处（名词） /ˈsʌtlti/\n【构词】subtle（微妙的，拉丁语 subtilis '织得细的'）+ -ty → 微妙之处\n【其他形式】subtle adj. 微妙的；subtly adv. 微妙地；复数 subtleties\n【近义词】nuance, fine distinction, delicacy",
   "version": 2
  },
  {
   "id": "enao-u2-087",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "匿名的；不具名的",
+  "stem": "匿名的；不具名的 /əˈnɒnɪməs/",
   "options": {},
   "answer": [
    "anonymous"
@@ -101705,14 +101705,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "anonymous = 匿名的；不具名的（形容词） /əˈnɒnɪməs/",
+  "explanation": "anonymous = 匿名的；不具名的（形容词） /əˈnɒnɪməs/\n【构词】an-（无）+ onoma（名字，希腊语）+ -ous → 匿名的\n【其他形式】anonymity n. 匿名；anonymously adv.；antonym n. 反义词（形近）\n【近义词】unnamed, unidentified, nameless",
   "version": 2
  },
  {
   "id": "enao-u2-088",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "减少；（使）减弱；降低",
+  "stem": "减少；（使）减弱；降低 /dɪˈmɪnɪʃ/",
   "options": {},
   "answer": [
    "diminish"
@@ -101735,14 +101735,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "diminish = 减少；（使）减弱；降低（动词） /dɪˈmɪnɪʃ/",
+  "explanation": "diminish = 减少；（使）减弱；降低（动词） /dɪˈmɪnɪʃ/\n【构词】di-（加强）+ minuere（减小，拉丁语）→ 使变小 → 减少\n【其他形式】diminution n. 减少；diminished adj. 减少的；diminutive adj. 小的\n【近义词】decrease, reduce, lessen",
   "version": 2
  },
  {
   "id": "enao-u2-089",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "难以控制的；任性的",
+  "stem": "难以控制的；任性的 /ˈweɪwəd/",
   "options": {},
   "answer": [
    "wayward"
@@ -101765,14 +101765,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "wayward = 难以控制的；任性的（形容词） /ˈweɪwəd/",
+  "explanation": "wayward = 难以控制的；任性的（形容词） /ˈweɪwəd/\n【构词】way（路）+ -ward（向…的）→ 偏离正路的 → 任性的\n【其他形式】waywardly adv.；waywardness n.；wayward child 任性的孩子\n【近义词】willful, unruly, capricious",
   "version": 2
  },
  {
   "id": "enao-u2-090",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "能适应新情况地；灵活地；以可变通的方式",
+  "stem": "能适应新情况地；灵活地；以可变通的方式 /ˈfleksəbli/",
   "options": {},
   "answer": [
    "flexibly"
@@ -101795,14 +101795,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "flexibly = 能适应新情况地；灵活地；以可变通的方式（副词） /ˈfleksəbli/",
+  "explanation": "flexibly = 能适应新情况地；灵活地；以可变通的方式（副词） /ˈfleksəbli/\n【构词】flex（弯曲，拉丁语 flectere）+ -ible + -ly → 灵活地\n【其他形式】flexible adj. 灵活的；flexibility n. 灵活性；inflexible adj. 死板的\n【近义词】adaptably, elastically, resourcefully",
   "version": 2
  },
  {
   "id": "enao-u3-091",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（全国或全球性）流行病，大流行病",
+  "stem": "（全国或全球性）流行病，大流行病 /pænˈdemɪk/",
   "options": {},
   "answer": [
    "pandemic"
@@ -101825,14 +101825,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "pandemic = （全国或全球性）流行病，大流行病（名词） /pænˈdemɪk/",
+  "explanation": "pandemic = （全国或全球性）流行病，大流行病（名词） /pænˈdemɪk/\n【构词】pan-（全，希腊语）+ demos（人民）+ -ic → 波及全体的 → 大流行病\n【其他形式】epidemic n. 流行病（局部）；pandemic adj. 大流行的 n. 大流行病；endemic adj. 地方性的\n【近义词】global epidemic, widespread disease",
   "version": 2
  },
  {
   "id": "enao-u3-092",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "值得注意的；显著的；重要的",
+  "stem": "值得注意的；显著的；重要的 /ˈnəʊtˌwɜːði/",
   "options": {},
   "answer": [
    "noteworthy"
@@ -101855,14 +101855,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "noteworthy = 值得注意的；显著的；重要的（形容词） /ˈnəʊtˌwɜːði/",
+  "explanation": "noteworthy = 值得注意的；显著的；重要的（形容词） /ˈnəʊtˌwɜːði/\n【构词】note（注意）+ worthy（值得的）→ 值得注意的\n【其他形式】note n. 笔记 v. 注意；notably adv. 显著地；noteworthiness n.\n【近义词】notable, remarkable, significant",
   "version": 2
  },
  {
   "id": "enao-u3-093",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "珊瑚",
+  "stem": "珊瑚 /ˈkɒrəl/",
   "options": {},
   "answer": [
    "coral"
@@ -101885,14 +101885,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "coral = 珊瑚（名词） /ˈkɒrəl/",
+  "explanation": "coral = 珊瑚（名词） /ˈkɒrəl/\n【构词】korallion（珊瑚，希腊语）→ 珊瑚\n【其他形式】coral reef 珊瑚礁；coralline adj. 珊瑚的；coral-colored adj. 珊瑚色的\n【近义词】reef, red-pink polyp",
   "version": 2
  },
  {
   "id": "enao-u3-094",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "礁；礁脉",
+  "stem": "礁；礁脉 /riːf/",
   "options": {},
   "answer": [
    "reef"
@@ -101915,14 +101915,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "reef = 礁；礁脉（名词） /riːf/",
+  "explanation": "reef = 礁；礁脉（名词） /riːf/\n【构词】古诺尔斯语 rif（礁）→ 暗礁、珊瑚礁\n【其他形式】reef n. 礁石；coral reef 珊瑚礁；reefy adj. 多暗礁的\n【近义词】shoal, coral bank, bar",
   "version": 2
  },
  {
   "id": "enao-u3-095",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（国家或首脑间的）公约，协定，协议",
+  "stem": "（国家或首脑间的）公约，协定，协议 /kənˈvenʃn/",
   "options": {},
   "answer": [
    "convention"
@@ -101945,14 +101945,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "convention = （国家或首脑间的）公约，协定，协议（名词） /kənˈvenʃn/",
+  "explanation": "convention = （国家或首脑间的）公约，协定，协议（名词） /kənˈvenʃn/\n【构词】con-（一起）+ venire（来，拉丁语）+ -tion → 聚到一起商定 → 惯例、大会\n【其他形式】convene v. 召集；conventional adj. 传统的、常规的；unconventional adj. 非传统的\n【近义词】custom, norm, conference",
   "version": 2
  },
  {
   "id": "enao-u3-096",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "小山冈",
+  "stem": "小山冈 /maʊnd/",
   "options": {},
   "answer": [
    "mound"
@@ -101975,14 +101975,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "mound = 小山冈（名词） /maʊnd/",
+  "explanation": "mound = 小山冈（名词） /maʊnd/\n【构词】中古英语 mound（护堤）→ 土堆、小丘\n【其他形式】mound n. 土墩、一堆 v. 堆起；mounded adj. 堆成小丘的\n【近义词】hill, heap, knoll",
   "version": 2
  },
  {
   "id": "enao-u3-097",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "三角洲",
+  "stem": "三角洲 /ˈdeltə/",
   "options": {},
   "answer": [
    "delta"
@@ -102005,14 +102005,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "delta = 三角洲（名词） /ˈdeltə/",
+  "explanation": "delta = 三角洲（名词） /ˈdeltə/\n【构词】delta（希腊字母 Δ，三角形）→ 三角洲\n【其他形式】delta wing 三角翼；deltaic adj. 三角洲的；the Nile Delta 尼罗河三角洲\n【近义词】river mouth, alluvial plain",
   "version": 2
  },
  {
   "id": "enao-u3-098",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "模拟地；虚拟地",
+  "stem": "模拟地；虚拟地 /ˈvɜːtʃuəli/",
   "options": {},
   "answer": [
    "virtually"
@@ -102035,14 +102035,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "virtually = 模拟地；虚拟地（副词） /ˈvɜːtʃuəli/",
+  "explanation": "virtually = 模拟地；虚拟地（副词） /ˈvɜːtʃuəli/\n【构词】virtus（力量、美德，拉丁语）+ -ual + -ly → 实质上、几乎\n【其他形式】virtual adj. 虚拟的、实质上的；virtue n. 美德；virtuality n. 虚拟性\n【近义词】practically, almost, nearly",
   "version": 2
  },
  {
   "id": "enao-u3-099",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "提名；推荐",
+  "stem": "提名；推荐 /ˈnɒmɪneɪt/",
   "options": {},
   "answer": [
    "nominate"
@@ -102065,14 +102065,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "nominate = 提名；推荐（动词） /ˈnɒmɪneɪt/",
+  "explanation": "nominate = 提名；推荐（动词） /ˈnɒmɪneɪt/\n【构词】nomen（名字，拉丁语）+ -ate → 提名、任命\n【其他形式】nomination n. 提名；nominee n. 被提名者；nominative adj. 主格的\n【近义词】propose, designate, name",
   "version": 2
  },
  {
   "id": "enao-u3-100",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（判断的）标准",
+  "stem": "（判断的）标准 /kraɪˈtɪəriən/",
   "options": {},
   "answer": [
    "criterion"
@@ -102095,14 +102095,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "criterion = （判断的）标准（名词） /kraɪˈtɪəriən/",
+  "explanation": "criterion = （判断的）标准（名词） /kraɪˈtɪəriən/\n【构词】kriterion（判断标准，希腊语 krinein '判断'）+ -on → 标准\n【其他形式】复数 criteria（单数 criterion，勿混用）；critical adj. 批判的；critic n. 批评家\n【近义词】standard, benchmark, yardstick",
   "version": 2
  },
  {
   "id": "enao-u3-101",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "提交（物）",
+  "stem": "提交（物） /səbˈmɪʃn/",
   "options": {},
   "answer": [
    "submission"
@@ -102125,14 +102125,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "submission = 提交（物）（名词） /səbˈmɪʃn/",
+  "explanation": "submission = 提交（物）（名词） /səbˈmɪʃn/\n【构词】sub-（下）+ mittere（送，拉丁语）+ -sion → 呈递 → 提交、服从\n【其他形式】submit v. 提交、屈服；submissive adj. 顺从的；submission n. 提交\n【近义词】presentation, surrender, compliance",
   "version": 2
  },
  {
   "id": "enao-u3-102",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "预先制止",
+  "stem": "预先制止 /priˈempt/",
   "options": {},
   "answer": [
    "preempt"
@@ -102155,14 +102155,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "preempt = 预先制止（动词） /priˈempt/",
+  "explanation": "preempt = 预先制止（动词） /priˈempt/\n【构词】pre-（预先）+ emere（购买，拉丁语）+ -pt → 先买 → 先发制人\n【其他形式】preemption n. 优先购买、先发制人；preemptive adj. 先发制人的；preemptively adv.\n【近义词】forestall, take over, anticipate",
   "version": 2
  },
  {
   "id": "enao-u3-103",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "年度的；每年的；一年一次的",
+  "stem": "年度的；每年的；一年一次的 /ˈænjuəl/",
   "options": {},
   "answer": [
    "annual"
@@ -102185,14 +102185,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "annual = 年度的；每年的；一年一次的（形容词） /ˈænjuəl/",
+  "explanation": "annual = 年度的；每年的；一年一次的（形容词） /ˈænjuəl/\n【构词】annus（年，拉丁语）+ -ual → 每年的\n【其他形式】annually adv. 每年；anniversary n. 周年纪念；annuity n. 年金\n【近义词】yearly, per annum",
   "version": 2
  },
  {
   "id": "enao-u3-104",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "监视；检查；跟踪调查",
+  "stem": "监视；检查；跟踪调查 /ˈmɒnɪtə/",
   "options": {},
   "answer": [
    "monitor"
@@ -102215,14 +102215,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "monitor = 监视；检查；跟踪调查（动词） /ˈmɒnɪtə/",
+  "explanation": "monitor = 监视；检查；跟踪调查（动词） /ˈmɒnɪtə/\n【构词】monere（提醒，拉丁语）+ -itor（人/物）→ 提醒者 → 监视、显示器\n【其他形式】monitor n. 显示器、班长 v. 监控；monitoring n. 监测；monitored adj. 受监控的\n【近义词】observe, watch, track",
   "version": 2
  },
  {
   "id": "enao-u3-105",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "威信；声望；威望",
+  "stem": "威信；声望；威望 /preˈstiːʒ/",
   "options": {},
   "answer": [
    "prestige"
@@ -102245,14 +102245,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "prestige = 威信；声望；威望（名词） /preˈstiːʒ/",
+  "explanation": "prestige = 威信；声望；威望（名词） /preˈstiːʒ/\n【构词】praestigium（幻术、魅力，拉丁语）+ -e → 声望、威望\n【其他形式】prestigious adj. 有声望的；prestige n. 声望；prestigiously adv.\n【近义词】reputation, status, standing",
   "version": 2
  },
  {
   "id": "enao-u3-106",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "热带的；来自热带的；产于热带的",
+  "stem": "热带的；来自热带的；产于热带的 /ˈtrɒpɪkl/",
   "options": {},
   "answer": [
    "tropical"
@@ -102275,14 +102275,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "tropical = 热带的；来自热带的；产于热带的（形容词） /ˈtrɒpɪkl/",
+  "explanation": "tropical = 热带的；来自热带的；产于热带的（形容词） /ˈtrɒpɪkl/\n【构词】tropicus（回归线，希腊语 trope '转向'）+ -al → 热带的\n【其他形式】tropics n. 热带地区；tropic n. 回归线；subtropical adj. 亚热带的\n【近义词】hot, equatorial, torrid",
   "version": 2
  },
  {
   "id": "enao-u3-107",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "持续存在的；仍在进行的；不断发展的",
+  "stem": "持续存在的；仍在进行的；不断发展的 /ˈɒnˌɡəʊɪŋ/",
   "options": {},
   "answer": [
    "ongoing"
@@ -102305,14 +102305,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ongoing = 持续存在的；仍在进行的；不断发展的（形容词） /ˈɒnˌɡəʊɪŋ/",
+  "explanation": "ongoing = 持续存在的；仍在进行的；不断发展的（形容词） /ˈɒnˌɡəʊɪŋ/\n【构词】on（继续）+ going（进行）→ 进行中的、持续的\n【其他形式】ongoing adj. 持续的；go on 继续；ongoing debate 持续的争论\n【近义词】continuing, current, in progress",
   "version": 2
  },
  {
   "id": "enao-u3-108",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "偷猎；偷捕",
+  "stem": "偷猎；偷捕 /ˈpəʊtʃɪŋ/",
   "options": {},
   "answer": [
    "poaching"
@@ -102335,14 +102335,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "poaching = 偷猎；偷捕（名词） /ˈpəʊtʃɪŋ/",
+  "explanation": "poaching = 偷猎；偷捕（名词） /ˈpəʊtʃɪŋ/\n【构词】poach（侵入他人领地，古法语 pochier '口袋装'）+ -ing → 偷猎、盗捕\n【其他形式】poach v. 偷猎、盗用；poacher n. 偷猎者；poached adj. 偷猎的、水煮的\n【近义词】illegal hunting, encroachment, stealing",
   "version": 2
  },
  {
   "id": "enao-u3-109",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "开发；利用；开采",
+  "stem": "开发；利用；开采 /ˌeksplɔɪˈteɪʃn/",
   "options": {},
   "answer": [
    "exploitation"
@@ -102365,14 +102365,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "exploitation = 开发；利用；开采（名词） /ˌeksplɔɪˈteɪʃn/",
+  "explanation": "exploitation = 开发；利用；开采（名词） /ˌeksplɔɪˈteɪʃn/\n【构词】ex-（出）+ plicare（折叠，拉丁语）+ -ation → 展开利用 → 开发、剥削\n【其他形式】exploit v. 利用、剥削；exploitable adj. 可开发的；exploitative adj. 剥削性的\n【近义词】utilization, development, abuse",
   "version": 2
  },
  {
   "id": "enao-u3-110",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "刻画；描述；描写",
+  "stem": "刻画；描述；描写 /dɪˈpɪkt/",
   "options": {},
   "answer": [
    "depict"
@@ -102395,14 +102395,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "depict = 刻画；描述；描写（动词） /dɪˈpɪkt/",
+  "explanation": "depict = 刻画；描述；描写（动词） /dɪˈpɪkt/\n【构词】de-（向下）+ pingere（画，拉丁语）+ -t → 画下来 → 描绘\n【其他形式】depiction n. 描绘；depictive adj. 描绘的；pictorial adj. 图画的（同根）\n【近义词】portray, represent, illustrate",
   "version": 2
  },
  {
   "id": "enao-u3-111",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "悬崖；峭壁；绝壁",
+  "stem": "悬崖；峭壁；绝壁 /kræɡ/",
   "options": {},
   "answer": [
    "crag"
@@ -102425,14 +102425,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "crag = 悬崖；峭壁；绝壁（名词） /kræɡ/",
+  "explanation": "crag = 悬崖；峭壁；绝壁（名词） /kræɡ/\n【构词】古凯尔特语 creic（岩石）→ 峭壁、悬崖\n【其他形式】craggy adj. 多峭壁的、粗犷的；crags n. 峭壁；cragged adj. 崎岖的\n【近义词】cliff, precipice, bluff",
   "version": 2
  },
  {
   "id": "enao-u3-112",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "南方的；向南的；南部的",
+  "stem": "南方的；向南的；南部的 /ˈsʌðəli/",
   "options": {},
   "answer": [
    "southerly"
@@ -102455,14 +102455,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "southerly = 南方的；向南的；南部的（形容词） /ˈsʌðəli/",
+  "explanation": "southerly = 南方的；向南的；南部的（形容词） /ˈsʌðəli/\n【构词】south（南）+ -erly（方向的）→ 向南的、南来的\n【其他形式】southern adj. 南方的；southward adv. 向南；southerly wind 南风\n【近义词】southward, from the south",
   "version": 2
  },
  {
   "id": "enao-u3-113",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "迷宫",
+  "stem": "迷宫 /meɪz/",
   "options": {},
   "answer": [
    "maze"
@@ -102485,14 +102485,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "maze = 迷宫（名词） /meɪz/",
+  "explanation": "maze = 迷宫（名词） /meɪz/\n【构词】中古英语 mase（使困惑）→ 迷宫 → 错综复杂\n【其他形式】maze n. 迷宫；mazy adj. 迷宫般的、错综的；amaze v. 使惊奇（同源）\n【近义词】labyrinth, network, tangle",
   "version": 2
  },
  {
   "id": "enao-u3-114",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（空地、车行道）用小圆石铺成的",
+  "stem": "（空地、车行道）用小圆石铺成的 /ˈkɒbld/",
   "options": {},
   "answer": [
    "cobbled"
@@ -102515,14 +102515,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "cobbled = （空地、车行道）用小圆石铺成的（形容词） /ˈkɒbld/",
+  "explanation": "cobbled = （空地、车行道）用小圆石铺成的（形容词） /ˈkɒbld/\n【构词】cobble（鹅卵石，中古英语 cob '圆石'）+ -ed → 铺鹅卵石的\n【其他形式】cobble n. 鹅卵石 v. 铺石、草率拼凑；cobblestone n. 鹅卵石\n【近义词】paved, stone-paved, uneven",
   "version": 2
  },
  {
   "id": "enao-u3-115",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "开辟（道路）；开创（先河）",
+  "stem": "开辟（道路）；开创（先河） /bleɪz/",
   "options": {},
   "answer": [
    "blaze"
@@ -102545,14 +102545,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "blaze = 开辟（道路）；开创（先河）（动词） /bleɪz/",
+  "explanation": "blaze = 开辟（道路）；开创（先河）（动词） /bleɪz/\n【构词】古英语 blæse（火焰、火把）→ 燃烧 → 熊熊燃烧、闪耀\n【其他形式】blazing adj. 炽热的、耀眼的；blaze a trail 开辟道路；ablaze adj. 着火的\n【近义词】burn, flare, flame",
   "version": 2
  },
  {
   "id": "enao-u3-116",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "锯齿形线条（或形状）；之字形",
+  "stem": "锯齿形线条（或形状）；之字形 /ˈzɪɡzæɡ/",
   "options": {},
   "answer": [
    "zigzag"
@@ -102575,14 +102575,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "zigzag = 锯齿形线条（或形状）；之字形（名词） /ˈzɪɡzæɡ/",
+  "explanation": "zigzag = 锯齿形线条（或形状）；之字形（名词） /ˈzɪɡzæɡ/\n【构词】zig（急转，法语）+ zag（急转，拟声）→ 之字形\n【其他形式】zigzag v. 曲折行进 adj. 之字形的 n. 之字形；zigzagged 过去式\n【近义词】crisscross, winding, meander",
   "version": 2
  },
  {
   "id": "enao-u3-117",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（人、动物或身体）强壮的，健壮的",
+  "stem": "（人、动物或身体）强壮的，健壮的 /ˈstɜːdi/",
   "options": {},
   "answer": [
    "sturdy"
@@ -102605,14 +102605,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sturdy = （人、动物或身体）强壮的，健壮的（形容词） /ˈstɜːdi/",
+  "explanation": "sturdy = （人、动物或身体）强壮的，健壮的（形容词） /ˈstɜːdi/\n【构词】古法语 estordi（鲁莽的、强壮的）+ -y → 结实的、坚固的\n【其他形式】sturdily adv.；sturdiness n.；比较级 sturdier；sturdy build 结实的体格\n【近义词】robust, solid, durable",
   "version": 2
  },
  {
   "id": "enao-u3-118",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "小型马；矮马",
+  "stem": "小型马；矮马 /ˈpəʊni/",
   "options": {},
   "answer": [
    "pony"
@@ -102635,14 +102635,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "pony = 小型马；矮马（名词） /ˈpəʊni/",
+  "explanation": "pony = 小型马；矮马（名词） /ˈpəʊni/\n【构词】中古法语 poulenet（小马驹）+ -y → 小马\n【其他形式】pony n. 小马；ponytail n. 马尾辫；pony up 付钱（口语）\n【近义词】foal, small horse, mustang",
   "version": 2
  },
  {
   "id": "enao-u3-119",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "骡子",
+  "stem": "骡子 /mjuːl/",
   "options": {},
   "answer": [
    "mule"
@@ -102665,14 +102665,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "mule = 骡子（名词） /mjuːl/",
+  "explanation": "mule = 骡子（名词） /mjuːl/\n【构词】mulus（骡，拉丁语）→ 骡 → 顽固的人；拖鞋（另一词源）\n【其他形式】mule n. 骡；mule-headed adj. 倔强的；mulish adj. 固执的\n【近义词】hinny, stubborn person, diehard",
   "version": 2
  },
  {
   "id": "enao-u3-120",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "牦牛",
+  "stem": "牦牛 /jæk/",
   "options": {},
   "answer": [
    "yak"
@@ -102695,14 +102695,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "yak = 牦牛（名词） /jæk/",
+  "explanation": "yak = 牦牛（名词） /jæk/\n【构词】藏语 gyag（牦牛）→ 牦牛\n【其他形式】yak n. 牦牛（复数 yaks）；yak v. 喋喋不休（另一词源）；yak wool 牦牛毛\n【近义词】bovine, long-haired ox",
   "version": 2
  },
  {
   "id": "enao-u3-121",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "遥远的",
+  "stem": "遥远的 /ˌfɑːˈflʌŋ/",
   "options": {},
   "answer": [
    "far-flung"
@@ -102725,14 +102725,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "far-flung = 遥远的（形容词） /ˌfɑːˈflʌŋ/",
+  "explanation": "far-flung = 遥远的（形容词） /ˌfɑːˈflʌŋ/\n【构词】far（远）+ flung（被抛，fling 的过去分词）→ 抛得很远的 → 辽阔的、边远的\n【其他形式】far-flung corners 天涯海角；fling v. 扔；faraway adj. 遥远的\n【近义词】remote, widespread, distant",
   "version": 2
  },
  {
   "id": "enao-u3-122",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "攀登；到达…顶点",
+  "stem": "攀登；到达…顶点 /skeɪl/",
   "options": {},
   "answer": [
    "scale"
@@ -102755,14 +102755,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "scale = 攀登；到达…顶点（动词） /skeɪl/",
+  "explanation": "scale = 攀登；到达…顶点（动词） /skeɪl/\n【构词】scala（梯子，拉丁语）→ 梯级 → 规模、刻度；鳞片（另一同源）\n【其他形式】scales n. 天平、鳞片；scale up/down 按比例放大/缩小；scaly adj. 有鳞的\n【近义词】scope, magnitude, extent",
   "version": 2
  },
  {
   "id": "enao-u3-123",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（靠垫、窗帘、衣服等的）流苏，穗，缨",
+  "stem": "（靠垫、窗帘、衣服等的）流苏，穗，缨 /ˈtæsl/",
   "options": {},
   "answer": [
    "tassel"
@@ -102785,14 +102785,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "tassel = （靠垫、窗帘、衣服等的）流苏，穗，缨（名词） /ˈtæsl/",
+  "explanation": "tassel = （靠垫、窗帘、衣服等的）流苏，穗，缨（名词） /ˈtæsl/\n【构词】tassel（流苏，古法语）→ 流苏、穗\n【其他形式】tassel n. 流苏 v. 饰以流苏；tasselled adj. 有流苏的；tassels n. 流苏\n【近义词】fringe, tuft, pendant",
   "version": 2
  },
  {
   "id": "enao-u3-124",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "土匪",
+  "stem": "土匪 /ˈbændɪt/",
   "options": {},
   "answer": [
    "bandit"
@@ -102815,14 +102815,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "bandit = 土匪（名词） /ˈbændɪt/",
+  "explanation": "bandit = 土匪（名词） /ˈbændɪt/\n【构词】bandire（放逐，意大利语）→ 被放逐者 → 土匪\n【其他形式】banditry n. 土匪行径；复数 bandits / banditti；armed bandit 武装匪徒\n【近义词】robber, outlaw, brigand",
   "version": 2
  },
  {
   "id": "enao-u3-125",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "滑膛枪；火枪",
+  "stem": "滑膛枪；火枪 /ˈmʌskɪt/",
   "options": {},
   "answer": [
    "musket"
@@ -102845,14 +102845,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "musket = 滑膛枪；火枪（名词） /ˈmʌskɪt/",
+  "explanation": "musket = 滑膛枪；火枪（名词） /ˈmʌskɪt/\n【构词】moschetto（小麻雀、弩，意大利语）→ 火枪\n【其他形式】musketeer n. 火枪手；musket n. 滑膛枪；musket ball 枪弹\n【近义词】firelock, early rifle, long gun",
   "version": 2
  },
  {
   "id": "enao-u3-126",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "超新星",
+  "stem": "超新星 /ˌsuːpəˈnəʊvə/",
   "options": {},
   "answer": [
    "supernova"
@@ -102875,14 +102875,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "supernova = 超新星（名词） /ˌsuːpəˈnəʊvə/",
+  "explanation": "supernova = 超新星（名词） /ˌsuːpəˈnəʊvə/\n【构词】super-（超越）+ nova（新星，拉丁语 novus '新'）→ 超新星\n【其他形式】nova n. 新星（复数 novae/nova）；supernovae 复数；supernova remnant 超新星遗迹\n【近义词】stellar explosion, exploding star",
   "version": 2
  },
  {
   "id": "enao-u3-127",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "游牧部落的人",
+  "stem": "游牧部落的人 /ˈnəʊmæd/",
   "options": {},
   "answer": [
    "nomad"
@@ -102905,14 +102905,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "nomad = 游牧部落的人（名词） /ˈnəʊmæd/",
+  "explanation": "nomad = 游牧部落的人（名词） /ˈnəʊmæd/\n【构词】nomas（游牧者，希腊语 nemein '放牧'）+ -ad → 游牧民\n【其他形式】nomadic adj. 游牧的；nomadism n. 游牧生活；nomadically adv.\n【近义词】wanderer, migrant, pastoralist",
   "version": 2
  },
  {
   "id": "enao-u3-128",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "行为举止不拘泥成规者；放荡不羁的艺术家",
+  "stem": "行为举止不拘泥成规者；放荡不羁的艺术家 /bəʊˈhiːmiən/",
   "options": {},
   "answer": [
    "bohemian"
@@ -102935,14 +102935,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "bohemian = 行为举止不拘泥成规者；放荡不羁的艺术家（名词） /bəʊˈhiːmiən/",
+  "explanation": "bohemian = 行为举止不拘泥成规者；放荡不羁的艺术家（名词） /bəʊˈhiːmiən/\n【构词】Bohemia（波希米亚，今捷克地区）→ 波希米亚人 → 放荡不羁的艺术家\n【其他形式】bohemian n. 放荡不羁者 adj. 波希米亚的；bohemianism n. 放荡不羁\n【近义词】unconventional, artistic, free-spirited",
   "version": 2
  },
  {
   "id": "enao-u3-129",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "与别人合不来的人；行为（或思想）怪异的人",
+  "stem": "与别人合不来的人；行为（或思想）怪异的人 /ˈmɪsˌfɪt/",
   "options": {},
   "answer": [
    "misfit"
@@ -102965,14 +102965,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "misfit = 与别人合不来的人；行为（或思想）怪异的人（名词） /ˈmɪsˌfɪt/",
+  "explanation": "misfit = 与别人合不来的人；行为（或思想）怪异的人（名词） /ˈmɪsˌfɪt/\n【构词】mis-（错误）+ fit（适合）→ 不合身之物 → 不适应环境的人\n【其他形式】misfit n. 格格不入者；fit v. 适合；misfitting adj. 不合适的\n【近义词】nonconformist, outsider, oddball",
   "version": 2
  },
  {
   "id": "enao-u3-130",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "徜徉；闲逛；漫步",
+  "stem": "徜徉；闲逛；漫步 /rəʊm/",
   "options": {},
   "answer": [
    "roam"
@@ -102995,14 +102995,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "roam = 徜徉；闲逛；漫步（动词） /rəʊm/",
+  "explanation": "roam = 徜徉；闲逛；漫步（动词） /rəʊm/\n【构词】中古英语 romen（漫游）→ 漫游、闲逛\n【其他形式】roam v. 漫游；roamer n. 漫游者；roaming n. 漫游（手机）；roam around 四处闲逛\n【近义词】wander, ramble, range",
   "version": 2
  },
  {
   "id": "enao-u3-131",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "交叉往返",
+  "stem": "交叉往返 /ˈkrɪskrɒs/",
   "options": {},
   "answer": [
    "crisscross"
@@ -103025,14 +103025,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "crisscross = 交叉往返（动词） /ˈkrɪskrɒs/",
+  "explanation": "crisscross = 交叉往返（动词） /ˈkrɪskrɒs/\n【构词】Christ's cross（基督的十字）→ 十字交叉 → 纵横交错\n【其他形式】crisscross v. 交叉往来 adj. 十字交叉的 n. 十字形；crisscrossed adj. 纵横交错的\n【近义词】intersect, cross, traverse",
   "version": 2
  },
  {
   "id": "enao-u3-132",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "植物学",
+  "stem": "植物学 /ˈbɒtəni/",
   "options": {},
   "answer": [
    "botany"
@@ -103055,14 +103055,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "botany = 植物学（名词） /ˈbɒtəni/",
+  "explanation": "botany = 植物学（名词） /ˈbɒtəni/\n【构词】botane（植物、牧草，希腊语）+ -y（学科）→ 植物学\n【其他形式】botanical adj. 植物学的；botanist n. 植物学家；botanize v. 采集植物\n【近义词】plant science, phytology",
   "version": 2
  },
  {
   "id": "enao-u3-133",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "大量生产；大批涌现",
+  "stem": "大量生产；大批涌现 /spɔːn/",
   "options": {},
   "answer": [
    "spawn"
@@ -103085,14 +103085,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "spawn = 大量生产；大批涌现（动词） /spɔːn/",
+  "explanation": "spawn = 大量生产；大批涌现（动词） /spɔːn/\n【构词】古法语 espandre（散开，拉丁语 expandere）+ -awn → 产卵 → 大量产生\n【其他形式】spawn n. 卵 v. 产卵、催生；spawning n. 产卵；spawner n. 产卵者\n【近义词】breed, generate, produce",
   "version": 2
  },
  {
   "id": "enao-u3-134",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "承担；从事；负责",
+  "stem": "承担；从事；负责 /ˌʌndəˈteɪk/",
   "options": {},
   "answer": [
    "undertake"
@@ -103115,14 +103115,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "undertake = 承担；从事；负责（动词） /ˌʌndəˈteɪk/",
+  "explanation": "undertake = 承担；从事；负责（动词） /ˌʌndəˈteɪk/\n【构词】under（在下）+ take（拿）→ 承担、着手\n【其他形式】undertaking n. 事业、承诺；undertaker n. 殡葬承办人；过去式 undertook\n【近义词】assume, tackle, embark on",
   "version": 2
  },
  {
   "id": "enao-u3-135",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "横越；穿过",
+  "stem": "横越；穿过 /trəˈvɜːs/",
   "options": {},
   "answer": [
    "traverse"
@@ -103145,14 +103145,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "traverse = 横越；穿过（动词） /trəˈvɜːs/",
+  "explanation": "traverse = 横越；穿过（动词） /trəˈvɜːs/\n【构词】tra-（穿过，拉丁语 trans-）+ versare（转，versus '转'）+ -e → 横穿 → 穿越\n【其他形式】traverse v. 横穿 n. 横越；traversal n. 遍历；transverse adj. 横向的\n【近义词】cross, span, navigate",
   "version": 2
  },
  {
   "id": "enao-u3-136",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（吃力地）攀登，攀爬",
+  "stem": "（吃力地）攀登，攀爬 /ˈklæmbə/",
   "options": {},
   "answer": [
    "clamber"
@@ -103175,14 +103175,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "clamber = （吃力地）攀登，攀爬（动词） /ˈklæmbə/",
+  "explanation": "clamber = （吃力地）攀登，攀爬（动词） /ˈklæmbə/\n【构词】中古英语 clambren（攀爬），与 climb 同源 → 手脚并用地爬\n【其他形式】clamber over/up 攀爬；clambering n.；clamber v. 攀爬\n【近义词】climb, scramble, scale",
   "version": 2
  },
  {
   "id": "enao-u3-137",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（有柄有嘴的）壶，罐",
+  "stem": "（有柄有嘴的）壶，罐 /dʒʌɡ/",
   "options": {},
   "answer": [
    "jug"
@@ -103205,14 +103205,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "jug = （有柄有嘴的）壶，罐（名词） /dʒʌɡ/",
+  "explanation": "jug = （有柄有嘴的）壶，罐（名词） /dʒʌɡ/\n【构词】中古英语 jugge（女子名 Joan 的昵称）→ 罐、壶\n【其他形式】jug n. 罐 v. 用罐装；jugful n. 一罐；milk jug 奶罐\n【近义词】pitcher, container, pot",
   "version": 2
  },
  {
   "id": "enao-u3-138",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "守护神",
+  "stem": "守护神 /ˌpeɪtrən ˈseɪnt/",
   "options": {},
   "answer": [
    "patron saint"
@@ -103235,14 +103235,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "patron saint = 守护神（名词） /ˌpeɪtrən ˈseɪnt/",
+  "explanation": "patron saint = 守护神（名词） /ˌpeɪtrən ˈseɪnt/\n【构词】patron（保护人，拉丁语 patronus）+ saint（圣人）→ 守护圣人\n【其他形式】patronage n. 资助、光顾；patronize v. 光顾、以恩人自居；patron n. 顾客、赞助人\n【近义词】guardian saint, protector, tutelary figure",
   "version": 2
  },
  {
   "id": "enao-u3-139",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "背包客",
+  "stem": "背包客 /ˈbækˌpækə/",
   "options": {},
   "answer": [
    "backpacker"
@@ -103265,14 +103265,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "backpacker = 背包客（名词） /ˈbækˌpækə/",
+  "explanation": "backpacker = 背包客（名词） /ˈbækˌpækə/\n【构词】back（背）+ pack（包）+ -er（人）→ 背包客\n【其他形式】backpack n. 背包 v. 背包旅行；backpacking n. 徒步旅行\n【近义词】traveler, trekker, hiker",
   "version": 2
  },
  {
   "id": "enao-u3-140",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（有孔的）珠子",
+  "stem": "（有孔的）珠子 /biːd/",
   "options": {},
   "answer": [
    "bead"
@@ -103295,14 +103295,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "bead = （有孔的）珠子（名词） /biːd/",
+  "explanation": "bead = （有孔的）珠子（名词） /biːd/\n【构词】古英语 gebed（祈祷）→ 念珠 → 珠子\n【其他形式】beaded adj. 珠状的；beads of sweat 汗珠；beady adj. 圆亮的\n【近义词】drop, globule, pearl",
   "version": 2
  },
  {
   "id": "enao-u3-141",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "催促；督促；鼓动",
+  "stem": "催促；督促；鼓动 /prɒd/",
   "options": {},
   "answer": [
    "prod"
@@ -103325,14 +103325,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "prod = 催促；督促；鼓动（动词） /prɒd/",
+  "explanation": "prod = 催促；督促；鼓动（动词） /prɒd/\n【构词】中古英语 prodden（刺）→ 刺棒 → 戳、督促\n【其他形式】prod v. 戳、促使 n. 刺棒；prod sb. into doing 促使某人做；prodding n. 督促\n【近义词】poke, nudge, spur",
   "version": 2
  },
  {
   "id": "enao-u3-142",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "挂；吊",
+  "stem": "挂；吊 /slɪŋ/",
   "options": {},
   "answer": [
    "sling"
@@ -103355,14 +103355,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sling = 挂；吊（动词） /slɪŋ/",
+  "explanation": "sling = 挂；吊（动词） /slɪŋ/\n【构词】古诺尔斯语 slyngva（投掷）→ 投石带 → 吊带、悬挂\n【其他形式】sling v. 扔、悬挂 n. 吊索；slingback n. 后空鞋；过去式 slung\n【近义词】hang, suspend, throw",
   "version": 2
  },
  {
   "id": "enao-u3-143",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "马鞍",
+  "stem": "马鞍 /ˈsædl/",
   "options": {},
   "answer": [
    "saddle"
@@ -103385,14 +103385,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "saddle = 马鞍（名词） /ˈsædl/",
+  "explanation": "saddle = 马鞍（名词） /ˈsædl/\n【构词】古英语 sadol（鞍）→ 马鞍 → 使承担\n【其他形式】saddle n. 鞍 v. 给…装鞍、使承担；saddlebag n. 鞍袋；saddled with 背负着\n【近义词】seat, harness, burden",
   "version": 2
  },
  {
   "id": "enao-u3-144",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "批评传统信仰（或习俗、思想）的人；反传统者",
+  "stem": "批评传统信仰（或习俗、思想）的人；反传统者 /aɪˈkɒnəklæst/",
   "options": {},
   "answer": [
    "iconoclast"
@@ -103415,14 +103415,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "iconoclast = 批评传统信仰（或习俗、思想）的人；反传统者（名词） /aɪˈkɒnəklæst/",
+  "explanation": "iconoclast = 批评传统信仰（或习俗、思想）的人；反传统者（名词） /aɪˈkɒnəklæst/\n【构词】eikon（图像，希腊语）+ klastes（破坏者，klan '打破'）→ 破坏圣像者 → 反传统者\n【其他形式】iconoclasm n. 反传统；iconoclastic adj. 反传统的；icon n. 圣像、偶像\n【近义词】dissenter, rebel, contrarian",
   "version": 2
  },
  {
   "id": "enao-u3-145",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "主体；大部分",
+  "stem": "主体；大部分 /bʌlk/",
   "options": {},
   "answer": [
    "bulk"
@@ -103445,14 +103445,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "bulk = 主体；大部分（名词） /bʌlk/",
+  "explanation": "bulk = 主体；大部分（名词） /bʌlk/\n【构词】古诺尔斯语 bulki（船货）→ 大批量 → 大部分、体积\n【其他形式】bulky adj. 庞大的；in bulk 大批量地；the bulk of 大部分\n【近义词】majority, mass, volume",
   "version": 2
  },
  {
   "id": "enao-u3-146",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "博学家；博学大师",
+  "stem": "博学家；博学大师 /ˈpɒlimæθ/",
   "options": {},
   "answer": [
    "polymath"
@@ -103475,14 +103475,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "polymath = 博学家；博学大师（名词） /ˈpɒlimæθ/",
+  "explanation": "polymath = 博学家；博学大师（名词） /ˈpɒlimæθ/\n【构词】poly-（多，希腊语）+ math（学问，mathein '学习'）→ 博学多才者\n【其他形式】polymathy n. 博学；polymathic adj. 博学的；polyhistor n. 博学者\n【近义词】Renaissance man, savant, erudite scholar",
   "version": 2
  },
  {
   "id": "enao-u3-147",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "植物学的",
+  "stem": "植物学的 /bəˈtænɪkl/",
   "options": {},
   "answer": [
    "botanical"
@@ -103505,14 +103505,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "botanical = 植物学的（形容词） /bəˈtænɪkl/",
+  "explanation": "botanical = 植物学的（形容词） /bəˈtænɪkl/\n【构词】botane（牧草、植物，希腊语）+ -ical → 植物学的\n【其他形式】botany n. 植物学；botanist n. 植物学家；botanically adv.\n【近义词】plant-related, floral",
   "version": 2
  },
  {
   "id": "enao-u3-148",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "表意的；表意字构成的",
+  "stem": "表意的；表意字构成的 /ˌɪdiəˈɡræfɪk/",
   "options": {},
   "answer": [
    "ideographic"
@@ -103535,14 +103535,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ideographic = 表意的；表意字构成的（形容词） /ˌɪdiəˈɡræfɪk/",
+  "explanation": "ideographic = 表意的；表意字构成的（形容词） /ˌɪdiəˈɡræfɪk/\n【构词】idea（观念，希腊语）+ graphein（写）+ -ic → 表意的（文字）\n【其他形式】ideograph n. 表意文字；ideography n. 表意文字学；ideogram n. 表意符号\n【近义词】pictographic, logographic, character-based",
   "version": 2
  },
  {
   "id": "enao-u3-149",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "空想家",
+  "stem": "空想家 /juːˈtəʊpiən/",
   "options": {},
   "answer": [
    "utopian"
@@ -103565,14 +103565,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "utopian = 空想家（名词） /juːˈtəʊpiən/",
+  "explanation": "utopian = 空想家（名词） /juːˈtəʊpiən/\n【构词】Utopia（乌托邦，托马斯·莫尔所创，希腊语 ou '无' + topos '地方'）+ -an → 乌托邦式的\n【其他形式】utopia n. 乌托邦；dystopia n. 反乌托邦；utopianism n. 乌托邦主义\n【近义词】idealistic, visionary, perfect",
   "version": 2
  },
  {
   "id": "enao-u3-150",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "分发；分配",
+  "stem": "分发；分配 /dɪˈstrɪbjuːt/",
   "options": {},
   "answer": [
    "distribute"
@@ -103595,14 +103595,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "distribute = 分发；分配（动词） /dɪˈstrɪbjuːt/",
+  "explanation": "distribute = 分发；分配（动词） /dɪˈstrɪbjuːt/\n【构词】dis-（分开）+ tribuere（给予，拉丁语）+ -e → 分开给 → 分发、分布\n【其他形式】distribution n. 分布、分配；distributor n. 经销商、分配器；distributive adj. 分配的\n【近义词】hand out, allocate, spread",
   "version": 2
  },
  {
   "id": "enao-u3-151",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "热门地方",
+  "stem": "热门地方 /ˈmekə/",
   "options": {},
   "answer": [
    "mecca"
@@ -103625,14 +103625,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "mecca = 热门地方（名词） /ˈmekə/",
+  "explanation": "mecca = 热门地方（名词） /ˈmekə/\n【构词】Mecca（麦加，伊斯兰教圣地）→ 圣地 → 向往之地、中心\n【其他形式】mecca n. 圣地、热门去处（小写通用化）；pilgrimage n. 朝圣\n【近义词】hub, capital, magnet",
   "version": 2
  },
  {
   "id": "enao-u3-152",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "喘气",
+  "stem": "喘气 /hʌf/",
   "options": {},
   "answer": [
    "huff"
@@ -103655,14 +103655,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "huff = 喘气（动词） /hʌf/",
+  "explanation": "huff = 喘气（动词） /hʌf/\n【构词】拟声词，模仿呼气声 → 气呼呼 → 恼怒\n【其他形式】in a huff 气冲冲地；huffy adj. 易怒的；huff and puff 气喘吁吁\n【近义词】fuss, temper, sulk",
   "version": 2
  },
  {
   "id": "enao-u3-153",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "松树的",
+  "stem": "松树的 /ˈpaɪni/",
   "options": {},
   "answer": [
    "piney"
@@ -103685,14 +103685,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "piney = 松树的（形容词） /ˈpaɪni/",
+  "explanation": "piney = 松树的（形容词） /ˈpaɪni/\n【构词】pine（松树）+ -y（形容词后缀）→ 松树成林的、松木气味的\n【其他形式】pine n. 松树 v. 渴望（pine for）；pinewood n. 松木；piney woods 松林\n【近义词】pine-covered, resinous, wooded",
   "version": 2
  },
  {
   "id": "enao-u3-154",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "山脊；山脉",
+  "stem": "山脊；山脉 /rɪdʒ/",
   "options": {},
   "answer": [
    "ridge"
@@ -103715,14 +103715,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ridge = 山脊；山脉（名词） /rɪdʒ/",
+  "explanation": "ridge = 山脊；山脉（名词） /rɪdʒ/\n【构词】古英语 hrycg（脊背）→ 山脊、脊\n【其他形式】ridge n. 山脊、屋脊；ridgeline n. 山脊线；ridged adj. 有脊的\n【近义词】crest, spine, range",
   "version": 2
  },
  {
   "id": "enao-u3-155",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "金字塔形的物体（或一堆东西）",
+  "stem": "金字塔形的物体（或一堆东西） /ˈpɪrəmɪd/",
   "options": {},
   "answer": [
    "pyramid"
@@ -103745,14 +103745,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "pyramid = 金字塔形的物体（或一堆东西）（名词） /ˈpɪrəmɪd/",
+  "explanation": "pyramid = 金字塔形的物体（或一堆东西）（名词） /ˈpɪrəmɪd/\n【构词】pyramis（金字塔，希腊语）+ -id → 金字塔、锥体\n【其他形式】pyramidal adj. 金字塔形的；pyramid scheme 传销；pyramids n. 金字塔群\n【近义词】cone, monument, ziggurat",
   "version": 2
  },
  {
   "id": "enao-u3-156",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "悬；挂；吊",
+  "stem": "悬；挂；吊 /səˈspend/",
   "options": {},
   "answer": [
    "suspend"
@@ -103775,14 +103775,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "suspend = 悬；挂；吊（动词） /səˈspend/",
+  "explanation": "suspend = 悬；挂；吊（动词） /səˈspend/\n【构词】sub-（下）+ pendere（悬挂，拉丁语）+ -d → 挂起 → 暂停、悬挂\n【其他形式】suspension n. 暂停、悬架；suspender n. 吊带；suspended adj. 暂停的\n【近义词】halt, pause, hang",
   "version": 2
  },
  {
   "id": "enao-u3-157",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "强劲有活力的",
+  "stem": "强劲有活力的 /ˈsɪnjuːi/",
   "options": {},
   "answer": [
    "sinewy"
@@ -103805,14 +103805,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sinewy = 强劲有活力的（形容词） /ˈsɪnjuːi/",
+  "explanation": "sinewy = 强劲有活力的（形容词） /ˈsɪnjuːi/\n【构词】sinew（肌腱，古英语 sinu）+ -y → 肌腱强健的 → 结实的\n【其他形式】sinew n. 肌腱、力量；sinewy adj. 强壮的；sinews n. 肌肉\n【近义词】tough, wiry, muscular",
   "version": 2
  },
  {
   "id": "enao-u3-158",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "使用；利用",
+  "stem": "使用；利用 /ˈjuːtɪlaɪz/",
   "options": {},
   "answer": [
    "utilize"
@@ -103835,14 +103835,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "utilize = 使用；利用（动词） /ˈjuːtɪlaɪz/",
+  "explanation": "utilize = 使用；利用（动词） /ˈjuːtɪlaɪz/\n【构词】utilis（有用的，拉丁语 uti '使用'）+ -ize → 利用\n【其他形式】utilization n. 利用；utility n. 效用、公用事业；utilitarian adj. 功利的\n【近义词】use, employ, exploit",
   "version": 2
  },
  {
   "id": "enao-u3-159",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "群众；民众",
+  "stem": "群众；民众 /ˈmæsɪz/",
   "options": {},
   "answer": [
    "(the) masses"
@@ -103865,14 +103865,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "(the) masses = 群众；民众（名词） /ˈmæsɪz/",
+  "explanation": "(the) masses = 群众；民众（名词） /ˈmæsɪz/\n【构词】mass（大量、群众，拉丁语 massa '团块'）→ 民众、大众\n【其他形式】mass n. 大量、群众；massive adj. 巨大的；the masses 普通民众\n【近义词】the public, common people, populace",
   "version": 2
  },
  {
   "id": "enao-u3-160",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "意识形态；思想体系",
+  "stem": "意识形态；思想体系 /ˌaɪdiˈɒlədʒi/",
   "options": {},
   "answer": [
    "ideology"
@@ -103895,14 +103895,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ideology = 意识形态；思想体系（名词） /ˌaɪdiˈɒlədʒi/",
+  "explanation": "ideology = 意识形态；思想体系（名词） /ˌaɪdiˈɒlədʒi/\n【构词】idea（观念，希腊语）+ -logy（学说）→ 意识形态\n【其他形式】ideological adj. 意识形态的；ideologue n. 理论家、空想家；ideologically adv.\n【近义词】doctrine, belief system, creed",
   "version": 2
  },
  {
   "id": "enao-u3-161",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "根本的；潜在的；隐含的",
+  "stem": "根本的；潜在的；隐含的 /ˌʌndəˈlaɪɪŋ/",
   "options": {},
   "answer": [
    "underlying"
@@ -103925,14 +103925,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "underlying = 根本的；潜在的；隐含的（形容词） /ˌʌndəˈlaɪɪŋ/",
+  "explanation": "underlying = 根本的；潜在的；隐含的（形容词） /ˌʌndəˈlaɪɪŋ/\n【构词】under（在下）+ lie（躺）+ -ing → 位于下方的 → 潜在的、根本的\n【其他形式】underlie v. 构成…的基础；underlying adj. 潜在的；underlay 过去式\n【近义词】fundamental, basic, latent",
   "version": 2
  },
  {
   "id": "enao-u3-162",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "书法；书法字",
+  "stem": "书法；书法字 /kəˈlɪɡrəfi/",
   "options": {},
   "answer": [
    "calligraphy"
@@ -103955,14 +103955,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "calligraphy = 书法；书法字（名词） /kəˈlɪɡrəfi/",
+  "explanation": "calligraphy = 书法；书法字（名词） /kəˈlɪɡrəfi/\n【构词】kallos（美，希腊语）+ graphein（写）+ -y → 美的书写 → 书法\n【其他形式】calligrapher n. 书法家；calligraphic adj. 书法的；calligraphically adv.\n【近义词】handwriting art, penmanship",
   "version": 2
  },
  {
   "id": "enao-u3-163",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（工艺）精制的，改进的",
+  "stem": "（工艺）精制的，改进的 /rɪˈfaɪnd/",
   "options": {},
   "answer": [
    "refined"
@@ -103985,14 +103985,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "refined = （工艺）精制的，改进的（形容词） /rɪˈfaɪnd/",
+  "explanation": "refined = （工艺）精制的，改进的（形容词） /rɪˈfaɪnd/\n【构词】re-（加强）+ fin（精炼，法语 raffiner）+ -ed → 精炼的 → 优雅的\n【其他形式】refine v. 精炼、改进；refinement n. 精炼、优雅；refinery n. 精炼厂\n【近义词】elegant, polished, cultured",
   "version": 2
  },
  {
   "id": "enao-u3-164",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（绘画、写作等手法）非写实的",
+  "stem": "（绘画、写作等手法）非写实的 /ˈstaɪlaɪzd/",
   "options": {},
   "answer": [
    "stylized"
@@ -104015,14 +104015,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "stylized = （绘画、写作等手法）非写实的（形容词） /ˈstaɪlaɪzd/",
+  "explanation": "stylized = （绘画、写作等手法）非写实的（形容词） /ˈstaɪlaɪzd/\n【构词】style（风格，拉丁语 stilus '笔'）+ -ize + -ed → 程式化的、风格化的\n【其他形式】style n. 风格 v. 设计；stylish adj. 时髦的；stylization n. 程式化\n【近义词】stylised, conventionalized, decorative",
   "version": 2
  },
  {
   "id": "enao-u3-165",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "刺绣；刺绣图案；刺绣品",
+  "stem": "刺绣；刺绣图案；刺绣品 /ɪmˈbrɔɪdəri/",
   "options": {},
   "answer": [
    "embroidery"
@@ -104045,14 +104045,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "embroidery = 刺绣；刺绣图案；刺绣品（名词） /ɪmˈbrɔɪdəri/",
+  "explanation": "embroidery = 刺绣；刺绣图案；刺绣品（名词） /ɪmˈbrɔɪdəri/\n【构词】em-（使）+ broder（绣，古法语）+ -y → 刺绣（品）\n【其他形式】embroider v. 刺绣、添油加醋；embroidered adj. 绣花的；embroidery n. 刺绣\n【近义词】needlework, stitching, decoration",
   "version": 2
  },
  {
   "id": "enao-u3-166",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "洞察力；眼光",
+  "stem": "洞察力；眼光 /ˈɪnsaɪt/",
   "options": {},
   "answer": [
    "insight"
@@ -104075,14 +104075,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "insight = 洞察力；眼光（名词） /ˈɪnsaɪt/",
+  "explanation": "insight = 洞察力；眼光（名词） /ˈɪnsaɪt/\n【构词】in（向内）+ sight（看）→ 看进去 → 洞察力\n【其他形式】insightful adj. 有洞察力的；insightfully adv.；sight n. 视力\n【近义词】understanding, perception, intuition",
   "version": 2
  },
  {
   "id": "enao-u3-167",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "显现；使人注意到",
+  "stem": "显现；使人注意到 /ˈmænɪfest/",
   "options": {},
   "answer": [
    "manifest"
@@ -104105,14 +104105,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "manifest = 显现；使人注意到（动词） /ˈmænɪfest/",
+  "explanation": "manifest = 显现；使人注意到（动词） /ˈmænɪfest/\n【构词】manus（手，拉丁语）+ festus（击打）+ -est → 用手可触的 → 显现、表明\n【其他形式】manifestation n. 表现；manifesto n. 宣言；manifestly adv. 显然\n【近义词】display, reveal, demonstrate",
   "version": 2
  },
  {
   "id": "enao-u3-168",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "越来越快的",
+  "stem": "越来越快的 /ˌekspəˈnenʃl/",
   "options": {},
   "answer": [
    "exponential"
@@ -104135,14 +104135,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "exponential = 越来越快的（形容词） /ˌekspəˈnenʃl/",
+  "explanation": "exponential = 越来越快的（形容词） /ˌekspəˈnenʃl/\n【构词】ex-（出）+ ponere（放置，拉丁语）+ -ent + -ial → 指数式的\n【其他形式】exponent n. 指数、倡导者；exponentially adv. 指数地；exponentiation n. 乘方\n【近义词】rapid, geometric, accelerating",
   "version": 2
  },
  {
   "id": "enao-u3-169",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "宏伟的；华而不实的",
+  "stem": "宏伟的；华而不实的 /ˈɡrændiəʊs/",
   "options": {},
   "answer": [
    "grandiose"
@@ -104165,14 +104165,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "grandiose = 宏伟的；华而不实的（形容词） /ˈɡrændiəʊs/",
+  "explanation": "grandiose = 宏伟的；华而不实的（形容词） /ˈɡrændiəʊs/\n【构词】grandis（大的，拉丁语）+ -iose（形容词后缀，含贬义）→ 夸大的\n【其他形式】grand adj. 宏伟的；grandiosity n. 浮夸；grandiose plan 浮夸的计划\n【近义词】grand, ambitious, pretentious",
   "version": 2
  },
  {
   "id": "enao-u3-170",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "壮观的场面",
+  "stem": "壮观的场面 /ˈspektəkl/",
   "options": {},
   "answer": [
    "spectacle"
@@ -104195,14 +104195,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "spectacle = 壮观的场面（名词） /ˈspektəkl/",
+  "explanation": "spectacle = 壮观的场面（名词） /ˈspektəkl/\n【构词】spectare（观看，拉丁语）+ -acle（名词后缀）→ 供观看之物 → 奇观\n【其他形式】spectacular adj. 壮观的；spectator n. 观众；spectacles n. 眼镜\n【近义词】sight, show, marvel",
   "version": 2
  },
  {
   "id": "enao-u4-171",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "积极地；有活力地",
+  "stem": "积极地；有活力地 /ˈvɪɡərəsli/",
   "options": {},
   "answer": [
    "vigorously"
@@ -104225,14 +104225,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "vigorously = 积极地；有活力地（副词） /ˈvɪɡərəsli/",
+  "explanation": "vigorously = 积极地；有活力地（副词） /ˈvɪɡərəsli/\n【构词】vigor（活力，拉丁语 vigere '强健'）+ -ous + -ly → 精力充沛地、有力地\n【其他形式】vigorous adj. 有力的；vigor n. 活力；invigorate v. 使充满活力\n【近义词】energetically, forcefully, strenuously",
   "version": 2
  },
  {
   "id": "enao-u4-172",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "高兴；欢喜",
+  "stem": "高兴；欢喜 /ɡliː/",
   "options": {},
   "answer": [
    "glee"
@@ -104255,14 +104255,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "glee = 高兴；欢喜（名词） /ɡliː/",
+  "explanation": "glee = 高兴；欢喜（名词） /ɡliː/\n【构词】古英语 gléo（欢乐、音乐）→ 欢欣、幸灾乐祸的快乐\n【其他形式】gleeful adj. 欢欣的；gleefully adv. 幸灾乐祸地；glee club 合唱团\n【近义词】delight, joy, mirth",
   "version": 2
  },
  {
   "id": "enao-u4-173",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "勉强；不情愿",
+  "stem": "勉强；不情愿 /rɪˈlʌktəns/",
   "options": {},
   "answer": [
    "reluctance"
@@ -104285,14 +104285,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "reluctance = 勉强；不情愿（名词） /rɪˈlʌktəns/",
+  "explanation": "reluctance = 勉强；不情愿（名词） /rɪˈlʌktəns/\n【构词】re-（向后）+ luctari（挣扎，拉丁语）+ -ance → 不愿 → 勉强\n【其他形式】reluctant adj. 不情愿的；reluctantly adv. 勉强地；reluctance n. 不情愿\n【近义词】hesitation, unwillingness, disinclination",
   "version": 2
  },
  {
   "id": "enao-u4-174",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "创新；革新；新观念",
+  "stem": "创新；革新；新观念 /ˌɪnəˈveɪʃn/",
   "options": {},
   "answer": [
    "innovation"
@@ -104315,14 +104315,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "innovation = 创新；革新；新观念（名词） /ˌɪnəˈveɪʃn/",
+  "explanation": "innovation = 创新；革新；新观念（名词） /ˌɪnəˈveɪʃn/\n【构词】in-（进入）+ novus（新的，拉丁语）+ -ation → 新事物 → 创新\n【其他形式】innovate v. 创新；innovative adj. 创新的；innovator n. 创新者\n【近义词】novelty, invention, breakthrough",
   "version": 2
  },
  {
   "id": "enao-u4-175",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "原始的；最初的；本能的",
+  "stem": "原始的；最初的；本能的 /ˈpraɪml/",
   "options": {},
   "answer": [
    "primal"
@@ -104345,14 +104345,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "primal = 原始的；最初的；本能的（形容词） /ˈpraɪml/",
+  "explanation": "primal = 原始的；最初的；本能的（形容词） /ˈpraɪml/\n【构词】primus（第一的，拉丁语）+ -al → 原始的、最初的\n【其他形式】prime adj. 首要的；primary adj. 主要的；primal instinct 本能\n【近义词】primitive, original, fundamental",
   "version": 2
  },
  {
   "id": "enao-u4-176",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "方法；机制",
+  "stem": "方法；机制 /ˈmekənɪzəm/",
   "options": {},
   "answer": [
    "mechanism"
@@ -104375,14 +104375,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "mechanism = 方法；机制（名词） /ˈmekənɪzəm/",
+  "explanation": "mechanism = 方法；机制（名词） /ˈmekənɪzəm/\n【构词】mechane（机械，希腊语）+ -ism（体系）→ 机制、机械装置\n【其他形式】mechanical adj. 机械的；mechanize v. 机械化；mechanism n. 机制\n【近义词】device, machinery, process",
   "version": 2
  },
  {
   "id": "enao-u4-177",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "象形文字",
+  "stem": "象形文字 /ˌhaɪərəˈɡlɪfɪks/",
   "options": {},
   "answer": [
    "hieroglyphics"
@@ -104405,14 +104405,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "hieroglyphics = 象形文字（名词） /ˌhaɪərəˈɡlɪfɪks/",
+  "explanation": "hieroglyphics = 象形文字（名词） /ˌhaɪərəˈɡlɪfɪks/\n【构词】hieros（神圣的，希腊语）+ glyphikos（雕刻的）+ -s → 神圣雕刻 → 象形文字\n【其他形式】hieroglyph n. 象形文字；hieroglyphic adj. 象形文字的；hieroglyphically adv.\n【近义词】pictographs, glyphs, symbols",
   "version": 2
  },
  {
   "id": "enao-u4-178",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "脆弱；易碎（性）",
+  "stem": "脆弱；易碎（性） /frəˈdʒɪləti/",
   "options": {},
   "answer": [
    "fragility"
@@ -104435,14 +104435,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "fragility = 脆弱；易碎（性）（名词） /frəˈdʒɪləti/",
+  "explanation": "fragility = 脆弱；易碎（性）（名词） /frəˈdʒɪləti/\n【构词】fragilis（易碎的，拉丁语 frangere '打破'）+ -ity → 脆弱（性）\n【其他形式】fragile adj. 易碎的、脆弱的；fragment n. 碎片；fragility n. 脆弱\n【近义词】delicacy, frailty, brittleness",
   "version": 2
  },
  {
   "id": "enao-u4-179",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "不易察觉的；微妙的",
+  "stem": "不易察觉的；微妙的 /ˈsʌtl/",
   "options": {},
   "answer": [
    "subtle"
@@ -104465,14 +104465,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "subtle = 不易察觉的；微妙的（形容词） /ˈsʌtl/",
+  "explanation": "subtle = 不易察觉的；微妙的（形容词） /ˈsʌtl/\n【构词】subtilis（精细的，拉丁语 sub- '下' + tela '织机'）+ -e → 织得细的 → 微妙的\n【其他形式】subtly adv. 微妙地；subtlety n. 微妙、微妙之处；subtleness n.\n【近义词】delicate, understated, nuanced",
   "version": 2
  },
  {
   "id": "enao-u4-180",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（把问题、局面等）过分简单化的",
+  "stem": "（把问题、局面等）过分简单化的 /sɪmˈplɪstɪk/",
   "options": {},
   "answer": [
    "simplistic"
@@ -104495,14 +104495,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "simplistic = （把问题、局面等）过分简单化的（形容词） /sɪmˈplɪstɪk/",
+  "explanation": "simplistic = （把问题、局面等）过分简单化的（形容词） /sɪmˈplɪstɪk/\n【构词】simple（简单，拉丁语 simplus）+ -istic（带贬义）→ 过于简单化的\n【其他形式】simple adj. 简单的；simplify v. 简化；simplicity n. 简单；simplistically adv.\n【近义词】oversimplified, naive, reductive",
   "version": 2
  },
  {
   "id": "enao-u4-181",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "习性；言谈举止",
+  "stem": "习性；言谈举止 /ˈmænərɪzəm/",
   "options": {},
   "answer": [
    "mannerism"
@@ -104525,14 +104525,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "mannerism = 习性；言谈举止（名词） /ˈmænərɪzəm/",
+  "explanation": "mannerism = 习性；言谈举止（名词） /ˈmænərɪzəm/\n【构词】manner（方式，拉丁语 manus '手'）+ -ism → 习惯性动作 → 怪癖、程式化风格\n【其他形式】manner n. 方式、举止；mannerisms n. 习惯动作；mannerist n. 风格主义者\n【近义词】quirk, idiosyncrasy, affectation",
   "version": 2
  },
  {
   "id": "enao-u4-182",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "限制；约束",
+  "stem": "限制；约束 /kənˈstreɪnt/",
   "options": {},
   "answer": [
    "constraint"
@@ -104555,14 +104555,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "constraint = 限制；约束（名词） /kənˈstreɪnt/",
+  "explanation": "constraint = 限制；约束（名词） /kənˈstreɪnt/\n【构词】con-（一起）+ stringere（捆绑，拉丁语）+ -t → 约束 → 限制\n【其他形式】constrain v. 约束；constrained adj. 勉强的、受约束的；constraint n. 限制条件\n【近义词】restriction, limitation, restraint",
   "version": 2
  },
  {
   "id": "enao-u4-183",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "合适的；恰当的",
+  "stem": "合适的；恰当的 /əˈprəʊpri-ət/",
   "options": {},
   "answer": [
    "appropriate"
@@ -104585,14 +104585,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "appropriate = 合适的；恰当的（形容词） /əˈprəʊpri-ət/",
+  "explanation": "appropriate = 合适的；恰当的（形容词） /əˈprəʊpri-ət/\n【构词】ad-（向）+ proprius（自己的，拉丁语）+ -ate → 归于己用 → 恰当的；挪用\n【其他形式】appropriate adj. 恰当的（/əˈprəʊpriət/）v. 拨用（/əˈprəʊprieɪt/）；appropriation n. 拨款、挪用\n【近义词】suitable, fitting, apt",
   "version": 2
  },
  {
   "id": "enao-u4-184",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（使）加速，加快",
+  "stem": "（使）加速，加快 /əkˈseləreɪt/",
   "options": {},
   "answer": [
    "accelerate"
@@ -104615,14 +104615,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "accelerate = （使）加速，加快（动词） /əkˈseləreɪt/",
+  "explanation": "accelerate = （使）加速，加快（动词） /əkˈseləreɪt/\n【构词】ac-（向）+ celer（快的，拉丁语 celerare '加速'）+ -ate → 加速\n【其他形式】acceleration n. 加速度、加速；accelerator n. 油门、加速器；accelerated adj. 加速的\n【近义词】speed up, hasten, quicken",
   "version": 2
  },
  {
   "id": "enao-u4-185",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "先前的；较早的",
+  "stem": "先前的；较早的 /ˈpraɪə/",
   "options": {},
   "answer": [
    "prior"
@@ -104645,14 +104645,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "prior = 先前的；较早的（形容词） /ˈpraɪə/",
+  "explanation": "prior = 先前的；较早的（形容词） /ˈpraɪə/\n【构词】prius（在前，拉丁语）+ -or → 先前的、优先的\n【其他形式】priority n. 优先；prior to 在…之前；prioritize v. 优先考虑\n【近义词】previous, preceding, earlier",
   "version": 2
  },
  {
   "id": "enao-u4-186",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "敏锐的；深刻的",
+  "stem": "敏锐的；深刻的 /əˈkjuːt/",
   "options": {},
   "answer": [
    "acute"
@@ -104675,14 +104675,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "acute = 敏锐的；深刻的（形容词） /əˈkjuːt/",
+  "explanation": "acute = 敏锐的；深刻的（形容词） /əˈkjuːt/\n【构词】acus（针，拉丁语）+ -te → 尖锐的 → 敏锐的、急性的\n【其他形式】acutely adv. 敏锐地、剧烈地；acuteness n. 敏锐；acute pain 剧痛\n【近义词】sharp, severe, keen",
   "version": 2
  },
  {
   "id": "enao-u4-187",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "约定的条件；规定",
+  "stem": "约定的条件；规定 /ˌstɪpjuˈleɪʃn/",
   "options": {},
   "answer": [
    "stipulation"
@@ -104705,14 +104705,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "stipulation = 约定的条件；规定（名词） /ˌstɪpjuˈleɪʃn/",
+  "explanation": "stipulation = 约定的条件；规定（名词） /ˌstɪpjuˈleɪʃn/\n【构词】stipulari（约定，拉丁语）+ -ation → 规定、约定\n【其他形式】stipulate v. 规定；stipulated adj. 规定的；stipulation n. 条款\n【近义词】condition, requirement, provision",
   "version": 2
  },
  {
   "id": "enao-u4-188",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "融合；合并",
+  "stem": "融合；合并 /meld/",
   "options": {},
   "answer": [
    "meld"
@@ -104735,14 +104735,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "meld = 融合；合并（动词） /meld/",
+  "explanation": "meld = 融合；合并（动词） /meld/\n【构词】可能源自 melt（融化）+ weld（焊接）的混合 → 融合\n【其他形式】meld v. 融合 n. 融合；melded adj. 融合的；meld into 融为\n【近义词】merge, blend, combine",
   "version": 2
  },
  {
   "id": "enao-u4-189",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "格外地；特别地",
+  "stem": "格外地；特别地 /ˈnəʊtəbli/",
   "options": {},
   "answer": [
    "notably"
@@ -104765,14 +104765,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "notably = 格外地；特别地（副词） /ˈnəʊtəbli/",
+  "explanation": "notably = 格外地；特别地（副词） /ˈnəʊtəbli/\n【构词】notabilis（值得注意的，拉丁语 notare '标记'）+ -ly → 显著地、尤其\n【其他形式】notable adj. 显著的 n. 名人；note v. 注意；notably adv. 尤其\n【近义词】particularly, especially, remarkably",
   "version": 2
  },
  {
   "id": "enao-u4-190",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（对以后的发展）有重大意义的，影响深远的",
+  "stem": "（对以后的发展）有重大意义的，影响深远的 /ˈsemɪnl/",
   "options": {},
   "answer": [
    "seminal"
@@ -104795,14 +104795,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "seminal = （对以后的发展）有重大意义的，影响深远的（形容词） /ˈsemɪnl/",
+  "explanation": "seminal = （对以后的发展）有重大意义的，影响深远的（形容词） /ˈsemɪnl/\n【构词】semen（种子，拉丁语）+ -al → 种子的 → 开创性的\n【其他形式】seminal adj. 开创性的；semen n. 种子、精液；disseminate v. 传播（同根）\n【近义词】influential, groundbreaking, pioneering",
   "version": 2
  },
  {
   "id": "enao-u4-191",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "喧嚷；吵闹声",
+  "stem": "喧嚷；吵闹声 /ˈrækɪt/",
   "options": {},
   "answer": [
    "racket"
@@ -104825,14 +104825,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "racket = 喧嚷；吵闹声（名词） /ˈrækɪt/",
+  "explanation": "racket = 喧嚷；吵闹声（名词） /ˈrækɪt/\n【构词】拟声词，模仿喧闹声 → 喧哗、吵闹；球拍（阿拉伯语 raha '手掌'，另一源）\n【其他形式】racket n. 喧闹、球拍；racketeer n. 敲诈者；rackety adj. 喧闹的\n【近义词】din, noise, uproar",
   "version": 2
  },
  {
   "id": "enao-u4-192",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "菊花",
+  "stem": "菊花 /krɪˈsænθəməm/",
   "options": {},
   "answer": [
    "chrysanthemum"
@@ -104855,14 +104855,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "chrysanthemum = 菊花（名词） /krɪˈsænθəməm/",
+  "explanation": "chrysanthemum = 菊花（名词） /krɪˈsænθəməm/\n【构词】chrysos（金，希腊语）+ anthemon（花）+ -um → 金色的花 → 菊花\n【其他形式】chrysanthemum n. 菊花（复数 chrysanthemums）；chrysanthemum tea 菊花茶；mum n. 菊花（口语）\n【近义词】mum, daisy-family flower",
   "version": 2
  },
  {
   "id": "enao-u4-193",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（供书写的）长卷纸，卷轴",
+  "stem": "（供书写的）长卷纸，卷轴 /skrəʊl/",
   "options": {},
   "answer": [
    "scroll"
@@ -104885,14 +104885,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "scroll = （供书写的）长卷纸，卷轴（名词） /skrəʊl/",
+  "explanation": "scroll = （供书写的）长卷纸，卷轴（名词） /skrəʊl/\n【构词】escroe（卷轴，古法语 '卷'）+ -oll → 卷轴 → 滚动\n【其他形式】scroll n. 卷轴 v. 滚动；scroll down 向下滚动；scrolling n. 滚动\n【近义词】roll, parchment, move down",
   "version": 2
  },
  {
   "id": "enao-u4-194",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "粗略的",
+  "stem": "粗略的 /ˈkɜːsəri/",
   "options": {},
   "answer": [
    "cursory"
@@ -104915,14 +104915,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "cursory = 粗略的（形容词） /ˈkɜːsəri/",
+  "explanation": "cursory = 粗略的（形容词） /ˈkɜːsəri/\n【构词】cursor（奔跑者，拉丁语 currere '跑'）+ -ory → 匆匆的 → 粗略的\n【其他形式】cursorily adv. 草率地；cursory glance 匆匆一瞥；cursiveness n.\n【近义词】hasty, superficial, perfunctory",
   "version": 2
  },
  {
   "id": "enao-u4-195",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "概念的；观念的",
+  "stem": "概念的；观念的 /kənˈseptʃuəl/",
   "options": {},
   "answer": [
    "conceptual"
@@ -104945,14 +104945,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "conceptual = 概念的；观念的（形容词） /kənˈseptʃuəl/",
+  "explanation": "conceptual = 概念的；观念的（形容词） /kənˈseptʃuəl/\n【构词】concept（概念，拉丁语 concipere '抓住'）+ -ual → 概念的\n【其他形式】concept n. 概念；conceive v. 构思；conceptually adv. 概念上\n【近义词】theoretical, abstract, notional",
   "version": 2
  },
  {
   "id": "enao-u4-196",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "宇宙论",
+  "stem": "宇宙论 /kɒzˈmɒlədʒi/",
   "options": {},
   "answer": [
    "cosmology"
@@ -104975,14 +104975,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "cosmology = 宇宙论（名词） /kɒzˈmɒlədʒi/",
+  "explanation": "cosmology = 宇宙论（名词） /kɒzˈmɒlədʒi/\n【构词】cosmos（宇宙，希腊语 kosmos '秩序'）+ -logy（学科）→ 宇宙学\n【其他形式】cosmic adj. 宇宙的；cosmologist n. 宇宙学家；cosmogony n. 宇宙起源学\n【近义词】study of the universe, astrophysics",
   "version": 2
  },
  {
   "id": "enao-u4-197",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "无法说明；费解地",
+  "stem": "无法说明；费解地 /ˌɪnɪkˈsplɪkəbli/",
   "options": {},
   "answer": [
    "inexplicably"
@@ -105005,14 +105005,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "inexplicably = 无法说明；费解地（副词） /ˌɪnɪkˈsplɪkəbli/",
+  "explanation": "inexplicably = 无法说明；费解地（副词） /ˌɪnɪkˈsplɪkəbli/\n【构词】in-（不）+ ex-（出）+ plicare（折叠，拉丁语）+ -able + -ly → 无法解释地\n【其他形式】inexplicable adj. 无法解释的；explain v. 解释；explicable adj. 可解释的\n【近义词】unaccountably, mysteriously, unexplainably",
   "version": 2
  },
  {
   "id": "enao-u4-198",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "有生产力的；有生殖力的",
+  "stem": "有生产力的；有生殖力的 /ˈdʒenərətɪv/",
   "options": {},
   "answer": [
    "generative"
@@ -105035,14 +105035,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "generative = 有生产力的；有生殖力的（形容词） /ˈdʒenərətɪv/",
+  "explanation": "generative = 有生产力的；有生殖力的（形容词） /ˈdʒenərətɪv/\n【构词】generare（产生，拉丁语 genus '种族'）+ -ive → 生成的、有生产力的\n【其他形式】generate v. 产生；generation n. 一代、产生；generative AI 生成式人工智能\n【近义词】productive, creative, procreative",
   "version": 2
  },
  {
   "id": "enao-u4-199",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（彻底的）变化",
+  "stem": "（彻底的）变化 /ˌtrænsfəˈmeɪʃn/",
   "options": {},
   "answer": [
    "transformation"
@@ -105065,14 +105065,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "transformation = （彻底的）变化（名词） /ˌtrænsfəˈmeɪʃn/",
+  "explanation": "transformation = （彻底的）变化（名词） /ˌtrænsfəˈmeɪʃn/\n【构词】trans-（转变）+ forma（形状，拉丁语）+ -ation → 转变、改造\n【其他形式】transform v. 转变；transformative adj. 有变革力的；transformer n. 变压器\n【近义词】change, conversion, metamorphosis",
   "version": 2
  },
  {
   "id": "enao-u4-200",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "空白；空虚",
+  "stem": "空白；空虚 /vɔɪd/",
   "options": {},
   "answer": [
    "void"
@@ -105095,14 +105095,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "void = 空白；空虚（名词） /vɔɪd/",
+  "explanation": "void = 空白；空虚（名词） /vɔɪd/\n【构词】vocivus（空的，拉丁语 vacare '空'）+ -id → 空白 → 无效的、虚空\n【其他形式】void adj. 无效的、空的 n. 虚空 v. 使无效；avoid v. 避开（同根）；devoid adj. 缺乏的\n【近义词】empty, invalid, vacant",
   "version": 2
  },
  {
   "id": "enao-u4-201",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "迅速生长；快速发展",
+  "stem": "迅速生长；快速发展 /ˈbɜːdʒən/",
   "options": {},
   "answer": [
    "burgeon"
@@ -105125,14 +105125,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "burgeon = 迅速生长；快速发展（动词） /ˈbɜːdʒən/",
+  "explanation": "burgeon = 迅速生长；快速发展（动词） /ˈbɜːdʒən/\n【构词】burgo（芽，古法语 burjon）+ -eon → 发芽 → 迅速发展\n【其他形式】burgeoning adj. 迅速发展的；burgeon v. 萌芽、激增；burgeoned 过去式\n【近义词】flourish, boom, mushroom",
   "version": 2
  },
  {
   "id": "enao-u4-202",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "本体论的；实体论的",
+  "stem": "本体论的；实体论的 /ˌɒntəˈlɒdʒɪkl/",
   "options": {},
   "answer": [
    "ontological"
@@ -105155,14 +105155,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ontological = 本体论的；实体论的（形容词） /ˌɒntəˈlɒdʒɪkl/",
+  "explanation": "ontological = 本体论的；实体论的（形容词） /ˌɒntəˈlɒdʒɪkl/\n【构词】ontos（存在，希腊语 'being'）+ -logy + -ical → 本体论的\n【其他形式】ontology n. 本体论；ontological adj. 本体论的；ontically adv.\n【近义词】metaphysical, existential, fundamental",
   "version": 2
  },
  {
   "id": "enao-u4-203",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "使具有，注入（某特性）",
+  "stem": "使具有，注入（某特性） /ɪnˈfjuːz/",
   "options": {},
   "answer": [
    "infuse"
@@ -105185,14 +105185,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "infuse = 使具有，注入（某特性）（动词） /ɪnˈfjuːz/",
+  "explanation": "infuse = 使具有，注入（某特性）（动词） /ɪnˈfjuːz/\n【构词】in-（进入）+ fundere（倒，拉丁语）+ -use → 倒入 → 注入、浸渍\n【其他形式】infusion n. 注入、浸泡；infused adj. 浸渍的；infuse sth. into 注入\n【近义词】instill, inject, imbue",
   "version": 2
  },
  {
   "id": "enao-u4-204",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "部分",
+  "stem": "部分 /ˈpɔːʃn/",
   "options": {},
   "answer": [
    "portion"
@@ -105215,14 +105215,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "portion = 部分（名词） /ˈpɔːʃn/",
+  "explanation": "portion = 部分（名词） /ˈpɔːʃn/\n【构词】portio（份额，拉丁语）+ -ion → 部分、一份\n【其他形式】portion n. 部分 v. 分配；proportion n. 比例；portion out 分配\n【近义词】part, share, segment",
   "version": 2
  },
  {
   "id": "enao-u4-205",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "不可或缺的；必需的",
+  "stem": "不可或缺的；必需的 /ˈɪntɪɡrəl/",
   "options": {},
   "answer": [
    "integral"
@@ -105245,14 +105245,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "integral = 不可或缺的；必需的（形容词） /ˈɪntɪɡrəl/",
+  "explanation": "integral = 不可或缺的；必需的（形容词） /ˈɪntɪɡrəl/\n【构词】integer（完整的，拉丁语 in- '不' + tangere '触碰'）+ -al → 完整的 → 不可或缺的\n【其他形式】integrate v. 整合；integrity n. 完整、正直；integral to 对…不可或缺\n【近义词】essential, intrinsic, indispensable",
   "version": 2
  },
  {
   "id": "enao-u4-206",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "冥想；沉思",
+  "stem": "冥想；沉思 /ˈmedɪteɪt/",
   "options": {},
   "answer": [
    "meditate"
@@ -105275,14 +105275,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "meditate = 冥想；沉思（动词） /ˈmedɪteɪt/",
+  "explanation": "meditate = 冥想；沉思（动词） /ˈmedɪteɪt/\n【构词】meditari（沉思，拉丁语 medius '中间'）+ -ate → 思考 → 冥想\n【其他形式】meditation n. 冥想；meditative adj. 沉思的；meditator n. 冥想者\n【近义词】contemplate, ponder, reflect",
   "version": 2
  },
  {
   "id": "enao-u4-207",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "使…合并；结合",
+  "stem": "使…合并；结合 /mɜːdʒ/",
   "options": {},
   "answer": [
    "merge"
@@ -105305,14 +105305,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "merge = 使…合并；结合（动词） /mɜːdʒ/",
+  "explanation": "merge = 使…合并；结合（动词） /mɜːdʒ/\n【构词】mergere（浸入，拉丁语）+ -e → 汇入 → 合并\n【其他形式】merger n. 合并；merging adj. 合并的；emerge v. 浮现（同根）；submerge v. 淹没\n【近义词】combine, unite, fuse",
   "version": 2
  },
  {
   "id": "enao-u4-208",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "微观世界；缩影",
+  "stem": "微观世界；缩影 /ˈmaɪkrəʊkɒzəm/",
   "options": {},
   "answer": [
    "microcosm"
@@ -105335,14 +105335,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "microcosm = 微观世界；缩影（名词） /ˈmaɪkrəʊkɒzəm/",
+  "explanation": "microcosm = 微观世界；缩影（名词） /ˈmaɪkrəʊkɒzəm/\n【构词】micro-（微小）+ kosmos（宇宙，希腊语）→ 微观世界、缩影\n【其他形式】macrocosm n. 宏观世界（反义）；microcosmic adj. 微观的；cosmos n. 宇宙\n【近义词】miniature, epitome, world in miniature",
   "version": 2
  },
  {
   "id": "enao-u4-209",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "冥想的；沉思的",
+  "stem": "冥想的；沉思的 /ˈmedɪtətɪv/",
   "options": {},
   "answer": [
    "meditative"
@@ -105365,14 +105365,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "meditative = 冥想的；沉思的（形容词） /ˈmedɪtətɪv/",
+  "explanation": "meditative = 冥想的；沉思的（形容词） /ˈmedɪtətɪv/\n【构词】meditate（冥想）+ -ive → 冥想的、沉思的\n【其他形式】meditation n. 冥想；meditate v. 沉思；meditatively adv.\n【近义词】contemplative, reflective, pensive",
   "version": 2
  },
  {
   "id": "enao-u4-210",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "根深蒂固的；难以根除的",
+  "stem": "根深蒂固的；难以根除的 /ɪnˈɡreɪnd/",
   "options": {},
   "answer": [
    "ingrained"
@@ -105395,14 +105395,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "ingrained = 根深蒂固的；难以根除的（形容词） /ɪnˈɡreɪnd/",
+  "explanation": "ingrained = 根深蒂固的；难以根除的（形容词） /ɪnˈɡreɪnd/\n【构词】in-（在内）+ grain（纹理、谷粒）+ -ed → 深入纹理的 → 根深蒂固的\n【其他形式】grain n. 谷粒、纹理；engrain v. 使根深蒂固（变体）；ingrained adj. 根深蒂固的\n【近义词】deep-seated, entrenched, inveterate",
   "version": 2
  },
  {
   "id": "enao-u4-211",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "融合；结合",
+  "stem": "融合；结合 /ˌɪntɪˈɡreɪʃn/",
   "options": {},
   "answer": [
    "integration"
@@ -105425,14 +105425,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "integration = 融合；结合（名词） /ˌɪntɪˈɡreɪʃn/",
+  "explanation": "integration = 融合；结合（名词） /ˌɪntɪˈɡreɪʃn/\n【构词】in-（不）+ tangere（触碰，拉丁语）+ -ation → 使完整 → 整合\n【其他形式】integrate v. 整合；integrated adj. 综合的；disintegration n. 瓦解\n【近义词】combination, unification, incorporation",
   "version": 2
  },
  {
   "id": "enao-u4-212",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "用之不竭的；无穷无尽的",
+  "stem": "用之不竭的；无穷无尽的 /ˌɪnɪɡˈzɔːstəbl/",
   "options": {},
   "answer": [
    "inexhaustible"
@@ -105455,14 +105455,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "inexhaustible = 用之不竭的；无穷无尽的（形容词） /ˌɪnɪɡˈzɔːstəbl/",
+  "explanation": "inexhaustible = 用之不竭的；无穷无尽的（形容词） /ˌɪnɪɡˈzɔːstəbl/\n【构词】in-（不）+ exhaust（耗尽，拉丁语 exhaurire）+ -ible（可…的）→ 用不完的\n【其他形式】exhaust v. 耗尽；exhaustible adj. 可耗尽的；inexhaustibly adv.\n【近义词】limitless, endless, abundant",
   "version": 2
  },
  {
   "id": "enao-u5-213",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "营养不良的",
+  "stem": "营养不良的 /ˌʌndəˈnʌrɪʃt/",
   "options": {},
   "answer": [
    "undernourished"
@@ -105485,14 +105485,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "undernourished = 营养不良的（形容词） /ˌʌndəˈnʌrɪʃt/",
+  "explanation": "undernourished = 营养不良的（形容词） /ˌʌndəˈnʌrɪʃt/\n【构词】under-（不足）+ nourish（滋养，拉丁语 nutrire）+ -ed → 营养不良的\n【其他形式】nourish v. 滋养；nourishment n. 营养品；malnourished adj. 营养不良的\n【近义词】malnourished, underfed, starving",
   "version": 2
  },
  {
   "id": "enao-u5-214",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "不对称",
+  "stem": "不对称 /eɪˈsɪmətri/",
   "options": {},
   "answer": [
    "asymmetry"
@@ -105515,14 +105515,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "asymmetry = 不对称（名词） /eɪˈsɪmətri/",
+  "explanation": "asymmetry = 不对称（名词） /eɪˈsɪmətri/\n【构词】a-（不）+ sym-（共同）+ metron（尺度，希腊语）+ -y → 不对称\n【其他形式】asymmetric adj. 不对称的；asymmetrically adv.；symmetry n. 对称\n【近义词】imbalance, unevenness, irregularity",
   "version": 2
  },
  {
   "id": "enao-u5-215",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "引致，带来（成本、花费等）；蒙受",
+  "stem": "引致，带来（成本、花费等）；蒙受 /ɪnˈkɜː/",
   "options": {},
   "answer": [
    "incur"
@@ -105545,14 +105545,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "incur = 引致，带来（成本、花费等）；蒙受（动词） /ɪnˈkɜː/",
+  "explanation": "incur = 引致，带来（成本、花费等）；蒙受（动词） /ɪnˈkɜː/\n【构词】in-（进入）+ currere（跑，拉丁语）→ 跑进 → 招致、蒙受\n【其他形式】incur v. 招致；过去式 incurred；incursion n. 入侵；occur v. 发生（同根）\n【近义词】suffer, bring upon oneself, sustain",
   "version": 2
  },
  {
   "id": "enao-u5-216",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "量；额",
+  "stem": "量；额 /ˈvɒljuːm/",
   "options": {},
   "answer": [
    "volume"
@@ -105575,14 +105575,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "volume = 量；额（名词） /ˈvɒljuːm/",
+  "explanation": "volume = 量；额（名词） /ˈvɒljuːm/\n【构词】volumen（卷，拉丁语 volvere '卷'）+ -e → 卷册 → 体积、音量\n【其他形式】voluminous adj. 庞大的；volume n. 卷、音量、体积；volumetric adj. 容积的\n【近义词】capacity, bulk, loudness",
   "version": 2
  },
  {
   "id": "enao-u5-217",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "公平；公正",
+  "stem": "公平；公正 /ˈekwəti/",
   "options": {},
   "answer": [
    "equity"
@@ -105605,14 +105605,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "equity = 公平；公正（名词） /ˈekwəti/",
+  "explanation": "equity = 公平；公正（名词） /ˈekwəti/\n【构词】aequus（平等的，拉丁语）+ -ity → 公平、股权\n【其他形式】equal adj. 平等的；equitable adj. 公平的；inequity n. 不公平\n【近义词】fairness, justice, ownership share",
   "version": 2
  },
  {
   "id": "enao-u5-218",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "小农场主；小农业经营者",
+  "stem": "小农场主；小农业经营者 /ˈsmɔːlˌhəʊldə/",
   "options": {},
   "answer": [
    "smallholder"
@@ -105635,14 +105635,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "smallholder = 小农场主；小农业经营者（名词） /ˈsmɔːlˌhəʊldə/",
+  "explanation": "smallholder = 小农场主；小农业经营者（名词） /ˈsmɔːlˌhəʊldə/\n【构词】small（小的）+ holder（持有者）→ 小农、小地块持有者\n【其他形式】smallholding n. 小农场；hold v. 持有；householder n. 户主\n【近义词】small farmer, peasant, small-scale farmer",
   "version": 2
  },
  {
   "id": "enao-u5-219",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "被边缘化的；被排斥的",
+  "stem": "被边缘化的；被排斥的 /ˈmɑːdʒɪnəlaɪzd/",
   "options": {},
   "answer": [
    "marginalized"
@@ -105665,14 +105665,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "marginalized = 被边缘化的；被排斥的（形容词） /ˈmɑːdʒɪnəlaɪzd/",
+  "explanation": "marginalized = 被边缘化的；被排斥的（形容词） /ˈmɑːdʒɪnəlaɪzd/\n【构词】margin（边缘，拉丁语 margo）+ -al + -ize + -ed → 被边缘化的\n【其他形式】margin n. 边缘；marginal adj. 边缘的、微小的；marginalize v. 边缘化\n【近义词】excluded, sidelined, disadvantaged",
   "version": 2
  },
  {
   "id": "enao-u5-220",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "农业综合企业；农业综合经营",
+  "stem": "农业综合企业；农业综合经营 /ˈæɡriˌbɪznəs/",
   "options": {},
   "answer": [
    "agribusiness"
@@ -105695,14 +105695,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "agribusiness = 农业综合企业；农业综合经营（名词） /ˈæɡriˌbɪznəs/",
+  "explanation": "agribusiness = 农业综合企业；农业综合经营（名词） /ˈæɡriˌbɪznəs/\n【构词】agri-（农业，拉丁语 ager '田地'）+ business（商业）→ 农业综合企业\n【其他形式】agriculture n. 农业；agrarian adj. 农业的；agribusiness n. 农业企业\n【近义词】agro-industry, farming enterprise",
   "version": 2
  },
  {
   "id": "enao-u5-221",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "信誉；信用",
+  "stem": "信誉；信用 /ˈkredɪtˌwɜːðinəs/",
   "options": {},
   "answer": [
    "creditworthiness"
@@ -105725,14 +105725,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "creditworthiness = 信誉；信用（名词） /ˈkredɪtˌwɜːðinəs/",
+  "explanation": "creditworthiness = 信誉；信用（名词） /ˈkredɪtˌwɜːðinəs/\n【构词】credit（信用，拉丁语 credere '相信'）+ worthy（值得）+ -ness → 信用度\n【其他形式】credit n. 信用、学分；credible adj. 可信的；creditworthy adj. 信誉良好的\n【近义词】solvency, financial reliability",
   "version": 2
  },
  {
   "id": "enao-u5-222",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "足够的；充足的",
+  "stem": "足够的；充足的 /səˈfɪʃnt/",
   "options": {},
   "answer": [
    "sufficient"
@@ -105755,14 +105755,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sufficient = 足够的；充足的（形容词） /səˈfɪʃnt/",
+  "explanation": "sufficient = 足够的；充足的（形容词） /səˈfɪʃnt/\n【构词】sub-（向上）+ facere（做，拉丁语）+ -ent → 做到位的 → 足够的\n【其他形式】suffice v. 足够；sufficiency n. 充足；insufficient adj. 不足的\n【近义词】adequate, ample, enough",
   "version": 2
  },
  {
   "id": "enao-u5-223",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "管理；治理",
+  "stem": "管理；治理 /ˈɡʌvənəns/",
   "options": {},
   "answer": [
    "governance"
@@ -105785,14 +105785,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "governance = 管理；治理（名词） /ˈɡʌvənəns/",
+  "explanation": "governance = 管理；治理（名词） /ˈɡʌvənəns/\n【构词】gubernare（掌舵，希腊语 kybernan）+ -ance → 治理\n【其他形式】govern v. 统治、支配；government n. 政府；governor n. 州长、董事\n【近义词】administration, management, oversight",
   "version": 2
  },
  {
   "id": "enao-u5-224",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "引诱；吸引",
+  "stem": "引诱；吸引 /tempt/",
   "options": {},
   "answer": [
    "tempt"
@@ -105815,14 +105815,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "tempt = 引诱；吸引（动词） /tempt/",
+  "explanation": "tempt = 引诱；吸引（动词） /tempt/\n【构词】temptare（试探，拉丁语 tendere '伸展'）→ 试探 → 诱惑\n【其他形式】temptation n. 诱惑；tempting adj. 诱人的；tempted adj. 动心的\n【近义词】entice, lure, attract",
   "version": 2
  },
  {
   "id": "enao-u5-225",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "基础设施；基础建设",
+  "stem": "基础设施；基础建设 /ˈɪnfrəˌstrʌktʃə/",
   "options": {},
   "answer": [
    "infrastructure"
@@ -105845,14 +105845,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "infrastructure = 基础设施；基础建设（名词） /ˈɪnfrəˌstrʌktʃə/",
+  "explanation": "infrastructure = 基础设施；基础建设（名词） /ˈɪnfrəˌstrʌktʃə/\n【构词】infra-（在下）+ structure（结构，拉丁语 struere '建造'）+ -ure → 基础设施\n【其他形式】structure n. 结构；infrastructural adj. 基础设施的；superstructure n. 上层建筑\n【近义词】facilities, framework, foundation",
   "version": 2
  },
  {
   "id": "enao-u5-226",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "引进新思想的；采用新方法的；革新的",
+  "stem": "引进新思想的；采用新方法的；革新的 /ˈɪnəvətɪv/",
   "options": {},
   "answer": [
    "innovative"
@@ -105875,14 +105875,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "innovative = 引进新思想的；采用新方法的；革新的（形容词） /ˈɪnəvətɪv/",
+  "explanation": "innovative = 引进新思想的；采用新方法的；革新的（形容词） /ˈɪnəvətɪv/\n【构词】in-（进入）+ novus（新的，拉丁语）+ -ative → 创新的\n【其他形式】innovate v. 创新；innovation n. 创新；innovator n. 创新者\n【近义词】creative, original, inventive",
   "version": 2
  },
  {
   "id": "enao-u5-227",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "创业（精神）；企业家精神",
+  "stem": "创业（精神）；企业家精神 /ˌɒntrəprəˈnɜːʃɪp/",
   "options": {},
   "answer": [
    "entrepreneurship"
@@ -105905,14 +105905,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "entrepreneurship = 创业（精神）；企业家精神（名词） /ˌɒntrəprəˈnɜːʃɪp/",
+  "explanation": "entrepreneurship = 创业（精神）；企业家精神（名词） /ˌɒntrəprəˈnɜːʃɪp/\n【构词】entrepreneur（企业家，法语 entreprendre '承担'）+ -ship → 创业精神\n【其他形式】entrepreneur n. 企业家；entrepreneurial adj. 创业的；enterprise n. 企业\n【近义词】enterprise, initiative, venture creation",
   "version": 2
  },
  {
   "id": "enao-u5-228",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "庄园；地产",
+  "stem": "庄园；地产 /ɪˈsteɪt/",
   "options": {},
   "answer": [
    "estate"
@@ -105935,14 +105935,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "estate = 庄园；地产（名词） /ɪˈsteɪt/",
+  "explanation": "estate = 庄园；地产（名词） /ɪˈsteɪt/\n【构词】status（状态，拉丁语 stare '站立'）经古法语 estat → 地产、遗产\n【其他形式】estate n. 房地产、遗产；real estate 房地产；estate agent 房产中介\n【近义词】property, land, holdings",
   "version": 2
  },
  {
   "id": "enao-u5-229",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "简洁的；言简意赅的",
+  "stem": "简洁的；言简意赅的 /ləˈkɒnɪk/",
   "options": {},
   "answer": [
    "laconic"
@@ -105965,14 +105965,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "laconic = 简洁的；言简意赅的（形容词） /ləˈkɒnɪk/",
+  "explanation": "laconic = 简洁的；言简意赅的（形容词） /ləˈkɒnɪk/\n【构词】Lakon（拉科尼亚，斯巴达地区）+ -ic → 斯巴达人式的 → 言简意赅的\n【其他形式】laconically adv.；laconicism n.；laconism n. 简洁的言辞\n【近义词】terse, concise, brief",
   "version": 2
  },
  {
   "id": "enao-u5-230",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "包围；围住",
+  "stem": "包围；围住 /ɪnˈkləʊz/",
   "options": {},
   "answer": [
    "enclose"
@@ -105995,14 +105995,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "enclose = 包围；围住（动词） /ɪnˈkləʊz/",
+  "explanation": "enclose = 包围；围住（动词） /ɪnˈkləʊz/\n【构词】en-（使）+ close（关闭）+ -e → 围住、附上\n【其他形式】enclosure n. 围场、附件；enclosed adj. 封闭的、随信附上的；close v. 关闭\n【近义词】surround, contain, wrap",
   "version": 2
  },
  {
   "id": "enao-u5-231",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "神圣的；神的",
+  "stem": "神圣的；神的 /ˈseɪkrɪd/",
   "options": {},
   "answer": [
    "sacred"
@@ -106025,14 +106025,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sacred = 神圣的；神的（形容词） /ˈseɪkrɪd/",
+  "explanation": "sacred = 神圣的；神的（形容词） /ˈseɪkrɪd/\n【构词】sacer（神圣的，拉丁语）+ -ed → 神圣的\n【其他形式】sacredly adv.；sacredness n.；sacrifice n. 牺牲（同根）；desecrate v. 亵渎\n【近义词】holy, divine, hallowed",
   "version": 2
  },
  {
   "id": "enao-u5-232",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "地方行政区域；省；县",
+  "stem": "地方行政区域；省；县 /ˈpriːfektʃuə/",
   "options": {},
   "answer": [
    "prefecture"
@@ -106055,14 +106055,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "prefecture = 地方行政区域；省；县（名词） /ˈpriːfektʃuə/",
+  "explanation": "prefecture = 地方行政区域；省；县（名词） /ˈpriːfektʃuə/\n【构词】prae-（在前）+ facere（做，拉丁语）+ -ure → 长官治理 → 府、县\n【其他形式】prefect n. 长官、省长；prefectural adj. 府的；fecture n.（罕）\n【近义词】administrative district, province, county",
   "version": 2
  },
  {
   "id": "enao-u5-233",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "转折点；分水岭",
+  "stem": "转折点；分水岭 /ˈwɔːtəʃed/",
   "options": {},
   "answer": [
    "watershed"
@@ -106085,14 +106085,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "watershed = 转折点；分水岭（名词） /ˈwɔːtəʃed/",
+  "explanation": "watershed = 转折点；分水岭（名词） /ˈwɔːtəʃed/\n【构词】water（水）+ shed（分开，古英语 sceadan '分开'）→ 分水岭 → 转折点\n【其他形式】watershed n. 分水岭、转折点；shed v. 流下、分开；watershed moment 转折时刻\n【近义词】turning point, divide, drainage basin",
   "version": 2
  },
  {
   "id": "enao-u5-234",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "根本的；彻底的；完全的",
+  "stem": "根本的；彻底的；完全的 /ˈrædɪkl/",
   "options": {},
   "answer": [
    "radical"
@@ -106115,14 +106115,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "radical = 根本的；彻底的；完全的（形容词） /ˈrædɪkl/",
+  "explanation": "radical = 根本的；彻底的；完全的（形容词） /ˈrædɪkl/\n【构词】radix（根，拉丁语 radic-）+ -al → 根部的 → 根本的、激进的\n【其他形式】radically adv. 根本地；radicalism n. 激进主义；radicle n. 胚根\n【近义词】fundamental, extreme, revolutionary",
   "version": 2
  },
  {
   "id": "enao-u5-235",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "不平衡的",
+  "stem": "不平衡的 /ˌʌnˈbælənst/",
   "options": {},
   "answer": [
    "unbalanced"
@@ -106145,14 +106145,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "unbalanced = 不平衡的（形容词） /ˌʌnˈbælənst/",
+  "explanation": "unbalanced = 不平衡的（形容词） /ˌʌnˈbælənst/\n【构词】un-（不）+ balance（平衡，拉丁语 bilanx '双盘'）+ -ed → 失衡的、不稳定的\n【其他形式】balance n. 平衡 v. 使平衡；imbalance n. 失衡；unbalanced adj. 失衡的\n【近义词】lopsided, uneven, unstable",
   "version": 2
  },
  {
   "id": "enao-u5-236",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "矛盾；不一致",
+  "stem": "矛盾；不一致 /ˌkɒntrəˈdɪkʃn/",
   "options": {},
   "answer": [
    "contradiction"
@@ -106175,14 +106175,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "contradiction = 矛盾；不一致（名词） /ˌkɒntrəˈdɪkʃn/",
+  "explanation": "contradiction = 矛盾；不一致（名词） /ˌkɒntrəˈdɪkʃn/\n【构词】contra-（相反）+ dicere（说，拉丁语）+ -tion → 说反话 → 矛盾\n【其他形式】contradict v. 反驳、相矛盾；contradictory adj. 矛盾的；contradictorily adv.\n【近义词】inconsistency, conflict, paradox",
   "version": 2
  },
  {
   "id": "enao-u5-237",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "污水管；下水道",
+  "stem": "污水管；下水道 /ˈsjuːə/",
   "options": {},
   "answer": [
    "sewer"
@@ -106205,14 +106205,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "sewer = 污水管；下水道（名词） /ˈsjuːə/",
+  "explanation": "sewer = 污水管；下水道（名词） /ˈsjuːə/\n【构词】sew（下水道，古英语 seower，拉丁语 exire '流出'）+ -er → 下水道\n【其他形式】sewer n. 下水道；sewerage n. 排水系统；sewage n. 污水\n【近义词】drain, conduit, waste pipe",
   "version": 2
  },
  {
   "id": "enao-u5-238",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "减轻，缓解（痛苦等）",
+  "stem": "减轻，缓解（痛苦等） /əˈliːvieɪt/",
   "options": {},
   "answer": [
    "alleviate"
@@ -106235,14 +106235,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "alleviate = 减轻，缓解（痛苦等）（动词） /əˈliːvieɪt/",
+  "explanation": "alleviate = 减轻，缓解（痛苦等）（动词） /əˈliːvieɪt/\n【构词】ad-（向）+ levis（轻的，拉丁语）+ -ate → 使变轻 → 减轻\n【其他形式】alleviation n. 缓解；alleviate v. 减轻；elevate v. 抬高（同根）\n【近义词】relieve, ease, mitigate",
   "version": 2
  },
  {
   "id": "enao-u5-239",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "赤贫的",
+  "stem": "赤贫的 /ɪmˈpɒvərɪʃt/",
   "options": {},
   "answer": [
    "impoverished"
@@ -106265,14 +106265,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "impoverished = 赤贫的（形容词） /ɪmˈpɒvərɪʃt/",
+  "explanation": "impoverished = 赤贫的（形容词） /ɪmˈpɒvərɪʃt/\n【构词】im-（进入）+ pover（贫穷，拉丁语 pauper）+ -ish + -ed → 使贫穷的 → 贫困的\n【其他形式】impoverish v. 使贫穷；poverty n. 贫穷；impoverishment n. 贫困化\n【近义词】poor, destitute, needy",
   "version": 2
  },
  {
   "id": "enao-u5-240",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "重新分配；再分配",
+  "stem": "重新分配；再分配 /ˌriːdɪˈstrɪbjuːt/",
   "options": {},
   "answer": [
    "redistribute"
@@ -106295,14 +106295,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "redistribute = 重新分配；再分配（动词） /ˌriːdɪˈstrɪbjuːt/",
+  "explanation": "redistribute = 重新分配；再分配（动词） /ˌriːdɪˈstrɪbjuːt/\n【构词】re-（重新）+ distribute（分配，拉丁语 distribuere）+ -e → 重新分配\n【其他形式】distribution n. 分配；redistribution n. 再分配；redistributive adj. 再分配的\n【近义词】reallocate, share out, reapportion",
   "version": 2
  },
  {
   "id": "enao-u5-241",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "田园式的",
+  "stem": "田园式的 /ˈpɑːstərəl/",
   "options": {},
   "answer": [
    "pastoral"
@@ -106325,14 +106325,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "pastoral = 田园式的（形容词） /ˈpɑːstərəl/",
+  "explanation": "pastoral = 田园式的（形容词） /ˈpɑːstərəl/\n【构词】pastor（牧人，拉丁语 pascere '放牧'）+ -al → 田园的、牧歌式的\n【其他形式】pasture n. 牧场；pastor n. 牧师；pastoralism n. 畜牧生活\n【近义词】rural, idyllic, bucolic",
   "version": 2
  },
  {
   "id": "enao-u5-242",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "档案；档案馆；档案室",
+  "stem": "档案；档案馆；档案室 /ˈɑːkaɪv/",
   "options": {},
   "answer": [
    "archive"
@@ -106355,14 +106355,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "archive = 档案；档案馆；档案室（名词） /ˈɑːkaɪv/",
+  "explanation": "archive = 档案；档案馆；档案室（名词） /ˈɑːkaɪv/\n【构词】archivum（档案，希腊语 archeion '官署'）+ -e → 档案、存档\n【其他形式】archive n. 档案 v. 存档；archival adj. 档案的；archivist n. 档案管理员\n【近义词】record, repository, collection",
   "version": 2
  },
  {
   "id": "enao-u5-243",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "遗产",
+  "stem": "遗产 /ˈleɡəsi/",
   "options": {},
   "answer": [
    "legacy"
@@ -106385,14 +106385,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "legacy = 遗产（名词） /ˈleɡəsi/",
+  "explanation": "legacy = 遗产（名词） /ˈleɡəsi/\n【构词】legatus（使者、遗嘱，拉丁语 legare '遗赠'）+ -acy → 遗产、遗留\n【其他形式】legacy n. 遗产、传承；legate n. 使节；legator n. 遗赠人\n【近义词】heritage, inheritance, bequest",
   "version": 2
  },
  {
   "id": "enao-u5-244",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "包括；包含",
+  "stem": "包括；包含 /ɪnˈkʌmpəs/",
   "options": {},
   "answer": [
    "encompass"
@@ -106415,14 +106415,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "encompass = 包括；包含（动词） /ɪnˈkʌmpəs/",
+  "explanation": "encompass = 包括；包含（动词） /ɪnˈkʌmpəs/\n【构词】en-（使）+ compass（范围，拉丁语 passus '步'）→ 包围 → 包含\n【其他形式】compass n. 罗盘、范围；encompass v. 包含、环绕；encompassing adj. 包罗万象的\n【近义词】include, cover, embrace",
   "version": 2
  },
  {
   "id": "enao-u5-245",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "出版；发行",
+  "stem": "出版；发行 /ˌpʌblɪˈkeɪʃn/",
   "options": {},
   "answer": [
    "publication"
@@ -106445,14 +106445,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "publication = 出版；发行（名词） /ˌpʌblɪˈkeɪʃn/",
+  "explanation": "publication = 出版；发行（名词） /ˌpʌblɪˈkeɪʃn/\n【构词】publicus（公开的，拉丁语）+ -ation → 公布 → 出版物、发表\n【其他形式】publish v. 出版、发表；public adj. 公开的；publicize v. 宣传\n【近义词】release, issue, journal article",
   "version": 2
  },
  {
   "id": "enao-u5-246",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "严格的；缜密的",
+  "stem": "严格的；缜密的 /ˈrɪɡərəs/",
   "options": {},
   "answer": [
    "rigorous"
@@ -106475,14 +106475,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "rigorous = 严格的；缜密的（形容词） /ˈrɪɡərəs/",
+  "explanation": "rigorous = 严格的；缜密的（形容词） /ˈrɪɡərəs/\n【构词】rigor（僵硬、严格，拉丁语 rigere '僵硬'）+ -ous → 严格的、严谨的\n【其他形式】rigorously adv. 严谨地；rigor n. 严格、严酷；rigour (英)\n【近义词】strict, thorough, meticulous",
   "version": 2
  },
  {
   "id": "enao-u5-247",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "无形的",
+  "stem": "无形的 /ɪnˈtændʒəbl/",
   "options": {},
   "answer": [
    "intangible"
@@ -106505,14 +106505,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "intangible = 无形的（形容词） /ɪnˈtændʒəbl/",
+  "explanation": "intangible = 无形的（形容词） /ɪnˈtændʒəbl/\n【构词】in-（不）+ tangere（触碰，拉丁语）+ -ible → 不可触摸的 → 无形的\n【其他形式】tangible adj. 有形的；intangible assets 无形资产；intangibility n. 无形性\n【近义词】abstract, invisible, untouchable",
   "version": 2
  },
  {
   "id": "enao-u5-248",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "指导方针；指导原则；准则",
+  "stem": "指导方针；指导原则；准则 /ˈɡaɪdlaɪn/",
   "options": {},
   "answer": [
    "guideline"
@@ -106535,14 +106535,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "guideline = 指导方针；指导原则；准则（名词） /ˈɡaɪdlaɪn/",
+  "explanation": "guideline = 指导方针；指导原则；准则（名词） /ˈɡaɪdlaɪn/\n【构词】guide（引导，日耳曼语 wit '知道'）+ line（线）→ 指导方针\n【其他形式】guide v. 引导 n. 指南；guidance n. 指导；guidelines n. 准则\n【近义词】rule, standard, recommendation",
   "version": 2
  },
  {
   "id": "enao-u5-249",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "规则；规章",
+  "stem": "规则；规章 /ˌreɡjuˈleɪʃn/",
   "options": {},
   "answer": [
    "regulation"
@@ -106565,14 +106565,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "regulation = 规则；规章（名词） /ˌreɡjuˈleɪʃn/",
+  "explanation": "regulation = 规则；规章（名词） /ˌreɡjuˈleɪʃn/\n【构词】regula（规则，拉丁语）+ -ation → 规章、管理\n【其他形式】regulate v. 管理、调节；regulatory adj. 监管的；regulator n. 监管机构\n【近义词】rule, directive, control",
   "version": 2
  },
  {
   "id": "enao-u5-250",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "全景的；远景的",
+  "stem": "全景的；远景的 /ˌpænəˈræmɪk/",
   "options": {},
   "answer": [
    "panoramic"
@@ -106595,14 +106595,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "panoramic = 全景的；远景的（形容词） /ˌpænəˈræmɪk/",
+  "explanation": "panoramic = 全景的；远景的（形容词） /ˌpænəˈræmɪk/\n【构词】pan-（全部）+ horama（景象，希腊语）+ -ic → 全景的\n【其他形式】panorama n. 全景；panoramic view 全景视野；panoramically adv.\n【近义词】wide-angle, sweeping, scenic",
   "version": 2
  },
  {
   "id": "enao-u5-251",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "邮政的；邮寄的",
+  "stem": "邮政的；邮寄的 /ˈpəʊstl/",
   "options": {},
   "answer": [
    "postal"
@@ -106625,14 +106625,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "postal = 邮政的；邮寄的（形容词） /ˈpəʊstl/",
+  "explanation": "postal = 邮政的；邮寄的（形容词） /ˈpəʊstl/\n【构词】post（邮驿，意大利语 posta '驿站'）+ -al → 邮政的\n【其他形式】post n. 邮件、岗位 v. 邮寄；postage n. 邮资；postman n. 邮递员\n【近义词】mail-related, courier",
   "version": 2
  },
  {
   "id": "enao-u5-252",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "（建筑物的）摧毁，拆除",
+  "stem": "（建筑物的）摧毁，拆除 /ˌdeməˈlɪʃn/",
   "options": {},
   "answer": [
    "demolition"
@@ -106655,14 +106655,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "demolition = （建筑物的）摧毁，拆除（名词） /ˌdeməˈlɪʃn/",
+  "explanation": "demolition = （建筑物的）摧毁，拆除（名词） /ˌdeməˈlɪʃn/\n【构词】de-（向下）+ moliri（建造，拉丁语）+ -tion → 拆除、毁坏\n【其他形式】demolish v. 拆毁；demolition n. 拆除；demolition derby 撞车赛\n【近义词】destruction, razing, teardown",
   "version": 2
  },
  {
   "id": "enao-u5-253",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "重建；改造",
+  "stem": "重建；改造 /ˌriːkənˈstrʌkʃn/",
   "options": {},
   "answer": [
    "reconstruction"
@@ -106685,14 +106685,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "reconstruction = 重建；改造（名词） /ˌriːkənˈstrʌkʃn/",
+  "explanation": "reconstruction = 重建；改造（名词） /ˌriːkənˈstrʌkʃn/\n【构词】re-（重新）+ con-（一起）+ struere（建造，拉丁语）+ -tion → 重建\n【其他形式】reconstruct v. 重建；reconstruction n. 重建；reconstructive adj. 重建的\n【近义词】rebuilding, restoration, renovation",
   "version": 2
  },
  {
   "id": "enao-u5-254",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "改善；加强",
+  "stem": "改善；加强 /ˈbəʊlstə/",
   "options": {},
   "answer": [
    "bolster"
@@ -106715,14 +106715,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "bolster = 改善；加强（动词） /ˈbəʊlstə/",
+  "explanation": "bolster = 改善；加强（动词） /ˈbəʊlstə/\n【构词】bolster（长枕，古英语）→ 垫枕 → 支撑、加强\n【其他形式】bolster v. 支持、加强 n. 长枕；bolstered adj. 加强的；bolster up 支持\n【近义词】strengthen, reinforce, boost",
   "version": 2
  },
  {
   "id": "enao-u5-255",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "担保；保证",
+  "stem": "担保；保证 /ˌɡærənˈtiː/",
   "options": {},
   "answer": [
    "guarantee"
@@ -106745,14 +106745,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "guarantee = 担保；保证（动词） /ˌɡærənˈtiː/",
+  "explanation": "guarantee = 担保；保证（动词） /ˌɡærənˈtiː/\n【构词】garant（保证人，古法语 warant '担保'）+ -ee → 担保、保证\n【其他形式】guarantee v. 保证 n. 担保；guarantor n. 保证人；guaranteed adj. 有保证的\n【近义词】ensure, warrant, assure",
   "version": 2
  },
  {
   "id": "enao-u5-256",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "保护；保卫",
+  "stem": "保护；保卫 /ˈseɪfɡɑːd/",
   "options": {},
   "answer": [
    "safeguard"
@@ -106775,14 +106775,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "safeguard = 保护；保卫（动词） /ˈseɪfɡɑːd/",
+  "explanation": "safeguard = 保护；保卫（动词） /ˈseɪfɡɑːd/\n【构词】safe（安全的）+ guard（守卫）→ 保护、保障措施\n【其他形式】safeguard n. 保障措施 v. 保护；guard n. 警卫 v. 守卫；safeguarded adj. 受保护的\n【近义词】protect, shield, defend",
   "version": 2
  },
  {
   "id": "enao-u5-257",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "摧毁；拆除",
+  "stem": "摧毁；拆除 /dɪˈmɒlɪʃ/",
   "options": {},
   "answer": [
    "demolish"
@@ -106805,14 +106805,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "demolish = 摧毁；拆除（动词） /dɪˈmɒlɪʃ/",
+  "explanation": "demolish = 摧毁；拆除（动词） /dɪˈmɒlɪʃ/\n【构词】de-（向下）+ moliri（建造，拉丁语 moles '建筑'）+ -ish → 拆毁\n【其他形式】demolition n. 拆除；demolish v. 拆毁、驳倒；demolished adj. 被拆毁的\n【近义词】tear down, destroy, raze",
   "version": 2
  },
  {
   "id": "enao-u5-258",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "小村庄",
+  "stem": "小村庄 /ˈhæmlət/",
   "options": {},
   "answer": [
    "hamlet"
@@ -106835,14 +106835,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "hamlet = 小村庄（名词） /ˈhæmlət/",
+  "explanation": "hamlet = 小村庄（名词） /ˈhæmlət/\n【构词】ham（村庄，古英语 hām '家'）+ -let（小）→ 小村庄\n【其他形式】hamlet n. 小村；home n. 家；village n. 村庄（更大）\n【近义词】village, small settlement, dorf",
   "version": 2
  },
  {
   "id": "enao-u5-259",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "独特的；特别的；有特色的",
+  "stem": "独特的；特别的；有特色的 /dɪˈstɪŋktɪv/",
   "options": {},
   "answer": [
    "distinctive"
@@ -106865,14 +106865,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "distinctive = 独特的；特别的；有特色的（形容词） /dɪˈstɪŋktɪv/",
+  "explanation": "distinctive = 独特的；特别的；有特色的（形容词） /dɪˈstɪŋktɪv/\n【构词】dis-（分开）+ stinguere（刺、区分，拉丁语）+ -ive → 有特色的 → 独特的\n【其他形式】distinct adj. 明显的、不同的；distinguish v. 区分；distinctiveness n.\n【近义词】characteristic, unique, distinguishing",
   "version": 2
  },
  {
   "id": "enao-u5-260",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "将…理解为；将…视为",
+  "stem": "将…理解为；将…视为 /pəˈsiːv/",
   "options": {},
   "answer": [
    "perceive"
@@ -106895,14 +106895,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "perceive = 将…理解为；将…视为（动词） /pəˈsiːv/",
+  "explanation": "perceive = 将…理解为；将…视为（动词） /pəˈsiːv/\n【构词】per-（完全）+ capere（拿取，拉丁语）+ -eive → 完全抓住 → 感知、认为\n【其他形式】perception n. 感知、看法；perceptive adj. 敏锐的；perceived adj. 感知的\n【近义词】notice, discern, view",
   "version": 2
  },
  {
   "id": "enao-u5-261",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "商品",
+  "stem": "商品 /kəˈmɒdəti/",
   "options": {},
   "answer": [
    "commodity"
@@ -106925,14 +106925,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "commodity = 商品（名词） /kəˈmɒdəti/",
+  "explanation": "commodity = 商品（名词） /kəˈmɒdəti/\n【构词】commoditas（便利、商品，拉丁语 commodus '方便的'）+ -ity → 商品\n【其他形式】commodity n. 商品；commodities n. 大宗商品；commodify v. 商品化\n【近义词】goods, product, merchandise",
   "version": 2
  },
  {
   "id": "enao-u5-262",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "相互补充的；相辅相成的",
+  "stem": "相互补充的；相辅相成的 /ˌkɒmplɪˈmentri/",
   "options": {},
   "answer": [
    "complementary"
@@ -106955,14 +106955,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "complementary = 相互补充的；相辅相成的（形容词） /ˌkɒmplɪˈmentri/",
+  "explanation": "complementary = 相互补充的；相辅相成的（形容词） /ˌkɒmplɪˈmentri/\n【构词】complement（补充，拉丁语 complere '填满'）+ -ary → 互补的\n【其他形式】complement n./v. 补充；complementarity n. 互补性；compliment n. 赞美（易混）\n【近义词】supplementary, matching, reciprocal",
   "version": 2
  },
  {
   "id": "enao-u5-263",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "审美的",
+  "stem": "审美的 /iːsˈθetɪk/",
   "options": {},
   "answer": [
    "aesthetic"
@@ -106985,14 +106985,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "aesthetic = 审美的（形容词） /iːsˈθetɪk/",
+  "explanation": "aesthetic = 审美的（形容词） /iːsˈθetɪk/\n【构词】aisthetikos（感知的，希腊语 aisthanesthai '感觉'）+ -ic → 美学的、审美的\n【其他形式】aesthetics n. 美学；aesthete n. 审美家；anaesthetic n. 麻醉剂（同根）\n【近义词】artistic, tasteful, beautiful",
   "version": 2
  },
  {
   "id": "enao-u5-264",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "前所未有的；史无前例的",
+  "stem": "前所未有的；史无前例的 /ʌnˈpresɪdentɪd/",
   "options": {},
   "answer": [
    "unprecedented"
@@ -107015,14 +107015,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "unprecedented = 前所未有的；史无前例的（形容词） /ʌnˈpresɪdentɪd/",
+  "explanation": "unprecedented = 前所未有的；史无前例的（形容词） /ʌnˈpresɪdentɪd/\n【构词】un-（无）+ precedent（先例，拉丁语 praecedere '先走'）+ -ed → 史无前例的\n【其他形式】precedent n. 先例；precede v. 在前；unprecedentedly adv.\n【近义词】unparalleled, record-breaking, novel",
   "version": 2
  },
  {
   "id": "enao-u5-265",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "调和；协调",
+  "stem": "调和；协调 /ˈrekənsaɪl/",
   "options": {},
   "answer": [
    "reconcile"
@@ -107045,14 +107045,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "reconcile = 调和；协调（动词） /ˈrekənsaɪl/",
+  "explanation": "reconcile = 调和；协调（动词） /ˈrekənsaɪl/\n【构词】re-（重新）+ conciliare（使和解，拉丁语 concilium '会议'）+ -ile → 使重归于好 → 调和\n【其他形式】reconciliation n. 和解；reconcilable adj. 可调和的；reconcile with 与…和解\n【近义词】harmonize, resolve, restore",
   "version": 2
  },
  {
   "id": "enao-u5-266",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "樟脑",
+  "stem": "樟脑 /ˈkæmfə/",
   "options": {},
   "answer": [
    "camphor"
@@ -107075,14 +107075,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "camphor = 樟脑（名词） /ˈkæmfə/",
+  "explanation": "camphor = 樟脑（名词） /ˈkæmfə/\n【构词】karpoura（樟脑，梵语/阿拉伯语 kafur）+ -or → 樟脑\n【其他形式】camphor n. 樟脑；camphor tree 樟树；camphorated adj. 含樟脑的\n【近义词】moth repellent, aromatic compound",
   "version": 2
  },
  {
   "id": "enao-u5-267",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "清澈的；透明的",
+  "stem": "清澈的；透明的 /ˈluːsɪd/",
   "options": {},
   "answer": [
    "lucid"
@@ -107105,14 +107105,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "lucid = 清澈的；透明的（形容词） /ˈluːsɪd/",
+  "explanation": "lucid = 清澈的；透明的（形容词） /ˈluːsɪd/\n【构词】lux（光，拉丁语 luc-）+ -id → 明亮的 → 清晰的\n【其他形式】lucidity n. 清晰；lucidly adv.；translucent adj. 半透明的（同根）\n【近义词】clear, coherent, intelligible",
   "version": 2
  },
  {
   "id": "enao-u5-268",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "葱郁的；草木茂盛的",
+  "stem": "葱郁的；草木茂盛的 /lʌʃ/",
   "options": {},
   "answer": [
    "lush"
@@ -107135,14 +107135,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "lush = 葱郁的；草木茂盛的（形容词） /lʌʃ/",
+  "explanation": "lush = 葱郁的；草木茂盛的（形容词） /lʌʃ/\n【构词】lasche（松弛、多汁的，古法语）+ -h → 茂盛的\n【其他形式】lushly adv.；lushness n.；lush vegetation 茂盛的植被\n【近义词】verdant, luxuriant, abundant",
   "version": 2
  },
  {
   "id": "enao-u5-269",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "使精神振奋的",
+  "stem": "使精神振奋的 /ɪnˈvɪɡəreɪtɪŋ/",
   "options": {},
   "answer": [
    "invigorating"
@@ -107165,14 +107165,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "invigorating = 使精神振奋的（形容词） /ɪnˈvɪɡəreɪtɪŋ/",
+  "explanation": "invigorating = 使精神振奋的（形容词） /ɪnˈvɪɡəreɪtɪŋ/\n【构词】in-（使）+ vigor（活力，拉丁语）+ -ate + -ing → 令人振奋的\n【其他形式】invigorate v. 使充满活力；vigorous adj. 精力充沛的；vigor n. 活力\n【近义词】refreshing, energizing, stimulating",
   "version": 2
  },
  {
   "id": "enao-u5-270",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "繁荣的；兴旺的",
+  "stem": "繁荣的；兴旺的 /ˈprɒspərəs/",
   "options": {},
   "answer": [
    "prosperous"
@@ -107195,14 +107195,14 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "prosperous = 繁荣的；兴旺的（形容词） /ˈprɒspərəs/",
+  "explanation": "prosperous = 繁荣的；兴旺的（形容词） /ˈprɒspərəs/\n【构词】pro-（向前）+ sperare（希望，拉丁语）+ -ous → 有前途的 → 繁荣的\n【其他形式】prosper v. 繁荣；prosperity n. 繁荣；prosperously adv.\n【近义词】thriving, flourishing, successful",
   "version": 2
  },
  {
   "id": "enao-u5-271",
   "bank": "english_advanced_other",
   "type": "spell",
-  "stem": "宁静；安宁",
+  "stem": "宁静；安宁 /træŋˈkwɪləti/",
   "options": {},
   "answer": [
    "tranquility"
@@ -107225,7 +107225,7 @@ window.QUIZ_DATA = [
    "reviewed": true,
    "needs_review": false
   },
-  "explanation": "tranquility = 宁静；安宁（名词） /træŋˈkwɪləti/",
+  "explanation": "tranquility = 宁静；安宁（名词） /træŋˈkwɪləti/\n【构词】tranquillus（平静的，拉丁语）+ -ity → 宁静、平静\n【其他形式】tranquil adj. 宁静的；tranquilly adv.；tranquilize v. 使镇静\n【近义词】calm, serenity, peace",
   "version": 2
  }
 ];
