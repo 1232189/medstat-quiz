@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = '3fb53e14';
+  var LOCAL = '4c14aaa9';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -134,6 +134,15 @@ h1{font-family:var(--display);font-size:clamp(36px,7vw,60px);line-height:1.14;le
 .opt.wrong .box::after{content:"✕"}
 .opt.correct .box,.opt.wrong .box{animation:pop .22s ease-out}
 @keyframes pop{from{transform:scale(.82);opacity:.5}to{transform:scale(1);opacity:1}}
+.spellwrap{padding:2px 0}
+.spellinput{width:100%;font-size:20px;line-height:1.6;font-family:var(--body);color:var(--ink);padding:15px 18px;border:1.5px solid #AFC2CE;border-radius:11px;background:var(--sheet);outline:none;transition:border-color .15s,box-shadow .15s}
+.spellinput::placeholder{color:#9FB2BE;font-size:15px}
+.spellinput:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(23,59,87,.08)}
+.spellinput.right{border-color:var(--green);background:#F1F8F5}
+.spellinput.wrong{border-color:var(--red);background:#FCF3F1}
+.spellinput:disabled{cursor:default}
+.spelltip{font-size:12px;line-height:1.7;color:var(--ink-soft);margin:10px 2px 0}
+.feedback .phonetic{font-family:var(--mono);font-size:12px;color:var(--ink-soft)}
 .feedback{margin-top:22px;padding:16px 18px;border-radius:11px;border-left:4px solid var(--green);background:#F1F8F5;animation:rise .25s ease-out}
 .feedback.bad{border-left-color:var(--red);background:#FCF3F1}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -244,7 +253,7 @@ button{touch-action:manipulation}
 </head>
 <body>
 <div id="app"></div>
-<script src="questions.js?v=12c55bcc"></script>
+<script src="questions.js?v=067fd87b"></script>
 <script src="feedback-config.js?v=b920c553"></script>
 <script>
 (function(){
@@ -298,7 +307,8 @@ function topicsOf(bank){
 var TYPES = {
   single:   {label:'单选题', multi:false},
   multiple: {label:'多选题', multi:true},
-  judge:    {label:'判断题', multi:false}
+  judge:    {label:'判断题', multi:false},
+  spell:    {label:'拼写题', multi:false, input:true}
 };
 function typeOf(q){ return TYPES[q.type] ? q.type : 'single'; }
 function answerArray(q){
@@ -309,7 +319,17 @@ function chosenArray(v){
   var a = Array.isArray(v) ? v.slice() : (v ? [v] : []);
   return a.sort();
 }
+/* 拼写归一化：忽略大小写、首尾/多余空格、首尾标点；词组内部空格合并 */
+function spellNorm(s){
+  return String(s == null ? '' : s).toLowerCase().trim()
+    .replace(/^[\s\.,;:!?，。；：！？、"'“”]+|[\s\.,;:!?，。；：！？、"'“”]+$/g, '')
+    .replace(/\s+/g, ' ');
+}
 function isCorrect(q, chosen){
+  if(typeOf(q)==='spell'){
+    var got = Array.isArray(chosen) ? (chosen[0]||'') : chosen;
+    return spellNorm(got) !== '' && spellNorm(got) === spellNorm(answerArray(q)[0]||'');
+  }
   var a = chosenArray(chosen), b = answerArray(q);
   return a.length === b.length && a.every(function(x,i){ return x === b[i]; });
 }
@@ -582,7 +602,19 @@ function renderHome(){
     '</main>';
 }
 
+function spellInputHtml(q){
+  var val = st.chosen[q.id];
+  val = Array.isArray(val) ? (val[0]||'') : (val||'');
+  var ok = st.locked && isCorrect(q, st.chosen[q.id]);
+  return '<div class="spellwrap">' +
+    '<input id="spellInput" class="spellinput'+(st.locked?(ok?' right':' wrong'):'')+'" type="text" ' +
+      'autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ' +
+      'placeholder="输入英文单词后点确认"'+(st.locked?' disabled':'')+' value="'+esc(val)+'">' +
+    '<p class="spelltip">看中文释义，拼出英文单词。不区分大小写；一词多义时写课本对应词条。</p>' +
+    '</div>';
+}
 function optionHtml(q){
+  if(typeOf(q)==='spell') return spellInputHtml(q);
   var chosen = chosenArray(st.chosen[q.id]);
   var correct = answerArray(q);
   var judge = typeOf(q)==='judge';
@@ -602,15 +634,20 @@ function feedbackHtml(q){
   var ok = isCorrect(q, st.chosen[q.id]);
   var correct = answerArray(q);
   var judge = typeOf(q)==='judge';
+  var spell = typeOf(q)==='spell';
   var detail = correct.map(function(k){
     return judge ? optionLabel(q,k) : (q.options[k] || '');
   }).join('；');
   var ex = String(q.explanation == null ? '' : q.explanation).trim();
+  var head = spell ? (ok?'拼写正确':'拼写有误') : (ok?'答对了':'答错了');
+  var ansLine = spell
+    ? '<p>正确拼写 <b>'+esc(correct[0]||'')+'</b>'+(q.source&&q.source.phonetic?' <span class="phonetic">'+esc(q.source.phonetic)+'</span>':'')+'</p>'
+    : '<p>正确答案 <b>'+correct.join('、')+'</b> · '+esc(detail)+'</p>';
   return '<div class="feedback'+(ok?'':' bad')+'" role="status">' +
-    '<div class="fbhead">'+(ok?'答对了':'答错了')+'</div>' +
-    '<p>正确答案 <b>'+correct.join('、')+'</b> · '+esc(detail)+'</p>' +
-    (ex ? '<div class="fbexplain"><b>解析</b><p>'+esc(ex)+'</p></div>' : '') +
-    (judge ? '' : '<p>如果题干或选项读着别扭，多半是 OCR 误识，点上方「原卷 / 去红版」核对原卷。</p>') +
+    '<div class="fbhead">'+head+'</div>' +
+    ansLine +
+    (ex ? '<div class="fbexplain"><b>'+(spell?'词条':'解析')+'</b><p>'+esc(ex)+'</p></div>' : '') +
+    (!spell && !judge ? '<p>如果题干或选项读着别扭，多半是 OCR 误识，点上方「原卷 / 去红版」核对原卷。</p>' : '') +
     '</div>';
 }
 function renderQuiz(){
@@ -625,8 +662,10 @@ function renderQuiz(){
   });
   var flagged = store.get(K.flag,[]).indexOf(q.id)>=0;
   var last = st.i===n-1;
+  var spellQ = typeOf(q)==='spell';
   var multiWait = st.mode==='instant' && TYPES[typeOf(q)].multi && !st.locked;
-  var nextLabel = multiWait ? '确认答案' : (last ? '交卷并查看结果' : '下一题');
+  var nextLabel = spellQ && !st.locked ? '确认拼写'
+    : (multiWait ? '确认答案' : (last ? '交卷并查看结果' : '下一题'));
   app.innerHTML =
     bar('<button class="ghost" data-act="exit">← 退出</button>',
         '<div class="progress-text">第 '+(st.i+1)+' / '+n+' 题</div>',
@@ -721,7 +760,7 @@ function renderWrongBook(){
     return '<div class="witem'+(on?' on':'')+'"'+(sel?' data-act="wbpick" data-v="'+esc(q.id)+'"':'')+'>' +
       (sel ? '<span class="wcheck'+(on?' on':'')+'">'+(on?'✓':'')+'</span>' : '') +
       '<div class="wbody"><p>'+esc(q.stem)+'</p>' +
-      '<div class="small">正确答案 <b>'+answerArray(q).join('、')+'</b> · '+esc(typeOf(q)==='judge' ? optionLabel(q, answerArray(q)[0]||'T') : (q.options[answerArray(q)[0]]||''))+
+      '<div class="small">正确答案 <b>'+answerArray(q).join('、')+'</b>'+(typeOf(q)==='spell' ? '' : (' · '+esc(typeOf(q)==='judge' ? optionLabel(q, answerArray(q)[0]||'T') : (q.options[answerArray(q)[0]]||''))))+
       ((q.source&&q.source.image) ? ' · <button class="linkbtn" data-act="vopen" data-v="'+esc(q.id)+':image">第 '+q.page+' 页原卷 ↗</button>' : '')+'</div></div>' +
       (sel ? '' : '<button class="ghost" data-act="drop" data-v="'+esc(q.id)+'">移除</button>') +
       '</div>';
@@ -785,12 +824,21 @@ function finish(){
   st.view = 'result';
   render();
 }
+function readSpellInput(){
+  var el = document.getElementById('spellInput');
+  if(el) st.chosen[st.queue[st.i].id] = el.value;
+}
 function next(){
   var q = st.queue[st.i];
-  if(st.mode==='instant' && !chosenArray(st.chosen[q.id]).length){
-    st.hint='先选一个答案'; renderQuiz(); return;
+  var spell = typeOf(q)==='spell';
+  if(spell) readSpellInput();
+  var answered = spell
+    ? !!spellNorm(Array.isArray(st.chosen[q.id]) ? (st.chosen[q.id][0]||'') : st.chosen[q.id])
+    : chosenArray(st.chosen[q.id]).length>0;
+  if(st.mode==='instant' && !answered){
+    st.hint = spell ? '先拼出这个单词' : '先选一个答案'; renderQuiz(); return;
   }
-  if(st.mode==='instant' && TYPES[typeOf(q)].multi && !st.locked){
+  if(st.mode==='instant' && (TYPES[typeOf(q)].multi || spell) && !st.locked){
     st.locked = true; st.hint = '';
     recordWrong(q, isCorrect(q, st.chosen[q.id]));
     renderQuiz(); return;
@@ -801,7 +849,7 @@ function next(){
 }
 function choose(k){
   var q = st.queue[st.i];
-  if(st.locked) return;
+  if(st.locked || typeOf(q)==='spell') return;
   if(TYPES[typeOf(q)].multi){
     var arr = chosenArray(st.chosen[q.id]);
     var at = arr.indexOf(k);
@@ -1127,6 +1175,13 @@ document.addEventListener('keydown', function(e){
     return;
   }
   if(st.view!=='quiz') return;
+  var cur = st.queue[st.i];
+  var isSpell = cur && typeOf(cur)==='spell';
+  if(isSpell){
+    if(e.key==='Enter'){ e.preventDefault(); next(); return; }
+    if(e.key==='Escape'){ st.view='home'; render(); }
+    return;   /* 拼写题禁用 A-D / 1-4 快捷键，正常打字 */
+  }
   var k = e.key.toUpperCase();
   if(/^[1-4]$/.test(k)){ choose(ABCD[parseInt(k,10)-1]); return; }
   if(/^[A-D]$/.test(k)){ choose(k); return; }

@@ -1,15 +1,15 @@
 /* 由 build_app_data.py 从 banks/ 生成，请勿手改 */
-window.QUIZ_BANKS = [{"id": "medstat", "name": "医学统计学", "subtitle": "5 号公寓复印店《医学统计学题库-05》", "dir": "medstat", "enabled": true, "id_prefix": "p", "source_pdf": "统计 打印店选择题库.pdf", "pipeline": "clean_pages.py → segment_from_coords.py → normalize.py → validate_bank.py"}, {"id": "labanimal", "name": "实验动物学", "subtitle": "实验动物学 单选 / 多选 / 判断题（docx 导入）", "dir": "labanimal", "enabled": true, "id_prefix": "lab", "source_docx": "实验动物学/*.docx", "pipeline": "import_docx.py"}, {"id": "statworkbook", "name": "赵耐青统计练习册", "subtitle": "是非题与选择题（含解析）", "dir": "statworkbook", "enabled": true, "id_prefix": "zhao", "source_pdf": "赵耐青 统计练习册.pdf", "pipeline": "extract_pdf_text.py → import_answer_book.py"}, {"id": "biostat", "name": "生物统计学试卷", "subtitle": "南通大学2024—2025学年研究生试卷（A）· 含答案解析", "dir": "biostat", "enabled": true, "id_prefix": "bio", "source_docx": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx", "pipeline": "parse_biostat.py（docx文本层转写）"}];
+window.QUIZ_BANKS = [{"id": "medstat", "name": "医学统计学", "subtitle": "5 号公寓复印店《医学统计学题库-05》", "dir": "medstat", "enabled": true, "id_prefix": "p", "source_pdf": "统计 打印店选择题库.pdf", "pipeline": "clean_pages.py → segment_from_coords.py → normalize.py → validate_bank.py"}, {"id": "labanimal", "name": "实验动物学", "subtitle": "实验动物学 单选 / 多选 / 判断题（docx 导入）", "dir": "labanimal", "enabled": true, "id_prefix": "lab", "source_docx": "实验动物学/*.docx", "pipeline": "import_docx.py"}, {"id": "statworkbook", "name": "赵耐青统计练习册", "subtitle": "是非题与选择题（含解析）", "dir": "statworkbook", "enabled": true, "id_prefix": "zhao", "source_pdf": "赵耐青 统计练习册.pdf", "pipeline": "extract_pdf_text.py → import_answer_book.py"}, {"id": "biostat", "name": "生物统计学试卷", "subtitle": "南通大学2024—2025学年研究生试卷（A）· 含答案解析", "dir": "biostat", "enabled": true, "id_prefix": "bio", "source_docx": "生物统计学2024-2025学年第一学期研究生试卷（A）含答案分析.docx", "pipeline": "parse_biostat.py（docx文本层转写）"}, {"id": "english_basic", "name": "英语词汇 · 简单", "subtitle": "看英文选中文（1 正确 + 3 干扰）· Unit 1—5 Reading A", "dir": "english_basic", "enabled": true, "id_prefix": "enb", "source_md": "素材/英语期末/五单元单词表.md", "pipeline": "gen_english_vocab.py（单词表转写 → 同词性干扰项）"}, {"id": "english_advanced", "name": "英语词汇 · 进阶", "subtitle": "看中文拼写英文单词 · Unit 1—5 Reading A", "dir": "english_advanced", "enabled": true, "id_prefix": "ena", "source_md": "素材/英语期末/五单元单词表.md", "pipeline": "gen_english_vocab.py（单词表转写 → 拼写题）"}, {"id": "english_basic_other", "name": "英语词汇 · 简单（Viewing/Reading B）", "subtitle": "看英文选中文（1 正确 + 3 干扰）· Unit 1—5 Viewing 与 Reading B，与 Reading A 分开", "dir": "english_basic_other", "enabled": true, "id_prefix": "enbo", "source_md": "素材/英语期末/五单元单词表.md", "pipeline": "gen_english_vocab_other.py（单词表转写 → 同词性干扰项）"}, {"id": "english_advanced_other", "name": "英语词汇 · 进阶（Viewing/Reading B）", "subtitle": "看中文拼写英文单词 · Unit 1—5 Viewing 与 Reading B，与 Reading A 分开", "dir": "english_advanced_other", "enabled": true, "id_prefix": "enao", "source_md": "素材/英语期末/五单元单词表.md", "pipeline": "gen_english_vocab_other.py（单词表转写 → 拼写题）"}];
 window.QUIZ_DATA = [
  {
   "id": "p02-001",
   "bank": "medstat",
   "type": "single",
-  "stem": "对同一份资料作假设检验，若把犯第一类错误的概率α定得很小，则对犯第二类错误的概率β而言",
+  "stem": "对同一个资料作假设检验，若把犯第一类错误的概率a定得很小，则对犯第二类错 误的概率β而言",
   "options": {
-   "A": "β变大或变小无法确定",
+   "A": "β变大或变小法确定",
    "B": "β会变大",
-   "C": "β与α始终相等",
+   "C": "β与a始终相等",
    "D": "β也变小"
   },
   "answer": [
@@ -35,7 +35,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：样本量固定时α与β反向变化，把α压得越小，拒绝域越窄，越不容易拒绝实际上不成立的H0，β随之增大。A错：方向是确定的（β增大），不是无法确定。C错：α与β不存在始终相等的关系，两者是此消彼长。D错：α减小对应β增大，不是变小。",
+  "explanation": null,
   "version": 2,
   "page": 2,
   "no": 1,
@@ -47,7 +47,7 @@ window.QUIZ_DATA = [
   "id": "p02-002",
   "bank": "medstat",
   "type": "single",
-  "stem": "两个样本均数比较，经t检验，差异有统计学意义，P越小，说明",
+  "stem": "两个样本均值比较，经t检验，差异有统计学意义，P越小，说明",
   "options": {
    "A": "两总体差别越大",
    "B": "两样本均数差别越大",
@@ -79,7 +79,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：P值是在H0成立前提下得到当前或更极端样本的概率，P越小拒绝H0的理由越充分，推断的是两总体均数不同。A错：P值不回答差别有多大，总体差别大小由效应量衡量。B错：样本均数差多少是既成事实，不由P值决定。C错：假设检验的目的是推断总体，样本均数不同直接从数据即可看出，无需检验。",
+  "explanation": null,
   "version": 2,
   "page": 2,
   "no": 2,
@@ -91,7 +91,7 @@ window.QUIZ_DATA = [
   "id": "p02-004",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列指标中，可用来反映男性吸烟率是女性者的倍数",
+  "stem": "下列指标中， 可用来反映男性吸烟率是女性者的倍数",
   "options": {
    "A": "率",
    "B": "构成比",
@@ -121,7 +121,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项C：男性吸烟率与女性吸烟率是两个同类率相比，属相对比，可回答『多少倍』。A错：率是某事件发生的频率，本身不给出倍数关系。B错：构成比是部分占总体的比重，反映内部结构。D错：频率即率，同样不能表达一个率是另一个的几倍。",
+  "explanation": null,
   "version": 2,
   "page": 2,
   "no": 4,
@@ -133,7 +133,7 @@ window.QUIZ_DATA = [
   "id": "p02-005",
   "bank": "medstat",
   "type": "single",
-  "stem": "对两样本率比较的四格表资料，若有一个实际数为0，则",
+  "stem": "对两样率比较的四格表资料中，若有一个实际数为0，则",
   "options": {
    "A": "可直接用卡方检验",
    "B": "还不能决定是否能用卡方检验",
@@ -164,7 +164,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：四格表能否用卡方检验、用普通还是校正卡方，取决于理论频数T而非实际频数。A错：有一个实际数为0时T可能仍≥5，不能直接断定可用普通卡方。C错：是否校正由T决定，不能因为出现0就一概校正。D错：实际数为0并不能推出不可用卡方检验。",
+  "explanation": null,
   "version": 2,
   "page": 2,
   "no": 5,
@@ -176,7 +176,7 @@ window.QUIZ_DATA = [
   "id": "p02-006",
   "bank": "medstat",
   "type": "single",
-  "stem": "以下哪项指标不属于相对数指标",
+  "stem": "以下哪项指不属于相对数指标",
   "options": {
    "A": "女婴与男婴的性别比",
    "B": "某病潜伏期的百分位数",
@@ -206,7 +206,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：潜伏期的百分位数是描述数值变量分布位置的指标，不属于相对数。A错：女婴与男婴性别比是两个指标之比，属相对比，是相对数。C错：出生率是率，属相对数。D错：发病率也是率，属相对数。",
+  "explanation": null,
   "version": 2,
   "page": 2,
   "no": 6,
@@ -218,11 +218,11 @@ window.QUIZ_DATA = [
   "id": "p03-007",
   "bank": "medstat",
   "type": "single",
-  "stem": "某医师用A药治疗9名病人，7人治愈；用B药治疗9名病人，1人治愈。要比较两药的疗效，最适当的方法是",
+  "stem": "某医师用A药治疗9名病人，7人治愈，用B药治疗9名病人，1人治愈。要比较两 药的疗效，最适当的方法是",
   "options": {
    "A": "卡方检验",
    "B": "u检验",
-   "C": "t检验",
+   "C": "t 检验",
    "D": "直接计算概率法"
   },
   "answer": [
@@ -249,7 +249,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：两组各9例，治愈数7与1，四格表最小理论频数不足5，卡方近似不可靠，宜用直接计算概率法（Fisher确切概率法）。A错：理论频数偏小，普通卡方检验不适用。B错：u检验用于大样本率的近似，此处样本太小。C错：t检验用于计量资料均数比较，本题是二分类计数资料。",
+  "explanation": null,
   "version": 2,
   "page": 3,
   "no": 7,
@@ -261,7 +261,7 @@ window.QUIZ_DATA = [
   "id": "p03-008",
   "bank": "medstat",
   "type": "single",
-  "stem": "甲地恶性肿瘤死亡率比乙地高，标化后甲地恶性肿瘤死亡率比乙地低，其原因可能是",
+  "stem": "甲地恶性肿瘤死亡率比乙地高，标化后甲地恶性肿瘤死亡率比乙地低，其原因可能 是",
   "options": {
    "A": "甲地的青年人的比例比乙地高",
    "B": "甲地的诊断水平比乙地低",
@@ -290,7 +290,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：恶性肿瘤死亡率随年龄升高。甲地粗死亡率高而标化后低于乙地，说明甲地人口中老年人比例更高，粗率被年龄结构抬高，标化消除结构差异后显示真实水平更低。A错：青年人比例高会拉低粗死亡率，与甲地粗率高矛盾。B错：诊断水平低会使死亡率偏低，无法解释粗率高而标化后低。C错：老年人比例低会拉低粗死亡率，同样与题意矛盾。",
+  "explanation": null,
   "version": 2,
   "page": 3,
   "no": 8,
@@ -332,7 +332,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：多个率比较的R×C表，允许不超过1/5的格子理论数在1~5之间，本题只有一个格子如此，可直接作卡方检验、无需校正。B错：本题不符合必须合并的条件，合并会损失信息。C错：这种情况仍可作卡方检验。D错：校正是2×2表的规则，不适用于R×C表。",
+  "explanation": null,
   "version": 2,
   "page": 3,
   "no": 9,
@@ -374,7 +374,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：配对符号秩和检验的H0是差值总体中位数为0。若H0成立，正差值与负差值大致各占一半，正秩和与负秩和相差不大。B错：相差很大恰恰是拒绝H0的依据。C错、D错：H0成立时不应系统偏向负秩和或正秩和，两种秩和应接近。",
+  "explanation": null,
   "version": 2,
   "page": 3,
   "no": 10,
@@ -417,7 +417,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：两小样本比较不能直接指定检验方法，先判断资料是否满足正态性与方差齐性：满足用t检验，不满足（尤其严重偏态或等级资料）用秩和检验。B错：两者适用条件不同，不能任意都用。C错：不满足正态性时不能用t检验。D错：满足参数检验条件时秩和检验效能较低，不应直接采用。",
+  "explanation": null,
   "version": 2,
   "page": 3,
   "no": 11,
@@ -429,10 +429,10 @@ window.QUIZ_DATA = [
   "id": "p04-012",
   "bank": "medstat",
   "type": "single",
-  "stem": "两独立样本均数进行比较，资料符合t检验的条件。若用秩和检验代替t检验，则理论上",
+  "stem": "两独立样本均数进行比较，资料符合t检验的条件。若用秩和检验代替t检验，则 理论上",
   "options": {
    "A": "犯第一类错误的概率将减小",
-   "B": "犯第二类错误的概率将减小",
+   "B": "犯第二类错误的概率将减小0",
    "C": "犯第二类错误的概率将增大",
    "D": "犯第一类错误的概率将增大"
   },
@@ -462,7 +462,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：资料满足t检验条件时，t检验是效率最高的方法；改用秩和检验会损失信息、降低检验效能，理论上使第二类错误概率β增大。A错：第一类错误概率由研究者设定的α控制，不因换方法而改变。B错：效能降低时β增大而非减小。D错：α不受检验方法影响。",
+  "explanation": null,
   "version": 2,
   "page": 4,
   "no": 12,
@@ -474,11 +474,11 @@ window.QUIZ_DATA = [
   "id": "p04-013",
   "bank": "medstat",
   "type": "single",
-  "stem": "应用克矽平治疗矽肺患者10人，测得治疗前后血红蛋白含量（差值都不等于0），现用符号秩和检验法，正负秩和计算不正确的是",
+  "stem": "应用克矽平治疗矽肺患者10人，测得治疗前后血红蛋白含量(差值都不等于0)，现 用符号秩和检验法，正负秩和计算不正确的是",
   "options": {
    "A": "负秩和10.0，正秩和15.0",
-   "B": "负秩和12.5，正秩和42.5",
-   "C": "负秩和14.5，正秩和40.5",
+   "B": "负秩和1",
+   "C": "负秩和1",
    "D": "负秩和18.5，正秩和36.5"
   },
   "answer": [
@@ -503,7 +503,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A（本题选不正确的）：10个非零差值编秩为1~10，正秩和与负秩和之和必为55；10+15=25≠55，不可能，故A的计算不正确。B错：其秩和组合之和为55，是合法结果，不是错误项。C错：同理秩和之和为55，计算正确。D错：18.5+36.5=55，是含并列秩次的合法结果。判断关键：正负秩和相加必须等于n(n+1)/2。",
+  "explanation": null,
   "version": 2,
   "page": 4,
   "no": 13,
@@ -515,11 +515,11 @@ window.QUIZ_DATA = [
   "id": "p04-014",
   "bank": "medstat",
   "type": "single",
-  "stem": "配对设计的秩和检验，其H0为",
+  "stem": "配对设计的秩和检验，其HO为",
   "options": {
    "A": "两样本对应的总体分布相同",
    "B": "两样本差值的分布相同",
-   "C": "两样本差值的总体中位数等于0",
+   "C": "两样本差作心体的中位数等于0",
    "D": "两样本对应的总体均数相同"
   },
   "answer": [
@@ -548,7 +548,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：配对设计秩和检验对『差值』作检验，H0为差值的总体中位数等于0（对应正、负秩和大致相等）。A错：不是检验两样本对应的总体分布相同。B错：不是检验差值分布相同这种宽泛表述。D错：不是检验两总体均数相同，秩和检验针对分布位置而非均数。",
+  "explanation": null,
   "version": 2,
   "page": 4,
   "no": 14,
@@ -562,7 +562,7 @@ window.QUIZ_DATA = [
   "type": "single",
   "stem": "秩和检验的适用条件中，以下不适用的是",
   "options": {
-   "A": "无序3分类资料",
+   "A": "无序：3分类资料",
    "B": "等级资料",
    "C": "数值分布极度偏态的定量资料",
    "D": "兼有等级和定量性质的资料"
@@ -591,7 +591,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：无序的3分类资料没有顺序信息，不能编秩，不适用秩和检验，应使用卡方检验。B错：等级资料有顺序，可编秩，适用秩和检验。C错：极度偏态的定量资料适用秩和检验。D错：兼有等级和定量性质的资料也适用秩和检验。",
+  "explanation": null,
   "version": 2,
   "page": 4,
   "no": 15,
@@ -606,7 +606,7 @@ window.QUIZ_DATA = [
   "stem": "频数表不能",
   "options": {
    "A": "方便进一步统计分析计算",
-   "B": "精确计算均数的值",
+   "B": "清确古计算术均数的值",
    "C": "用于分类资料",
    "D": "便于发现异常值"
   },
@@ -635,7 +635,7 @@ window.QUIZ_DATA = [
    "needs_review": true,
    "incomplete": false
   },
-  "explanation": "正确项B：频数表把原始值归组，丢失组内具体数值，只能借组中值近似计算均数，不能精确算出。A错：频数表便于进一步统计分析计算，说法正确。C错：频数表可用于分类资料，说法正确。D错：频数表便于发现异常值，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 4,
   "no": 16,
@@ -678,7 +678,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：符号秩和检验以T=min(T+,T−)作统计量，T落在界值范围内时不拒绝H0，P大于相应概率。A错：T越小越拒绝H0，P越小，不能笼统说T越大P越大作为判据。C错：T在界值范围外时P小于相应概率，不是大于。D错：方向说反。",
+  "explanation": null,
   "version": 2,
   "page": 4,
   "no": 17,
@@ -690,12 +690,12 @@ window.QUIZ_DATA = [
   "id": "p05-018",
   "bank": "medstat",
   "type": "single",
-  "stem": "四个样本率作比较，χ²>χ²₀.₀₅,₃，可认为",
+  "stem": "四个样本率作比较，X>x²0.05，3，可认为",
   "options": {
    "A": "各样本率均不同",
    "B": "各样本率不同或不全相同",
    "C": "各总体率均不相同",
-   "D": "各总体率不同或不全相同"
+   "D": "各总体率7同或不全相同"
   },
   "answer": [
    "D"
@@ -720,7 +720,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：χ²>χ²₀.₀₅,₃ 表示在α=0.05水准拒绝『四个总体率相同』的H0，结论只能说各总体率不同或不全相同。A错：结论针对总体而非样本。B错：同样应针对总体率，不是样本率。C错：拒绝H0不能推出每两个率都不同，只能说不全相同。",
+  "explanation": null,
   "version": 2,
   "page": 5,
   "no": 18,
@@ -765,7 +765,7 @@ window.QUIZ_DATA = [
    "fill_basis": "Wilcoxon 符号秩和检验中差值为 0 的对子应舍去，对子数相应减少",
    "fill_confidence": 0.8
   },
-  "explanation": "正确项C：配对资料中差值为0的对子不提供方向信息，应舍弃，对子数相应减少，再对剩余非零差值编秩。A错：不能把差值为0的对子编为秩次1和2。B错：不能都编为1。D错：编平均秩1.5是针对相同非零差值的处理，不适用于差值为0。",
+  "explanation": null,
   "version": 2,
   "page": 5,
   "no": 19,
@@ -777,9 +777,9 @@ window.QUIZ_DATA = [
   "id": "p05-020",
   "bank": "medstat",
   "type": "single",
-  "stem": "当两组（或几组）资料均数相近、度量单位相同时，标准差大的那组资料",
+  "stem": "当两组(或几组)资料均数相近、度量单位相同时，标准差=的那组资料",
   "options": {
-   "A": "均数的代表性最差",
+   "A": "习数的代表性：最差",
    "B": "无法据此判断出均数的代表性",
    "C": "均数的代表性最好",
    "D": "均数也最大"
@@ -805,7 +805,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：均数相近、度量单位相同时，标准差越大说明个体值越分散，均数的代表性越差，故标准差大的那组代表性最差。B错：在均数相近、单位相同的前提下可以判断。C错：标准差大代表性差，不是最好。D错：标准差大小与均数大小无必然联系。",
+  "explanation": null,
   "version": 2,
   "page": 5,
   "no": 20,
@@ -820,7 +820,7 @@ window.QUIZ_DATA = [
   "stem": "要评价某市1名5岁男孩的体重是否偏高或偏矮，应选用的统计方法是什么？",
   "options": {
    "A": "作体重差别的假设检验来评价",
-   "B": "用该市5岁男孩体重的正常值范围来评价",
+   "B": "日该市5岁男孩体重的正常值范围来评价",
    "C": "不能作评价",
    "D": "用体重均数的可信区间来评价"
   },
@@ -847,60 +847,10 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：评价某一个体（1名5岁男孩）的体重在该年龄人群中处于什么位置，应查该市5岁男孩体重的正常值（参考值）范围。A错：只评价一个个体，不需要作假设检验。C错：可以评价。D错：可信区间估计的是总体均数，不用于判断个体值偏高或偏矮。",
+  "explanation": null,
   "version": 2,
   "page": 5,
   "no": 21,
-  "image": "pages/p05.png",
-  "clean_image": "pages/p05_clean.png",
-  "lecture": ""
- },
- {
-  "id": "p05-022",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "假设检验的把握度（1-β）增大",
-  "options": {
-   "A": "标准差增大",
-   "B": "I类错误的概率增大",
-   "C": "II类错误的概率增大",
-   "D": "变异系数增大"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "假设检验基础",
-  "tags": [
-   "假设检验",
-   "把握度",
-   "标准差",
-   "变异系数",
-   "率",
-   "变异",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 5,
-   "no": 22,
-   "lecture": "",
-   "image": "pages/p05.png",
-   "clean_image": "pages/p05_clean.png",
-   "y": 1826,
-   "y_end": 2134
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：把握度即检验效能1−β。在样本量等条件不变时，α与β此消彼长，1−β增大意味着β减小、α增大，即第一类错误概率增大。A错：标准差增大通常会降低而非提高把握度。C错：β应减小。D错：变异系数增大不直接提高把握度。",
-  "version": 2,
-  "page": 5,
-  "no": 22,
   "image": "pages/p05.png",
   "clean_image": "pages/p05_clean.png",
   "lecture": ""
@@ -939,7 +889,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：等级资料各等级间只有顺序、差别不可度量，不能任意转换为有数值大小的定量资料。A错：等级资料按需可以合并为二分类的计数资料。C错：各等级间只有顺序无数值大小，说法正确。D错：等级间差别不可度量，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 5,
   "no": 23,
@@ -982,7 +932,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：两独立样本均数t检验的条件是两样本独立、分别来自正态总体、两总体方差相等（方差齐性）。B错：代表性属于抽样设计问题，不是t检验的数学前提。C错：均衡性、代表性均不是t检验条件。D错：均衡性不是t检验的前提条件。",
+  "explanation": null,
   "version": 2,
   "page": 6,
   "no": 24,
@@ -1025,7 +975,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：α（检验水准）由研究者在检验前人为指定，如0.05。A错：两者意义不同，α是允许犯第一类错误的最大概率，P是实际观测到的证据强度。B错：P值由样本数据计算得到，不是研究者指定的。C错：两者意义和数值都不同。",
+  "explanation": null,
   "version": 2,
   "page": 6,
   "no": 25,
@@ -1036,16 +986,14 @@ window.QUIZ_DATA = [
  {
   "id": "p06-026",
   "bank": "medstat",
-  "type": "single",
-  "stem": "假设检验中的第二类错误是指（　）所犯的错误",
+  "type": "judge",
+  "stem": "假设检验中的第二类错误是指（）所犯的",
   "options": {
-   "A": "拒绝了实际上不成立的H0",
-   "B": "拒绝了实际上成立的H0",
-   "C": "不拒绝实际上成立的H0",
-   "D": "不拒绝实际上不成立的H0"
+   "T": "正确",
+   "F": "错误"
   },
   "answer": [
-   "D"
+   "F"
   ],
   "topic": "假设检验基础",
   "tags": [
@@ -1066,7 +1014,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项D：第二类错误是H0实际上不成立却未拒绝H0（假阴性），即「不拒绝实际上不成立的H0」。A错：拒绝不成立的H0是正确决策，不是错误。B错：拒绝实际上成立的H0是第一类错误（假阳性），不是第二类。C错：不拒绝实际上成立的H0也是正确决策。一句话记：第一类＝拒真，第二类＝存伪。",
+  "explanation": null,
   "version": 2,
   "page": 6,
   "no": 26,
@@ -1078,7 +1026,7 @@ window.QUIZ_DATA = [
   "id": "p06-027",
   "bank": "medstat",
   "type": "single",
-  "stem": "为了解某市新生儿出生体重的情况，随机抽取该市区100名新生儿，其平均出生体重为3100g，标准差为500g，那么用算式3100±1.96×50（g）计算得到的区间，可以解释为",
+  "stem": "为了解某市新生儿出生体重的情况，随机抽取该市区100名新生儿，其平均出生体 重为3100g,标准差为500g,那么用算式3100+1.96x50（g）计算得到的区间，可以解释 为",
   "options": {
    "A": "该市95%的新生儿出生体重在此范围内",
    "B": "该市新生儿出生体重在此范围内的可能性为95%",
@@ -1106,7 +1054,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：500/√100=50为标准误，3100±1.96×50是总体均数的95%可信区间，含义是该区间包含该市新生儿平均出生体重的可信度为95%。A错：可信区间不描述个体值的分布范围。B错：不是个体体重落入该范围的概率。C错：95%是区间估计的可信度，不能表述为范围包含均数的概率。",
+  "explanation": null,
   "version": 2,
   "page": 6,
   "no": 27,
@@ -1118,12 +1066,12 @@ window.QUIZ_DATA = [
   "id": "p06-028",
   "bank": "medstat",
   "type": "single",
-  "stem": "在样本均数与总体均数差别比较的假设检验中，P<α，结果拒绝H0，接受H1，原因是",
+  "stem": "在样木均数与总体均数差别比较的假设检验中，p<a,结果拒绝HO，接受Hl，原因是",
   "options": {
-   "A": "H0成立的可能性小于α且H1成立的可能性大于1−α",
-   "B": "H1假设成立的可能性大于1−α",
-   "C": "H0成立的可能性小于α",
-   "D": "从H0成立的总体中抽样得到现有样本或差别更大的样本的可能性小于α"
+   "A": "HO 成立的可能性小于a且",
+   "B": "H1假设成立的可能性大于1-a",
+   "C": "HO假设成立的可能性小于a",
+   "D": "1成立的可能性大于1-a"
   },
   "answer": [
    "D"
@@ -1149,7 +1097,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：P值是「假定H0成立，抽到当前这样或更极端样本的概率」。P<α说明在H0成立的前提下，当前结果是个小概率事件，小概率事件在一次抽样中竟发生了，故有理由怀疑H0、拒绝H0接受H1。A错、C错：频率学派的H0是一个确定的假设，不赋予「成立的可能性」这种概率；P衡量的不是H0为真的概率，而是「在H0为真时观察到当前数据的概率」，两者方向相反，不能混淆。B错：1−α是置信度，不是H1成立的概率；假设检验同样不给H1赋予概率，且本句把P的定义完全说反了。",
+  "explanation": null,
   "version": 2,
   "page": 6,
   "no": 28,
@@ -1161,11 +1109,11 @@ window.QUIZ_DATA = [
   "id": "p06-029",
   "bank": "medstat",
   "type": "single",
-  "stem": "两组定量资料，作两样本均数比较的t检验，若每个数据同减一个常数后，则",
+  "stem": "两组定量资料，作两样本均数比较的t检验，若每个数据同减一个常数后．则",
   "options": {
    "A": "假设检验结论不同",
-   "B": "t值变小",
-   "C": "t值变大",
+   "B": "t 值变小",
+   "C": "t 值变大",
    "D": "假设检验结论不变"
   },
   "answer": [
@@ -1193,7 +1141,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：每个数据同减一个常数，两组均数都减同一常数，均数差不变，标准差与标准误也不变，所以t值和检验结论都不变。A错：检验结论不变。B错、C错：t值既不变小也不变大。",
+  "explanation": null,
   "version": 2,
   "page": 6,
   "no": 29,
@@ -1205,11 +1153,11 @@ window.QUIZ_DATA = [
   "id": "p07-030",
   "bank": "medstat",
   "type": "single",
-  "stem": "关于假设检验，下面哪一项说法是正确的",
+  "stem": "关于假设检验，下面哪一项说法是正确FJ",
   "options": {
    "A": "单侧检验优于双侧检验",
-   "B": "若p>α，则接受H0犯错误的可能性很小",
-   "C": "检验水准α只能取0.05",
+   "B": "若 p>",
+   "C": "检验水准a只能取0.05",
    "D": "采用配对t检验还是两样本t检验是由实验设计方案决定的"
   },
   "answer": [
@@ -1237,7 +1185,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：采用配对t检验还是两独立样本t检验，由实验设计（是否配对）决定，不是看结果或资料表面特征。A错：单侧检验不优于双侧，需依研究目的与专业知识事先确定。B错：P>α时不拒绝H0，但「接受H0犯错误的可能性很小」表述不严谨——不拒绝不等于接受，且第二类错误β可能并不小。C错：α不只能取0.05，也可取0.01等，由研究者按研究目的指定。",
+  "explanation": null,
   "version": 2,
   "page": 7,
   "no": 30,
@@ -1282,7 +1230,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：样本量增大时，分位数估计更稳定，个体值的参考值范围趋于稳定。A错：标准误随样本量增大而减小，不是变大。B错：样本标准差不一定变小，只是趋于稳定。D错：可信区间的准确度由可信度决定，不随样本量单纯提高。",
+  "explanation": null,
   "version": 2,
   "page": 7,
   "no": 31,
@@ -1324,7 +1272,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：可信度由95%提高到99%，区间变宽，包含总体参数的把握（准确度）提高，但区间更宽、定位更粗，精确度下降。A错：精确度下降而非提高。C错：准确度提高而非下降。D错：准确度提高。",
+  "explanation": null,
   "version": 2,
   "page": 7,
   "no": 32,
@@ -1333,56 +1281,10 @@ window.QUIZ_DATA = [
   "lecture": ""
  },
  {
-  "id": "p07-033",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "统计推断的内容",
-  "options": {
-   "A": "是用样本指标估计相应总体指标",
-   "B": "是检验统计上的“假设”",
-   "C": "A、B均不是",
-   "D": "A、B均是"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "假设检验基础",
-  "tags": [
-   "总体",
-   "样本",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 7,
-   "no": 33,
-   "lecture": "",
-   "image": "pages/p07.png",
-   "clean_image": "pages/p07_clean.png",
-   "y": 1643,
-   "y_end": 1947
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：统计推断包括参数估计（用样本指标估计总体指标）和假设检验（对统计假设作检验）两方面，A、B均属其内容。A错（单选排除）：只说了参数估计，不全面。B错：只说了假设检验，不全面。C错：A、B都是统计推断内容。",
-  "version": 2,
-  "page": 7,
-  "no": 33,
-  "image": "pages/p07.png",
-  "clean_image": "pages/p07_clean.png",
-  "lecture": ""
- },
- {
   "id": "p07-034",
   "bank": "medstat",
   "type": "single",
-  "stem": "正态分布曲线下，横轴上，从均数μ到μ+1.96σ所对应的面积占整个正态分布曲线下面积的",
+  "stem": "正态分布曲线下，横轴上，从均数u到u+1.96所对应的面积占整个正态分布曲线 下面积的",
   "options": {
    "A": "0.9",
    "B": "0.98",
@@ -1410,7 +1312,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：标准正态分布中μ~μ+1.96σ之间的面积为95%/2=0.475≈0.48。A错：0.9不对应任何该区间面积。B错：0.98也不是该半侧面积。C错：0.45偏小。",
+  "explanation": null,
   "version": 2,
   "page": 7,
   "no": 34,
@@ -1455,7 +1357,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：两总体均数的可信区间都取95%可信度，故可信度相同。B错：标准差小者区间更窄、精确度更高，但『准确度高』的说法不准确，准确度由可信度决定。C错：可信度不因标准差大小而改变。D错：标准差只影响区间宽度（精确度），不改变可信度。",
+  "explanation": null,
   "version": 2,
   "page": 7,
   "no": 35,
@@ -1500,7 +1402,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：中心极限定理指出，不论总体为何分布，只要样本含量足够大，样本均数的抽样分布近似正态分布。A错：样本均数分布不服从F分布。C错：是近似正态，需标准化后才为标准正态。D错：不服从t分布。",
+  "explanation": null,
   "version": 2,
   "page": 8,
   "no": 36,
@@ -1540,7 +1442,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：总体均数72与抽样得到的样本均数78之间的差异，来源于随机抽样造成的抽样误差。A错：个体差异指个体间的固有变异，不是均数之间的差异。B错：系统误差有固定方向，本题未体现。D错：随机测量误差来自测量过程，不是抽样所致。",
+  "explanation": null,
   "version": 2,
   "page": 8,
   "no": 37,
@@ -1552,11 +1454,11 @@ window.QUIZ_DATA = [
   "id": "p08-038",
   "bank": "medstat",
   "type": "single",
-  "stem": "如要计算正常成人血铅量的95%参考值范围，可用下列哪项公式计算",
+  "stem": "如要计算正常成人血铅量的95%参考值范围可用__公式计算",
   "options": {
-   "A": "均数±1.96s",
+   "A": "均数+",
    "B": ">P5",
-   "C": "均数±1.64s",
+   "C": "均数+1．64s",
    "D": "<P95"
   },
   "answer": [
@@ -1580,7 +1482,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：血铅等有害物含量通常呈偏态分布，医学上关注过高值，95%参考值范围取单侧上限，即<P95。A错：公式不完整，不能确定界值。B错：>P5是单侧下限，适用于关注过低值。C错：均数±1.64s只适用于正态近似资料。",
+  "explanation": null,
   "version": 2,
   "page": 8,
   "no": 38,
@@ -1592,7 +1494,7 @@ window.QUIZ_DATA = [
   "id": "p08-039",
   "bank": "medstat",
   "type": "single",
-  "stem": "为了了解某地20~29岁健康女性血红蛋白的正常值范围，现随机调查了该地2000名20~29岁的健康女性，并对其血红蛋白进行测量，请问本次调查的总体是",
+  "stem": "为了了解某地20-29岁健康女性血红蛋白的正常值范围，现随机调查了该地2000 名20-29岁的健康女性，并对其血红蛋白进行测量，请问本次调查的总体是",
   "options": {
    "A": "抽取的这2000名20-29岁的健康女性",
    "B": "该地所有20-29岁的健康女性",
@@ -1621,7 +1523,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：总体是研究对象全部个体某项指标的全体取值，即该地所有20~29岁健康女性的血红蛋白测量值。A错：抽取的2000人是样本。B错：总体指向指标的全体取值，而不是人本身。D错：抽取的2000人的测量值是样本数据。",
+  "explanation": null,
   "version": 2,
   "page": 8,
   "no": 39,
@@ -1633,12 +1535,12 @@ window.QUIZ_DATA = [
   "id": "p08-040",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列关于正态分布的说法，不正确的是",
+  "stem": "下列关于正态分布的说法，不正确勺是",
   "options": {
    "A": "正态分布以Y轴为对称轴，左右对称",
    "B": "正态分布曲线是一簇曲线",
    "C": "正态分布曲线下面积有一定规律",
-   "D": "正态分布由两个参数决定，即总体均数μ和总体标准差σ"
+   "D": "正态分布由两个参数决定，即总体均数口和总体标准差0"
   },
   "answer": [
    "A"
@@ -1665,7 +1567,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：正态分布关于x=μ对称，只有μ=0时才关于Y轴对称，故『以Y轴为对称轴』不是一般性质。B错：正态分布是一簇曲线，说法正确。C错：曲线下面积有一定规律，说法正确。D错：正态分布由μ和σ两个参数决定，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 8,
   "no": 40,
@@ -1705,7 +1607,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：均数可正可负也可为0（如收支差、变化量），标准差是离均差平方和开方，恒为非负。A错：标准差不会为负数。C错：均数可以为负数。D错：标准差不会是负数。",
+  "explanation": null,
   "version": 2,
   "page": 9,
   "no": 41,
@@ -1717,7 +1619,7 @@ window.QUIZ_DATA = [
   "id": "p09-042",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列关于医学参考值范围描述中，不正确的是",
+  "stem": "下列关于医学参考值范围描述中：下正确的是 的波动范围",
   "options": {
    "A": "习惯确定只包含95%或99%的正常人的界值",
    "B": "根据专业知识确定取单侧界限或双侧界限",
@@ -1746,7 +1648,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：参考值范围针对的是『正常人』，即排除了影响该指标的有关疾病和其他因素的人群，并非毫无任何疾病的人。A错：习惯上确定包含95%或99%正常人的界值，说法正确。B错：根据专业知识确定单侧或双侧界限，说法正确。D错：排除有关疾病影响的正常人的数据，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 9,
   "no": 42,
@@ -1761,8 +1663,8 @@ window.QUIZ_DATA = [
   "stem": "下列关于描述定量资料特征的统计量的说法，正确的是",
   "options": {
    "A": "算术均数适用于对称资料平均水平的描述",
-   "B": "标准差越大，说明均数的代表性越差",
-   "C": "当资料中含有不确定值时，一定可以用中位数描述其平均水平",
+   "B": ".示准差越大，说明资料F的代衣性越差",
+   "C": "当资料中含有不确定值时，一定丁以用中位数描述其平均水平",
    "D": "比较儿童和成年人身高的变异程度，不宜直接比较标准差"
   },
   "answer": [
@@ -1791,7 +1693,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：儿童与成年人身高单位虽同为cm，但均数相差很大，直接比较标准差会因水平不同产生误导，应比较变异系数CV=s/均数。A错：算术均数主要适用于单峰对称（尤其正态）资料，笼统说『对称资料』不够准确。B错：标准差反映离散程度，只有在均数相近、单位相同时才可据此谈代表性。C错：含不确定值时也不能断定『一定』用中位数。",
+  "explanation": null,
   "version": 2,
   "page": 9,
   "no": 43,
@@ -1829,7 +1731,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：5人潜伏期排序为5、6、8、10、>13，末端是开口值不能算均数，取中间位置第3个数，中位数为8天。A错：5天只是其中一个观测值。B错：8.4天是把>13当作13算出的均数，开口值不能这样处理。C错：6-13天不是集中趋势指标。",
+  "explanation": null,
   "version": 2,
   "page": 9,
   "no": 44,
@@ -1841,7 +1743,7 @@ window.QUIZ_DATA = [
   "id": "p09-045",
   "bank": "medstat",
   "type": "single",
-  "stem": "用均数与标准差可全面描述其资料分布特点的是",
+  "stem": "用均数与标准差可全面描述其资料分布等点的是",
   "options": {
    "A": "任意分布",
    "B": "正态分布或近似正态分布",
@@ -1871,7 +1773,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：只有正态分布或近似正态分布资料，均数与标准差才能全面刻画其分布特征（位置和离散度）。A错：任意分布不能用均数和标准差全面描述。C错：偏态资料需用中位数和四分位数间距。D错：对称分布范围过宽，仍不一定是正态。",
+  "explanation": null,
   "version": 2,
   "page": 9,
   "no": 45,
@@ -1914,7 +1816,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：全距（极差）只由最大值与最小值决定，任一端出现极端值都会直接改变它，受极端值影响最大。A错：标准差也受影响，但不如全距敏感。C错：四分位数间距最稳健。D错：变异系数是相对离散指标，受极端值影响不如全距直接。",
+  "explanation": null,
   "version": 2,
   "page": 9,
   "no": 46,
@@ -1926,7 +1828,7 @@ window.QUIZ_DATA = [
   "id": "p09-047",
   "bank": "medstat",
   "type": "single",
-  "stem": "若以舒张压大于等于12kPa为高血压，调查某地1000人，记录每人是否患有高血压。最后清点结果，其中有10名高血压患者，有990名正常人",
+  "stem": "若以舒张压大于等于12kpa为高血压，调查某地1000人，记录每人是否患有高血 压。最后清点结果，其中有10名高血压患者，有990名正常人",
   "options": {
    "A": "还看不出是定量还是定性资料",
    "B": "这是定性资料",
@@ -1955,7 +1857,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：记录的是每人『是否患高血压』这一属性（是/否两类），属二分类的定性资料。A错：已经明确记录为是否患病，可判断为定性资料。C错：分析时不再保留连续数值，不是定量资料。D错：不是连续型数据。",
+  "explanation": null,
   "version": 2,
   "page": 9,
   "no": 47,
@@ -1967,7 +1869,7 @@ window.QUIZ_DATA = [
   "id": "p10-048",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列哪一种说法不正确",
+  "stem": "下列哪-种说法不正确 可能性为65%，而这一数值是经过大量的疗效观察得到的",
   "options": {
    "A": "对于某项指标的结果进行记录后，可以根据需要任意转换资料的类型",
    "B": "由于生物个体变异普遍存在，因而观察单位间的“同质”也是相对的",
@@ -1999,7 +1901,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：资料类型由研究设计和分析目的决定，不能记录后任意转换；定量可降为等级或计数，但计数资料无法还原出定量信息。B错：生物个体变异普遍存在，同质是相对的，说法正确。C错：等级间只有顺序无数值大小、差别不可度量，说法正确。D错：用大量疗效观察得到的治愈率推断个体治愈可能性，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 48,
@@ -2040,7 +1942,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：由样本推断总体，要求样本对总体有代表性，即按随机原则抽取、能反映总体特征。A错：『有意义』不能保证推断有效。C错：『典型』是主观选择，不能替代随机抽样。D错：『任意』抽取不保证代表性。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 49,
@@ -2052,7 +1954,7 @@ window.QUIZ_DATA = [
   "id": "p10-005",
   "bank": "medstat",
   "type": "judge",
-  "stem": "某一资料做假设检验，因单侧检验更易得到有差别的结论，所以应选用单侧检验",
+  "stem": "其一资料做假设检验，因单侧检验更易得到有差别的结论，所以应选用单侧检验",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -2083,7 +1985,7 @@ window.QUIZ_DATA = [
    "fill_basis": "单侧或双侧检验应由研究目的决定，不能因更容易得出阳性结论而选单侧",
    "fill_confidence": 0.85
   },
-  "explanation": "正确答案F（错误）：单侧或双侧检验应在研究设计阶段依据专业知识确定，不能因为单侧更容易得出『有差别』的结论就事后选用，否则会人为抬高第一类错误风险。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 5,
@@ -2095,7 +1997,7 @@ window.QUIZ_DATA = [
   "id": "p10-051",
   "bank": "medstat",
   "type": "judge",
-  "stem": "描述一群变量值的集中位置，可选用极差、几何均数、中位数、算术均数等平均数",
+  "stem": "描述一群变量值的集中\"置，可选用生距、几何均数、中位数、算术均数等平均数",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -2123,7 +2025,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案F（错误）：平均数（集中趋势指标）包括算术均数、几何均数、中位数等；极差是描述离散程度的指标，不属于平均数。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 51,
@@ -2135,7 +2037,7 @@ window.QUIZ_DATA = [
   "id": "p10-052",
   "bank": "medstat",
   "type": "judge",
-  "stem": "当自由度ν趋于∞时，t分布就成为标准正态分布",
+  "stem": "当自由度v趋于∞o时，t分布就成为标准正态分布",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -2164,7 +2066,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案T（正确）：t分布随自由度ν增大逐渐逼近标准正态分布，当ν→∞时两者完全一致，因此大样本时t界值近似u界值。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 52,
@@ -2203,7 +2105,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案T（正确）：抽样误差源自个体变异和随机抽样。即使抽样完全随机，不同样本算得的统计量也会因个体间差异而不同；没有个体变异就不会有抽样误差。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 53,
@@ -2239,7 +2141,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案T（正确）：统计学正是研究数据的收集、整理、分析与推断的科学，题干表述完整准确。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 54,
@@ -2277,7 +2179,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案F（错误）：参考值范围只涵盖约95%（或99%）的正常人，本来就有约5%的正常人落在范围之外。超出参考值范围只是提示，需结合临床进一步判断，不等于一定患病。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 55,
@@ -2289,7 +2191,7 @@ window.QUIZ_DATA = [
   "id": "p10-056",
   "bank": "medstat",
   "type": "judge",
-  "stem": "只要单位相同，用s和用CV来比较两组变量值的离散程度，结论是完全一样的",
+  "stem": "只要单位相同，用s和用CV来比较两组变量值的离散度，结论是·完全一样的",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -2313,7 +2215,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案F（错误）：s是绝对离散指标，CV=s/均数是相对离散指标。单位相同但两组均数相差较大时，s与CV的结论可能不一致；只有均数相近时才趋于一致。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 56,
@@ -2353,7 +2255,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案F（错误）：95%可信区间的含义是反复抽样构造的这类区间中约95%能覆盖同一个固定的总体均数。总体均数只有一个且不是随机的，不能说『100个总体均数中有95个落入该区间』。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 57,
@@ -2392,7 +2294,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案T（正确）：统计推断正是用样本中获得的已知信息（统计量）去推断未知的总体特征（参数），包括参数估计和假设检验两大内容。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 58,
@@ -2404,7 +2306,7 @@ window.QUIZ_DATA = [
   "id": "p10-059",
   "bank": "medstat",
   "type": "judge",
-  "stem": "总体与样本的划分是相对的，一个研究中的样本可能是另一个研究中的总体",
+  "stem": "总体与样本的划分是相对的，一个研究中的样本可能是另-个研究中的总体",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -2431,7 +2333,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案T（正确）：总体与样本相对于研究范围而言。一个研究中的样本，在另一项以它为研究对象的调查中就可以构成总体，划分随研究目的而变。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 59,
@@ -2476,7 +2378,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：配对设计秩和检验对差值作检验，H0是差值总体的中位数为0，等价于正、负秩和大致平衡。B错：不是检验两总体均数相同。C错：不是检验两总体分布相同。D错：不是检验差值的分布相同，而是差值分布的中位数（位置）为0。",
+  "explanation": null,
   "version": 2,
   "page": 10,
   "no": 60,
@@ -2488,7 +2390,7 @@ window.QUIZ_DATA = [
   "id": "p11-062",
   "bank": "medstat",
   "type": "single",
-  "stem": "两小样本比较的假设检验，首先应考虑",
+  "stem": "两小样本比较的假设检验，首先立考虑",
   "options": {
    "A": "t检验",
    "B": "t检验或秩和检验均可",
@@ -2519,7 +2421,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：两小样本检验首先要判断资料是否满足t检验的正态性与方差齐性条件，满足用t检验，否则用秩和检验。A错、D错：不能直接指定t检验或秩和检验。B错：两者适用条件不同，不能任意都用。",
+  "explanation": null,
   "version": 2,
   "page": 11,
   "no": 62,
@@ -2531,12 +2433,12 @@ window.QUIZ_DATA = [
   "id": "p11-065",
   "bank": "medstat",
   "type": "single",
-  "stem": "在进行成组设计两样本秩和检验时，以下检验假设正确的是",
+  "stem": "在进行成组设计两样本秩和检验」，以下检验假设正确的是",
   "options": {
-   "A": "H0：两样本对应的总体方差相同",
-   "B": "H0：两样本对应的总体分布相同",
-   "C": "H0：两样本的中位数相同",
-   "D": "H0：两样本均数相同"
+   "A": "H",
+   "B": "H0:两样本对应的总亿分布相同",
+   "C": "H0:两样本的中位数相同",
+   "D": "H0:两样本均数相同"
   },
   "answer": [
    "B"
@@ -2562,7 +2464,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项B：成组设计两样本秩和检验的H0是两样本对应的总体分布相同。A错：选项残缺，不是正确的H0表述。C错：不是简单地检验两样本中位数相同。D错：不是检验两样本均数相同，秩和检验针对分布位置。",
+  "explanation": null,
   "version": 2,
   "page": 11,
   "no": 65,
@@ -2603,7 +2505,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：配对设计检验的是每对数据的差值，因此把X1与X2的差值取绝对值后从小到大编秩，再按差值正负分别求秩和。B错、C错：不能把两组数据混在一起编秩，那是成组设计的做法。D错：分别编秩无法利用配对关系。",
+  "explanation": null,
   "version": 2,
   "page": 12,
   "no": 67,
@@ -2615,11 +2517,11 @@ window.QUIZ_DATA = [
   "id": "p12-068",
   "bank": "medstat",
   "type": "single",
-  "stem": "配对比较的秩和检验的基本思想是，如果H0成立，则",
+  "stem": "配对比较的秩和检验的基本思想·是，如果H0成立，则",
   "options": {
    "A": "各组实际秩和应当等于其理论秩和",
-   "B": "各组理论秩和等于N(N+1)/4，其中N为总例数",
-   "C": "各组理论秩和等于N(N+1)/2，其中N为总例数",
+   "B": "各组理论秩和等于N(N+1)/",
+   "C": "各组理论秩和等于N(N+1)/",
    "D": "各组实际秩和应当与其理论秩和相差不大"
   },
   "answer": [
@@ -2644,7 +2546,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：两样本秩和检验先把全部N个数据混合编秩，秩次总和为N(N+1)/2；H0成立时各组实际秩和应接近其理论秩和。A错：实际秩和等于理论秩和是理想情形，一般会有波动。C错：同A重复。D错：表述上应为实际秩和与理论秩和相差不大时才不拒绝H0，但本题以理论总和公式为标准答案（公式因OCR截断显示不全）。",
+  "explanation": null,
   "version": 2,
   "page": 12,
   "no": 68,
@@ -2684,7 +2586,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：编秩时相同数值本应取平均秩次，关键是跨组的相同值必须取平均秩次，以免人为造成两组秩和系统性偏差。B错：同组内相同数据是否取平均秩次对组间比较影响较小，不是必须。C错：仅限同组不够。D错：不是相加后取平均秩次。",
+  "explanation": null,
   "version": 2,
   "page": 12,
   "no": 69,
@@ -2726,7 +2628,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：潜伏期的百分位数是数值变量的位置指标，不是两个指标之比，不属于相对数。B错：性别比是两个指标之比，属相对比。C错：发病率是率，属相对数。D错：出生率是率，属相对数。",
+  "explanation": null,
   "version": 2,
   "page": 12,
   "no": 70,
@@ -2738,12 +2640,12 @@ window.QUIZ_DATA = [
   "id": "p13-073",
   "bank": "medstat",
   "type": "single",
-  "stem": "下面关于假设检验的说法，正确的是",
+  "stem": "下面关于假设检验的说法，i确的是",
   "options": {
-   "A": "若P值大于检验水准时，我们可以接受H0",
-   "B": "两个率比较的卡方检验中，P值越小，说明两个总体率相差越大",
+   "A": "若p值大于检验水准时，我们可以接受HO",
+   "B": "两个率比较的卡方检验中，p值越小，说明两个总体率相差越",
    "C": "以上说法都不对",
-   "D": "若发现双侧检验不能拒绝H0，可进行单侧检验提高检验效能"
+   "D": "若发现双侧检验不能拒绝H"
   },
   "answer": [
    "C"
@@ -2770,7 +2672,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：A错在P>α只能『不拒绝H0』，不能说『接受H0』；B错在P值反映拒绝H0的证据强度，受样本量影响，不能直接等同于两总体率相差的幅度。两句都不对，故选C。D错：双侧检验不能拒绝H0的表述本身不构成正确说法。",
+  "explanation": null,
   "version": 2,
   "page": 13,
   "no": 73,
@@ -2813,7 +2715,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项B：k个样本率比较的χ²检验，自由度等于组数减1，即k−1。A错：不是k。C错：不是2k。D错：不是k+1。约束条件是各组频数合计固定，故失去1个自由度。",
+  "explanation": null,
   "version": 2,
   "page": 13,
   "no": 74,
@@ -2857,7 +2759,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：2×2四格表的自由度恒为(2−1)(2−1)=1，与总样本量无关。B错：不等于总样本含量减1。C错：自由度与样本量无关，样本量影响的是能否用卡方近似及校正方式。D错：自由度确定为1。",
+  "explanation": null,
   "version": 2,
   "page": 13,
   "no": 75,
@@ -2900,7 +2802,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：本例n=30<40，按四格表规则应选用确切概率法（Fisher法）。B错：校正卡方用于1≤T<5且n≥40的情形，本例n不足40。C错：普通卡方要求n≥40且所有T≥5。D错：本题是成组设计而非配对设计，不用配对卡方。",
+  "explanation": null,
   "version": 2,
   "page": 13,
   "no": 77,
@@ -2914,9 +2816,9 @@ window.QUIZ_DATA = [
   "type": "single",
   "stem": "率的标准化法的主要目的是",
   "options": {
-   "A": "把率变成实际水平",
+   "A": "把率变成实际,水平",
    "B": "使率能在任意两组资料中对比",
-   "C": "使较大的率变小，较小的率变大",
+   "C": "使较六的率变小，较小的率变大",
    "D": "消除内部构成差异，使率具有更好的可比性"
   },
   "answer": [
@@ -2942,7 +2844,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：标准化法通过统一人口年龄等内部构成，消除构成差异对总率的影响，使两组率在同一标准下可比。A错：标准化率不是实际水平。B错：不能使率在任意两组间无条件对比，只是消除特定构成差异。C错：不是为了把大率变小、小率变大。",
+  "explanation": null,
   "version": 2,
   "page": 14,
   "no": 78,
@@ -2957,7 +2859,7 @@ window.QUIZ_DATA = [
   "stem": "某日门诊各科疾病分类统计资料，可作为",
   "options": {
    "A": "计算发病率的基础",
-   "B": "计算构成比的基础",
+   "B": "r算构成比的基础",
    "C": "计算病死率的基础",
    "D": "计算死亡率的基础"
   },
@@ -2985,7 +2887,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：门诊疾病分类统计是各病种就诊人数占全部就诊人数的构成情况，可计算构成比。A错：发病率需要人口分母。C错：病死率需要某病死亡数与患病数。D错：死亡率需要人口分母和死亡数。",
+  "explanation": null,
   "version": 2,
   "page": 14,
   "no": 80,
@@ -3000,9 +2902,9 @@ window.QUIZ_DATA = [
   "stem": "欲反映细菌性痢疾占某地所有急性传染病的比重，应该计算",
   "options": {
    "A": "患病率",
-   "B": "构成比",
+   "B": "D构成比",
    "C": "死亡率",
-   "D": "构成比、病死率"
+   "D": "构成比 病死率"
   },
   "answer": [
    "B"
@@ -3028,7 +2930,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：某病占全部急性传染病的比重是部分与总体之比，属构成比。A错：患病率是某时点患病人数占总人口比例。C错：死亡率是死亡人数占总人口比例。D错：病死率是某病死亡数占该病患病数比例。",
+  "explanation": null,
   "version": 2,
   "page": 14,
   "no": 81,
@@ -3040,7 +2942,7 @@ window.QUIZ_DATA = [
   "id": "p14-082",
   "bank": "medstat",
   "type": "single",
-  "stem": "说明某现象发生强度的指标为",
+  "stem": "说明某现象发生强度勺指标为",
   "options": {
    "A": "相对比",
    "B": "平均数",
@@ -3070,7 +2972,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项D：率反映某现象在一定人群中发生的频率或强度，是发生强度的指标。A错：相对比说明两者倍数关系。B错：平均数说明水平。C错：构成比说明内部比重。",
+  "explanation": null,
   "version": 2,
   "page": 14,
   "no": 82,
@@ -3082,7 +2984,7 @@ window.QUIZ_DATA = [
   "id": "p14-083",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列指标中，可用来反映男性吸烟率是女性者的倍数",
+  "stem": "下列指标中，-— 可用来反映男性吸烟率是.女性者的倍数",
   "options": {
    "A": "相对比",
    "B": "频率",
@@ -3112,7 +3014,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项A：男性吸烟率除以女性吸烟率是两个同类指标之比，属相对比，用于表达『是对方的多少倍』。B错：频率即率，不表达倍数。C错：率本身不给出倍数关系。D错：构成比是部分占总体的比重。",
+  "explanation": null,
   "version": 2,
   "page": 14,
   "no": 83,
@@ -3124,7 +3026,7 @@ window.QUIZ_DATA = [
   "id": "p15-084",
   "bank": "medstat",
   "type": "single",
-  "stem": "当H0：μ1=μ2，H1：μ1≠μ2，α=0.05时，求得检验统计量|t|<t0.1,ν（注：此处0.1为双侧概率），故P>0.1，在α=0.05水准上不拒绝H0，此时可能犯",
+  "stem": "当H0:μ1=μ2，H1:ul≠μ2，a=0.05时，求得检验统计量|t|〈t0.1,v（注: 此处0.1为双侧概率)，故P>0.1，在a=0.05水准上不拒绝H0,此时可能犯",
   "options": {
    "A": "第二类错误，且已知",
    "B": "第一类错误，但未知",
@@ -3156,7 +3058,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项C：P>0.1，不拒绝H0，此结论有可能漏掉真实存在的差异，即犯第二类错误；但β取决于真实效应大小和样本量，本题未给出，所以错误概率未知。A错：不是第一类错误，且β未知。B错：不是第一类错误。D错：不拒绝H0时可能犯的是第二类错误，不是第一类。",
+  "explanation": null,
   "version": 2,
   "page": 15,
   "no": 84,
@@ -3168,7 +3070,7 @@ window.QUIZ_DATA = [
   "id": "p15-086",
   "bank": "medstat",
   "type": "single",
-  "stem": "两个样本均数比较，经t检验，差异有统计学意义，P越小，说明",
+  "stem": "两个样本均值比较，经t检验，差异有显著性，P越小，说明",
   "options": {
    "A": "两总体差别越大",
    "B": "两样本均数差别越大",
@@ -3200,7 +3102,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：P值越小，拒绝H0的证据越强，结论是越有理由认为两总体均数不同。A错：P值不回答总体差别有多大，那是效应量的问题。B错：样本均数差别是已观测到的事实。D错：检验推断的是总体，样本均数不同无需检验即可看出。",
+  "explanation": null,
   "version": 2,
   "page": 15,
   "no": 86,
@@ -3212,7 +3114,7 @@ window.QUIZ_DATA = [
   "id": "p15-088",
   "bank": "medstat",
   "type": "judge",
-  "stem": "假设检验中的第二类错误是指所犯的错误",
+  "stem": "假设检验中的第二类错误是指（，所犯的",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -3239,7 +3141,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案F（错误）：第二类错误指H0实际上不成立却未能拒绝H0（假阴性）。题干把『拒绝成立的H0』（第一类错误）说成第二类错误，故错误。",
+  "explanation": null,
   "version": 2,
   "page": 15,
   "no": 88,
@@ -3251,12 +3153,12 @@ window.QUIZ_DATA = [
   "id": "p15-089",
   "bank": "medstat",
   "type": "single",
-  "stem": "在样本均数与总体均数差别比较的假设检验中，P<α，结果拒绝H0，接受H1，原因是",
+  "stem": "在样本均数与总体均数差别比较的假设检验中，p<α，结果拒绝H0，接受Hl，原 因是",
   "options": {
-   "A": "H1假设成立的可能性大于1−α",
+   "A": "H1假设成立的可能性大于1-α",
    "B": "从HO成立的总体中抽样得到现有样本或差别更大的样本的可能性小于α",
    "C": "HO假设成立的可能性小于α",
-   "D": "H0成立的可能性小于α且H1成立的可能性大于1−α"
+   "D": "H0成立的可能性小于a且H1成立的可能性大于1-α"
   },
   "answer": [
    "B"
@@ -3284,7 +3186,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：P<α的严格解释是若H0成立，从中抽到当前样本或差别更大样本的概率小于α，故拒绝H0。A错：不能说H1成立的可能性大于1−α，假设本身不随机。C错：不能说H0成立的可能性小于α。D错：同样是对假设错误地赋予概率。",
+  "explanation": null,
   "version": 2,
   "page": 15,
   "no": 89,
@@ -3296,11 +3198,11 @@ window.QUIZ_DATA = [
   "id": "p16-090",
   "bank": "medstat",
   "type": "single",
-  "stem": "关于假设检验，下面哪一项说法是正确的",
+  "stem": "关于假设检验，下面哪一项说法是=正确的",
   "options": {
-   "A": "若P>α，则接受H0犯错误的可能性很小",
+   "A": "若p>α，则接受HO犯错误的可能性很小",
    "B": "单侧检验优于双侧检验",
-   "C": "检验水准α只能取0.05",
+   "C": "检验水准a只能取0.05",
    "D": "采用配对t检验还是两样本t检验是由实验设计方案决定的"
   },
   "answer": [
@@ -3328,7 +3230,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：配对还是成组t检验由实验设计决定，与结果无关。A错：P>α应表述为『不拒绝H0』而非『接受H0犯错误概率很小』。B错：单侧检验未必优于双侧。C错：α不只能取0.05。",
+  "explanation": null,
   "version": 2,
   "page": 16,
   "no": 90,
@@ -3340,12 +3242,12 @@ window.QUIZ_DATA = [
   "id": "p16-091",
   "bank": "medstat",
   "type": "single",
-  "stem": "关于假设检验中的P值，下列说法中正确的是",
+  "stem": "关于假设检验中的P值，下列说法中正确户J是 别)的概率",
   "options": {
    "A": "P是第一类错误的概率",
    "B": "P是统计推断时冒的风险",
    "C": "P是HO成立的概率",
-   "D": "P是假设H0成立时，获得“手头”样本（现有差别）以及更“极端”样本（更大差别）的概率"
+   "D": "P是假设HO成立时，获得“手头”样本(现有差别)以及更“极端’样本（更大差"
   },
   "answer": [
    "D"
@@ -3372,7 +3274,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：P值是在H0成立的前提下，获得当前样本以及更极端样本的概率。A错：第一类错误概率是α，不是P。B错：P不是统计推断时冒的风险（那是α的意义）。C错：P不是H0成立的概率。",
+  "explanation": null,
   "version": 2,
   "page": 16,
   "no": 91,
@@ -3384,12 +3286,12 @@ window.QUIZ_DATA = [
   "id": "p16-092",
   "bank": "medstat",
   "type": "single",
-  "stem": "假设检验中，α值和P值之间有如下关系",
+  "stem": "假设检验中，a值和P值之间有如下关系",
   "options": {
    "A": "P=α",
    "B": "P和α值在数量上有关，但无法简单地将其表达出来",
-   "C": "P和α值在数量上无关，但可按它们之间的大小关系作出统计推断",
-   "D": "P和α值在数量上有关，但无法简单地将其表达出来"
+   "C": "P和α值在数量.上无关，但可按它们之间的大小关系作出统计推断",
+   "D": "P=2α"
   },
   "answer": [
    "C"
@@ -3413,7 +3315,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：α由研究者在检验前指定，P由实际样本计算，两者数值上没有可直接换算的关系；统计推断只比较P与α的大小来决定是否拒绝H0。A错：P不一定等于α。B错：两者没有数量上的函数关系。D错：P=2α没有依据。",
+  "explanation": null,
   "version": 2,
   "page": 16,
   "no": 92,
@@ -3425,7 +3327,7 @@ window.QUIZ_DATA = [
   "id": "p16-093",
   "bank": "medstat",
   "type": "single",
-  "stem": "在进行成组设计资料的t检验之前，要注意两个前提条件：一是考察两样本是否来自正态总体，二是要",
+  "stem": "在进行成组设计资料的t检验之前，要注意两个前提条件：一是考察两样本是否来 自正态总体，二是要",
   "options": {
    "A": "作变量变换",
    "B": "核对数据",
@@ -3458,7 +3360,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：成组设计t检验的两个前提是正态性和方差齐性，检验前应先作方差齐性检验；若方差不齐需改用t′检验或变量变换。A错：变量变换是方差不齐时的补救，不是前提条件本身。B错：核对数据是常规工作，不是这里的前提。C错：求均数标准差是计算步骤，不是前提。",
+  "explanation": null,
   "version": 2,
   "page": 16,
   "no": 93,
@@ -3470,12 +3372,12 @@ window.QUIZ_DATA = [
   "id": "p34-017",
   "bank": "medstat",
   "type": "single",
-  "stem": "对两样本均数比较的假设检验，若t>t0.05,ν，则可认为",
+  "stem": "对两样本均数比较的假设检验，若t〉t0.05，v,则可认为",
   "options": {
    "A": "两样本均数相等",
    "B": "两总体均数相等",
    "C": "两样本均数不等",
-   "D": "两总体均数不等"
+   "D": "两总仞均数不等"
   },
   "answer": [
    "D"
@@ -3502,7 +3404,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项D：t>t₀.₀₅,ν 表示P<0.05，在α=0.05水准拒绝H0，推断两总体均数不等。A错、C错：样本均数本来就可以直接算出是否相等，无需假设检验，检验的对象是总体。B错：结论是拒绝『两总体均数相等』，而非认为相等。",
+  "explanation": null,
   "version": 2,
   "page": 34,
   "no": 17,
@@ -3514,11 +3416,11 @@ window.QUIZ_DATA = [
   "id": "p17-095",
   "bank": "medstat",
   "type": "single",
-  "stem": "随机抽取支气管哮喘患儿和正常儿童各15名，分别测得两组儿童的血清总IgE（IU/ml）。病例组：X1=480，s1=200；对照组：X2=40，s2=40。为比较患儿与正常儿的血清总IgE水平，选择下列哪个方法最合适",
+  "stem": "随机抽取支气管哮喘患儿和正常儿童各15名，分别测得两组儿童的血清总 IgE（IU/mI）。病例组：‘X1=480，s1=200；对照组：‘X2=40，s2=40。为比较患儿 与正常儿的血清总IgE水平，选择下列哪个方法最合适",
   "options": {
    "A": "u检验",
    "B": "t检验",
-   "C": "t'检验",
+   "C": "t’检验",
    "D": "卡方检验"
   },
   "answer": [
@@ -3544,7 +3446,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：病例组标准差200、对照组40，相差5倍，方差齐性明显不满足；两样本量又较小，不能作普通t检验或u检验，应采用校正自由度的t′检验（Welch检验）。A错：u检验要求大样本且方差已知或可合并。B错：普通t检验要求方差齐性，此处不满足。D错：卡方检验用于分类资料，本题是计量资料。",
+  "explanation": null,
   "version": 2,
   "page": 17,
   "no": 95,
@@ -3587,7 +3489,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项D：两独立样本t检验的自由度ν=n₁+n₂−2。A错：(r−1)(c−1)是卡方检验自由度。B错：1是四格表卡方自由度。C错：n−1是单样本t检验自由度。",
+  "explanation": null,
   "version": 2,
   "page": 17,
   "no": 96,
@@ -3596,55 +3498,10 @@ window.QUIZ_DATA = [
   "lecture": ""
  },
  {
-  "id": "p17-100",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "测得1096名飞行员的红细胞数（单位：万/mm³），该资料服从正态分布，其均数为414.1，标准差为42.8，求得区间（414.1-1.64×42.8，414.1+1.64×42.8），称为红细胞数的",
-  "options": {
-   "A": "总体均数的95%可信区间",
-   "B": "总体均数的90%可信区间",
-   "C": "个体值的95%参考值范围",
-   "D": "个体值的90%参考值范围"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "正态分布与参考值范围",
-  "tags": [
-   "正态分布",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 17,
-   "no": 100,
-   "lecture": "",
-   "image": "pages/p17.png",
-   "clean_image": "pages/p17_clean.png",
-   "y": 2245,
-   "y_end": 2281
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：1.64对应双侧90%的界值；区间用均数±1.64倍标准差，估计的是个体值的波动范围（参考值范围），而非总体均数的可信区间（后者用标准误）。A错：可信区间用标准误而非标准差。B错：不是总体均数的可信区间。C错：1.64对应90%而非95%（95%用1.96）。",
-  "version": 2,
-  "page": 17,
-  "no": 100,
-  "image": "pages/p17.png",
-  "clean_image": "pages/p17_clean.png",
-  "lecture": ""
- },
- {
   "id": "p17-414",
   "bank": "medstat",
   "type": "single",
-  "stem": "测得1096名飞行员的红细胞数（万/mm³），该资料服从正态分布，其均数为414.1，标准差为42.8，求得区间（414.1−1.64×42.8，414.1+1.64×42.8），称为红细胞数的",
+  "stem": "1，标准差为42.8，求得区间(414.1-1.64x42.8，414.1+1.64x42.8)，称为红细胞 数的",
   "options": {
    "A": "总体均数的95%可信区间",
    "B": "总体均数的90%可信区间",
@@ -3676,7 +3533,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：42.8是个体值的标准差而非标准误，1.64对应双侧90%，所以414.1±1.64×42.8是个体值的90%参考值范围。A错、B错：总体均数的可信区间要用标准误（s/√n）构造。C错：95%对应的界值是1.96，不是1.64。",
+  "explanation": null,
   "version": 2,
   "page": 17,
   "no": 414,
@@ -3688,7 +3545,7 @@ window.QUIZ_DATA = [
   "id": "p18-101",
   "bank": "medstat",
   "type": "single",
-  "stem": "从某总体中进行随机抽样时，减小均数抽样误差的可行方法之一是",
+  "stem": "从某总体中进行随机抽样时，减小匀数抽样误差的可行方法之一是",
   "options": {
    "A": "严格执行随机抽样",
    "B": "增大样本含量",
@@ -3721,7 +3578,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：均数的抽样误差σ/√n与√n成反比，增大样本含量是减小抽样误差最直接可行的办法。A错：严格执行随机抽样保证无偏，但不减小误差大小。C错：设立对照用于控制混杂，不减小抽样误差。D错：个体变异是客观存在的，难以减少。",
+  "explanation": null,
   "version": 2,
   "page": 18,
   "no": 101,
@@ -3733,7 +3590,7 @@ window.QUIZ_DATA = [
   "id": "p18-105",
   "bank": "medstat",
   "type": "single",
-  "stem": "从同一总体中随机抽样，其他条件不变，样本含量越大，则总体均数的95%可信区间会",
+  "stem": "从同一总体中随机抽样，其它条件不变，样本含量越大，则总体均数的95%可信区 间会",
   "options": {
    "A": "越窄",
    "B": "越稳定",
@@ -3765,7 +3622,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：可信区间宽度=2×t界值×标准误，样本量增大时标准误减小，区间变窄，精确度提高。B错：『越稳定』不如『越窄』准确，本题标准答案为窄。C错：区间变窄而非变宽。D错：可信度仍固定为95%，不会因n增大而更可信。",
+  "explanation": null,
   "version": 2,
   "page": 18,
   "no": 105,
@@ -3805,7 +3662,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项D：可信度1−α表示重复抽样构造的区间中覆盖总体参数的比例，即把握度。A错：β是第二类错误概率。B错：1−β是检验效能。C错：α是允许犯第一类错误的概率。",
+  "explanation": null,
   "version": 2,
   "page": 19,
   "no": 107,
@@ -3848,7 +3705,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：抽样误差的标准误σ/√n，只有增加样本量能直接压缩它。A错：随机抽样保证代表性，不改变误差数值。B错：个体变异是客观存在的，一般无法减少。D错：设立对照控制混杂，不减小抽样误差。",
+  "explanation": null,
   "version": 2,
   "page": 19,
   "no": 111,
@@ -3860,12 +3717,12 @@ window.QUIZ_DATA = [
   "id": "p20-112",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列说法哪一种不正确?",
+  "stem": "下列说法哪一和不正确?",
   "options": {
    "A": "标准误反映了抽样误差的大小",
    "B": "标准误反映了总体参数的变异",
    "C": "标准误是样本统计量的标准差",
-   "D": "标准误反映了总体参数的变异"
+   "D": "标准误反映了样本统计量的差异"
   },
   "answer": [
    "B"
@@ -3893,7 +3750,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：标准误是样本统计量（如样本均数）的标准差，反映抽样误差大小和样本统计量的波动；它反映的不是总体参数的变异——总体参数是固定值，没有变异。A错：标准误确实反映抽样误差大小。C错：标准误就是样本统计量的标准差。D错：确实反映样本统计量间的差异。",
+  "explanation": null,
   "version": 2,
   "page": 20,
   "no": 112,
@@ -3935,7 +3792,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：t分布与标准正态分布同为以0为中心的对称分布，但尾部更厚、峰更低。A错：峰更低而非更高。B错、C错：中心位置不变，不会偏左或偏右。",
+  "explanation": null,
   "version": 2,
   "page": 20,
   "no": 113,
@@ -3977,7 +3834,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：中心极限定理保证样本含量足够大时，样本均数的分布近似正态，即使原始变量X偏离正态。A错：均数分布反而近似正态。B错：结论是明确的。D错：是『近似』正态而非『一定』正态。",
+  "explanation": null,
   "version": 2,
   "page": 20,
   "no": 114,
@@ -4020,7 +3877,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：自由度ν→∞时t分布趋于标准正态分布，t界值趋于u界值。A错：与F分布无关。B错：与χ²分布无关。D错：与二项分布无关。",
+  "explanation": null,
   "version": 2,
   "page": 20,
   "no": 116,
@@ -4058,7 +3915,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案T（正确）：小概率事件（如α=0.05）在一次试验中几乎不会发生的思想，是假设检验中『P小则拒绝H0』的逻辑基础。",
+  "explanation": null,
   "version": 2,
   "page": 20,
   "no": 117,
@@ -4097,7 +3954,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案T（正确）：t分布是一簇曲线，形状由自由度决定；自由度越小尾部越厚、峰越低，自由度增大趋近标准正态分布。",
+  "explanation": null,
   "version": 2,
   "page": 20,
   "no": 118,
@@ -4109,11 +3966,11 @@ window.QUIZ_DATA = [
   "id": "p21-121",
   "bank": "medstat",
   "type": "single",
-  "stem": "如要计算正常成人血铅含量的95%参考值范围，可用下列哪项公式计算",
+  "stem": "如要计算正常成人血铅含量的95%参考值范围可用__公式计算",
   "options": {
-   "A": "均数±1.96s",
+   "A": "均数士",
    "B": ">P5",
-   "C": "均数±1.64s",
+   "C": "均数士1.96s",
    "D": "<P95"
   },
   "answer": [
@@ -4137,7 +3994,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：血铅为偏态分布且只关心过高有害，95%参考值范围取单侧上限P95，即<P95。A错：公式残缺。B错：>P5是单侧下限，适用于关注过低值。C错：均数±1.96s只适用于正态或近似正态资料。",
+  "explanation": null,
   "version": 2,
   "page": 21,
   "no": 121,
@@ -4151,7 +4008,7 @@ window.QUIZ_DATA = [
   "type": "single",
   "stem": "下列关于正态分布的说法，不正确的是",
   "options": {
-   "A": "正态分布由两个参数决定，即总体均数μ和总体标准差σ",
+   "A": "正态分布由两个参数决定，即总体均数口和总体标准差",
    "B": "正态分布曲线下面积有一定规律",
    "C": "正态分布曲线是一簇曲线",
    "D": "正态分布以Y轴为对称轴，左右对称"
@@ -4181,7 +4038,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：正态分布关于x=μ对称，μ=0时才关于Y轴对称。A错：由μ与σ两参数决定，说法正确。B错：曲线下面积有规律，说法正确。C错：是一簇曲线，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 21,
   "no": 122,
@@ -4193,11 +4050,11 @@ window.QUIZ_DATA = [
   "id": "p21-124",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列关于医学参考值范围描述中，不正确的是",
+  "stem": "下列关于医学参考值范围描述中不正的是 的波动范围",
   "options": {
    "A": "根据专业知识确定取单侧界限或双侧界限",
    "B": "习惯确定只包含95%或99%的正常人的界值",
-   "C": "没有任何疾病的人的解剖、生理、生化等数据的波动范围",
+   "C": "没有任何疾病的人的解剖、生理、生化等数据的波动范",
    "D": "排除了有关疾病等因素对所研究指标有影响的正常人的解剖、生理、生化等数据"
   },
   "answer": [
@@ -4222,7 +4079,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：参考值范围针对排除了影响该指标疾病的『正常人』，并非没有任何疾病的人。A错：根据专业知识确定单双侧，说法正确。B错：习惯取95%或99%界值，说法正确。D错：排除有关疾病影响的正常人的数据，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 21,
   "no": 124,
@@ -4263,7 +4120,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：观察单位是研究中接受观测的基本个体（如一个人、一只动物）。A错：样本是抽取的部分观察单位集合。B错：影响因素是研究变量。D错：全部观察单位构成的是总体。",
+  "explanation": null,
   "version": 2,
   "page": 22,
   "no": 125,
@@ -4275,7 +4132,7 @@ window.QUIZ_DATA = [
   "id": "p22-127",
   "bank": "medstat",
   "type": "single",
-  "stem": "在正态分布的概率密度函数中，μ和σ统称为",
+  "stem": "在正态布的概率密度函数中，μ和统称为",
   "options": {
    "A": "样本统计量",
    "B": "总体统计量",
@@ -4307,7 +4164,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：μ（总体均数）与σ（总体标准差）是描述正态总体的固定量，称为总体参数。A错、B错：它们是总体层面的量，不是样本统计量。D错：不存在『样本参数』的说法，从样本算出的叫统计量。",
+  "explanation": null,
   "version": 2,
   "page": 22,
   "no": 127,
@@ -4319,12 +4176,12 @@ window.QUIZ_DATA = [
   "id": "p22-128",
   "bank": "medstat",
   "type": "single",
-  "stem": "正态分布有两个参数：μ与σ。其中，____曲线的形状越扁平",
+  "stem": "正态分布有两个参数：μ与。其中，_ 曲线的形状越扁平",
   "options": {
    "A": "μ越小",
    "B": "μ越大",
-   "C": "σ越小",
-   "D": "σ越大"
+   "C": "越小",
+   "D": "o越大"
   },
   "answer": [
    "D"
@@ -4348,7 +4205,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：正态曲线的形状由σ决定，σ越大，数据越分散，曲线越扁平、峰越低。A错、B错：μ只决定曲线的中心位置，不影响形状。",
+  "explanation": null,
   "version": 2,
   "page": 22,
   "no": 128,
@@ -4360,7 +4217,7 @@ window.QUIZ_DATA = [
   "id": "p22-129",
   "bank": "medstat",
   "type": "single",
-  "stem": "某疗养院测得1096名飞行员的红细胞数（10¹²/L），经检验该资料服从正态分布，其均数为4.141，标准差为0.428，求得的区间（4.141−2.58×0.428，4.141+2.58×0.428）是",
+  "stem": "某疗养院测得1096名飞行员的红细胞数(1012/L)经检验该资料服从正态分布，其 均数为4.141，标准差为0.428，求得的区间(4.141-2.58X0.428，4.141-2.58X0.428)",
   "options": {
    "A": "95%正常值范围",
    "B": "99%可信区间",
@@ -4391,7 +4248,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：2.58是99%对应的界值，0.428是个体标准差s，区间4.141±2.58×0.428描述个体红细胞数的分布范围，即99%正常值（参考值）范围。A错：95%对应界值1.96，不是2.58。B错、C错：可信区间要用标准误（s/√n）构造，本题用的是标准差。",
+  "explanation": null,
   "version": 2,
   "page": 22,
   "no": 129,
@@ -4403,11 +4260,11 @@ window.QUIZ_DATA = [
   "id": "p22-130",
   "bank": "medstat",
   "type": "single",
-  "stem": "关于医学资料中参考值范围的制定，下列说法中正确的是",
+  "stem": "关于医学资料中参考值范围的制定，下列说法正.确的1是",
   "options": {
    "A": "正态分布资料可以用“均数、标准差”法",
    "B": "对数正态分布资料必须用百分位数法",
-   "C": "偏态分布资料不可以用百分位数法",
+   "C": "偏态分布资料不可以月百分位数法",
    "D": "偏态分布资料可以用“均数、标准差”法"
   },
   "answer": [
@@ -4435,7 +4292,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：正态分布资料用均数±1.96s（或均数±2.58s）法制定参考值范围。B错：对数正态分布可用百分位数法或对数变换后计算，但不是『必须』。C错：偏态分布正适合用百分位数法。D错：偏态资料用均数±标准差法会失真。",
+  "explanation": null,
   "version": 2,
   "page": 22,
   "no": 130,
@@ -4447,7 +4304,7 @@ window.QUIZ_DATA = [
   "id": "p23-132",
   "bank": "medstat",
   "type": "single",
-  "stem": "比较身高和体重的变异度，应采用的指标是",
+  "stem": "比较身高和体重的异度，应采用的指标是",
   "options": {
    "A": "四分位数间距",
    "B": "标准差",
@@ -4479,7 +4336,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：身高(cm)与体重(kg)度量单位不同、均数水平也不可直接比，比较相对变异程度应用变异系数CV=s/均数，消除量纲和平均水平的影响。A错：四分位数间距是有量纲的离散指标，不能跨单位比较。B错、C错：标准差和方差都带量纲，无法比较单位不同的变量。",
+  "explanation": null,
   "version": 2,
   "page": 23,
   "no": 132,
@@ -4517,7 +4374,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：体重可以取值连续变化并有实际数值大小，是定量变量。A错：职业是无序分类变量。C错：性别是无序分类变量。D错：血型是无序分类变量。",
+  "explanation": null,
   "version": 2,
   "page": 23,
   "no": 135,
@@ -4529,7 +4386,7 @@ window.QUIZ_DATA = [
   "id": "p23-136",
   "bank": "medstat",
   "type": "single",
-  "stem": "以下指标中描述定量资料离散程度的是",
+  "stem": "以下指标中描述定.资料离散程度的是",
   "options": {
    "A": "P50",
    "B": "M",
@@ -4555,7 +4412,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项C：R是极差（全距），描述定量资料的离散程度。A错：P50是第50百分位数即中位数。B错：M是中位数。D错：G是几何均数，三者均描述集中趋势。",
+  "explanation": null,
   "version": 2,
   "page": 23,
   "no": 136,
@@ -4567,7 +4424,7 @@ window.QUIZ_DATA = [
   "id": "p23-138",
   "bank": "medstat",
   "type": "single",
-  "stem": "以下指标中，不可以用来描述定量资料离散趋势的是",
+  "stem": "以下指标中，不可以'来描述定量资料离散走;势的是",
   "options": {
    "A": "四分位数",
    "B": "P75-P25",
@@ -4596,7 +4453,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：四分位数（P25、P50、P75）是位置指标，本身描述分布位置，不是离散程度指标。B错：P75−P25是四分位数间距，描述离散。C错：P90−P10也是离散指标。D错：极差是离散指标。",
+  "explanation": null,
   "version": 2,
   "page": 23,
   "no": 138,
@@ -4608,7 +4465,7 @@ window.QUIZ_DATA = [
   "id": "p24-139",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列指标中，可用于描述定量资料集中位置的是",
+  "stem": "下列指标中，可用于描述定量资料-集中仁置的是",
   "options": {
    "A": "中位数",
    "B": "变异系数",
@@ -4641,7 +4498,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：中位数是位置居中的数，描述定量资料的集中位置。B错：变异系数描述离散程度。C错：方差描述离散程度。D错：四分位数间距描述离散程度。",
+  "explanation": null,
   "version": 2,
   "page": 24,
   "no": 139,
@@ -4682,7 +4539,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：有限总体指所包含的观察单位数是有限的、可以逐一数清的。A错：无法确定数量的不是有限总体。C错：与时间长短无关，取决于观察单位数是否有限。D错：是否方便研究与总体类型无关。",
+  "explanation": null,
   "version": 2,
   "page": 24,
   "no": 140,
@@ -4722,7 +4579,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：随机事件的概率介于0和1之间（不含端点），即0<P<1。B错：P<0.05只是小概率的常用标准，不是概率的取值范围。C错：P=1是必然事件。D错：P=0是不可能事件。",
+  "explanation": null,
   "version": 2,
   "page": 24,
   "no": 141,
@@ -4760,7 +4617,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案T（正确）：个体变异虽然表现随机，但总体上有规律可循（如服从某种分布、可用均数与标准差描述），这正是统计规律的基础。",
+  "explanation": null,
   "version": 2,
   "page": 24,
   "no": 142,
@@ -4772,7 +4629,7 @@ window.QUIZ_DATA = [
   "id": "p24-143",
   "bank": "medstat",
   "type": "single",
-  "stem": "某血库提供6094例ABO血型分布资料如下：血型O、A、B、AB，人数分别为1823、1598、2032、641。该资料的类型是",
+  "stem": "某血库提供6094例AB0血型分布资料如下： 血型 0 A B AB 人数 1823 1598 2032641 该资料的类型是",
   "options": {
    "A": "定量资料",
    "B": "分类资料",
@@ -4802,7 +4659,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：ABO血型是互不相容的类别，各类之间无顺序、无数值大小，属于无序分类资料。A错：血型不是定量资料。C错：各血型间无等级顺序，不是等级资料。D错：属于分类资料。",
+  "explanation": null,
   "version": 2,
   "page": 24,
   "no": 143,
@@ -4814,7 +4671,7 @@ window.QUIZ_DATA = [
   "id": "p24-145",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列哪一种说法不正确",
+  "stem": "下列哪一种说法不正确 的可能性为65%，而这一数值是经过大量的疗效观察得到的",
   "options": {
    "A": "由于生物个体变异普遍存在，因而观察单位间的“同质”也是相对的",
    "B": "临床研究发现某药物的治愈率为65%，我们可以认为用该药治疗一名患者时治愈",
@@ -4846,7 +4703,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：资料类型不能任意转换，定量资料可降为等级或分类，但分类资料无法还原为定量资料。A错：同质是相对的，说法正确。B错：用大量疗效观察得到的治愈率推断个体治愈可能，说法正确。C错：等级间只有顺序无数值大小、差别不可度量，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 24,
   "no": 145,
@@ -4858,11 +4715,11 @@ window.QUIZ_DATA = [
   "id": "p25-146",
   "bank": "medstat",
   "type": "single",
-  "stem": "某医师研究复方风湿宁治疗类风湿性关节炎的疗效，用消炎痛作对照，疗效用治愈、显效、缓解、无效表示。该资料属于",
+  "stem": "某医师研究复方风湿宁治疗类风湿性关节炎的疗效，用消炎痛作对照，疗效用治 愈、显效、缓解、无效表示。该资料属于",
   "options": {
    "A": "定性资料",
    "B": "计数资料",
-   "C": "定量资料",
+   "C": "定量料",
    "D": "等级资料"
   },
   "answer": [
@@ -4888,7 +4745,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：治愈、显效、缓解、无效四个等级之间有明确顺序，但等级间差距不可度量，属于等级资料。A错：它不只是笼统的定性资料，更准确地说是等级资料。B错：不是无序的计数资料。C错：不是定量资料。",
+  "explanation": null,
   "version": 2,
   "page": 25,
   "no": 146,
@@ -4900,11 +4757,11 @@ window.QUIZ_DATA = [
   "id": "p25-148",
   "bank": "medstat",
   "type": "single",
-  "stem": "某地100例肺癌患者的年龄分布情况见下表：年龄（岁）≤20、21~、31~、41~、51~，例数分别为3、7、23、57、10。据此资料，哪一种说法正确",
+  "stem": "某地100例月5癌患者的年龄分布情况见表，据此资料，哪一种说法正确： 年龄（岁）」≤20 21~ 31~ 41~ 51~ 例数 3 7 23 57 10 正确-苔案：D",
   "options": {
    "A": "41～岁组易发肺癌",
    "B": "需进行率的标准化后才能下结论",
-   "C": "资料不具可比性，不能直接作比较",
+   "C": "资斗不具可比性，不能直接作比较",
    "D": "100例肺癌患者中以41～岁组所占比重最大"
   },
   "answer": [
@@ -4930,7 +4787,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：本题给的是100例患者中各年龄组的人数分布，只能计算构成比，说明41~岁组占比最大。A错：不能由患者内部构成推断该年龄组『易发』，缺乏一般人群分母。B错：无需率的标准化，本题不是比较两个率。C错：资料用于描述构成，可以直接比较构成比重。",
+  "explanation": null,
   "version": 2,
   "page": 25,
   "no": 148,
@@ -4966,7 +4823,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案T（正确）：统计分析由统计描述（用均数、率、图表等概括数据特征）与统计推断（参数估计和假设检验）两部分组成。",
+  "explanation": null,
   "version": 2,
   "page": 25,
   "no": 149,
@@ -4978,7 +4835,7 @@ window.QUIZ_DATA = [
   "id": "p26-004",
   "bank": "medstat",
   "type": "single",
-  "stem": "人接种某疫苗后抗体滴度为1:20、1:40、1:80、1:160、1:320。为求平均抗体滴度最好选用",
+  "stem": "人接种某疫苗后抗体滴度为1:20、1:40、1:80、1:160、1:320。为求平均体滴度最 好选用",
   "options": {
    "A": "中位数",
    "B": "几何均数",
@@ -5008,7 +4865,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：抗体滴度按倍比稀释（1:20、1:40…）呈几何级数变化，取对数后近似对称，平均滴度应计算几何均数G。A错：中位数只取中间位置，未利用倍数关系。C错：算术均数会被高滴度值抬高，不适合倍比资料。D错：加权均数用于频数加权，不解决倍比尺度问题。",
+  "explanation": null,
   "version": 2,
   "page": 26,
   "no": 4,
@@ -5049,7 +4906,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：评价一个5岁儿童智商是否正常，应与同年龄人群的智商参考值（正常值）范围比较。A错、B错：可信区间估计的是总体均数，不用于个体评价。C错：不能用全年龄段人群，须用同年龄组。",
+  "explanation": null,
   "version": 2,
   "page": 27,
   "no": 5,
@@ -5061,7 +4918,7 @@ window.QUIZ_DATA = [
   "id": "p27-006",
   "bank": "medstat",
   "type": "single",
-  "stem": "对于等级资料，下列哪一种说法不正确",
+  "stem": "对于·等级资料，下列说泛·不正确F",
   "options": {
    "A": "可以转换为定量资料",
    "B": "各等级之间的差别不可度量",
@@ -5091,7 +4948,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：等级资料各等级只有顺序、差别不可度量，可以合并成二分类的分类资料，但不能转换为有数值大小的定量资料。B错：等级间差别不可度量，说法正确。C错：可转换为分类资料，说法正确。D错：等级间只有顺序无数值大小，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 27,
   "no": 6,
@@ -5103,7 +4960,7 @@ window.QUIZ_DATA = [
   "id": "p27-007",
   "bank": "medstat",
   "type": "single",
-  "stem": "某血库提供6094例ABO血型分布资料如下：血型O、A、B、AB，人数分别为1823、1598、2032、641。该资料的类型是",
+  "stem": "某血库提供6094例BUil坐分布资料如下: 血型 0 A B AB 人数1823 1598 2032 641 该资料勺类型是",
   "options": {
    "A": "定量资料",
    "B": "分类资料",
@@ -5133,7 +4990,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：血型是互不相容的无序类别，属于分类资料；各类人数只是频数。A错：血型本身不具数值大小，不是定量资料。C错：各血型间无等级顺序，不是等级资料。D错：属于分类资料。",
+  "explanation": null,
   "version": 2,
   "page": 27,
   "no": 7,
@@ -5145,9 +5002,9 @@ window.QUIZ_DATA = [
   "id": "p27-009",
   "bank": "medstat",
   "type": "single",
-  "stem": "随机事件的概率P为",
+  "stem": "随机事件的概率P为 (0)",
   "options": {
-   "A": "P=1",
+   "A": "p=1",
    "B": "P=0",
    "C": "0<P<1",
    "D": "P<0.05"
@@ -5177,7 +5034,7 @@ window.QUIZ_DATA = [
    "fill_basis": "随机事件的概率介于 0 和 1 之间",
    "fill_confidence": 0.9
   },
-  "explanation": "正确项C：随机事件（可能发生也可能不发生）的概率严格介于0与1之间。A错：P=1是必然事件。B错：P=0是不可能事件。D错：P<0.05是小概率标准，不是概率取值范围。",
+  "explanation": null,
   "version": 2,
   "page": 27,
   "no": 9,
@@ -5189,7 +5046,7 @@ window.QUIZ_DATA = [
   "id": "p27-010",
   "bank": "medstat",
   "type": "judge",
-  "stem": "医学参考范围：是根据正常人的数据估计绝大多数正常人某项指标所在的范围",
+  "stem": "医学参考范围：是根据正常人的数据估计绝大多数正常人项指标斤在的范围",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -5217,7 +5074,7 @@ window.QUIZ_DATA = [
    "fill_basis": "医学参考值范围正是根据正常人数据估计绝大多数人某项指标所在范围",
    "fill_confidence": 0.85
   },
-  "explanation": "正确答案T（正确）：医学参考值范围正是根据正常人样本数据，估计绝大多数（通常95%或99%）正常人某项指标的波动范围。",
+  "explanation": null,
   "version": 2,
   "page": 27,
   "no": 10,
@@ -5259,7 +5116,7 @@ window.QUIZ_DATA = [
    "fill_basis": "抽样要求样本具有代表性、随机性和可靠性",
    "fill_confidence": 0.8
   },
-  "explanation": "正确答案T（正确）：抽样要求样本具有代表性（能反映总体）、随机性（按随机原则抽取）和可靠性（数据准确）。",
+  "explanation": null,
   "version": 2,
   "page": 27,
   "no": 11,
@@ -5279,7 +5136,7 @@ window.QUIZ_DATA = [
    "D": "变异系数"
   },
   "answer": [
-   "C"
+   "D"
   ],
   "topic": "统计描述与变异指标",
   "tags": [
@@ -5288,8 +5145,7 @@ window.QUIZ_DATA = [
    "四分位数间距",
    "中位数",
    "变异",
-   "定量资料",
-   "答案OCR校正"
+   "定量资料"
   ],
   "source": {
    "page": 27,
@@ -5302,10 +5158,10 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": true,
+   "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项C：中位数是描述定量资料集中位置的指标。A错：四分位数间距描述离散程度。B错：方差描述离散程度。D错：变异系数描述离散程度。",
+  "explanation": null,
   "version": 2,
   "page": 27,
   "no": 1,
@@ -5317,12 +5173,12 @@ window.QUIZ_DATA = [
   "id": "p27-002",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列关于描述定量资料特征的统计量的说法，正确的是",
+  "stem": "下列关于描这定量资料侍征的统计量的说法，正确的是",
   "options": {
    "A": "算术均数适用于对称资料平均水平的描述",
    "B": "当资料中含有不确定值时，一定可以用中位数描述其平均水平",
-   "C": "标准差越大，说明均数的代表性越差",
-   "D": "比较儿童和成年人身高的变异程度，不宜直接比较标准差"
+   "C": "标准差越大，说明资料的代专忙趣差 )、比较儿童成年人身高的变异程度，不宜直接比较标准差",
+   "D": ")、比较儿童成年人身高的变异程度，不宜直接比较标准差"
   },
   "answer": [
    "D"
@@ -5350,7 +5206,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：儿童与成年人身高单位虽同，均数水平相差很大，直接比较标准差会误导，应比较变异系数。A错：算术均数主要适用于单峰对称（尤其正态）定量资料。B错：含不确定值时也不一定能用中位数描述平均水平。C错：标准差越大说明均数代表性越差。",
+  "explanation": null,
   "version": 2,
   "page": 27,
   "no": 2,
@@ -5362,7 +5218,7 @@ window.QUIZ_DATA = [
   "id": "p27-003",
   "bank": "medstat",
   "type": "single",
-  "stem": "以下指标中，不可以用来描述定量资料离散趋势的是",
+  "stem": "以下指标中，不可以月来描述定量资料离散趋势的是",
   "options": {
    "A": "四分位数",
    "B": "p90-p10",
@@ -5391,7 +5247,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：四分位数是位置指标（P25、P50、P75），本身不描述离散程度。B错：P90−P10是离散指标。C错：P75−P25是四分位数间距，描述离散。D错：极差是离散指标。",
+  "explanation": null,
   "version": 2,
   "page": 27,
   "no": 3,
@@ -5403,7 +5259,7 @@ window.QUIZ_DATA = [
   "id": "p28-006",
   "bank": "medstat",
   "type": "single",
-  "stem": "下面的变量中，属于分类变量的是",
+  "stem": "下面的变量中，属于分类变量与是",
   "options": {
    "A": "脉搏",
    "B": "血型",
@@ -5429,7 +5285,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：血型是无序分类变量。A错：脉搏是可取连续数值的定量变量。C错：肺活量是定量变量。D错：红细胞计数是定量变量。",
+  "explanation": null,
   "version": 2,
   "page": 28,
   "no": 6,
@@ -5471,7 +5327,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：反映某现象实际发生频率或强度的是率，要剔除年龄构成差异、真实反映发生强度，宜用年龄别发病率。A错：年龄发病构成比只说明内部比重。C错：性别发病率未按年龄分层，不能排除年龄构成影响。D错：发展速度环比是动态数列指标，反映的是变化趋势而非发生强度。",
+  "explanation": null,
   "version": 2,
   "page": 28,
   "no": 7,
@@ -5515,7 +5371,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项C：变异系数CV=标准差/均数，是两个同类且相关的指标之比，属于相对比。A错：率反映某现象发生强度，CV不是率。B错：CV不属于动态数列。D错：构成比是部分占总体的比重，CV不是构成比。",
+  "explanation": null,
   "version": 2,
   "page": 28,
   "no": 8,
@@ -5527,12 +5383,12 @@ window.QUIZ_DATA = [
   "id": "p28-009",
   "bank": "medstat",
   "type": "single",
-  "stem": "欲比较两工厂同工种工人某职业病患病率的高低，需假设",
+  "stem": "欲比较两工厂同工种工人某职业病病的高低，需假设",
   "options": {
    "A": "两厂该职业病的患病年龄构成相同",
    "B": "两厂工人数相同",
    "C": "两厂患病人数相同",
-   "D": "两厂该工种工人的工龄构成相同"
+   "D": "两厂该工种工人的工龄勾成相同"
   },
   "answer": [
    "D"
@@ -5553,7 +5409,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：职业病患病风险与工龄密切相关，比较两厂同工种工人患病率须假定工龄构成相同（或先作工龄标化）。A错：本题关键是工龄而非年龄。B错：无需两厂工人数相同。C错：无需患病人数相同。",
+  "explanation": null,
   "version": 2,
   "page": 28,
   "no": 9,
@@ -5565,7 +5421,7 @@ window.QUIZ_DATA = [
   "id": "p28-010",
   "bank": "medstat",
   "type": "single",
-  "stem": "以下指标中描述定量资料离散程度的是",
+  "stem": "以下指标中描述定量资料鸾散程度的是",
   "options": {
    "A": "R",
    "B": "G",
@@ -5593,7 +5449,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项A：R（极差/全距）是离散程度指标。B错：G是几何均数。C错：P50是中位数。D错：M也是中位数，三者均描述集中位置。",
+  "explanation": null,
   "version": 2,
   "page": 28,
   "no": 10,
@@ -5605,7 +5461,7 @@ window.QUIZ_DATA = [
   "id": "p28-013",
   "bank": "medstat",
   "type": "single",
-  "stem": "比较身高和体重的变异度，应采用的指标是",
+  "stem": "比较身高和体重的变异度，应采用的指标是 (0)",
   "options": {
    "A": "标准差",
    "B": "方差",
@@ -5637,7 +5493,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：身高与体重单位不同、均数水平不可直接比，比较相对变异度用变异系数CV=s/均数。A错：标准差带量纲，不能跨单位比较。B错：方差同样带量纲。D错：四分位数间距也是带量纲的绝对离散指标。",
+  "explanation": null,
   "version": 2,
   "page": 28,
   "no": 13,
@@ -5649,7 +5505,7 @@ window.QUIZ_DATA = [
   "id": "p28-014",
   "bank": "medstat",
   "type": "single",
-  "stem": "某病患者5人的潜伏期（天）分别为6、8、5、10、>13，则平均潜伏期是",
+  "stem": "某病患者5人的潜伏期(天)分别为6,8,5,10,>13,则平均潜伏期与 （)",
   "options": {
    "A": "8天",
    "B": "5天",
@@ -5679,7 +5535,7 @@ window.QUIZ_DATA = [
    "fill_basis": "资料含不确定值时应取中位数，5 个观测的中位数为 8 天",
    "fill_confidence": 0.75
   },
-  "explanation": "正确项A：5人潜伏期排序为5、6、8、10、>13，末位为开口值不能求均数，取中间位置的值为中位数，即8天。B错：5天只是其中一个观测值。C错：8.4天是把>13当作13算的均数，开口值不能这样处理。D错：6-13天不是集中趋势指标。",
+  "explanation": null,
   "version": 2,
   "page": 28,
   "no": 14,
@@ -5691,7 +5547,7 @@ window.QUIZ_DATA = [
   "id": "p29-001",
   "bank": "medstat",
   "type": "judge",
-  "stem": "定量变量、分类变量和有序变量可以相互转换",
+  "stem": "定量变量、分类变量和序变量可以相互转换",
   "options": {
    "T": "正确",
    "F": "错误"
@@ -5715,7 +5571,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确答案F（错误）：三类变量只能从信息量高的向低的转换（定量→等级→分类），分类变量不能还原为定量变量，因此不能『相互』转换。",
+  "explanation": null,
   "version": 2,
   "page": 29,
   "no": 1,
@@ -5727,12 +5583,12 @@ window.QUIZ_DATA = [
   "id": "p29-002",
   "bank": "medstat",
   "type": "single",
-  "stem": "某疗养院测得1096名飞行员的红细胞数（10¹²/L），经检验该资料服从正态分布，其均数为4.141，标准差为0.428，求得的区间（4.141−2.58×0.428，4.141+2.58×0.428）是",
+  "stem": "某疗养院测得1096名飞行员的红细胞数（1012/1）经检验该资料服从正态分布，其-均数 为4.141，标准差>10.428，求得的区间（4.141-2.58*0.428，4.141-2.58*0.428）",
   "options": {
-   "A": "99%可信区间",
-   "B": "99%正常值范围",
-   "C": "99%正常值范围",
-   "D": "99%可信区间"
+   "A": "99%可信区间 当n较大，样本均数服从或近似服从正态分布",
+   "B": "99%正常值范围 当n较大时，样本相关系数近似服从正态分布",
+   "C": "99%正常值范围 当n较大，π不太小时，样4率近似服从正态分布",
+   "D": "99%可信区间 3以下关于统计量分布的说法中，错误的是 当平均事件数入较大时，样本事件数近似服从正态分布"
   },
   "answer": [
    "B"
@@ -5760,7 +5616,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：2.58对应99%界值，0.428是个体标准差s，区间4.141±2.58×0.428是个体红细胞数的99%正常值（参考值）范围。A错、D错：可信区间要用标准误而非标准差构造。C错：选项后半段为OCR串行，99%正常值范围这一判断正确。",
+  "explanation": null,
   "version": 2,
   "page": 29,
   "no": 2,
@@ -5772,10 +5628,10 @@ window.QUIZ_DATA = [
   "id": "p29-008",
   "bank": "medstat",
   "type": "single",
-  "stem": "变量X偏离正态分布，只要样本含量相当大，样本均数",
+  "stem": "变量x偏离正态分布，只要样本含量相当大，均娄 (0)",
   "options": {
    "A": "也偏离正态分布",
-   "B": "也一定是正态分布",
+   "B": "也一定是正态分布 （、世近似E态分布",
    "C": "近似正态分布",
    "D": "还不一定"
   },
@@ -5806,7 +5662,7 @@ window.QUIZ_DATA = [
    "fill_basis": "B 项末尾粘连了 C 的内容「（、世近似E态分布」",
    "fill_confidence": 0.8
   },
-  "explanation": "正确项C：中心极限定理指出样本含量足够大时，样本均数的分布近似正态分布，即使原变量偏离正态。A错：均数分布反而近似正态。B错：是『近似』而非『一定』正态。D错：结论明确，不是『还不一定』。",
+  "explanation": null,
   "version": 2,
   "page": 29,
   "no": 8,
@@ -5818,7 +5674,7 @@ window.QUIZ_DATA = [
   "id": "p30-009",
   "bank": "medstat",
   "type": "single",
-  "stem": "在正态分布的概率密度函数中，μ和σ统称为",
+  "stem": "在正态分布的概率密度函数中，μ和统称为",
   "options": {
    "A": "总体统计量",
    "B": "样本参数",
@@ -5851,7 +5707,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：μ与σ是描述正态总体的固定量，称总体参数。A错：不是总体统计量这一说法。B错、D错：从样本算得的均数与标准差才称统计量，二者不可混称。",
+  "explanation": null,
   "version": 2,
   "page": 30,
   "no": 9,
@@ -5863,9 +5719,9 @@ window.QUIZ_DATA = [
   "id": "p30-011",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列关于医学参考值范围描述中，不正确的是",
+  "stem": "下列关于医学参考范围描述口不正确的是 动范围",
   "options": {
-   "A": "排除了有关疾病等因素对所研究指标有影响的正常人的解剖、生理、生化等数据的波动范围",
+   "A": "排除了有关疾病等因素对所研究的指标有影响的正常人的解剖、生理、生化等数据的波",
    "B": "没有任何疾病的人的解剖、生理、生化等数据的波动范围",
    "C": "根据专业知识确定取单侧界限或双侧界限",
    "D": "习惯确定只包含95%或99%的正常人的界值"
@@ -5889,7 +5745,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：参考值范围针对的是排除了影响该指标疾病的正常人，而不是『没有任何疾病的人』。A错：这是正常人的定义，说法正确。C错：根据专业知识确定单双侧，说法正确。D错：习惯取95%或99%界值，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 30,
   "no": 11,
@@ -5901,12 +5757,12 @@ window.QUIZ_DATA = [
   "id": "p30-014",
   "bank": "medstat",
   "type": "single",
-  "stem": "如要计算正常成人血铅量的95%参考值范围，可用下列哪项公式计算",
+  "stem": "如要计算正常成人血铅量的95%参考值范围可用_－_公式计算",
   "options": {
-   "A": "均数±1.96s",
-   "B": "<P95",
-   "C": "均数±1.64s",
-   "D": ">P5"
+   "A": "均数土",
+   "B": "<p95 ～、均数±",
+   "C": "均数±1.64S",
+   "D": ">p5"
   },
   "answer": [
    "B"
@@ -5932,7 +5788,7 @@ window.QUIZ_DATA = [
    "fill_basis": "B 项末尾粘连了 C 的内容「～、均数±1.64S」",
    "fill_confidence": 0.85
   },
-  "explanation": "正确项B：血铅呈偏态分布且有害的是过高值，95%参考值范围取单侧上限P95，即<P95。A错：公式残缺。C错：均数±1.64s只适用于正态近似资料。D错：>P5是下限，适用于关注过低值。",
+  "explanation": null,
   "version": 2,
   "page": 30,
   "no": 14,
@@ -5941,68 +5797,22 @@ window.QUIZ_DATA = [
   "lecture": "第一讲 绪论"
  },
  {
-  "id": "p30-015",
+  "id": "p31-001",
   "bank": "medstat",
   "type": "single",
-  "stem": "均数和标准差的说法正确的是",
+  "stem": "为了解某市新生儿出生体重的情况，随机抽取该市区100名新生儿，其平均出生体重为 3100g，标准差为500g，那么用算式3100±1.96×50（g)计算得到的区间，可以解释为 、该市95%的新生儿出生体重在此范围内",
   "options": {
-   "A": "均数会是负数，标准差不会",
-   "B": "标准差会是负数，均数不会",
-   "C": "两者都会是负数",
-   "D": "两者都不会是负数"
+   "A": "该市95%的新生儿出生体重在此范围内",
+   "B": "该市新生儿出生体重在此范围内的可能生为95%",
+   "C": "该范围有95%的可能性包含了该市新生儿的平均出生体重",
+   "D": "该范围包含该市新生儿平均出生体重，可信度为95%"
   },
   "answer": [
    "A"
   ],
   "topic": "统计描述与变异指标",
   "tags": [
-   "标准差",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 30,
-   "no": 15,
-   "lecture": "第一讲 绪论",
-   "image": "pages/p30.png",
-   "clean_image": "pages/p30_clean.png",
-   "y": 2083,
-   "y_end": 2142
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项A：均数可正可负，如温度差值、收支差额均可为负；标准差是离均差平方和开方，恒不小于0。B错：标准差不会是负数。C错：标准差不会为负。D错：均数可以为负。",
-  "version": 2,
-  "page": 30,
-  "no": 15,
-  "image": "pages/p30.png",
-  "clean_image": "pages/p30_clean.png",
-  "lecture": "第一讲 绪论"
- },
- {
-  "id": "p31-001",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "为了解某市新生儿出生体重的情况，随机抽取该市区100名新生儿，其平均出生体重为3100g，标准差为500g，那么用算式3100±1.96×50（g）计算得到的区间，可以解释为",
-  "options": {
-   "A": "该市95%的新生儿出生体重在此范围内",
-   "B": "该市新生儿出生体重在此范围内的可能性为95%",
-   "C": "该范围有95%的可能性包含了该市新生儿的平均出生体重",
-   "D": "该范围包含该市新生儿平均出生体重，可信度为95%"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "统计描述与变异指标",
-  "tags": [
-   "标准差",
-   "答案OCR校正"
+   "标准差"
   ],
   "source": {
    "page": 31,
@@ -6015,14 +5825,14 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": true,
+   "reviewed": false,
    "needs_review": true,
    "incomplete": false,
    "filled": true,
    "fill_basis": "题干 3100±1.96×500 为该市新生儿出生体重的95%可信区间，A 项描述个体值范围",
    "fill_confidence": 0.8
   },
-  "explanation": "正确项D：算式中50是标准误（500/√100），3100±1.96×50是总体均数的95%可信区间，含义为该区间包含该市新生儿平均出生体重的可信度为95%。A错：把可信区间误当成个体参考值范围。B错：不是个体体重落入该范围的概率。C错：95%是可信度，不能表述为区间包含均数的概率。",
+  "explanation": null,
   "version": 2,
   "page": 31,
   "no": 1,
@@ -6038,11 +5848,11 @@ window.QUIZ_DATA = [
   "options": {
    "A": "可认为两样本均数差别无统计意义",
    "B": "可认为两样本均数差别有统计意义",
-   "C": "可认为两总体均数差别无统计学意义",
+   "C": "可认为丙总么均数差另无计意义",
    "D": "可认为两总体均数差别有统计意义"
   },
   "answer": [
-   "C"
+   "A"
   ],
   "topic": "t 检验与方差分析",
   "tags": [
@@ -6051,8 +5861,7 @@ window.QUIZ_DATA = [
    "总体",
    "样本",
    "样本均数",
-   "总体均数",
-   "答案OCR校正"
+   "总体均数"
   ],
   "source": {
    "page": 31,
@@ -6065,10 +5874,10 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": true,
+   "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：两总体均数之差的可信区间包含0，说明两总体均数差别无统计学意义。A错、B错：说的是『两样本』，样本均数是否相等可直接算出，无需用可信区间推断。",
+  "explanation": null,
   "version": 2,
   "page": 31,
   "no": 2,
@@ -6080,7 +5889,7 @@ window.QUIZ_DATA = [
   "id": "p31-004",
   "bank": "medstat",
   "type": "single",
-  "stem": "正态分布曲线下，横轴上，从μ−1.96σ到μ+2.58σ的面积为",
+  "stem": "正态分布曲线下，横轴上,从μ-1.96o到μ+2.58o的面积为",
   "options": {
    "A": "95%",
    "B": "49.5%",
@@ -6108,7 +5917,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：标准正态曲线下，μ−1.96σ到μ的面积为0.475，μ到μ+2.58σ的面积为0.495，相加为0.97即97%。A错：95%对应μ±1.96σ。B错：49.5%只是单侧μ到μ+2.58σ的面积。C错：99%对应μ±2.58σ。",
+  "explanation": null,
   "version": 2,
   "page": 31,
   "no": 4,
@@ -6120,10 +5929,10 @@ window.QUIZ_DATA = [
   "id": "p31-005",
   "bank": "medstat",
   "type": "single",
-  "stem": "现用某方法治疗某种疾病，针对每位病人的治愈率都为p，独立地治疗了n位患者，问治愈人数服从的分布是",
+  "stem": "现用某方法治疗某种疾病，针对每位病人的的治愈率都为 p，独立地治疗了n位患者， 问治愈人数服从的分布定",
   "options": {
    "A": "泊松分布",
-   "B": "二项分布",
+   "B": "一顶 正态分布",
    "C": "正态分布",
    "D": "卡方分布"
   },
@@ -6153,7 +5962,7 @@ window.QUIZ_DATA = [
    "fill_basis": "B 项「一顶 正态分布」里的正态分布属于 C 项",
    "fill_confidence": 0.7
   },
-  "explanation": "正确项B：每位病人治愈与否是独立的伯努利试验，治愈概率固定为p，n人中的治愈人数服从二项分布（题干B项OCR为『一顶正态分布』，实为二项分布）。A错：泊松分布描述稀有事件发生数。C错：正态分布是连续分布，治愈人数是离散计数，只在大样本时作近似。D错：卡方分布不是计数结果的分布。",
+  "explanation": null,
   "version": 2,
   "page": 31,
   "no": 5,
@@ -6198,7 +6007,7 @@ window.QUIZ_DATA = [
    "fill_basis": "标准正态分布中间 90% 面积对应的界值为 ±1.64",
    "fill_confidence": 0.85
   },
-  "explanation": "正确项B：标准正态曲线中间90%面积，两侧各留5%，对应u界值为±1.64。A错：±1对应中间约68%。C错：±1.96对应中间95%。D错：标准正态分布形态固定，与标准差无关。",
+  "explanation": null,
   "version": 2,
   "page": 31,
   "no": 6,
@@ -6207,55 +6016,10 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p31-007",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "正态分布的理论基础可用于",
-  "options": {
-   "A": "t分布",
-   "B": "二项分布",
-   "C": "泊松分布",
-   "D": "以上均可"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "正态分布与抽样分布",
-  "tags": [
-   "正态分布",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 31,
-   "no": 7,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p31.png",
-   "clean_image": "pages/p31_clean.png",
-   "y": 1945,
-   "y_end": 1999
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：t分布以标准正态分布为极限；二项分布在大样本时可用正态近似；泊松分布在λ较大时也近似正态，三者均可借正态分布处理。A错、B错、C错：三者单独都不完整。",
-  "version": 2,
-  "page": 31,
-  "no": 7,
-  "image": "pages/p31.png",
-  "clean_image": "pages/p31_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p31-008",
   "bank": "medstat",
   "type": "single",
-  "stem": "正常人平均脉搏为72次/分，而测定其中100人的平均脉搏为78次/分，这两者之差称为",
+  "stem": "正常人平均脉搏为72次／分，而测定其中100人的平均脉搏为78次／分，这两者之差 称为",
   "options": {
    "A": "系统误差",
    "B": "随机测量误差",
@@ -6283,7 +6047,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：总体均数72与样本均数78之差来自随机抽样造成的抽样误差。A错：系统误差有固定方向，本题未体现。B错：随机测量误差来自测量过程。D错：个体差异是个体间固有变异，不是均数之差。",
+  "explanation": null,
   "version": 2,
   "page": 31,
   "no": 8,
@@ -6295,12 +6059,12 @@ window.QUIZ_DATA = [
   "id": "p32-009",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列哪种说法不正确",
+  "stem": "下列哪种说法不正确‘",
   "options": {
    "A": "标准误是样本统计量的标准差",
    "B": "标准误反映了样本统计量的差异",
    "C": "标准误反映了抽样误差的大小",
-   "D": "标准误反映了总体参数的变异"
+   "D": "标准误反映、总体参数的变另"
   },
   "answer": [
    "D"
@@ -6328,7 +6092,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：标准误是样本统计量的标准差，反映样本统计量之间的波动，即抽样误差大小；总体参数是固定值，不存在『参数的变异』。A错、B错、C错：都是标准误的正确表述。",
+  "explanation": null,
   "version": 2,
   "page": 32,
   "no": 9,
@@ -6340,7 +6104,7 @@ window.QUIZ_DATA = [
   "id": "p32-010",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列哪种方法可以降低抽样误差?",
+  "stem": "下列哪种方法可以降低抽样误差？",
   "options": {
    "A": "减少个体变异",
    "B": "严格遵循随机抽样原则",
@@ -6371,7 +6135,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：抽样误差的度量σ/√n只随样本量n增大而减小。A错：个体变异是客观存在，一般无法减少。B错：随机抽样保证代表性，不改变误差数值。D错：设立对照控制混杂，不减小抽样误差。",
+  "explanation": null,
   "version": 2,
   "page": 32,
   "no": 10,
@@ -6383,12 +6147,12 @@ window.QUIZ_DATA = [
   "id": "p32-003",
   "bank": "medstat",
   "type": "single",
-  "stem": "两样本均数间差别的t检验时，查t界值表的自由度为",
+  "stem": "两羊六均娄间差别的t检验时，查t界值表的自由度为",
   "options": {
-   "A": "n−1",
-   "B": "(r−1)(c−1)",
+   "A": "n-1",
+   "B": "(r-1）(c-1)",
    "C": "1",
-   "D": "n1+n2−2"
+   "D": "n1+n2-2"
   },
   "answer": [
    "D"
@@ -6412,7 +6176,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项D：两独立样本均数比较的t检验自由度为n₁+n₂−2。A错：n−1是单样本t检验自由度。B错：(r−1)(c−1)是卡方检验自由度。C错：1是四格表卡方自由度。",
+  "explanation": null,
   "version": 2,
   "page": 32,
   "no": 3,
@@ -6424,7 +6188,7 @@ window.QUIZ_DATA = [
   "id": "p32-005",
   "bank": "medstat",
   "type": "single",
-  "stem": "完全随机设计资料，若满足正态性和方差齐性，要对两小样本均数的差别作比较，可选择",
+  "stem": "完全随设计资料，若满足正态性和方差齐性。要对两小样本均数的差别做比较，可选 择",
   "options": {
    "A": "卡方检验",
    "B": "配对t检验",
@@ -6461,7 +6225,7 @@ window.QUIZ_DATA = [
    "fill_basis": "C 项末尾粘连了 D 的内容「．完全随机设计的方差分析」",
    "fill_confidence": 0.85
   },
-  "explanation": "正确项D：完全随机设计（成组设计）两样本均数比较，满足正态性和方差齐性时可用成组t检验，两组的方差分析与之等价（F=t²），选项中只有方差分析适用。A错：卡方检验用于分类资料。B错：配对t检验要求配对设计。C错：秩和检验用于不满足参数条件时。",
+  "explanation": null,
   "version": 2,
   "page": 32,
   "no": 5,
@@ -6502,7 +6266,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：α是研究者事先指定的检验水准，P由样本数据算出，两者无固定数值换算关系；推断只依据P≤α则拒绝H0、P>α则不拒绝。A错：P不一定等于α。B错：P=2α没有依据。D错：两者没有数量上的函数关系。",
+  "explanation": null,
   "version": 2,
   "page": 33,
   "no": 7,
@@ -6514,9 +6278,9 @@ window.QUIZ_DATA = [
   "id": "p33-008",
   "bank": "medstat",
   "type": "single",
-  "stem": "关于假设检验中的P值，下列说法中正确的是",
+  "stem": "关于假设检验中的P值下列说法r1正确的是 的概率",
   "options": {
-   "A": "P是假设H0成立时，获得“手头”样本（现有差别）以及更“极端”样本（更大差别）的概率",
+   "A": "P是假设HO成立时，获得“手头”样本（现有差别）以及更“极端”样本（更大差别)",
    "B": "P是HO成立的概率",
    "C": "P是第一类错误的概率",
    "D": "P是统计推断时冒的风险"
@@ -6546,7 +6310,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：P值是假定H0成立时，得到当前样本结果以及更极端结果的概率。B错：P不是H0成立的概率，频率学派不对假设赋概率。C错：第一类错误概率是α，不是P。D错：统计推断冒的风险由α衡量，不是P。",
+  "explanation": null,
   "version": 2,
   "page": 33,
   "no": 8,
@@ -6558,12 +6322,12 @@ window.QUIZ_DATA = [
   "id": "p33-010",
   "bank": "medstat",
   "type": "single",
-  "stem": "在样本均数与总体均数差别比较的假设检验中，P<α，结果拒绝H0，接受H1，原因是",
+  "stem": "在样本均数与总体均数差另比较的假设检验中，p<α，结果拒绝h0，接受hl，原因是",
   "options": {
-   "A": "从H0成立的总体中抽样得到现有样本或差别更大的样本的可能性小于α",
-   "B": "H0假设成立的可能性小于α",
-   "C": "H1假设成立的可能性大于1−α",
-   "D": "H0成立的可能性小于α且H1成立的可能性大于1−α"
+   "A": "从h0成立的总体中抽样得到现有样本或差别更大的样本的可能性小于α",
+   "B": "h0假设成立的可能性小于α",
+   "C": "h1假设成立的可能性大于1-α",
+   "D": "h0 成立的可能性小于α且h1 成立的可能性大于1-α"
   },
   "answer": [
    "A"
@@ -6590,56 +6354,10 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：P<α的统计解释是若H0成立，从该总体抽到当前样本或差别更大样本的概率小于α，故拒绝H0。B错、C错、D错：都不能说『H0（或H1）成立的可能性』——假设本身不是随机变量。",
+  "explanation": null,
   "version": 2,
   "page": 33,
   "no": 10,
-  "image": "pages/p33.png",
-  "clean_image": "pages/p33_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p33-012",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "统计推断的内容",
-  "options": {
-   "A": "是检验统计上的“假设”",
-   "B": "A、B均是",
-   "C": "是用样本指标估计相应总体指标",
-   "D": "A、B均不是"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "假设检验基础",
-  "tags": [
-   "总体",
-   "样本",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 33,
-   "no": 12,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p33.png",
-   "clean_image": "pages/p33_clean.png",
-   "y": 2021,
-   "y_end": 2256
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：统计推断由参数估计（用样本指标估计总体指标，对应C项）和假设检验（检验统计假设，对应A项）两部分组成，A、C均属其内容，故选B。D错：A、B均是这一说法不成立，因为B是概括项。",
-  "version": 2,
-  "page": 33,
-  "no": 12,
   "image": "pages/p33.png",
   "clean_image": "pages/p33_clean.png",
   "lecture": "第五讲抽样误差"
@@ -6681,7 +6399,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：n增大则标准误减小，可信区间宽度2×t界值×标准误随之变窄。A错：『越稳定』表述不如『越窄』准确。B错：可信度仍固定为95%，不会改变。D错：区间变窄而非变宽。",
+  "explanation": null,
   "version": 2,
   "page": 33,
   "no": 13,
@@ -6693,7 +6411,7 @@ window.QUIZ_DATA = [
   "id": "p34-014",
   "bank": "medstat",
   "type": "single",
-  "stem": "可信度由95%提高到99%，相应总体参数之可信区间的",
+  "stem": "可信度归95%提高到99%，相应总体参数之可信区间的",
   "options": {
    "A": "准确度提高，精确度也提高",
    "B": "准确度下降，精确度也下降",
@@ -6701,14 +6419,13 @@ window.QUIZ_DATA = [
    "D": "准确度提高，而精确度下降"
   },
   "answer": [
-   "D"
+   "B"
   ],
   "topic": "正态分布与抽样误差",
   "tags": [
    "可信区间",
    "总体",
-   "参数",
-   "答案OCR校正"
+   "参数"
   ],
   "source": {
    "page": 34,
@@ -6721,10 +6438,10 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": true,
+   "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项D：可信度从95%提高到99%，临界值变大、区间变宽，准确度（覆盖真值的把握）提高，精确度（区间窄、定位准）下降。A错：精确度下降而非提高。B错：准确度提高而非下降。C错：说反了。",
+  "explanation": null,
   "version": 2,
   "page": 34,
   "no": 14,
@@ -6736,7 +6453,7 @@ window.QUIZ_DATA = [
   "id": "p34-015",
   "bank": "medstat",
   "type": "single",
-  "stem": "随着样本含量的增加，以下说法正确的是",
+  "stem": "直着样本含量的增加，以下说污正确的是",
   "options": {
    "A": "标准误逐渐变大",
    "B": "个体值的参考值范围越来越稳定",
@@ -6769,7 +6486,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：样本量增大，分位数估计更稳定，个体值参考值范围趋于稳定。A错：标准误变小而非变大。C错：可信区间的准确度由可信度决定，不随样本量变。D错：样本标准差不一定变小。",
+  "explanation": null,
   "version": 2,
   "page": 34,
   "no": 15,
@@ -6783,10 +6500,10 @@ window.QUIZ_DATA = [
   "type": "single",
   "stem": "假设检验中的第二类错误是指",
   "options": {
-   "A": "拒绝了实际上成立的H0",
-   "B": "不拒绝实际上成立的H0",
-   "C": "拒绝了实际上不成立的H0",
-   "D": "不拒绝实际上不成立的H0"
+   "A": "拒绝了实际上成立的HO",
+   "B": "不拒绝实际上成立的HO",
+   "C": "拒绝了实际上不成立的HO",
+   "D": "不拒绝实际上不成立的HO"
   },
   "answer": [
    "D"
@@ -6810,7 +6527,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：第二类错误是H0实际上不成立却没有拒绝H0（假阴性）。A错：拒绝成立的H0是第一类错误。B错：不拒绝成立的H0是正确决策。C错：拒绝不成立的H0是正确决策。",
+  "explanation": null,
   "version": 2,
   "page": 34,
   "no": 18,
@@ -6822,10 +6539,10 @@ window.QUIZ_DATA = [
   "id": "p34-021",
   "bank": "medstat",
   "type": "single",
-  "stem": "在两样本均数比较的t检验中，关于P值、α值及两者间关系的说法正确的是",
+  "stem": "在两样本均数比较的t检验中,关于P值、α值及两者间关系的说法正确的是",
   "options": {
    "A": "α值是研究者指定的",
-   "B": "P值是研究者指定的",
+   "B": "p值是研究者指定的",
    "C": "两者意义相同，数值相同",
    "D": "两者意义相同，数值不同"
   },
@@ -6853,7 +6570,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：α（检验水准）由研究者在检验前指定。B错：P值由样本数据计算得到，不是指定的。C错、D错：两者含义不同，意义既不同数值也不同。",
+  "explanation": null,
   "version": 2,
   "page": 34,
   "no": 21,
@@ -6862,56 +6579,10 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p35-022",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "当H0：μ1=μ2，H1：μ1≠μ2，α=0.05时，求得检验统计量|t|<t0.1,ν（注：此处0.1为双侧概率），故P>0.1，在α=0.05水准上不拒绝H0，此时可能犯",
-  "options": {
-   "A": "第一类错误，但未知",
-   "B": "第二类错误，但未知",
-   "C": "第一类错误，且已知",
-   "D": "第二类错误，且已知"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "假设检验基础",
-  "tags": [
-   "H0",
-   "统计量",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 35,
-   "no": 22,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p35.png",
-   "clean_image": "pages/p35_clean.png",
-   "y": 233,
-   "y_end": 289
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：|t|<t₀.₁说明P>0.1，不拒绝H0；此时若H0实际不成立则犯第二类错误，但其概率β未知。A错、C错：不拒绝H0时不可能犯第一类错误。D错：β未知，不是已知。",
-  "version": 2,
-  "page": 35,
-  "no": 22,
-  "image": "pages/p35.png",
-  "clean_image": "pages/p35_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p35-000",
   "bank": "medstat",
   "type": "single",
-  "stem": "当|t|<t0.1（0.1为双侧概率），故P>0.1，在α=0.05水准上不拒绝H0，此时可能犯",
+  "stem": "1为双侧概率),故P>0.1,在a=0.05水准上不拒绝H0,此时可能犯",
   "options": {
    "A": "第一类错误，但未知",
    "B": "第二类错误，但未知",
@@ -6942,7 +6613,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：|t|<t₀.₁（双侧）说明P>0.1>0.05，在α=0.05水准不拒绝H0；这种结论可能漏掉真实差异，即犯第二类错误，但β未知。A错、C错：不拒绝H0不会犯第一类错误。D错：β未知。",
+  "explanation": null,
   "version": 2,
   "page": 35,
   "no": 0,
@@ -6954,7 +6625,7 @@ window.QUIZ_DATA = [
   "id": "p35-001",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列指标中，可用来反映男性吸烟率是女性者的倍数",
+  "stem": "下列指标中，_ __可用来反映男性吸烟率是女性者的倍数",
   "options": {
    "A": "相对比",
    "B": "频率",
@@ -6984,7 +6655,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项A：男性吸烟率与女性吸烟率之比是两个同类指标的比，属相对比，表示『是对方的多少倍』。B错：频率即率，不表达倍数。C错：率本身不给出倍数关系。D错：构成比是部分占总体的比重。",
+  "explanation": null,
   "version": 2,
   "page": 35,
   "no": 1,
@@ -6996,7 +6667,7 @@ window.QUIZ_DATA = [
   "id": "p35-002",
   "bank": "medstat",
   "type": "single",
-  "stem": "说明某现象发生强度的指标为",
+  "stem": "说明某现象发生强月：均指标为",
   "options": {
    "A": "率",
    "B": "构成比",
@@ -7026,7 +6697,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项A：率反映某现象发生的频率和强度。B错：构成比说明部分占总体的比重。C错：相对比说明倍数关系。D错：平均数说明集中趋势。",
+  "explanation": null,
   "version": 2,
   "page": 35,
   "no": 2,
@@ -7038,7 +6709,7 @@ window.QUIZ_DATA = [
   "id": "p35-003",
   "bank": "medstat",
   "type": "single",
-  "stem": "欲反映细菌性痢疾占该地所有急性传染病的比重，应该计算",
+  "stem": "欲反映细菌性痢疼占地所有急性传染病的比重应该计算",
   "options": {
    "A": "构成比",
    "B": "死亡率",
@@ -7069,7 +6740,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：细菌性痢疾占全部急性传染病的比重是部分与总体之比，属于构成比。B错：死亡率需人口分母。C错：患病率需人口分母。D错：病死率需某病患病数作分母。",
+  "explanation": null,
   "version": 2,
   "page": 35,
   "no": 3,
@@ -7113,7 +6784,7 @@ window.QUIZ_DATA = [
    "fill_basis": "B 项末尾粘连了 C 的内容「、表示某现象发生的强度」",
    "fill_confidence": 0.85
   },
-  "explanation": "正确项D：构成比的各组成部分之和必然等于100%（或1）。A错：两个同类指标之比是相对比。B错：按时间顺序排列是动态数列。C错：表示发生强度的是率。",
+  "explanation": null,
   "version": 2,
   "page": 35,
   "no": 4,
@@ -7122,57 +6793,10 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p35-005",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "男性吸烟率是女性的10倍，该指标为",
-  "options": {
-   "A": "频率",
-   "B": "构成比",
-   "C": "率",
-   "D": "相对比"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "相对数指标",
-  "tags": [
-   "率",
-   "构成比",
-   "相对比",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 35,
-   "no": 5,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p35.png",
-   "clean_image": "pages/p35_clean.png",
-   "y": 1482,
-   "y_end": 1657
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：男性吸烟率与女性吸烟率两个有联系的指标之比为相对比，说明一者是另一者的若干倍。A错：频率不表达倍数。B错：构成比是部分占总体的比重。C错：率本身不给出倍数关系。",
-  "version": 2,
-  "page": 35,
-  "no": 5,
-  "image": "pages/p35.png",
-  "clean_image": "pages/p35_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p35-006",
   "bank": "medstat",
   "type": "single",
-  "stem": "某日门诊各科疾病分类统计资料，可作为",
+  "stem": "某日门诊各科疾病类：充计资料，可作为",
   "options": {
    "A": "计算病死率的基础",
    "B": "计算死亡率的基础",
@@ -7203,7 +6827,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：门诊各科疾病分类统计给出各病种就诊人数，可以计算各病种占全部就诊人数的构成比。A错：病死率需某病死亡数。B错：死亡率需人口分母。D错：发病率需人口分母。",
+  "explanation": null,
   "version": 2,
   "page": 35,
   "no": 6,
@@ -7215,7 +6839,7 @@ window.QUIZ_DATA = [
   "id": "p35-007",
   "bank": "medstat",
   "type": "single",
-  "stem": "甲地恶性肿瘤死亡率比乙地高，标化后甲地恶性肿瘤死亡率比乙地低，其原因可能是",
+  "stem": "中地恶性肿瘤死亡率比乙地高，标化后甲地恶性肿瘤死亡率比乙地低，其原因可能是",
   "options": {
    "A": "甲地的诊断水平比乙地低",
    "B": "甲地的青年人的比例比乙地高",
@@ -7244,7 +6868,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：恶性肿瘤死亡率随年龄升高。甲地粗死亡率高但标化后低于乙地，说明甲地老年人比例更高，粗率被年龄构成抬高。A错：诊断水平低会使死亡率偏低，无法解释。B错：青年人比例高会拉低粗率，与题意矛盾。D错：老年人比例低会拉低粗率，与题意矛盾。",
+  "explanation": null,
   "version": 2,
   "page": 35,
   "no": 7,
@@ -7256,22 +6880,21 @@ window.QUIZ_DATA = [
   "id": "p35-008",
   "bank": "medstat",
   "type": "single",
-  "stem": "率的标准化法的主要目的是",
+  "stem": "率的标准化法的主要目的是 (0)",
   "options": {
-   "A": "使较大的率变小，较小的率变大",
+   "A": "使较大的率变小，较小的率交十",
    "B": "使率能在任意两组资料中对比",
    "C": "消除内部构成差，使率具有更好的可比性",
    "D": "把率变成实际水平"
   },
   "answer": [
-   "C"
+   "A"
   ],
   "topic": "卡方检验与相对数",
   "tags": [
    "率",
    "标准化",
-   "率的标准化",
-   "答案OCR校正"
+   "率的标准化"
   ],
   "source": {
    "page": 35,
@@ -7284,13 +6907,13 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": true,
+   "reviewed": false,
    "needs_review": false,
    "filled": true,
    "fill_basis": "A 项末尾粘连了 B 的内容「b、使率能在任意两组资料中对比」",
    "fill_confidence": 0.8
   },
-  "explanation": "正确项C：标准化法通过统一内部构成（如年龄），消除构成差异对总率的影响，使两组率更可比。A错：不是为了把大率变小。B错：不能在任意两组间无条件对比。D错：标准化率不是实际水平。",
+  "explanation": null,
   "version": 2,
   "page": 35,
   "no": 8,
@@ -7302,9 +6925,9 @@ window.QUIZ_DATA = [
   "id": "p36-009",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列一系列按时间顺序排列起来的统计指标，用以说明事物在时间上的变化和发展趋势，不能用以下哪种指标",
+  "stem": "述一系列按时间顺序排列起来的统计指标，用以说明事物在时间上的变化和发展趋势 不能用以下哪种指标",
   "options": {
-   "A": "均数与标准差",
+   "A": "．均数与标准差",
    "B": "平均增长速度和平均发展速度",
    "C": "增长速度和发展速度",
    "D": "累计增长量和逐年增长量"
@@ -7330,7 +6953,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：动态数列用增长速度、发展速度、增长量等指标描述事物随时间的变化趋势；均数与标准差是描述集中位置和离散程度的静态指标，不能反映时间趋势。B错、C错、D错：都是动态数列的常用指标。",
+  "explanation": null,
   "version": 2,
   "page": 36,
   "no": 9,
@@ -7342,7 +6965,7 @@ window.QUIZ_DATA = [
   "id": "p36-010",
   "bank": "medstat",
   "type": "single",
-  "stem": "以下哪项指标不属于相对数指标",
+  "stem": "以下哪项指不属于目对数指标",
   "options": {
    "A": "出生率",
    "B": "某病潜伏期的百分位数",
@@ -7375,7 +6998,7 @@ window.QUIZ_DATA = [
    "fill_basis": "A 项末尾粘连了 C 的内容「2、女婴与男婴的性别比」",
    "fill_confidence": 0.85
   },
-  "explanation": "正确项B：相对数是两个有联系指标之比（率、构成比、相对比），潜伏期的百分位数是数值变量分布的位置指标，不属于相对数。A错：出生率是率，属相对数。C错：性别比是相对比。D错：发病率是率。",
+  "explanation": null,
   "version": 2,
   "page": 36,
   "no": 10,
@@ -7387,7 +7010,7 @@ window.QUIZ_DATA = [
   "id": "p36-002",
   "bank": "medstat",
   "type": "single",
-  "stem": "两样本率比较的四格表资料中，若有一个实际数为0，则",
+  "stem": "7两样率比较的四格表资料中，若有一个实际数为0，则",
   "options": {
    "A": "还不能决定是否能用卡方检验",
    "B": "可直接用卡方检验",
@@ -7395,15 +7018,14 @@ window.QUIZ_DATA = [
    "D": "必须用校正卡方检验"
   },
   "answer": [
-   "A"
+   "C"
   ],
   "topic": "卡方检验与相对数",
   "tags": [
    "卡方检验",
    "校正卡方",
    "四格表",
-   "率",
-   "答案OCR校正"
+   "率"
   ],
   "source": {
    "page": 36,
@@ -7416,10 +7038,10 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": true,
+   "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项A：一个实际数为0时还不能决定能否用卡方检验，要先算理论频数T——T≥5用普通卡方，1≤T<5用校正卡方，n<40或T<1用确切概率法。B错、C错、D错：都是仅凭实际数为0就下结论，须先看T。",
+  "explanation": null,
   "version": 2,
   "page": 36,
   "no": 2,
@@ -7462,7 +7084,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：P<0.01表示在α=0.01水准拒绝『三个总体率相同』的H0，结论是三个总体率不等或不全相同。A错：说的是样本率。B错：不能说『肯定』不等。D错：不能说每个率彼此都不同，只能说不全相同。",
+  "explanation": null,
   "version": 2,
   "page": 36,
   "no": 5,
@@ -7474,7 +7096,7 @@ window.QUIZ_DATA = [
   "id": "p36-007",
   "bank": "medstat",
   "type": "single",
-  "stem": "某医师用A药治疗9名病人，7人治愈；用B药治疗9名病人，1人治愈。要比较两药的疗效，最适当的方法是",
+  "stem": "某医师用A药治9病人，7人治愈，用B药治疗病人．1人治愈。要比较两药的 疗效，最适当的方法是",
   "options": {
    "A": "u检验",
    "B": "卡方检验",
@@ -7509,7 +7131,7 @@ window.QUIZ_DATA = [
    "fill_basis": "B 项末尾粘连了「直接计算概率法」；n 小、理论频数过小时应改用此法",
    "fill_confidence": 0.8
   },
-  "explanation": "正确项C：两组各9例、治愈数7与1，四格表理论频数偏小，卡方近似不可靠，宜用直接计算概率法（Fisher确切概率法）。A错：u检验要求大样本。B错：理论频数偏小卡方不可靠。D错：t检验不适用于二分类率。",
+  "explanation": null,
   "version": 2,
   "page": 36,
   "no": 7,
@@ -7551,7 +7173,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：四格表中一个实际数为0时，不能仅凭这一点决定能否用卡方检验，须先算出各格理论频数T再判断。A错、B错：不能一概用校正卡方。D错：不能断定不能作卡方。",
+  "explanation": null,
   "version": 2,
   "page": 37,
   "no": 8,
@@ -7563,12 +7185,12 @@ window.QUIZ_DATA = [
   "id": "p37-010",
   "bank": "medstat",
   "type": "single",
-  "stem": "下面关于假设检验的说法，正确的是",
+  "stem": "下面关于假设检验的说法，正确的;是",
   "options": {
    "A": "以上说法都不对",
    "B": "两个率比较的卡方检验中，p值越小，说明两个总体率相差越大",
-   "C": "若P值大于检验水准时，我们可以接受H0",
-   "D": "若发现双侧检验不能拒绝H0，可进行单侧检验提高检验效能"
+   "C": "若p值大于检验水准时，我们可以按受ho",
+   "D": "若发现双侧检验不能拒绝h0，可进行单侧检验提高检验效能"
   },
   "answer": [
    "A"
@@ -7596,7 +7218,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：B错在P值不等于两总体率相差的幅度（还受样本量影响）；C错在P>α应『不拒绝H0』而非『接受H0』；D错在双侧不能拒绝时改单侧会抬高第一类错误风险。三项均错，故选『以上都不对』。",
+  "explanation": null,
   "version": 2,
   "page": 37,
   "no": 10,
@@ -7608,12 +7230,12 @@ window.QUIZ_DATA = [
   "id": "p37-001",
   "bank": "medstat",
   "type": "single",
-  "stem": "对两组资料进行秩和检验，在编秩次时，需要取平均秩次的情况是",
+  "stem": "又r两组资料进行秩和检验，在编秩次时，需要耳平均秩次F情况是",
   "options": {
-   "A": "凡是相同数据均需要取平均秩次",
-   "B": "凡属不同组的相同数据，经相加后取平均秩次",
-   "C": "凡是同组的相同数据就要取平均秩次",
-   "D": "凡属不同组的相同数据就要取平均秩次"
+   "A": "凡是相同数据均需要取平均秩次 各组实际秩和应当等干理论秩和",
+   "B": "凡属不同组的相同数据，经相加后取平均秩次 各组理论秩和等于N(N+1)/",
+   "C": "凡是同组的相同数据就要取平均秩次 各组理论秩和等于·N(N+1)/",
+   "D": "凡不同组与相同数据就要取平均秩次 ”.成组比较的秩和检验的基本思想是，如果HO成立，则 各组实际秩和应当与其理论秩禾相差不大"
   },
   "answer": [
    "D"
@@ -7636,7 +7258,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：两样本秩和检验编秩时，凡不同组的相同数值必须取平均秩次，避免人为造成某组秩和偏大或偏小；H0成立时各组实际秩和应接近其理论秩和。A错、B错、C错：或仅限同组，或相加后取平均，都不符合跨组相同值取平均秩次的规则。（题干OCR串行，按题库保留的正确项作答）",
+  "explanation": null,
   "version": 2,
   "page": 37,
   "no": 1,
@@ -7648,12 +7270,12 @@ window.QUIZ_DATA = [
   "id": "p37-003",
   "bank": "medstat",
   "type": "single",
-  "stem": "分别用X1和X2代表某配对设计资料的两个变量，若需进行秩和检验，则应",
+  "stem": "分别用X1和X2代表某配对设计资料的两个变量，若需进行秩和检验，则应 对比较的秩和检验的基本思想是：如果假设HO成立，则对样本来说 进行成组设计两样本秩和检验时,以下检验假设.正确的是 比教总体分布.不此数专数",
   "options": {
-   "A": "把X1和X2的差数按绝对值从小到大编秩",
-   "B": "分别按X1和X2从小到大编秩",
-   "C": "把X1和X2混合按绝对值从小到大编秩",
-   "D": "把X1和X2混合从小到大编秩"
+   "A": "把X1和X2的差数按绝对值从小到大编秩 正秩和与负秩和相差很大",
+   "B": "分别按X1和X2从小到大编秩 正秩和与负秩和差不大 h0：两样本的中位数相同 这些样本所属总体都不相同 这些样本并非来自相同总体",
+   "C": "把X1和X2混合按绝对值从小到大编秩 正秩和大于负秩和 h0：两样本对应的总体分布相同",
+   "D": "把X1和X2混合从小到大编秩 负秩和大于正秩和 h0：两样本对应的总体均数相同 16多个样本比较秩和检验结集p0.05，则统计结论 多个总体均数全不相等"
   },
   "answer": [
    "A"
@@ -7681,7 +7303,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：配对设计秩和检验对X1与X2的差值绝对值从小到大编秩，再按正负分别求秩和；H0成立时正秩和与负秩和相差不大。B错：分别编秩无法利用配对关系。C错、D错：混合编秩是成组设计的做法，不适用于配对设计。（题干OCR串行，按题库保留的正确项作答）",
+  "explanation": null,
   "version": 2,
   "page": 37,
   "no": 3,
@@ -7690,60 +7312,10 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p38-007",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "秩和检验的适用条件中，以下不适用的是",
-  "options": {
-   "A": "兼有等级和定量性质的资料",
-   "B": "数值分布极度偏态的定量资料",
-   "C": "无序多分类资料",
-   "D": "等级资料"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "秩和检验",
-  "tags": [
-   "第一类错误",
-   "第二类错误",
-   "t检验",
-   "秩和检验",
-   "率",
-   "样本",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 38,
-   "no": 7,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p38.png",
-   "clean_image": "pages/p38_clean.png",
-   "y": 923,
-   "y_end": 1446
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项C：秩和检验适用于等级资料、分布极度偏态的定量资料以及兼有等级与定量性质的资料；无序多分类资料无大小顺序可编秩，应用卡方检验。A错、B错、D错：都是秩和检验的适用情形。",
-  "version": 2,
-  "page": 38,
-  "no": 7,
-  "image": "pages/p38.png",
-  "clean_image": "pages/p38_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p38-009",
   "bank": "medstat",
   "type": "single",
-  "stem": "配对设计的秩和检验，其H0为",
+  "stem": "配x设计的秩和检验，其h0为",
   "options": {
    "A": "两样本差值总体的中位数等于0",
    "B": "两样本差值的分布相同",
@@ -7775,7 +7347,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：配对秩和检验的H0是差值总体的中位数等于0。B错：不是差值分布相同。C错：成组设计才检验两总体分布相同。D错：t检验才检验总体均数相同。",
+  "explanation": null,
   "version": 2,
   "page": 38,
   "no": 9,
@@ -7786,16 +7358,14 @@ window.QUIZ_DATA = [
  {
   "id": "p38-010",
   "bank": "medstat",
-  "type": "single",
-  "stem": "应用克矽平治疗矽肺患者10人，测得治疗前后血红蛋白含量（差值都不等于0），现用符号秩和检验法，正负秩和计算不正确的是哪项",
+  "type": "judge",
+  "stem": "应用克矽平治疗矽肺患者10人，测得治疗前后血红蛋白含量（左值都不等于0），现 用符号秩和检验法，正负秩和计算._-不",
   "options": {
-   "A": "负秩和10.0，正秩和15.0",
-   "B": "负秩和12.5，正秩和42.5",
-   "C": "负秩和14.5，正秩和40.5",
-   "D": "负秩和18.5，正秩和36.5"
+   "T": "正确",
+   "F": "错误"
   },
   "answer": [
-   "A"
+   "T"
   ],
   "topic": "秩和与非参数检验",
   "tags": [
@@ -7816,7 +7386,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": true
   },
-  "explanation": "正确项A（本题选不正确的）：10个非零差值编秩为1~10，正秩和与负秩和之和必为n(n+1)/2=55；10.0+15.0=25≠55，不可能出现，故A的计算不正确。B错：12.5+42.5=55，是合法结果。C错：14.5+40.5=55，是合法结果。D错：18.5+36.5=55，是含并列秩次的合法结果。判断关键：正负秩和相加必须等于n(n+1)/2。",
+  "explanation": null,
   "version": 2,
   "page": 38,
   "no": 10,
@@ -7830,7 +7400,7 @@ window.QUIZ_DATA = [
   "type": "single",
   "stem": "用均数与标准差可全面描述其资料分布特点的是（．）",
   "options": {
-   "A": "正偏态分布、正态分布",
+   "A": "正偏态分布P正态分布",
    "B": "正态分布",
    "C": "任意分布",
    "D": "L型分布"
@@ -7862,7 +7432,7 @@ window.QUIZ_DATA = [
    "fill_basis": "A 项「正偏态分布P正态分布」中的 P 是被认错的 B 项字母",
    "fill_confidence": 0.8
   },
-  "explanation": "正确项B：均数与标准差只有对正态分布或近似正态分布资料才能全面描述分布特征（位置与离散度）。A错：正偏态分布需中位数与四分位数间距。C错：任意分布不行。D错：L型分布是偏态，同A。",
+  "explanation": null,
   "version": 2,
   "page": 39,
   "no": 1,
@@ -7874,11 +7444,11 @@ window.QUIZ_DATA = [
   "id": "p39-003",
   "bank": "medstat",
   "type": "single",
-  "stem": "抽样误差是指",
+  "stem": "抽样误差-指",
   "options": {
    "A": "不同样本指标之间的差别",
    "B": "由于抽样产生的观测值之间的差别",
-   "C": "样本指标与总体指标之间由于抽样产生的差别",
+   "C": "本指标与总体指标之间由于抽样产生的差别",
    "D": "样本中每个个体之间的差别"
   },
   "answer": [
@@ -7908,7 +7478,7 @@ window.QUIZ_DATA = [
    "fill_basis": "抽样误差指样本指标与总体指标之间由抽样产生的差别",
    "fill_confidence": 0.9
   },
-  "explanation": "正确项C：抽样误差指样本指标（统计量）与总体指标（参数）之间由于抽样而产生的差别。A错：不同样本指标之间的差别是其表现，但严格定义是样本指标与总体指标之差。B错：观测值之间的差别是个体的变异。D错：样本中个体之间的差别是个体变异。",
+  "explanation": null,
   "version": 2,
   "page": 39,
   "no": 3,
@@ -7920,10 +7490,10 @@ window.QUIZ_DATA = [
   "id": "p39-004",
   "bank": "medstat",
   "type": "single",
-  "stem": "统计学中所说的总体是指",
+  "stem": "统计学中所说的.总体是指",
   "options": {
    "A": "任意想象的研究对象的全体",
-   "B": "根据研究目的确定的研究对象的全体",
+   "B": "根据开究目的确定的研究对象的全体",
    "C": "根据时间划分的研究对象的全体",
    "D": "根据人群划分的研究对象的全体"
   },
@@ -7948,7 +7518,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：总体是根据研究目的确定的研究对象全体。A错：不是任意想象的全体。C错：不是单纯按时间划分。D错：不是单纯按人群划分，研究目的决定总体边界。",
+  "explanation": null,
   "version": 2,
   "page": 39,
   "no": 4,
@@ -7960,7 +7530,7 @@ window.QUIZ_DATA = [
   "id": "p39-005",
   "bank": "medstat",
   "type": "single",
-  "stem": "统计量是",
+  "stem": "统计量是())",
   "options": {
    "A": "反映总体统计特征的量",
    "B": "根据总体中的全部数据计算出来的统计指标",
@@ -7995,7 +7565,7 @@ window.QUIZ_DATA = [
    "fill_basis": "统计量由样本数据计算得出，不含未知参数",
    "fill_confidence": 0.9
   },
-  "explanation": "正确项D：统计量是由样本数据计算出的指标（如样本均数、样本率）。A错、B错：描述总体特征的量是参数，根据总体全部数据算出的也是参数。C错：参数由统计量估计，而非相反。",
+  "explanation": null,
   "version": 2,
   "page": 39,
   "no": 5,
@@ -8007,7 +7577,7 @@ window.QUIZ_DATA = [
   "id": "p39-006",
   "bank": "medstat",
   "type": "single",
-  "stem": "随机事件是指",
+  "stem": "随机事件是指(.)",
   "options": {
    "A": "发生概率为0的事件",
    "B": "发生概率为1的事件",
@@ -8039,7 +7609,7 @@ window.QUIZ_DATA = [
    "fill_basis": "随机事件可能发生也可能不发生，概率介于 0 和 1 之间",
    "fill_confidence": 0.9
   },
-  "explanation": "正确项C：随机事件是在一次试验中可能发生也可能不发生的事件，其概率0<P<1。A错：P=0是不可能事件。B错：P=1是必然事件。D错：概率已知与否不是随机事件的定义标准。",
+  "explanation": null,
   "version": 2,
   "page": 39,
   "no": 6,
@@ -8051,11 +7621,11 @@ window.QUIZ_DATA = [
   "id": "p39-007",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列哪一种说法不正确",
+  "stem": "下列哪一种说法不正确())",
   "options": {
    "A": "等级资料的各等级之间只有顺序而无数值大小",
    "B": "等级资料的各等级之间的差别不可度量",
-   "C": "等级资料可以转换为分类资料，也可以转换为定量资料",
+   "C": "等级资料可以转换为分类资料 ：等级资料可以转换为定量资料",
    "D": "等级资料可以转换为定量资料"
   },
   "answer": [
@@ -8085,7 +7655,7 @@ window.QUIZ_DATA = [
    "fill_basis": "等级资料只能转换为分类资料，不能转换为定量资料，D 项说法不正确",
    "fill_confidence": 0.8
   },
-  "explanation": "正确项D：等级资料只有顺序、等级差别不可度量，可以合并转换为分类资料，但不能转换为有数值大小的定量资料。A错、B错：都是等级资料的正确特征。C错：可转换为分类资料，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 39,
   "no": 7,
@@ -8094,64 +7664,14 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p40-008",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "变异是指",
-  "options": {
-   "A": "样本间的差异",
-   "B": "总体间的差异",
-   "C": "同质个体间的差异",
-   "D": "样本与总体间的差异"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "基础概念与资料类型",
-  "tags": [
-   "总体",
-   "样本",
-   "变异",
-   "定量资料",
-   "计数资料",
-   "计量资料",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 40,
-   "no": 8,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p40.png",
-   "clean_image": "pages/p40_clean.png",
-   "y": 532,
-   "y_end": 1107
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项C：变异指在同质基础上观察单位之间的差异，是个体差异的体现。A错：样本间的差异还含抽样误差。B错：总体间差异不是变异概念本身。D错：样本与总体间的差异是抽样误差。",
-  "version": 2,
-  "page": 40,
-  "no": 8,
-  "image": "pages/p40.png",
-  "clean_image": "pages/p40_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p40-010",
   "bank": "medstat",
   "type": "single",
-  "stem": "个体变异不是",
+  "stem": "个体变异.不是D)",
   "options": {
    "A": "生物体固有的",
    "B": "有规律的",
-   "C": "由个体的不同质造成的",
+   "C": "个体的不同质运成的",
    "D": "由已知的影响因素所控制的"
   },
   "answer": [
@@ -8180,7 +7700,7 @@ window.QUIZ_DATA = [
    "fill_basis": "个体变异不受已知影响因素完全控制，故 D 项表述不成立",
    "fill_confidence": 0.7
   },
-  "explanation": "正确项D：个体变异是生物体固有的、有规律的变异，来自个体间的不同质，不能被已知影响因素完全控制；能控制的已知因素造成的差异不属于个体变异。A错、B错、C错：都是个体变异的正确特征。",
+  "explanation": null,
   "version": 2,
   "page": 40,
   "no": 10,
@@ -8189,107 +7709,13 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p40-011",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "以下对概率的描述哪项是错误的",
-  "options": {
-   "A": "其值的大小在0和1之间",
-   "B": "当样本含量n充分大时，我们有理由将频率近似为概率",
-   "C": "随机事件发生的概率小于0.05或0.01时，可以认为在一次抽样中它不可能发生",
-   "D": "必然事件发生的概率为0.05"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "概率基础",
-  "tags": [
-   "率",
-   "样本含量",
-   "样本",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 40,
-   "no": 11,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p40.png",
-   "clean_image": "pages/p40_clean.png",
-   "y": 1470,
-   "y_end": 1831
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：必然事件的概率为1，不可能事件的概率为0，概率0.05的是小概率事件，不是必然事件。A错：概率在0和1之间，说法正确。B错：大样本时频率近似概率，说法正确。C错：小概率事件一次抽样中基本不发生，说法正确。",
-  "version": 2,
-  "page": 40,
-  "no": 11,
-  "image": "pages/p40.png",
-  "clean_image": "pages/p40_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p40-012",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "频数表不能",
-  "options": {
-   "A": "用于分类资料",
-   "B": "方便进一步统计分析计算",
-   "C": "便于发现异常值",
-   "D": "精确计算均数的值"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "统计描述与变异指标",
-  "tags": [
-   "频数表",
-   "分类资料",
-   "异常值",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 40,
-   "no": 12,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p40.png",
-   "clean_image": "pages/p40_clean.png",
-   "y": 1831,
-   "y_end": 2122
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：频数表经分组汇总后丢失了原始数值，只能用组中值近似计算均数，不能精确估计。A错：可用于分类资料。B错：方便进一步计算。C错：便于发现异常值。",
-  "version": 2,
-  "page": 40,
-  "no": 12,
-  "image": "pages/p40.png",
-  "clean_image": "pages/p40_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p40-013",
   "bank": "medstat",
   "type": "single",
-  "stem": "统计图、表的标题应放在",
+  "stem": "统计图、表的标题立放在（)",
   "options": {
    "A": "两者标题均放在上方",
-   "B": "两者标题均放在下方",
+   "B": "两者标题均放在下面",
    "C": "统计表在上方，统计图在下方",
    "D": "统计表在下方，统计图在上方"
   },
@@ -8316,7 +7742,7 @@ window.QUIZ_DATA = [
    "fill_basis": "统计表标题置于表上方，统计图标题置于图下方",
    "fill_confidence": 0.9
   },
-  "explanation": "正确项C：统计表的标题写在表的上方，统计图的标题写在图的下方，这是统计图表的基本规范。A错、B错、D错：都不符合这一规范。",
+  "explanation": null,
   "version": 2,
   "page": 40,
   "no": 13,
@@ -8332,7 +7758,7 @@ window.QUIZ_DATA = [
   "options": {
    "A": "平均水平",
    "B": "变化范围",
-   "C": "频数分布趋势",
+   "C": "频数分布厂.芮趋势",
    "D": "离散趋势"
   },
   "answer": [
@@ -8358,7 +7784,7 @@ window.QUIZ_DATA = [
    "fill_basis": "均数描述平均水平，C 项末尾残留「芮趋势」即离散趋势",
    "fill_confidence": 0.75
   },
-  "explanation": "正确项A：均数描述变量值的平均水平（集中趋势）。B错：变化范围由极差描述。C错：频数分布趋势不由均数表示。D错：离散趋势由极差、方差等描述。",
+  "explanation": null,
   "version": 2,
   "page": 41,
   "no": 14,
@@ -8370,7 +7796,7 @@ window.QUIZ_DATA = [
   "id": "p41-015",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列表示离散趋势的指标中，哪个指标没有单位?",
+  "stem": "下列表示离散趋势的指标中，哪个指标没有单位())",
   "options": {
    "A": "标准差",
    "B": "极差",
@@ -8406,7 +7832,7 @@ window.QUIZ_DATA = [
    "fill_basis": "变异系数是标准差与均数之比，为无量纲指标",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项D：标准差、极差、四分位数间距都带原始变量的量纲；变异系数CV=s/均数是无量纲的比值，没有单位。A错、B错、C错：都带单位。",
+  "explanation": null,
   "version": 2,
   "page": 41,
   "no": 15,
@@ -8418,11 +7844,11 @@ window.QUIZ_DATA = [
   "id": "p41-016",
   "bank": "medstat",
   "type": "single",
-  "stem": "描述偏态分布资料的变异度，宜用",
+  "stem": "描还偏态分布资料的变异度，宜用D)",
   "options": {
-   "A": "全距",
-   "B": "方差",
-   "C": "四分位数间距",
+   "A": "全距 均数",
+   "B": "方差 标准差C中位数．",
+   "C": "变异系数D四分位数间距 11美小组段无下限或最大组段无，上限的频数分布表资料，可用哪个指标描述其集中 趋势",
    "D": "几何均数"
   },
   "answer": [
@@ -8451,7 +7877,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：偏态分布资料（尤其有开口组段）宜用四分位数间距描述变异度，中位数描述集中趋势；均数±标准差法只适用于正态资料。A错、B错、D错：均数、方差、标准差、几何均数都不适合描述偏态资料的变异度。（题干OCR串行，按题库保留的正确项作答）",
+  "explanation": null,
   "version": 2,
   "page": 41,
   "no": 16,
@@ -8463,21 +7889,20 @@ window.QUIZ_DATA = [
   "id": "p41-019",
   "bank": "medstat",
   "type": "single",
-  "stem": "算术均数与中位数相比，哪项不正确",
+  "stem": "算术均数与中位数相比哪项.不正确C)",
   "options": {
    "A": "易受极端值的影响",
    "B": "更充分利用数据信息",
-   "C": "适用于分布不明及偏态资料，比中位数更精确",
+   "C": "适用于分布不明及偏态资料 比中位数更精确",
    "D": "比中位数更精确"
   },
   "answer": [
-   "C"
+   "D"
   ],
   "topic": "统计描述与变异指标",
   "tags": [
    "中位数",
-   "算术均数",
-   "答案OCR校正"
+   "算术均数"
   ],
   "source": {
    "page": 41,
@@ -8490,14 +7915,14 @@ window.QUIZ_DATA = [
   },
   "quality": {
    "ocr": "rapidocr",
-   "reviewed": true,
+   "reviewed": false,
    "needs_review": true,
    "incomplete": false,
    "filled": true,
    "fill_basis": "均数受极端值影响，并不比中位数更精确，D 项不正确",
    "fill_confidence": 0.85
   },
-  "explanation": "正确项C：算术均数适用于对称分布资料，对分布不明或偏态资料并不适用。A错：均数易受极端值影响，说法正确。B错：均数更充分利用数据信息，说法正确。D错：正态资料下均数比中位数更精确，说法正确。按原卷答案C。",
+  "explanation": null,
   "version": 2,
   "page": 41,
   "no": 19,
@@ -8512,9 +7937,9 @@ window.QUIZ_DATA = [
   "stem": "比较2岁男童和成年男生身高的变异大小宜采用",
   "options": {
    "A": "方差",
-   "B": "变异系数",
+   "B": "异系数",
    "C": "四分位数间距",
-   "D": "极差"
+   "D": "极差 正态分布与抽样误差"
   },
   "answer": [
    "B"
@@ -8542,7 +7967,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：2岁男童与成年男生身高单位虽同但均数相差悬殊，直接比较标准差或极差会受平均水平影响，应比较变异系数CV=s/均数。A错：方差带量纲且受水平影响。C错：四分位数间距同样受水平影响。D错：极差受水平影响。",
+  "explanation": null,
   "version": 2,
   "page": 41,
   "no": 20,
@@ -8554,7 +7979,7 @@ window.QUIZ_DATA = [
   "id": "p41-001",
   "bank": "medstat",
   "type": "single",
-  "stem": "正态分布曲线下，横轴上，从均数μ到μ+1.96倍标准差的面积为",
+  "stem": "正态分布曲线下，横轴上，从均数m到m+1.96 倍标准差的面积为（）",
   "options": {
    "A": "95%",
    "B": "45%",
@@ -8587,7 +8012,7 @@ window.QUIZ_DATA = [
    "fill_basis": "标准正态分布从均数到 μ+1.96σ 的单侧面积为 0.475",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项D：标准正态曲线下μ~μ+1.96σ的面积为95%/2=47.5%。A错：μ±1.96σ才是95%。B错：45%不是标准界值面积。C错：97.5%是μ−∞到μ+1.96σ的累计面积。",
+  "explanation": null,
   "version": 2,
   "page": 41,
   "no": 1,
@@ -8599,12 +8024,12 @@ window.QUIZ_DATA = [
   "id": "p41-002",
   "bank": "medstat",
   "type": "single",
-  "stem": "正态分布有两个参数μ与σ，曲线的形状越扁平",
+  "stem": "正态分布有两个参数u与，曲线的形状越扁",
   "options": {
    "A": "μ越大",
    "B": "μ越小",
-   "C": "σ越大",
-   "D": "σ越小"
+   "C": "o越大",
+   "D": "o越小"
   },
   "answer": [
    "C"
@@ -8628,7 +8053,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：正态曲线形状由标准差σ决定：σ越大越分散、峰越低越扁平。A错、B错：μ只决定中心位置，不影响形状。D错：σ越小曲线越尖瘦。",
+  "explanation": null,
   "version": 2,
   "page": 41,
   "no": 2,
@@ -8640,7 +8065,7 @@ window.QUIZ_DATA = [
   "id": "p41-003",
   "bank": "medstat",
   "type": "single",
-  "stem": "要评价某市1名5岁男孩的体重是否偏高或偏矮，应选用的统计方法是",
+  "stem": "要评价某市1名5岁男孩的体重是否偏高或偏矮，应选用的统计方法是什么？",
   "options": {
    "A": "用该市5岁男孩体重的正常值范围来评价",
    "B": "与该市另一名5岁男孩进行比较",
@@ -8670,7 +8095,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：评价1名5岁男孩体重是否偏高或偏矮，用该市同年龄男孩体重的正常值（参考值）范围来对照。B错：与另一名男孩比较无意义。C错：假设检验针对总体均数，不用于个体。D错：可信区间估计总体均数，不能判断个体。",
+  "explanation": null,
   "version": 2,
   "page": 41,
   "no": 3,
@@ -8679,146 +8104,10 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p42-004",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "关于标准正态分布曲线下的面积，错误的是",
-  "options": {
-   "A": "-1.96到1.96间曲线下面积是95%",
-   "B": "1.96到2.58间曲线下面积是2%",
-   "C": "−1.96到−1.645间曲线下面积是2.5%",
-   "D": "大于1.96的曲线下面积为5%"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "正态分布与参考值范围",
-  "tags": [
-   "正态分布",
-   "标准正态分布",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 42,
-   "no": 4,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p42.png",
-   "clean_image": "pages/p42_clean.png",
-   "y": 315,
-   "y_end": 676
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：标准正态分布大于1.96的单侧面积约为2.5%，双侧（|Z|>1.96）才约5%，故『大于1.96的曲线下面积为5%』错误。A错：−1.96到1.96间面积是95%，正确。B错：1.96到2.58间约为2%，正确。C错：−1.96到−1.645间约为2.5%，正确。",
-  "version": 2,
-  "page": 42,
-  "no": 4,
-  "image": "pages/p42.png",
-  "clean_image": "pages/p42_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p42-005",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "下列关于正态分布的说法，不正确的是",
-  "options": {
-   "A": "正态分布曲线是一簇曲线",
-   "B": "正态分布以Y轴为对称轴，左右对称",
-   "C": "正态分布由两个参数决定，即总体均数μ和总体标准差σ",
-   "D": "正态分布曲线下面积有一定规律"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "正态分布与参考值范围",
-  "tags": [
-   "正态分布",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 42,
-   "no": 5,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p42.png",
-   "clean_image": "pages/p42_clean.png",
-   "y": 676,
-   "y_end": 822
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：正态分布以总体均数μ为对称轴，只有μ=0时对称轴才是Y轴；μ不同则对称轴位置不同，故B不正确。A错：正态分布是一簇曲线，说法正确。C错：由μ和σ两参数决定，说法正确。D错：曲线下面积有规律，说法正确。",
-  "version": 2,
-  "page": 42,
-  "no": 5,
-  "image": "pages/p42.png",
-  "clean_image": "pages/p42_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p42-006",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "某市某年102名7岁南通坐高频数分布如下：组段（坐高cm）61~、62~、63~、64~、65~、66~、67~，频数分别为1、3、4、14、15、21、17。欲制定7岁南通坐高的95%正常值范围，宜用",
-  "options": {
-   "A": "x̄±1.96s",
-   "B": "P2.5~P97.5",
-   "C": "P95",
-   "D": "x̄±1.64s"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "正态分布与参考值范围",
-  "tags": [
-   "正常值范围",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 42,
-   "no": 6,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p42.png",
-   "clean_image": "pages/p42_clean.png",
-   "y": 1039,
-   "y_end": 1397
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项A：坐高近似正态分布，95%正常值范围（双侧）为x̄±1.96s。B错：P2.5~P97.5是百分位数法，可用于偏态资料，本题正态资料首选均数标准差法。C错：P95是单侧上限。D错：x̄±1.64s只涵盖约90%。",
-  "version": 2,
-  "page": 42,
-  "no": 6,
-  "image": "pages/p42.png",
-  "clean_image": "pages/p42_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p42-007",
   "bank": "medstat",
   "type": "single",
-  "stem": "标准正态分布的均数和标准差为",
+  "stem": "标准正态分布的均数和标准差为(i)",
   "options": {
    "A": "0与1",
    "B": "0与0",
@@ -8852,7 +8141,7 @@ window.QUIZ_DATA = [
    "fill_basis": "标准正态分布的均数为 0、标准差为 1",
    "fill_confidence": 0.98
   },
-  "explanation": "正确项A：标准正态分布是μ=0、σ=1的正态分布，记作N(0,1)。B错：标准差不是0。C错：均数不是1。D错：均数1、标准差0都不对。",
+  "explanation": null,
   "version": 2,
   "page": 42,
   "no": 7,
@@ -8866,10 +8155,10 @@ window.QUIZ_DATA = [
   "type": "single",
   "stem": "抽样误差是指",
   "options": {
-   "A": "不同样本指标之间的差别",
+   "A": "不同样本指标之间的差别 B·参数与统计量之间由于抽样而产生的差别",
    "B": "样本中每个个体之间的差别",
    "C": "由于抽样产生的观测值之间的差别",
-   "D": "总体参数与统计量之间由于抽样而产生的差别"
+   "D": "E．样本中每个个体之间的差别"
   },
   "answer": [
    "A"
@@ -8899,7 +8188,7 @@ window.QUIZ_DATA = [
    "fill_basis": "抽样误差是按抽样产生的样本指标与总体指标之间的差别",
    "fill_confidence": 0.75
   },
-  "explanation": "正确项A：抽样误差指由随机抽样造成的样本指标之间的差异，以及样本指标与总体指标之差。B错：样本中个体之间的差别属于个体变异，不是抽样误差。C错：观测值之间的差别也是个体变异的表现。",
+  "explanation": null,
   "version": 2,
   "page": 42,
   "no": 8,
@@ -8911,11 +8200,11 @@ window.QUIZ_DATA = [
   "id": "p42-009",
   "bank": "medstat",
   "type": "single",
-  "stem": "Sₓ̄表示",
+  "stem": "Sx表示iC)",
   "options": {
    "A": "总体均数的离散程度",
    "B": "总体标准差的离散程度",
-   "C": "样本均数的离散程度",
+   "C": "*-本均数的离散程度",
    "D": "样本标准差的离散程度"
   },
   "answer": [
@@ -8946,7 +8235,7 @@ window.QUIZ_DATA = [
    "fill_basis": "Sx 表示样本均数的标准误，反映样本均数的离散程度",
    "fill_confidence": 0.9
   },
-  "explanation": "正确项C：Sₓ̄（样本均数的标准误）反映样本均数之间的离散程度，即样本均数的抽样误差大小。A错：总体均数是固定值，无离散可言。B错：不是总体标准差的离散程度。D错：反映样本均数而非样本标准差的离散。",
+  "explanation": null,
   "version": 2,
   "page": 42,
   "no": 9,
@@ -8955,60 +8244,13 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p42-010",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "关于t分布，哪项是错误的",
-  "options": {
-   "A": "t分布是一簇关于0对称的曲线",
-   "B": "当ν趋近于∞时，t分布趋向于标准正态分布",
-   "C": "ν越大，则tα,ν越大",
-   "D": "相同ν，α越小，则tα,ν越大"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "t分布与抽样分布",
-  "tags": [
-   "正态分布",
-   "标准正态分布",
-   "t分布",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 42,
-   "no": 10,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p42.png",
-   "clean_image": "pages/p42_clean.png",
-   "y": 2264,
-   "y_end": 457
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项C：自由度ν越大，t分布越接近标准正态，t界值越小并趋于u界值，故『ν越大tα,ν越大』错误。A错：t分布是一簇关于0对称的曲线，说法正确。B错：ν→∞时趋向标准正态，说法正确。D错：α越小则尾部界值越大，说法正确。",
-  "version": 2,
-  "page": 42,
-  "no": 10,
-  "image": "pages/p42.png",
-  "clean_image": "pages/p42_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p43-011",
   "bank": "medstat",
   "type": "single",
-  "stem": "当样本含量一定，下列哪项说法是正确的",
+  "stem": "当样本含量一定，下列哪项说法是正确勺（”)",
   "options": {
    "A": "标准差越小，均数的代表性越好",
-   "B": "标准误越小，均数的代表性越好",
+   "B": "标准误走小，均数的代表性越好",
    "C": "标准差越大，均数的代表性越好",
    "D": "标准误越大，均数的代表性越好"
   },
@@ -9040,7 +8282,7 @@ window.QUIZ_DATA = [
    "fill_basis": "样本含量固定时标准差越小表示个体差异越小，均数代表性越好",
    "fill_confidence": 0.75
   },
-  "explanation": "正确项A：样本含量一定时，标准差越小说明个体值越集中在均数附近，均数的代表性越好。B错：标准误小反映的是抽样误差小，与均数代表性的表述侧重不同。C错、D错：标准差或标准误越大代表性越差，不是越好。",
+  "explanation": null,
   "version": 2,
   "page": 43,
   "no": 11,
@@ -9052,9 +8294,9 @@ window.QUIZ_DATA = [
   "id": "p43-012",
   "bank": "medstat",
   "type": "single",
-  "stem": "产生抽样误差的根本原因是",
+  "stem": "产生抽样误差的根本原因.是",
   "options": {
-   "A": "总体中存在个体差异",
+   "A": "忌体中存在个体差异",
    "B": "总体均数不等于0",
    "C": "样本中存在个体差异",
    "D": "例数太少"
@@ -9083,7 +8325,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：抽样误差的根本来源是总体中存在个体变异，加之随机抽样只抽取部分个体；若总体中所有个体完全相同，抽样就不会产生误差。B错：总体均数是否等于0与抽样误差无关。C错：样本中的个体差异是总体变异的反映，根源仍在总体。D错：例数少会放大误差，但不是根本原因。",
+  "explanation": null,
   "version": 2,
   "page": 43,
   "no": 12,
@@ -9095,12 +8337,12 @@ window.QUIZ_DATA = [
   "id": "p43-013",
   "bank": "medstat",
   "type": "single",
-  "stem": "关于随机抽样，下列说法哪一项是正确的",
+  "stem": "关随机抽样下列说法哪一项是正确户J",
   "options": {
-   "A": "随机抽样即随意抽取个体",
-   "B": "研究者在随机抽样时应精心挑选个体，以使样本更能代表总体",
-   "C": "遵循随机化的原则从总体中抽取观察单位，使样本能较好地代表总体特征",
-   "D": "为确保样本具有更好的代表性，样本量应越大越好"
+   "A": "随机抽样即随意抽取个体 均数要少． 于",
+   "B": "矿究者在随机抽样时应精心挑选个体，以使样本更能代表总体 （.遵循随机化的原则从总体中抽取观察单位，使样本能较好的代表总体特征 均数要大 小于1.96",
+   "C": "标准差要小）.示准差要大 .5．一支情况下，t分布中，双侧t0.05，vA 大于",
+   "D": "为确呆样本具有更好的代表性，样本量应越大越好 1’t分布与标准正态分布相比D 不能确"
   },
   "answer": [
    "C"
@@ -9128,7 +8370,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：随机抽样必须遵循随机化原则，让每个观察单位都有同等被抽中的机会，使样本较好代表总体。A错：随机抽样不是随意抽取。B错：研究者不能精心挑选个体，那会破坏随机性。D错：样本量并非越大越好，需权衡成本。",
+  "explanation": null,
   "version": 2,
   "page": 43,
   "no": 13,
@@ -9140,9 +8382,9 @@ window.QUIZ_DATA = [
   "id": "p43-016",
   "bank": "medstat",
   "type": "single",
-  "stem": "要减小抽样误差，最切实可行的方法是",
+  "stem": "要减小抽样误差，最切实可行的方法是（",
   "options": {
-   "A": "增加观察例数",
+   "A": "鲁加观察例数",
    "B": "严格挑选观察对象",
    "C": "改善观察条件",
    "D": "校正仪器，统一标准"
@@ -9172,7 +8414,7 @@ window.QUIZ_DATA = [
    "fill_basis": "增加样本量是减小抽样误差最直接可行的方法",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项A：减小抽样误差最切实可行的办法是增加观察例数（σ/√n随n增大而减小）。B错：严格挑选观察对象反而破坏随机性。C错、D错：改善条件与校正仪器针对的是系统误差，不减小抽样误差。",
+  "explanation": null,
   "version": 2,
   "page": 43,
   "no": 16,
@@ -9189,7 +8431,7 @@ window.QUIZ_DATA = [
    "A": "在所有病人中的波动范围",
    "B": "在所有正常人中的波动范围",
    "C": "在绝大多数病人中的波动范围",
-   "D": "在绝大多数正常人中的波动范围"
+   "D": "在绝大多娄正常人户的波动范围"
   },
   "answer": [
    "D"
@@ -9212,7 +8454,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：参考值范围指绝大多数正常人（通常95%或99%）某项指标的波动范围。A错、C错：针对的是正常人而非病人。B错：不是全部正常人，而是绝大多数。",
+  "explanation": null,
   "version": 2,
   "page": 43,
   "no": 17,
@@ -9224,7 +8466,7 @@ window.QUIZ_DATA = [
   "id": "p44-018",
   "bank": "medstat",
   "type": "single",
-  "stem": "正态分布曲线下，横轴上，从μ−2.58σ到μ+2.58σ的面积为",
+  "stem": "正态分布曲线下，横轴上，从u-2.58o到μ+2.58o的面积为D",
   "options": {
    "A": "49.5%",
    "B": "95%",
@@ -9256,7 +8498,7 @@ window.QUIZ_DATA = [
    "fill_basis": "正态分布 μ±2.58σ 区间包含 99% 的面积",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项D：标准正态曲线下μ±2.58σ之间的面积为99%。A错：49.5%只是单侧μ到μ+2.58σ的面积。B错：95%对应±1.96σ。C错：97%对应约±2.17σ。",
+  "explanation": null,
   "version": 2,
   "page": 44,
   "no": 18,
@@ -9268,12 +8510,12 @@ window.QUIZ_DATA = [
   "id": "p44-019",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列关于医学参考值范围描述中，不正确的是",
+  "stem": "下列关于医学参考值范围描述中.不正确白J是（F 动范围",
   "options": {
-   "A": "排除了有关疾病等因素对所研究指标有影响的正常人的解剖、生理、生化等数据的波动范围",
+   "A": "排除了有关疾病等因素对所研究指标有影响的止常人的解剖、生理、生化等数据的波",
    "B": "没有任何疾病的人的解剖、生理、生化等数据的波动范围",
-   "C": "习惯确定只包含95%或99%的正常人的界值",
-   "D": "根据专业知识确定取单侧界限或双侧界限"
+   "C": "习惯确定只包含95%或99%的正常人的：值",
+   "D": "根据丰业知识确定取单侧界限或双侧"
   },
   "answer": [
    "B"
@@ -9301,7 +8543,7 @@ window.QUIZ_DATA = [
    "fill_basis": "参考值范围基于正常人，并不要求「没有任何疾病」，B 项表述不正确",
    "fill_confidence": 0.75
   },
-  "explanation": "正确项B：参考值范围中的『正常人』指排除了影响该指标的有关疾病者，并非『没有任何疾病』的人。A错：这是正常人的正确定义。C错：习惯取95%或99%界值，说法正确。D错：按专业知识确定单双侧，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 44,
   "no": 19,
@@ -9313,12 +8555,12 @@ window.QUIZ_DATA = [
   "id": "p44-020",
   "bank": "medstat",
   "type": "single",
-  "stem": "若正常人的尿铅值呈对数正态分布，现测定了300例正常人的尿铅值，则其95%参考值范围应为",
+  "stem": "若正常.尿铅值勺分布为对数正态分布，现测定了300例正常人的尿铅值，则其95% 参考值范围 ‘1g*(G±1. 96Slgx) 1g'(G±1. 64lgx)",
   "options": {
-   "A": "lg⁻¹(lgG+1.96·s)",
-   "B": "lg⁻¹(lgG+1.64·s)",
-   "C": ">lg⁻¹(lgG−1.64·s)",
-   "D": "<lg⁻¹(lgG+1.64·s)"
+   "A": "64lgx)",
+   "B": "641gx) 区间估计和假设检验",
+   "C": ">1g~(G-",
+   "D": "<1g~(G+"
   },
   "answer": [
    "D"
@@ -9343,7 +8585,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：尿铅呈对数正态且关注过高值，95%参考值范围取单侧上限：先对lgX求均数与标准差，算上限lg⁻¹(lgG+1.64·s_lgX)，即小于该上限。A错、B错：用的是双侧界值1.96或公式方向错误。C错：取的是下限，适用于关注过低值。",
+  "explanation": null,
   "version": 2,
   "page": 44,
   "no": 20,
@@ -9360,7 +8602,7 @@ window.QUIZ_DATA = [
    "A": "两样本均数差别越大",
    "B": "两总体均数差别越大",
    "C": "越有理由认为两样本均数不同",
-   "D": "越有理由认为两总体均数不同"
+   "D": "越有理由认为两总体与数不同"
   },
   "answer": [
    "D"
@@ -9387,7 +8629,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：P值越小，拒绝H0的证据越充分，推断的是两总体均数不同。A错：样本均数差别可直接算得。B错：P值不回答总体差别有多大。C错：检验推断的是总体，样本均数不同无需检验。",
+  "explanation": null,
   "version": 2,
   "page": 44,
   "no": 1,
@@ -9399,12 +8641,12 @@ window.QUIZ_DATA = [
   "id": "p44-002",
   "bank": "medstat",
   "type": "single",
-  "stem": "关于假设检验，以下哪项不对",
+  "stem": "关于假设检验，以7不对的是",
   "options": {
-   "A": "根据样本统计量作出的推断结论具有概率性，因此其结论有可能出现判断错误",
+   "A": "根据样本统计量作出的推断结论具有概率性，因此其结论有可能出现判断识： 不能认为样本山区与一般总体脉搏均数不同",
    "B": "当根据样本作出的结论是拒绝HO时，只可能犯I型错误，不可能犯II型错误",
-   "C": "当根据样本作出的结论是不拒绝H0时，只可能犯第二类错误，不可能犯第一类错误",
-   "D": "当两总体确有差异时，按规定的检验水准所发现该差异的能力是β"
+   "C": "当根据样本作出的结论是不拒绝HO时，只可能犯I型错误，不可能犯I型错误",
+   "D": "当两总体确有差异时，按规定的检验水准所发现该差异的能力是6 若检验结果P>0.05，结论是（)"
   },
   "answer": [
    "D"
@@ -9431,7 +8673,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：两总体确有差异时，按检验水准发现该差异的能力是检验效能1−β，不是β，故D说法不对。A错：统计推断结论具有概率性、可能出错，说法正确。B错：拒绝H0只可能犯第一类错误，说法正确。C错：不拒绝H0只可能犯第二类错误，说法正确。",
+  "explanation": null,
   "version": 2,
   "page": 44,
   "no": 2,
@@ -9440,58 +8682,12 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p45-003",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "正常人的平均脉搏为72次/分，测定其中100人，平均为78次/分，标准差5次/分，若检验结果P>0.05，结论是",
-  "options": {
-   "A": "不能认为样本山区与一般总体脉搏均数不同",
-   "B": "样本山区与一般总体脉搏均数不同",
-   "C": "不能认为山区总体与一般总体脉搏均数不同",
-   "D": "山区总体与一般总体脉搏均数不同"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "假设检验结论表述",
-  "tags": [
-   "总体",
-   "样本",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 45,
-   "no": 3,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p45.png",
-   "clean_image": "pages/p45_clean.png",
-   "y": 316,
-   "y_end": 534
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项C：P>0.05不拒绝H0，统计结论应针对总体而言，即不能认为该总体（山区）脉搏均数与一般总体不同。A错：结论对象是总体而非样本。B错：与P>0.05的结论相反。D错：不能认为不同，而非认为不同。",
-  "version": 2,
-  "page": 45,
-  "no": 3,
-  "image": "pages/p45.png",
-  "clean_image": "pages/p45_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p45-006",
   "bank": "medstat",
   "type": "single",
-  "stem": "两样本中每个数据减同一常数后，再作其t检验，则",
+  "stem": "两样本中每个数据减同一常数后，再作其t检验，则（‘)",
   "options": {
-   "A": "t值不变",
+   "A": "+值不变",
    "B": "t 值变小",
    "C": "t 值变大",
    "D": "t值变大还是变小取决于该常数的正、负号"
@@ -9522,7 +8718,7 @@ window.QUIZ_DATA = [
    "fill_basis": "两样本同减一个常数不改变均数差与标准误，t 值不变",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项A：两样本每个数据同减一个常数，两组均数都减该常数，均数差不变；标准差与标准误也不变，故t值不变。B错、C错、D错：t值既不变小也不变大，与常数正负无关。",
+  "explanation": null,
   "version": 2,
   "page": 45,
   "no": 6,
@@ -9534,10 +8730,10 @@ window.QUIZ_DATA = [
   "id": "p45-007",
   "bank": "medstat",
   "type": "single",
-  "stem": "第一类错误的概念是",
+  "stem": "第一类错误的概念是（\")",
   "options": {
-   "A": "H0是对的，假设检验结果未拒绝H0",
-   "B": "H0是对的，假设检验结果拒绝H0",
+   "A": "HO是对的，假设检验结果未拒绝HO",
+   "B": "HO是对的，假设检验结果拒绝HO",
    "C": "H1是不对的，假设检验结果未拒绝H1",
    "D": "H1是不对的，假设检验结果拒绝H1"
   },
@@ -9568,7 +8764,7 @@ window.QUIZ_DATA = [
    "fill_basis": "第一类错误即 H0 为真却拒绝 H0",
    "fill_confidence": 0.98
   },
-  "explanation": "正确项B：第一类错误是H0实际上成立却被拒绝（弃真）。A错：H0成立且未拒绝H0是正确判断。C错、D错：假设检验针对H0，不是针对H1作此类判断。",
+  "explanation": null,
   "version": 2,
   "page": 45,
   "no": 7,
@@ -9580,12 +8776,12 @@ window.QUIZ_DATA = [
   "id": "p45-008",
   "bank": "medstat",
   "type": "single",
-  "stem": "在样本均数与总体均数差别的假设检验中，结果为P<α而拒绝H0，接受H1，原因是",
+  "stem": "在样本均数与总体均数差别的假设检验中，结果为p<a 而拒绝HO，接受H1，原因是D)",
   "options": {
-   "A": "H0假设成立的可能性小于α",
-   "B": "H1假设成立的可能性大于1−α",
-   "C": "H0成立的可能性小于α且H1成立的可能性大于1−α",
-   "D": "从H0成立的总体中抽样得到此样本的可能性小于α"
+   "A": "HO 假设成立的可能性小于a",
+   "B": "H1假设成立的可能性大于1-a",
+   "C": "HO成立的可能性小于a且H1成立的可能性大于1-a",
+   "D": "从HO成立的总体中抽样得到此样本的可能性小于a"
   },
   "answer": [
    "D"
@@ -9617,7 +8813,7 @@ window.QUIZ_DATA = [
    "fill_basis": "P 值为 H0 成立时抽到现有或更极端样本的概率，小于 α 时拒绝 H0",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项D：P<α而拒绝H0的依据是若H0成立，从中抽到当前样本或差别更大样本的概率小于α，小概率事件在一次试验中发生，故怀疑H0不成立。A错、B错、C错：都不能说『H0或H1成立的可能性』——假设本身不是随机变量。",
+  "explanation": null,
   "version": 2,
   "page": 45,
   "no": 8,
@@ -9626,61 +8822,15 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p46-009",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "在假设检验中，P值和α的关系为",
-  "options": {
-   "A": "P值越大，α值就越大",
-   "B": "P值越大，α值就越小",
-   "C": "P值和α均由研究者事先确定",
-   "D": "P值的大小与α值的大小无关"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "假设检验基础",
-  "tags": [
-   "假设检验",
-   "P值",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 46,
-   "no": 9,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p46.png",
-   "clean_image": "pages/p46_clean.png",
-   "y": 242,
-   "y_end": 602
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：P值由样本数据计算得到，α是研究者事先设定的检验水准，二者来源不同、大小无关。A错、B错：P值大小不决定α大小。C错：P值不是事先确定的。",
-  "version": 2,
-  "page": 46,
-  "no": 9,
-  "image": "pages/p46.png",
-  "clean_image": "pages/p46_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p46-010",
   "bank": "medstat",
   "type": "single",
-  "stem": "假设检验中的P值，下列说法中正确的是",
+  "stem": "假设检验中的P值，下列说法中正确的是))",
   "options": {
-   "A": "P是H0成立的概率",
+   "A": "P是HO成立的概率",
    "B": "P是第一类错误的概率",
    "C": "P是统计推断时冒的风险",
-   "D": "P是H0成立时，获得现有差别以及更大差别的概率"
+   "D": "·是HO成立时，获得现有差别以及更大差别的概率"
   },
   "answer": [
    "D"
@@ -9710,7 +8860,7 @@ window.QUIZ_DATA = [
    "fill_basis": "P 值为 H0 成立时获得现有差别及更大差别的概率",
    "fill_confidence": 0.98
   },
-  "explanation": "正确项D：P值是在H0成立假定下，获得当前差别以及更大差别的概率。A错：P不是H0成立的概率。B错：第一类错误概率是α。C错：推断时的风险由α衡量。",
+  "explanation": null,
   "version": 2,
   "page": 46,
   "no": 10,
@@ -9722,12 +8872,12 @@ window.QUIZ_DATA = [
   "id": "p46-011",
   "bank": "medstat",
   "type": "single",
-  "stem": "假设检验中的第二类错误是指",
+  "stem": "假设检验中的第二类错误是指.5)",
   "options": {
-   "A": "拒绝了实际上成立的H0",
-   "B": "不拒绝实际上成立的H0",
-   "C": "拒绝了实际上不成立的H0",
-   "D": "不拒绝实际上不成立的H0"
+   "A": "拒绝了实际上成立的HO",
+   "B": "不拒绝实际上成立的HO",
+   "C": "拒绝了实际上不成立的HO",
+   "D": "不拒绝实际上不成立的HO"
   },
   "answer": [
    "D"
@@ -9755,7 +8905,7 @@ window.QUIZ_DATA = [
    "fill_basis": "第二类错误即不拒绝实际上不成立的 H0",
    "fill_confidence": 0.98
   },
-  "explanation": "正确项D：第二类错误是H0实际上不成立却未拒绝H0（存伪）。A错：拒绝成立的H0是第一类错误。B错：不拒绝成立的H0是正确决策。C错：拒绝不成立的H0是正确决策。",
+  "explanation": null,
   "version": 2,
   "page": 46,
   "no": 11,
@@ -9767,12 +8917,12 @@ window.QUIZ_DATA = [
   "id": "p46-012",
   "bank": "medstat",
   "type": "single",
-  "stem": "两样本均数比较的假设检验的检验效能是指",
+  "stem": "两样本均数比较的假设检验的检验效能是指（)",
   "options": {
-   "A": "第一类错误的概率α",
+   "A": "第一类错误的概率a",
    "B": "第二类错误的概率β",
-   "C": "1−α",
-   "D": "1−β"
+   "C": "1-a",
+   "D": "1-β"
   },
   "answer": [
    "D"
@@ -9804,7 +8954,7 @@ window.QUIZ_DATA = [
    "fill_basis": "检验效能等于 1-β",
    "fill_confidence": 0.98
   },
-  "explanation": "正确项D：检验效能（把握度）为1−β，即H0不成立时正确拒绝H0的概率。A错：α是第一类错误概率。B错：β是第二类错误概率。C错：1−α是置信度（可信度）。",
+  "explanation": null,
   "version": 2,
   "page": 46,
   "no": 12,
@@ -9816,9 +8966,9 @@ window.QUIZ_DATA = [
   "id": "p46-014",
   "bank": "medstat",
   "type": "single",
-  "stem": "可信度1−α越大，则总体均数可信区间",
+  "stem": "可信度1-a越大，则总体均数可信区问",
   "options": {
-   "A": "越宽",
+   "A": "起宽",
    "B": "越窄",
    "C": "不变",
    "D": "不确定"
@@ -9849,7 +8999,7 @@ window.QUIZ_DATA = [
    "fill_basis": "可信度 1-α 越大，所需可信区间越宽",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项A：可信度1−α越大（如95%→99%），临界值越大，可信区间越宽；准确度提高以精确度下降为代价。B错：区间变宽而非变窄。C错：区间会变化。D错：变化是确定的。",
+  "explanation": null,
   "version": 2,
   "page": 46,
   "no": 14,
@@ -9866,7 +9016,7 @@ window.QUIZ_DATA = [
    "A": "可信区间的可信度变大",
    "B": "可信区间变窄",
    "C": "抽样误差减少",
-   "D": "Sₓ̄变小"
+   "D": "Sx变小"
   },
   "answer": [
    "A"
@@ -9892,7 +9042,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：增大样本含量使标准误Sₓ̄减小、抽样误差减小、可信区间变窄，但可信度1−α是研究者事先设定的，不会因n增大而自动变大，故A错误。B错、C错、D错：都是n增大的正确结果。",
+  "explanation": null,
   "version": 2,
   "page": 46,
   "no": 15,
@@ -9901,65 +9051,15 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p47-016",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "测量某项正态分布的医学指标n次，得其均值和标准差，求得区间（x̄±t₀.₀₅,ν·Sₓ̄）所代表的含义为",
-  "options": {
-   "A": "99%医学参考值范围",
-   "B": "95%医学参考值范围",
-   "C": "99%总体均数可信区间",
-   "D": "95%总体均数可信区间"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "区间估计",
-  "tags": [
-   "可信区间",
-   "参考值范围",
-   "医学参考值",
-   "正态分布",
-   "抽样误差",
-   "标准差",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 47,
-   "no": 16,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p47.png",
-   "clean_image": "pages/p47_clean.png",
-   "y": 386,
-   "y_end": 1178
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：用均数±t界值×标准误构造的是总体均数的可信区间；t₀.₀₅为双侧0.05水准，对应95%可信度。A错、B错：参考值范围用标准差而非标准误。C错：99%对应t₀.₀₁。",
-  "version": 2,
-  "page": 47,
-  "no": 16,
-  "image": "pages/p47.png",
-  "clean_image": "pages/p47_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p47-018",
   "bank": "medstat",
   "type": "single",
-  "stem": "区间x̄±2.58·Sₓ̄的含义是",
+  "stem": "区间x士2.58s×白1含义是(I)",
   "options": {
    "A": "99%的总体均数在此范围内",
    "B": "样本均数的99%可信区间",
-   "C": "99%的样本均数在此范围内",
-   "D": "总体均数的99%可信区间"
+   "C": "99%的样本均数在此范围内 总体均数的99%可信区间",
+   "D": "C．总体均数的99%可信区间"
   },
   "answer": [
    "D"
@@ -9990,7 +9090,7 @@ window.QUIZ_DATA = [
    "fill_basis": "x±2.58Sx 是按标准误构造的总体均数 99% 可信区间",
    "fill_confidence": 0.9
   },
-  "explanation": "正确项D：x̄±2.58·Sₓ̄用的是标准误，是总体均数的99%可信区间。A错：不是『总体均数在此范围内』，而是区间以99%可信度覆盖总体均数。B错：说的是样本均数的可信区间，对象错。C错：样本均数已算出，无需区间估计。",
+  "explanation": null,
   "version": 2,
   "page": 47,
   "no": 18,
@@ -10002,12 +9102,12 @@ window.QUIZ_DATA = [
   "id": "p47-019",
   "bank": "medstat",
   "type": "single",
-  "stem": "统计推断某参数在区间[CL，CU]内的可信度为P，则最常用的P值是",
+  "stem": "统计推断某参数在区间[CL，CU]内的信度为P，则最常用的P值是（C",
   "options": {
    "A": "0.01",
    "B": "0.05",
    "C": "0.95",
-   "D": "0.90"
+   "D": "0.90 20在同一总体随机抽样，其他条件不变，样本含量越大，则总体均数的95%可信区间"
   },
   "answer": [
    "C"
@@ -10039,7 +9139,7 @@ window.QUIZ_DATA = [
    "fill_basis": "可信区间最常用的置信度为 95%",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项C：统计推断中最常用的可信度P为0.95（95%可信区间），其次为0.99。A错：0.01是检验水准而非可信度。B错：0.05是检验水准α。D错：0.90不如0.95常用。",
+  "explanation": null,
   "version": 2,
   "page": 47,
   "no": 19,
@@ -10048,62 +9148,14 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p47-001",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "完全随机设计、随机配伍组设计的总变异分别可分解成几个部分？",
-  "options": {
-   "A": "2，2",
-   "B": "2，3",
-   "C": "3，2",
-   "D": "3，4"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "方差分析",
-  "tags": [
-   "自由度",
-   "方差分析",
-   "方差",
-   "变异",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 47,
-   "no": 1,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p47.png",
-   "clean_image": "pages/p47_clean.png",
-   "y": 1926,
-   "y_end": 388
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：完全随机设计的总变异分解为组间（处理）与组内（误差）2部分；随机配伍组设计再分出配伍间变异，共处理、配伍、误差3部分。A错：配伍组设计不是2部分。C错、D错：分解数目错误。",
-  "version": 2,
-  "page": 47,
-  "no": 1,
-  "image": "pages/p47.png",
-  "clean_image": "pages/p47_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p48-003",
   "bank": "medstat",
   "type": "single",
-  "stem": "完全随机设计方差分析中，若处理组效应间无差别，则应有",
+  "stem": "完全随机没计方差分析中，若处理组效应间无差别，则应有",
   "options": {
-   "A": "F=0",
+   "A": "F=O",
    "B": "F=1",
-   "C": "F接近于0",
+   "C": "F接近于 0",
    "D": "F接近于1"
   },
   "answer": [
@@ -10128,7 +9180,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：方差分析中若各处理组效应无差别，组间均方与组内均方都估计同一误差方差，F=MS组间/MS组内应接近于1。A错、C错：F不会接近0（除非组内方差远大于组间）。B错：样本中F在1附近波动，不恰好等于1。",
+  "explanation": null,
   "version": 2,
   "page": 48,
   "no": 3,
@@ -10140,7 +9192,7 @@ window.QUIZ_DATA = [
   "id": "p48-004",
   "bank": "medstat",
   "type": "single",
-  "stem": "用三种方法治疗小儿血红蛋白偏低症，A组治疗23人，B组治疗11人，C组治疗20人，已知治疗后每名患者血红蛋白升高的数据。统计量MS组内表示",
+  "stem": "用三种方法治疗小儿血红蛋白偏低症，A组治疗23人，B组治疗1人，C组治疗20 人，已知治疗后每名患者血红蛋白升高的数据。统计量MS 组内麦示",
   "options": {
    "A": "组间变异",
    "B": "组间均方",
@@ -10173,7 +9225,7 @@ window.QUIZ_DATA = [
    "fill_basis": "MS 组内即组内均方，是组内离均差平方和除以自由度",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项D：完全随机设计方差分析中，MS组内（组内均方）是组内平方和除以组内自由度，反映随机误差与个体变异。A错：组间变异是SS组间。B错：组间均方是MS组间。C错：组内变异是SS组内，不是均方。",
+  "explanation": null,
   "version": 2,
   "page": 48,
   "no": 4,
@@ -10185,12 +9237,12 @@ window.QUIZ_DATA = [
   "id": "p48-005",
   "bank": "medstat",
   "type": "single",
-  "stem": "配伍组设计的方差分析中，ν配伍等于",
+  "stem": "配伍组设计的方差:分析中，V配伍等于",
   "options": {
-   "A": "ν总−ν处理+ν误差",
-   "B": "ν总−ν处理−ν误差",
-   "C": "ν处理−ν误差",
-   "D": "ν总−ν处理"
+   "A": "v总-v处理+v误差",
+   "B": "v总-v处理-v误差",
+   "C": "v处理-v误差",
+   "D": "v总-v处理"
   },
   "answer": [
    "B"
@@ -10213,7 +9265,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：配伍组设计方差分析把总自由度分解为处理、配伍与误差三部分，故ν配伍=ν总−ν处理−ν误差。A错、C错、D错：自由度的加减关系错误。",
+  "explanation": null,
   "version": 2,
   "page": 48,
   "no": 5,
@@ -10225,12 +9277,12 @@ window.QUIZ_DATA = [
   "id": "p48-006",
   "bank": "medstat",
   "type": "single",
-  "stem": "三个独立样本均数的比较，检验水准为α",
+  "stem": "三个独立样本均数的比较，检验水准为a",
   "options": {
-   "A": "可以两两用t检验作比较，犯第一类错误的概率等于α",
+   "A": "可以两两用t检验作比较，犯第一类错吴的概率等于",
    "B": "可以两两用t检验作比较，只要计算准确，结论与方差分析相同",
-   "C": "不可以两两用t检验作比较，因犯第一类错误的概率将超过α",
-   "D": "不可以两两用t检验作比较，犯第二类错误的概率将增大"
+   "C": "不可以两两用t检验作比较，因）犯第--类错误的概率将超过a",
+   "D": "不可以两两用t检验作比较，犯第-二类错误的概率将增大"
   },
   "answer": [
    "C"
@@ -10258,7 +9310,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：三组均数比较若反复作两两t检验，每次都按α水准判断，多次比较累积的第一类错误概率会超过α。A错：累积第一类错误概率大于α，不是等于。B错：结论不会与方差分析相同。D错：增大的是第一类错误，不是第二类。",
+  "explanation": null,
   "version": 2,
   "page": 48,
   "no": 6,
@@ -10270,10 +9322,10 @@ window.QUIZ_DATA = [
   "id": "p48-007",
   "bank": "medstat",
   "type": "single",
-  "stem": "单因素方差分析中，若处理因素无作用，则理论上应该有",
+  "stem": "单因素方差分析中，若处理历素无作用，则理论.上应该有",
   "options": {
-   "A": "F<1",
-   "B": "F接近0",
+   "A": "F<",
+   "B": "F<1",
    "C": "F=1",
    "D": "F=0"
   },
@@ -10299,7 +9351,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：处理因素无作用时，组间均方与组内均方都估计同一误差方差，理论上F=MS组间/MS组内=1。A错：不是F<某值这种残缺表述。B错：理论上等于1。D错：F不会为0。",
+  "explanation": null,
   "version": 2,
   "page": 48,
   "no": 7,
@@ -10311,12 +9363,12 @@ window.QUIZ_DATA = [
   "id": "p48-008",
   "bank": "medstat",
   "type": "single",
-  "stem": "完全随机设计资料，两样本均数比较时，ANOVA的结果与t检验的结果",
+  "stem": "完全随机设计资*+，两样本均数比较时，ANO\\A的结果与t检验的结果",
   "options": {
-   "A": "ANOVA的结果一定可靠",
+   "A": "ANOVA的结果定可靠",
    "B": "t检验的结果更可靠",
-   "C": "等价，F=t²",
-   "D": "等价，t=F²"
+   "C": "等价且=F",
+   "D": "等价't=F²"
   },
   "answer": [
    "C"
@@ -10341,7 +9393,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：两组均数比较时，完全随机设计的单因素方差分析与成组t检验等价，满足F=t²。A错、B错：两者结果等价，不存在谁更可靠。D错：等价关系是F=t²，不是t=F²。",
+  "explanation": null,
   "version": 2,
   "page": 48,
   "no": 8,
@@ -10350,58 +9402,10 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p48-009",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "将60名高血压病人随机等分成三组后分别用A、B和C方法治疗。以服药前后血压的差值为疗效，欲比较三种方法的效果是否相同，正确的是",
-  "options": {
-   "A": "作三个差值样本比较的t检验",
-   "B": "作三个差值样本比较的方差分析",
-   "C": "作配伍组设计资料的方差分析",
-   "D": "作两两比较的t检验"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "方差分析",
-  "tags": [
-   "t检验",
-   "方差分析",
-   "方差",
-   "样本",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 48,
-   "no": 9,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p48.png",
-   "clean_image": "pages/p48_clean.png",
-   "y": 2192,
-   "y_end": 458
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：三组受试者随机等分，属完全随机设计；比较三个独立样本差值的总体均数应用单因素方差分析。A错：三个样本比较不能用t检验。C错：不是配伍组设计，没有配对关系。D错：两两t检验会增大第一类错误。",
-  "version": 2,
-  "page": 48,
-  "no": 9,
-  "image": "pages/p48.png",
-  "clean_image": "pages/p48_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p49-010",
   "bank": "medstat",
   "type": "single",
-  "stem": "各组数据的（　）时，不可直接作方差分析",
+  "stem": "各组数据的时，不可直接作方差分析",
   "options": {
    "A": "均数相差较大",
    "B": "方差相差较大",
@@ -10434,7 +9438,7 @@ window.QUIZ_DATA = [
    "fill_basis": "方差分析要求方差齐性，各组方差相差较大时不能直接使用",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项B：方差分析要求各组总体方差相等（方差齐性）。若各组方差相差较大，直接作方差分析会使F检验失真，需先作变量变换或用近似方法。A错：均数相差较大正是要检验的效应。C错、D错：样本量不同或方差都大本身不妨碍分析，关键是方差不齐。",
+  "explanation": null,
   "version": 2,
   "page": 49,
   "no": 10,
@@ -10446,7 +9450,7 @@ window.QUIZ_DATA = [
   "id": "p49-011",
   "bank": "medstat",
   "type": "single",
-  "stem": "方差分析不适用于以下哪种资料",
+  "stem": "方差分析不适用以下哪.种资料",
   "options": {
    "A": "两个或多个样本均数间的比较",
    "B": "分析两个或多个因素间有无交互作用",
@@ -10479,7 +9483,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：方差分析适用于两个或多个样本均数比较、析因设计分析交互作用、回归方程与偏回归系数的检验；资料分布的拟合优度检验用χ²检验。A错、B错、C错：都是方差分析的适用情形。",
+  "explanation": null,
   "version": 2,
   "page": 49,
   "no": 11,
@@ -10521,7 +9525,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：单因素方差分析把总变异分解为组间变异（处理效应+误差）和组内变异（误差）两部分，据此构造F统计量。A错、B错、C错：都只说了一部分，不全面。",
+  "explanation": null,
   "version": 2,
   "page": 49,
   "no": 12,
@@ -10563,7 +9567,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：方差齐性检验采用双侧检验，临界值为F(α/2)；方差分析的单侧F检验临界值为F(α)。分子分母自由度相同时，双侧界值大于单侧界值，故方差齐性检验的F界值较大。B错、C错、D错：界值大小关系是确定的。",
+  "explanation": null,
   "version": 2,
   "page": 49,
   "no": 13,
@@ -10572,59 +9576,10 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p49-014",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "接受不同处理的三个独立随机样本，样本含量分别为n1、n2和n3，在进行成组设计资料的方差分析时，SS总的自由度是",
-  "options": {
-   "A": "n1+n2+n3",
-   "B": "n1+n2+n3-1",
-   "C": "2",
-   "D": "n1+n2+n3-3"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "方差分析",
-  "tags": [
-   "自由度",
-   "方差分析",
-   "方差",
-   "样本含量",
-   "样本",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 49,
-   "no": 14,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p49.png",
-   "clean_image": "pages/p49_clean.png",
-   "y": 1900,
-   "y_end": 2336
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：总离均差平方和以总均数为约束，自由度为总例数减1，即N−1=n1+n2+n3−1。A错：未减去约束的1。C错：2是处理间自由度k−1。D错：n1+n2+n3−3是组内自由度N−k。",
-  "version": 2,
-  "page": 49,
-  "no": 14,
-  "image": "pages/p49.png",
-  "clean_image": "pages/p49_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p49-015",
   "bank": "medstat",
   "type": "single",
-  "stem": "两样本均数t检验中，如果t>t0.05,ν，可认为",
+  "stem": "两样本均数t检验中，如果t>t0.05，V，可认为（±)",
   "options": {
    "A": "两个总体均数不同",
    "B": "两个总体均数相同",
@@ -10660,7 +9615,7 @@ window.QUIZ_DATA = [
    "fill_basis": "t 值超过界值即拒绝 H0，结论为两总体均数不同",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项A：t>t₀.₀₅,ν 表示P<0.05，在α=0.05水准拒绝H0，推断两总体均数不同。B错：结论是拒绝均数相同。C错：样本均数是否相等无需假设检验。D错：检验针对总体。",
+  "explanation": null,
   "version": 2,
   "page": 49,
   "no": 15,
@@ -10674,10 +9629,10 @@ window.QUIZ_DATA = [
   "type": "single",
   "stem": "完全随机设计的方差分析中，必然有",
   "options": {
-   "A": "SS组内<SS组间",
-   "B": "MS组内<MS组间",
-   "C": "MS总=MS组间+MS组内",
-   "D": "SS总=SS组间+SS组内"
+   "A": "SS组F<SS组间",
+   "B": "MS组内<'S组间",
+   "C": "MS 总=MS 组内+MS组间",
+   "D": "SS总=SS组内SS组间"
   },
   "answer": [
    "D"
@@ -10701,7 +9656,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：完全随机设计方差分析中平方和可分解，SS总=SS组间+SS组内。A错、B错：SS与MS组间组内不存在必然的大小关系。C错：均方不可直接相加，MS总≠MS组间+MS组内。",
+  "explanation": null,
   "version": 2,
   "page": 50,
   "no": 16,
@@ -10715,9 +9670,9 @@ window.QUIZ_DATA = [
   "type": "single",
   "stem": "四个均数比较，若方差分析结果F>F0.05(v1,v2)，则可认为",
   "options": {
-   "A": "μ1=μ2=μ3=μ4",
-   "B": "μ1≠μ2≠μ3≠μ4",
-   "C": "至少有两个样本均数不等",
+   "A": "μ1=μ2=μ3=4",
+   "B": "μ1≠μ2≠3≠4",
+   "C": "至少有两个样本均数不：辜",
    "D": "至少有两个总体均数不等"
   },
   "answer": [
@@ -10746,7 +9701,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：F>F₀.₀₅(v₁,v₂) 表示P<0.05，拒绝『四个总体均数相等』的H0，结论是至少有两个总体均数不等。A错：结论不是均数相等。B错：不能断言四个均数全不相等。C错：说的是样本均数，检验针对总体。",
+  "explanation": null,
   "version": 2,
   "page": 50,
   "no": 17,
@@ -10758,12 +9713,12 @@ window.QUIZ_DATA = [
   "id": "p50-018",
   "bank": "medstat",
   "type": "single",
-  "stem": "方差分析中的组间均方表示",
+  "stem": "方差分析中的组间均方表元",
   "options": {
    "A": "表示全部变量值的变异大小",
    "B": "仅仅表示抽样误差的大小",
    "C": "仅仅表示处理作用的大小",
-   "D": "表示处理作用与抽样误差两者的大小"
+   "D": "表示处理作用与抽样误差：两者的大小"
   },
   "answer": [
    "D"
@@ -10789,7 +9744,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：组间均方MS组间反映的是处理效应与抽样误差的共同作用。A错：那是总变异。B错：只反映误差的是MS组内。C错：若处理无效应才只估计误差，一般情况下含处理效应。",
+  "explanation": null,
   "version": 2,
   "page": 50,
   "no": 18,
@@ -10834,7 +9789,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：两样本均数比较在条件满足时可用成组t检验；大样本时u检验可作近似；也可作两组方差分析（与t检验等价，F=t²）。A错、B错、C错：三种方法各自都适用，单选任一都不全面。",
+  "explanation": null,
   "version": 2,
   "page": 50,
   "no": 19,
@@ -10851,7 +9806,7 @@ window.QUIZ_DATA = [
    "A": "三组样本来自于同一总体",
    "B": "第一组和第三组来自于两个不同的总体，但尚无法判断第二组究竟来自于哪个总体",
    "C": "第二组来自的总体位于第一组和第三组所来自的总体之间",
-   "D": "该两两比较为模糊结论，说明计算中发生了错误"
+   "D": "该两两比较为模糊结论，说明计算中发生了错误 相对数与卡方检验"
   },
   "answer": [
    "B"
@@ -10883,7 +9838,7 @@ window.QUIZ_DATA = [
    "fill_basis": "两两比较均无统计学意义但整体 F 检验显著，说明第一组与第三组来自不同总体",
    "fill_confidence": 0.7
   },
-  "explanation": "正确项B：整体F检验显著，两两比较中第1组与第3组有差别，而第2组与两组均无显著差别。这只能说明第1、3组来自不同总体，尚不能判断第2组究竟属于哪一个（检验效能不足）。A错：整体检验已拒绝三组相同的H0。C错：不能断定第2组居中。D错：结论不模糊，也不是计算错误。",
+  "explanation": null,
   "version": 2,
   "page": 50,
   "no": 20,
@@ -10897,10 +9852,10 @@ window.QUIZ_DATA = [
   "type": "single",
   "stem": "四格表资料中，若有一个实际数为0，则",
   "options": {
-   "A": "可直接用χ²检验",
-   "B": "不可用χ²检验",
-   "C": "还不能决定是否能作χ²检验",
-   "D": "必须用校正χ²检验"
+   "A": "可直接用c2检验 配对t检验",
+   "B": "不可用c2检验 配对x\"检验",
+   "C": "还不能决定是否能作c2检验 四格表x检验",
+   "D": "必须用校正c2检验 性率无差别，应用哪种方法检验(I)"
   },
   "answer": [
    "C"
@@ -10925,7 +9880,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：四格表中一个实际数为0时，能否作χ²检验还取决于理论频数T与总例数n：T≥5且n≥40用普通χ²，1≤T<5用校正χ²，T<1或n<40用确切概率法。A错、B错、D错：都是仅凭实际数为0就下结论。",
+  "explanation": null,
   "version": 2,
   "page": 51,
   "no": 1,
@@ -10937,7 +9892,7 @@ window.QUIZ_DATA = [
   "id": "p51-003",
   "bank": "medstat",
   "type": "single",
-  "stem": "多个样本构成比比较的χ²检验的应用条件是",
+  "stem": "多个样本构成比比较的检验的应用条件是（)",
   "options": {
    "A": "理论数不能小于1",
    "B": "理论数大于1小于5的不能超过总格子数的1/5",
@@ -10970,7 +9925,7 @@ window.QUIZ_DATA = [
    "fill_basis": "多个样本率比较的卡方检验要求理论数不小于1且1~5的格子不超过1/5，A、B 均正确",
    "fill_confidence": 0.9
   },
-  "explanation": "正确项C：多个样本构成比比较的χ²检验要求理论频数T≥1，且1≤T<5的格子数不超过总格子数的1/5，两条都满足，故选C。A错、B错：各自只说了一条，不全面。D错：两条都正确。",
+  "explanation": null,
   "version": 2,
   "page": 51,
   "no": 3,
@@ -10979,106 +9934,15 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p51-004",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "说明某现象发生强度的指标为",
-  "options": {
-   "A": "均数",
-   "B": "率",
-   "C": "构成比",
-   "D": "相对比"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "相对数指标",
-  "tags": [
-   "构成比",
-   "相对比",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 51,
-   "no": 4,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p51.png",
-   "clean_image": "pages/p51_clean.png",
-   "y": 1492,
-   "y_end": 1639
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：率是某现象实际发生数与可能发生该现象的总数之比，反映发生强度。A错：均数描述定量资料平均水平。C错：构成比说明内部构成。D错：相对比说明两者倍数关系。",
-  "version": 2,
-  "page": 51,
-  "no": 4,
-  "image": "pages/p51.png",
-  "clean_image": "pages/p51_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p51-005",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "配对四格表作χ²检验时的检验假设为",
-  "options": {
-   "A": "B=C",
-   "B": "A=C",
-   "C": "B=D",
-   "D": "A=B"
-  },
-  "answer": [
-   "A"
-  ],
-  "topic": "卡方检验",
-  "tags": [
-   "四格表",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 51,
-   "no": 5,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p51.png",
-   "clean_image": "pages/p51_clean.png",
-   "y": 1639,
-   "y_end": 1779
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项A：配对四格表中a、d为结果一致的对子，不能区分两种处理；差异只体现在b、c两格，H0为两处理阳性率相同，即B=C。B错、C错、D错：都不是配对四格表比较差异的假设。",
-  "version": 2,
-  "page": 51,
-  "no": 5,
-  "image": "pages/p51.png",
-  "clean_image": "pages/p51_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p51-006",
   "bank": "medstat",
   "type": "single",
-  "stem": "χ²值的取值范围为",
+  "stem": "卡方值的取值范围为",
   "options": {
-   "A": "−∞<χ²<+∞",
-   "B": "χ²≤1",
-   "C": "0≤χ²<+∞",
-   "D": "χ²≥1"
+   "A": "-00<x²<00",
+   "B": "x≤1",
+   "C": "0x+8",
+   "D": "x²≥1"
   },
   "answer": [
    "C"
@@ -11099,7 +9963,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项C：χ²统计量是若干非负项的加和，取值范围为0≤χ²<+∞。A错：χ²不会为负。B错：没有χ²≤1的上限。D错：χ²可以小于1。",
+  "explanation": null,
   "version": 2,
   "page": 51,
   "no": 6,
@@ -11111,10 +9975,10 @@ window.QUIZ_DATA = [
   "id": "p51-007",
   "bank": "medstat",
   "type": "single",
-  "stem": "四个样本率作比较，χ²>χ²₀.₀₅，可认为",
+  "stem": "四个样本率作比较，x²>x²0.05.可认为",
   "options": {
    "A": "总体率不同或不全相同",
-   "B": "总体率均不相同",
+   "B": "忌体率均不相同",
    "C": "各样本率均不相同",
    "D": "各样本率不同或不全相同"
   },
@@ -11141,7 +10005,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：χ²>χ²₀.₀₅ 表示在α=0.05水准拒绝『各总体率相同』的H0，结论为各总体率不同或不全相同。B错：不能断定每个总体率都彼此不同。C错：样本率可直接算出，无需推断。D错：说的是样本率。",
+  "explanation": null,
   "version": 2,
   "page": 51,
   "no": 7,
@@ -11186,7 +10050,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项A：描述分类变量资料的相对数主要包括三类：率（发生强度）、构成比（内部比重）、相对比（倍数关系）。B错：百分比、千分比只是率的表示形式。C错、D错：发病率、出生率等都是具体的率，不是相对数的分类。",
+  "explanation": null,
   "version": 2,
   "page": 52,
   "no": 8,
@@ -11198,7 +10062,7 @@ window.QUIZ_DATA = [
   "id": "p52-009",
   "bank": "medstat",
   "type": "single",
-  "stem": "多个样本构成比比较的χ²检验中，备择假设应为",
+  "stem": "多个样：构成比比较的x检验中，备择假设应为",
   "options": {
    "A": "各总体构成比不同",
    "B": "各总体构成比不同或不全相同",
@@ -11228,7 +10092,7 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项B：多个样本构成比比较的χ²检验，H0是各总体构成比相同，备择假设H1是各总体构成比不同或不全相同。A错：不必全部不同。C错：不说『全不相同』。D错：假设针对总体构成比，不是样本。",
+  "explanation": null,
   "version": 2,
   "page": 52,
   "no": 9,
@@ -11240,12 +10104,12 @@ window.QUIZ_DATA = [
   "id": "p52-010",
   "bank": "medstat",
   "type": "single",
-  "stem": "两样本率比较的四格表资料中，a=26，b=0，c=18，d=1，则",
+  "stem": "两样本率比较的四格表资料中，a=26,b=0,c=18,d=1则",
   "options": {
-   "A": "用χ²检验",
-   "B": "用校正χ²检验",
+   "A": "用c2检验",
+   "B": "用校正c2检验",
    "C": "用确切概率法",
-   "D": "以上均可用"
+   "D": "以上均可用 秩和检验"
   },
   "answer": [
    "C"
@@ -11276,7 +10140,7 @@ window.QUIZ_DATA = [
    "fill_basis": "四格表出现 0 和 1 等过小理论数，应改用确切概率法",
    "fill_confidence": 0.9
   },
-  "explanation": "正确项C：四格表a=26，b=0，c=18，d=1，最小理论频数偏小且b=0，不满足χ²近似条件，应采用确切概率法。A错：普通χ²要求T≥5且n≥40。B错：校正χ²要求1≤T<5且n≥40。D错：不能都可用。",
+  "explanation": null,
   "version": 2,
   "page": 52,
   "no": 10,
@@ -11288,12 +10152,12 @@ window.QUIZ_DATA = [
   "id": "p52-001",
   "bank": "medstat",
   "type": "single",
-  "stem": "成组比较的秩和检验的基本思想是，如果H0成立，则",
+  "stem": "成组比较的秩和检验的基本思想是，如果H0成立「D)",
   "options": {
-   "A": "各组的理论秩和应当等于N(N+1)/2，N为总例数",
-   "B": "各组的理论秩和应当等于N(N+1)/4，N为总例数",
+   "A": "各组的理论秩和应当等于N(N+1)/",
+   "B": "各组的理论秩和应当等于N(N+1)/",
    "C": "各组的实际秩和应当正好等于理论秩和",
-   "D": "各组的实际秩和应当和理论秩和相差不大"
+   "D": "今组的实际秩和应当和理论秩和相差不大"
   },
   "answer": [
    "D"
@@ -11321,7 +10185,7 @@ window.QUIZ_DATA = [
    "fill_basis": "成组秩和检验在 H0 成立时各组实际秩和与理论秩和相差不大",
    "fill_confidence": 0.9
   },
-  "explanation": "正确项D：成组比较秩和检验把全部N个数据混合编秩，秩次总和为N(N+1)/2。H0成立时各组实际秩和应接近按例数分配的理论秩和，相差过大才拒绝H0。A错、B错：表述残缺。C错：实际秩和只是接近理论秩和，不必正好相等。",
+  "explanation": null,
   "version": 2,
   "page": 52,
   "no": 1,
@@ -11333,12 +10197,12 @@ window.QUIZ_DATA = [
   "id": "p52-003",
   "bank": "medstat",
   "type": "single",
-  "stem": "设配对资料的变量值为X1和X2，则配对资料的秩和检验",
+  "stem": "设配对资料的变量值为x1和x2，则配对资料的秩和检验（)",
   "options": {
-   "A": "分别按X1和X2从小到大编秩",
-   "B": "把X1和X2综合从小到大编秩",
-   "C": "把X1和X2综合按绝对值从小到大编秩",
-   "D": "把X1和X2的差数按绝对值从小到大编秩"
+   "A": "分别按x1和x2从小到大编秩",
+   "B": "把x1和x2综合从小到大编秩",
+   "C": "把x1和x2综合按绝对值从小到大编秩",
+   "D": "把x1和x2的差数按绝对值从小到大编秩"
   },
   "answer": [
    "D"
@@ -11365,7 +10229,7 @@ window.QUIZ_DATA = [
    "fill_basis": "配对秩和检验对配对差值按绝对值从小到大编秩",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项D：配对资料秩和检验先将X1与X2的差值取绝对值从小到大编秩，再由差值正负分别求正秩和与负秩和。A错、B错、C错：分别编秩或混合编秩都无法利用配对差值信息。",
+  "explanation": null,
   "version": 2,
   "page": 52,
   "no": 3,
@@ -11377,12 +10241,12 @@ window.QUIZ_DATA = [
   "id": "p53-004",
   "bank": "medstat",
   "type": "single",
-  "stem": "某医师作了四个秩和检验，结果如下。请判断其中哪一项肯定有错?",
+  "stem": "某医师作了四个秩和检验，结果如下。请判断其中哪一项肯²有错?()",
   "options": {
-   "A": "两组比较，n1=10、n2=10",
-   "B": "配对比较，n=10，T+=20，T−=35，T=20",
-   "C": "配对比较，n=20，T+=148，T−=42，T=42",
-   "D": "两组比较，n1=9，T1=145，n2=10，T2=45，T=145"
+   "A": "两组比较，n1=1",
+   "B": "配对比较，n=10,T+=20.T-:35.T=20",
+   "C": "配对比较，n=20 T+=148,T-=42 T=42",
+   "D": "两组比较，n1=9,T1=145,n2=10,T2=45,T=145"
   },
   "answer": [
    "C"
@@ -11409,7 +10273,7 @@ window.QUIZ_DATA = [
    "fill_basis": "配对比较中 T+ 与 T- 之和应等于 n(n+1)/2=210，C 项 148+42=190，明显有错",
    "fill_confidence": 0.85
   },
-  "explanation": "正确项C：配对符号秩和检验中，n=20时正、负秩和之和必为n(n+1)/2=210；T+=148、T−=42之和只有190，不等于210，这项肯定有错。A错、B错、D错：其余组合之和均符合秩和规则。",
+  "explanation": null,
   "version": 2,
   "page": 53,
   "no": 4,
@@ -11421,7 +10285,7 @@ window.QUIZ_DATA = [
   "id": "p53-005",
   "bank": "medstat",
   "type": "single",
-  "stem": "下列说法，不是非参数统计优点的是",
+  "stem": "下列选巧，不是：非参数统计优点的是（5)",
   "options": {
    "A": "不受总体分布的限定",
    "B": "适用于有序分类资料",
@@ -11456,7 +10320,7 @@ window.QUIZ_DATA = [
    "fill_basis": "非参数检验在已知总体分布时检验效能低于参数检验，不属于优点",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项D：非参数统计不依赖总体分布的具体形式，适用于未知分布和有序分类资料；但在总体分布已知且满足参数检验条件时，其检验效能低于参数检验，这是主要缺点。A错、B错、C错：都是非参数统计的优点。",
+  "explanation": null,
   "version": 2,
   "page": 53,
   "no": 5,
@@ -11468,7 +10332,7 @@ window.QUIZ_DATA = [
   "id": "p53-006",
   "bank": "medstat",
   "type": "single",
-  "stem": "对于等级资料，下列哪一种说法不正确",
+  "stem": "对于等级资料，下列哪一种说注不正确、)",
   "options": {
    "A": "可以转换为定量资料",
    "B": "可以转换为分类资料",
@@ -11502,7 +10366,7 @@ window.QUIZ_DATA = [
    "fill_basis": "等级资料只能转换为分类资料，不能直接转换为定量资料",
    "fill_confidence": 0.8
   },
-  "explanation": "正确项A：等级资料只有顺序、等级间差别不可度量，可合并为分类资料，但不能转换为有数值大小的定量资料。B错：可转换为分类资料，说法正确。C错、D错：都是等级资料的正确特征。",
+  "explanation": null,
   "version": 2,
   "page": 53,
   "no": 6,
@@ -11514,10 +10378,10 @@ window.QUIZ_DATA = [
   "id": "p53-007",
   "bank": "medstat",
   "type": "single",
-  "stem": "两组等级资料的比较宜用什么统计方法?",
+  "stem": "两组等级·资料的比较宜用什么统计方法?()",
   "options": {
    "A": "t检验",
-   "B": "χ²检验",
+   "B": "x\"检验",
    "C": "秩和检验",
    "D": "方差分析"
   },
@@ -11549,7 +10413,7 @@ window.QUIZ_DATA = [
    "fill_basis": "两组等级资料比较宜用秩和检验",
    "fill_confidence": 0.95
   },
-  "explanation": "正确项C：两组等级资料的比较宜用秩和检验。A错、D错：t检验和方差分析要求定量资料且满足正态、方差齐。B错：χ²检验适用于无序分类资料的率或构成比比较。",
+  "explanation": null,
   "version": 2,
   "page": 53,
   "no": 7,
@@ -11558,65 +10422,15 @@ window.QUIZ_DATA = [
   "lecture": "第五讲抽样误差"
  },
  {
-  "id": "p53-008",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "作两样本均数比较时，已知n1、n2均小于30、总体方差不齐且极度偏态的资料宜用",
-  "options": {
-   "A": "t检验",
-   "B": "u检验",
-   "C": "F检验",
-   "D": "秩和检验"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "秩和检验",
-  "tags": [
-   "t检验",
-   "u检验",
-   "秩和检验",
-   "F检验",
-   "方差",
-   "总体",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 53,
-   "no": 8,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p53.png",
-   "clean_image": "pages/p53_clean.png",
-   "y": 1754,
-   "y_end": 1903
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：样本量小、总体方差不齐且分布极度偏态，不满足t检验的正态性与方差齐性条件，宜用不依赖总体分布的秩和检验。A错：t检验要求正态与方差齐。B错：u检验要求大样本。C错：F检验用于方差比较或方差分析。",
-  "version": 2,
-  "page": 53,
-  "no": 8,
-  "image": "pages/p53.png",
-  "clean_image": "pages/p53_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
   "id": "p53-009",
   "bank": "medstat",
   "type": "single",
-  "stem": "应用克矽平治疗矽肺患者10人，测得治疗前后的血红蛋白含量（差值都不等于0），现用符号秩和检验法，正负秩次和计算不正确的是哪项?",
+  "stem": "应用克矽平治疗矽肺患者10人，测得治疗前后的血红蛋白含量（差值都不等于0)，现 用符号秩和检验法，正负秩次和计算不正确是哪项？())",
   "options": {
-   "A": "T−=12.5，T+=42.5",
-   "B": "T−=18.5，T+=36.5",
-   "C": "T−=14.5，T+=40.5",
-   "D": "T−=10.0，T+=15.0"
+   "A": "T-=1",
+   "B": "T-=18. 5, T+=36. 5",
+   "C": "T-=1",
+   "D": "T-=10. 0, T+=15. 0"
   },
   "answer": [
    "D"
@@ -11644,390 +10458,12 @@ window.QUIZ_DATA = [
    "fill_basis": "符号秩和检验中 T+ 与 T- 之和应为 n(n+1)/2=55，D 项 10+15=25 不符",
    "fill_confidence": 0.85
   },
-  "explanation": "正确项D：n=10时正、负秩和之和必为1+2+…+10=55；T−=10、T+=15之和仅25，不等于55，肯定计算错误。A错、C错：题干选项残缺但秩和数值合法。B错：T−=18.5、T+=36.5之和为55，是含并列秩次的合法结果。",
+  "explanation": null,
   "version": 2,
   "page": 53,
   "no": 9,
   "image": "pages/p53.png",
   "clean_image": "pages/p53_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p53-010",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "符合t检验条件的数值变量资料如果采用秩和检验，则",
-  "options": {
-   "A": "第一类错误增大",
-   "B": "第二类错误增大",
-   "C": "第一类错误减少",
-   "D": "第二类错误减少"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "秩和检验",
-  "tags": [
-   "第一类错误",
-   "第二类错误",
-   "t检验",
-   "秩和检验",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 53,
-   "no": 10,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p53.png",
-   "clean_image": "pages/p53_clean.png",
-   "y": 2332,
-   "y_end": 628
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：资料满足t检验条件时t检验效能最高；改用秩和检验会损失部分信息、检验效能降低，第二类错误概率β增大。A错、C错：第一类错误概率由α控制，不变。D错：β增大而非减少。",
-  "version": 2,
-  "page": 53,
-  "no": 10,
-  "image": "pages/p53.png",
-  "clean_image": "pages/p53_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p54-001",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "回归系数的假设检验",
-  "options": {
-   "A": "只能用r的检验代替",
-   "B": "只能用t检验",
-   "C": "只能用F检验",
-   "D": "三者均可"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "相关与回归",
-  "tags": [
-   "假设检验",
-   "t检验",
-   "F检验",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 54,
-   "no": 1,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p54.png",
-   "clean_image": "pages/p54_clean.png",
-   "y": 628,
-   "y_end": 986
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：对同一资料，回归系数b的t检验、回归方程的F检验和相关系数r的t检验等价（F=t²），三者均可用于回归系数的显著性检验。A错、B错、C错：各自只说一种，不全面。",
-  "version": 2,
-  "page": 54,
-  "no": 1,
-  "image": "pages/p54.png",
-  "clean_image": "pages/p54_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p54-002",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "同一双变量资料，进行直线相关与回归分析，有",
-  "options": {
-   "A": "r>0，b<0",
-   "B": "r>0，b>0",
-   "C": "r<0，b>0",
-   "D": "r=b"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "相关与回归",
-  "tags": [
-   "残缺补全"
-  ],
-  "source": {
-   "page": 54,
-   "no": 2,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p54.png",
-   "clean_image": "pages/p54_clean.png",
-   "y": 986,
-   "y_end": 1344
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：回归系数b与相关系数r符号一致：r>0为正相关，回归直线斜率b也必>0。A错、C错：符号相反的情形不可能。D错：二者量纲不同，数值一般不相等。",
-  "version": 2,
-  "page": 54,
-  "no": 2,
-  "image": "pages/p54.png",
-  "clean_image": "pages/p54_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p54-003",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "某实验测得12只大鼠肾重与心重，散点图显示两指标呈线性趋势，算得相关系数为0.79，总体相关系数95%的可信区间为（0.75，0.90），若要推断两者之间是否有线性相关关系，则",
-  "options": {
-   "A": "还必须对相关系数作假设检验",
-   "B": "还必须对决定系数作假设检验",
-   "C": "据现有信息可以判断存在线性相关关系",
-   "D": "据现有信息可以判断不存在线性相关关系"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "相关与回归",
-  "tags": [
-   "假设检验",
-   "可信区间",
-   "总体",
-   "线性相关",
-   "相关系数",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 54,
-   "no": 3,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p54.png",
-   "clean_image": "pages/p54_clean.png",
-   "y": 1344,
-   "y_end": 1852
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项C：总体相关系数ρ的95%可信区间(0.75,0.90)不包含0，等价于在α=0.05水准拒绝H0:ρ=0，可直接判断存在线性相关，无需再作检验。A错、B错：不必再作假设检验。D错：区间不含0说明存在相关，不是不存在。",
-  "version": 2,
-  "page": 54,
-  "no": 3,
-  "image": "pages/p54.png",
-  "clean_image": "pages/p54_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p54-004",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "根据20对(x,y)数据算得相关系数r后，仍需进行显著性检验，若用t检验，自由度应该是",
-  "options": {
-   "A": "20",
-   "B": "19",
-   "C": "18",
-   "D": "2"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "相关与回归",
-  "tags": [
-   "自由度",
-   "t检验",
-   "相关系数",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 54,
-   "no": 4,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p54.png",
-   "clean_image": "pages/p54_clean.png",
-   "y": 1852,
-   "y_end": 2071
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项C：相关系数的t检验统计量t=r√(n−2)/√(1−r²)，自由度ν=n−2=20−2=18。A错：20是样本对数。B错：19是n−1，用于单样本。D错：2与自由度无关。",
-  "version": 2,
-  "page": 54,
-  "no": 4,
-  "image": "pages/p54.png",
-  "clean_image": "pages/p54_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p54-005",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "某资料中变量x与y进行相关分析，Pearson相关系数为0.5，对其进行假设检验得P=0.34，则",
-  "options": {
-   "A": "x与y间无关",
-   "B": "x与y间呈正相关",
-   "C": "x与y间可能还有曲线回归关系",
-   "D": "x与y间一定没有直线回归关系"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "相关与回归",
-  "tags": [
-   "假设检验",
-   "相关系数",
-   "直线回归",
-   "曲线回归",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 54,
-   "no": 5,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p54.png",
-   "clean_image": "pages/p54_clean.png",
-   "y": 2071,
-   "y_end": 386
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：P=0.34>0.05，在α=0.05水准不拒绝H0:ρ=0，尚不能认为存在直线相关，按卷面答案取『一定没有直线回归关系』。A错：不能断言绝对无关。B错：P>0.05不能认为呈正相关。C错：不是本题所求结论。按原卷答案记D，严格说不拒绝H0只表示证据不足。",
-  "version": 2,
-  "page": 54,
-  "no": 5,
-  "image": "pages/p54.png",
-  "clean_image": "pages/p54_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p55-006",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "在对两个变量x与y进行直线相关分析后发现：相关系数r的值近似为0，经检验，得P>0.9。下专业结论时，正确的表述应该是",
-  "options": {
-   "A": "x与y之间呈直线关系",
-   "B": "x与y之间呈曲线关系",
-   "C": "x与y之间没有直线关系",
-   "D": "x与y之间毫无关系"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "相关与回归",
-  "tags": [
-   "t检验",
-   "方差分析",
-   "方差",
-   "相关系数",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 55,
-   "no": 6,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p55.png",
-   "clean_image": "pages/p55_clean.png",
-   "y": 386,
-   "y_end": 1255
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项C：r≈0且P>0.9，远不能拒绝H0，说明没有证据认为二者存在直线关系。A错：与r≈0矛盾。B错：不能据此判断存在曲线关系。D错：『毫无关系』过度推断，可能存在曲线关系。",
-  "version": 2,
-  "page": 55,
-  "no": 6,
-  "image": "pages/p55.png",
-  "clean_image": "pages/p55_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p55-008",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "设ρ为总体相关系数，根据实际资料算得样本相关系数r后，需进行显著性检验，其原假设应该是",
-  "options": {
-   "A": "H0：r=0",
-   "B": "H0：r≠0",
-   "C": "H0：ρ=0",
-   "D": "H0：ρ≠0"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "相关与回归",
-  "tags": [
-   "总体",
-   "样本",
-   "相关系数",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 55,
-   "no": 8,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p55.png",
-   "clean_image": "pages/p55_clean.png",
-   "y": 1255,
-   "y_end": 1686
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项C：假设检验的对象是总体参数而非样本统计量，故H0应为总体相关系数ρ=0。A错、B错：r是样本统计量，不作假设对象。D错：H0应为ρ=0而非ρ≠0。",
-  "version": 2,
-  "page": 55,
-  "no": 8,
-  "image": "pages/p55.png",
-  "clean_image": "pages/p55_clean.png",
   "lecture": "第五讲抽样误差"
  },
  {
@@ -12037,7 +10473,7 @@ window.QUIZ_DATA = [
   "stem": "相关系数与决定系数在含义上是有区别的，下面的几种表述，哪一种正确",
   "options": {
    "A": "相关系数的大小反映了两个变量之间是否有密切的关系",
-   "B": "相关系数的大小反映了两个变量之间呈直线关系的密切程度和方向",
+   "B": "沃系数的大小反映了两个变量之间呈直线关系的密切程度和方向",
    "C": "相关系数接近于零表明两变量之间没有任何关系",
    "D": "决定系数接近于0表明直线回归的贡献很小"
   },
@@ -12063,196 +10499,13 @@ window.QUIZ_DATA = [
    "reviewed": false,
    "needs_review": false
   },
-  "explanation": "正确项D：决定系数R²表示因变量变异中可由回归解释的比例，接近0说明直线回归解释力很弱、贡献很小。A错：表述模糊，未说明是线性关系。B错：题干OCR残缺，但相关系数还反映方向，此项不完整。C错：相关系数接近0只说明无线性相关，不代表没有任何关系。",
+  "explanation": null,
   "version": 2,
   "page": 55,
   "no": 9,
   "image": "pages/p55.png",
   "clean_image": "pages/p55_clean.png",
   "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p55-010",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "用最小二乘法确定直线回归方程的原则是各观察点",
-  "options": {
-   "A": "距直线的纵向距离相等",
-   "B": "距直线的纵向距离平方和最小",
-   "C": "与直线的垂直距离相等",
-   "D": "与直线的垂直距离平方和最小"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "相关与回归",
-  "tags": [
-   "直线回归",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 55,
-   "no": 10,
-   "lecture": "第五讲抽样误差",
-   "image": "pages/p55.png",
-   "clean_image": "pages/p55_clean.png",
-   "y": 2045,
-   "y_end": 2338
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：最小二乘法要求因变量实测值与回归估计值之差（纵向残差）的平方和最小。A错、C错：不是距离相等，也不是垂直距离。D错：用的是纵向残差而非垂直距离。",
-  "version": 2,
-  "page": 55,
-  "no": 10,
-  "image": "pages/p55.png",
-  "clean_image": "pages/p55_clean.png",
-  "lecture": "第五讲抽样误差"
- },
- {
-  "id": "p40-009",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "某市癌症登记处1972年1月1日至2001年12月31日肺癌发病登记报告显示：30年间登记并经核实肺癌病例8167例，其中男性5859例，女性2308例。该资料属于",
-  "options": {
-   "A": "计量资料",
-   "B": "计数资料",
-   "C": "半定量资料",
-   "D": "定量资料"
-  },
-  "answer": [
-   "B"
-  ],
-  "topic": "基础概念与资料类型",
-  "tags": [
-   "资料类型",
-   "计数资料",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 40,
-   "no": 9,
-   "lecture": "",
-   "image": "pages/p40.png",
-   "clean_image": "pages/p40_clean.png",
-   "y": 0,
-   "y_end": 0
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项B：肺癌病例数是按人计数得到的间断数据，属计数资料。A错、D错：不是计量/定量资料，病例数是整数计数。C错：不是半定量资料，无等级顺序。",
-  "version": 2,
-  "page": 40,
-  "no": 9,
-  "image": "pages/p40.png",
-  "clean_image": "pages/p40_clean.png",
-  "lecture": ""
- },
- {
-  "id": "p47-017",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "按一定的概率由样本均数估计总体均数，宜采用",
-  "options": {
-   "A": "抽样误差估计",
-   "B": "点估计",
-   "C": "参考值范围估计",
-   "D": "区间估计"
-  },
-  "answer": [
-   "D"
-  ],
-  "topic": "区间估计",
-  "tags": [
-   "区间估计",
-   "可信区间",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 47,
-   "no": 17,
-   "lecture": "",
-   "image": "pages/p47.png",
-   "clean_image": "pages/p47_clean.png",
-   "y": 0,
-   "y_end": 0
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项D：按给定的可信度（一定的概率）用样本均数估计总体均数所在范围，即区间估计。A错：抽样误差估计不是区间估计方法。B错：点估计只给单一数值、不涉及概率。C错：参考值范围估计的是个体值波动范围，不是总体均数。",
-  "version": 2,
-  "page": 47,
-  "no": 17,
-  "image": "pages/p47.png",
-  "clean_image": "pages/p47_clean.png",
-  "lecture": ""
- },
- {
-  "id": "p55-007",
-  "bank": "medstat",
-  "type": "single",
-  "stem": "假设一组正常人的胆固醇值和血磷值均近似服从正态分布，为分析该两项指标间的关系，可选用",
-  "options": {
-   "A": "配对t检验",
-   "B": "成组t检验",
-   "C": "相关回归",
-   "D": "方差分析"
-  },
-  "answer": [
-   "C"
-  ],
-  "topic": "相关与回归",
-  "tags": [
-   "相关分析",
-   "回归分析",
-   "残缺补全"
-  ],
-  "source": {
-   "page": 55,
-   "no": 7,
-   "lecture": "",
-   "image": "pages/p55.png",
-   "clean_image": "pages/p55_clean.png",
-   "y": 0,
-   "y_end": 0
-  },
-  "quality": {
-   "ocr": "rapidocr",
-   "reviewed": true,
-   "needs_review": false,
-   "incomplete": false,
-   "filled": true,
-   "fill_basis": "原卷图片转写件",
-   "fill_confidence": 0.9
-  },
-  "explanation": "正确项C：对同一组观察对象的两个正态定量指标，分析其相互关系用直线相关与回归。A错：配对t检验比较配对资料均数差异。B错：成组t检验比较两组均数。D错：方差分析比较多组均数。",
-  "version": 2,
-  "page": 55,
-  "no": 7,
-  "image": "pages/p55.png",
-  "clean_image": "pages/p55_clean.png",
-  "lecture": ""
  },
  {
   "id": "labanimal-j001",
@@ -76594,5 +74847,32385 @@ window.QUIZ_DATA = [
   },
   "version": 2,
   "no": 75
+ },
+ {
+  "id": "en-b-u1-001",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "dazzling",
+  "options": {
+   "A": "导航的",
+   "B": "（按法律规定等）必须的，强制的",
+   "C": "无用的；不重要的",
+   "D": "眼花缭乱的；炫目的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈdæzlɪŋ/",
+   "en_def": "amazingly impressive"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：dazzling = 眼花缭乱的；炫目的。其余选项：A「导航的」(干扰项)；B「（按法律规定等）必须的，强制的」(干扰项)；C「无用的；不重要的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-002",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "array",
+  "options": {
+   "A": "大堆；大群；大量",
+   "B": "人类学家",
+   "C": "偶然；侥幸；意外",
+   "D": "（相邻两者相似但起首与末尾截然不同的）连续体"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/əˈreɪ/",
+   "en_def": "[C, usu. sing.] a group or collection of things or people, often one that is large or impressive"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：array = 大堆；大群；大量。其余选项：B「人类学家」(干扰项)；C「偶然；侥幸；意外」(干扰项)；D「（相邻两者相似但起首与末尾截然不同的）连续体」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-003",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "innumerable",
+  "options": {
+   "A": "基础的；基本的",
+   "B": "多得数不清的；很多的",
+   "C": "时间的",
+   "D": "以实验（或经验）为依据的；经验主义的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ɪˈnjuːmərəbl/",
+   "en_def": "too many to be counted; very many"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：innumerable = 多得数不清的；很多的。其余选项：A「基础的；基本的」(干扰项)；C「时间的」(干扰项)；D「以实验（或经验）为依据的；经验主义的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-004",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "reputed",
+  "options": {
+   "A": "凹凸不平的；有尖突的；锯齿状的",
+   "B": "阳性的",
+   "C": "据称的；号称的",
+   "D": "阴性的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/rɪˈpjuːtɪd/",
+   "en_def": "(not usu. before noun) (~ to be sth.) (~ to have done sth.) generally thought to be sth. or to have done sth., although this is not certain"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：reputed = 据称的；号称的。其余选项：A「凹凸不平的；有尖突的；锯齿状的」(干扰项)；B「阳性的」(干扰项)；D「阴性的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-005",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "controversy",
+  "options": {
+   "A": "大堆；大群；大量",
+   "B": "数词；数字",
+   "C": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词",
+   "D": "争论；辩论；论战"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈkɒntrəvɜːsi/",
+   "en_def": "[C, U] a serious argument about sth. that involves many people and continues for a long time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：controversy = 争论；辩论；论战。其余选项：A「大堆；大群；大量」(干扰项)；B「数词；数字」(干扰项)；C「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-006",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "anthropologist",
+  "options": {
+   "A": "人类学家",
+   "B": "技艺；武艺；功绩",
+   "C": "知觉；感知",
+   "D": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌænθrəˈpɒlədʒɪst/",
+   "en_def": "[C] a person who carries a scientific study of people, their societies, cultures, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：anthropologist = 人类学家。其余选项：B「技艺；武艺；功绩」(干扰项)；C「知觉；感知」(干扰项)；D「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-007",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "empirical",
+  "options": {
+   "A": "遍布的；充斥各处的；弥漫的",
+   "B": "以实验（或经验）为依据的；经验主义的",
+   "C": "眼花缭乱的；炫目的",
+   "D": "（按法律规定等）必须的，强制的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ɪmˈpɪrɪkl/",
+   "en_def": "(usu. before noun) based on experiments or experience rather than ideas or theories"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：empirical = 以实验（或经验）为依据的；经验主义的。其余选项：A「遍布的；充斥各处的；弥漫的」(干扰项)；C「眼花缭乱的；炫目的」(干扰项)；D「（按法律规定等）必须的，强制的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-008",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "reside",
+  "options": {
+   "A": "行进；前往",
+   "B": "把（纸张等）变换位置，打乱次序",
+   "C": "居住；定居",
+   "D": "区别；辨别；区分"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/rɪˈzaɪd/",
+   "en_def": "(fml.) to live in a particular place"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：reside = 居住；定居。其余选项：A「行进；前往」(干扰项)；B「把（纸张等）变换位置，打乱次序」(干扰项)；D「区别；辨别；区分」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-009",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "Aboriginal",
+  "options": {
+   "A": "阳性的",
+   "B": "（按法律规定等）必须的，强制的",
+   "C": "多得数不清的；很多的",
+   "D": "澳大利亚土著的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌæbəˈrɪdʒənl/",
+   "en_def": "(also aboriginal) relating to the people living in Australia for generations from the very beginning"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：Aboriginal = 澳大利亚土著的。其余选项：A「阳性的」(干扰项)；B「（按法律规定等）必须的，强制的」(干扰项)；C「多得数不清的；很多的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-010",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "cardinal",
+  "options": {
+   "A": "最重要的；基本的",
+   "B": "多得数不清的；很多的",
+   "C": "凹凸不平的；有尖突的；锯齿状的",
+   "D": "阳性的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈkɑːdɪnl/",
+   "en_def": "(only before noun) (fml.) most important; having other things based on it"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：cardinal = 最重要的；基本的。其余选项：B「多得数不清的；很多的」(干扰项)；C「凹凸不平的；有尖突的；锯齿状的」(干扰项)；D「阳性的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-011",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "consequence",
+  "options": {
+   "A": "大堆；大群；大量",
+   "B": "结果；后果",
+   "C": "（知识、活动的）领域，范围，范畴",
+   "D": "人类学家"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈkɒnsɪkwəns/",
+   "en_def": "[C] a result of sth. that has happened"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：consequence = 结果；后果。其余选项：A「大堆；大群；大量」(干扰项)；C「（知识、活动的）领域，范围，范畴」(干扰项)；D「人类学家」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-012",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "oriented",
+  "options": {
+   "A": "阴性的",
+   "B": "眼花缭乱的；炫目的",
+   "C": "有方向感的",
+   "D": "遍布的；充斥各处的；弥漫的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈɔːrientɪd/",
+   "en_def": "being aware of sb.'s directional position, esp. the cardinal directions"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：oriented = 有方向感的。其余选项：A「阴性的」(干扰项)；B「眼花缭乱的；炫目的」(干扰项)；D「遍布的；充斥各处的；弥漫的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-013",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "navigational",
+  "options": {
+   "A": "多得数不清的；很多的",
+   "B": "时间的",
+   "C": "凹凸不平的；有尖突的；锯齿状的",
+   "D": "导航的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌnævɪˈɡeɪʃənl/",
+   "en_def": "relating to the act of finding your way from one place to another"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：navigational = 导航的。其余选项：A「多得数不清的；很多的」(干扰项)；B「时间的」(干扰项)；C「凹凸不平的；有尖突的；锯齿状的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-014",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "feat",
+  "options": {
+   "A": "技艺；武艺；功绩",
+   "B": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词",
+   "C": "知觉；感知",
+   "D": "方向；目标；定向"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/fiːt/",
+   "en_def": "[C] (approving) an action or a piece of work that needs skill, strength, or courage"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：feat = 技艺；武艺；功绩。其余选项：B「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)；C「知觉；感知」(干扰项)；D「方向；目标；定向」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-015",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "fundamental",
+  "options": {
+   "A": "凹凸不平的；有尖突的；锯齿状的",
+   "B": "基础的；基本的",
+   "C": "导航的",
+   "D": "澳大利亚土著的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌfʌndəˈmentl/",
+   "en_def": "(~ to sth.) central; forming the necessary basis of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：fundamental = 基础的；基本的。其余选项：A「凹凸不平的；有尖突的；锯齿状的」(干扰项)；C「导航的」(干扰项)；D「澳大利亚土著的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-016",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "domain",
+  "options": {
+   "A": "技艺；武艺；功绩",
+   "B": "数词；数字",
+   "C": "（知识、活动的）领域，范围，范畴",
+   "D": "大堆；大群；大量"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/dəˈmeɪn/",
+   "en_def": "[C] an area of knowledge or activity, esp. one that sb. is responsible for"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：domain = （知识、活动的）领域，范围，范畴。其余选项：A「技艺；武艺；功绩」(干扰项)；B「数词；数字」(干扰项)；D「大堆；大群；大量」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-017",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "temporal",
+  "options": {
+   "A": "（按法律规定等）必须的，强制的",
+   "B": "导航的",
+   "C": "以实验（或经验）为依据的；经验主义的",
+   "D": "时间的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈtempərəl/",
+   "en_def": "(fml.) connected with or limited by time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：temporal = 时间的。其余选项：A「（按法律规定等）必须的，强制的」(干扰项)；B「导航的」(干扰项)；C「以实验（或经验）为依据的；经验主义的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-018",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "shuffle",
+  "options": {
+   "A": "把（纸张等）变换位置，打乱次序",
+   "B": "居住；定居",
+   "C": "区别；辨别；区分",
+   "D": "管闲事；干涉；干预"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈʃʌfl/",
+   "en_def": "to move paper or things into different positions or a different order"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：shuffle = 把（纸张等）变换位置，打乱次序。其余选项：B「居住；定居」(干扰项)；C「区别；辨别；区分」(干扰项)；D「管闲事；干涉；干预」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-019",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "proceed",
+  "options": {
+   "A": "把（纸张等）变换位置，打乱次序",
+   "B": "行进；前往",
+   "C": "居住；定居",
+   "D": "管闲事；干涉；干预"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/prəˈsiːd/",
+   "en_def": "to move or travel in a particular direction"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：proceed = 行进；前往。其余选项：A「把（纸张等）变换位置，打乱次序」(干扰项)；C「居住；定居」(干扰项)；D「管闲事；干涉；干预」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-020",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "random",
+  "options": {
+   "A": "以实验（或经验）为依据的；经验主义的",
+   "B": "最重要的；基本的",
+   "C": "随机的；随意的",
+   "D": "锯齿状的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈrændəm/",
+   "en_def": "(usu. before noun) done, chosen, etc. without sb. deciding in advance what is going to happen, or without any regular pattern"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：random = 随机的；随意的。其余选项：A「以实验（或经验）为依据的；经验主义的」(干扰项)；B「最重要的；基本的」(干扰项)；D「锯齿状的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-021",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "spontaneously",
+  "options": {
+   "A": "不可否认地；无可争辩地",
+   "B": "内在地；固有地",
+   "C": "最终；最后；终归",
+   "D": "自然地；自发地"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/spɒnˈteɪniəsli/",
+   "en_def": "proceeding from natural feeling or native tendency without external constraint"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：spontaneously = 自然地；自发地。其余选项：A「不可否认地；无可争辩地」(干扰项)；B「内在地；固有地」(干扰项)；C「最终；最后；终归」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-022",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "orientation",
+  "options": {
+   "A": "方向；目标；定向",
+   "B": "技艺；武艺；功绩",
+   "C": "争论；辩论；论战",
+   "D": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌɔːriənˈteɪʃn/",
+   "en_def": "[C, U] the direction in which an object faces; the type of aims or interests that a person or an organization has; the act of directing your aims toward a particular thing"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：orientation = 方向；目标；定向。其余选项：B「技艺；武艺；功绩」(干扰项)；C「争论；辩论；论战」(干扰项)；D「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-023",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "meddle",
+  "options": {
+   "A": "区别；辨别；区分",
+   "B": "管闲事；干涉；干预",
+   "C": "把（纸张等）变换位置，打乱次序",
+   "D": "居住；定居"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈmedl/",
+   "en_def": "(disapproving) (~ in / with sth.) to become involved in sth. that does not concern you"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：meddle = 管闲事；干涉；干预。其余选项：A「区别；辨别；区分」(干扰项)；C「把（纸张等）变换位置，打乱次序」(干扰项)；D「居住；定居」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-024",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "perception",
+  "options": {
+   "A": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词",
+   "B": "技艺；武艺；功绩",
+   "C": "知觉；感知",
+   "D": "人类学家"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/pəˈsepʃn/",
+   "en_def": "[U] (fml.) the way you notice things, esp. with the senses"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：perception = 知觉；感知。其余选项：A「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)；B「技艺；武艺；功绩」(干扰项)；D「人类学家」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-025",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "continuum",
+  "options": {
+   "A": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词",
+   "B": "人类学家",
+   "C": "数词；数字",
+   "D": "（相邻两者相似但起首与末尾截然不同的）连续体"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/kənˈtɪnjuəm/",
+   "en_def": "[C] (pl. continuums / continua /-juə/) a series of similar items in which each is almost the same as the ones next to it but the last is very different from the first"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：continuum = （相邻两者相似但起首与末尾截然不同的）连续体。其余选项：A「所有格形容词（或代词等）；物主形容词（或代词等）；属有词」(干扰项)；B「人类学家」(干扰项)；C「数词；数字」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-026",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "discriminate",
+  "options": {
+   "A": "区别；辨别；区分",
+   "B": "行进；前往",
+   "C": "把（纸张等）变换位置，打乱次序",
+   "D": "管闲事；干涉；干预"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/dɪˈskrɪmɪneɪt/",
+   "en_def": "(~ between A and B) (~ A from B) to recognize that there is a difference between people or things; to show a difference between people or things"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：discriminate = 区别；辨别；区分。其余选项：B「行进；前往」(干扰项)；C「把（纸张等）变换位置，打乱次序」(干扰项)；D「管闲事；干涉；干预」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-027",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "obligatory",
+  "options": {
+   "A": "眼花缭乱的；炫目的",
+   "B": "（按法律规定等）必须的，强制的",
+   "C": "下意识的；潜意识的",
+   "D": "锯齿状的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/əˈblɪɡətəri/",
+   "en_def": "(fml.) (~ for sb.) (~ to do sth.) that you must do because of the law, rules, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：obligatory = （按法律规定等）必须的，强制的。其余选项：A「眼花缭乱的；炫目的」(干扰项)；C「下意识的；潜意识的」(干扰项)；D「锯齿状的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-028",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "frivolous",
+  "options": {
+   "A": "错综复杂的",
+   "B": "（按法律规定等）必须的，强制的",
+   "C": "无用的；不重要的",
+   "D": "时间的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈfrɪvələs/",
+   "en_def": "having no useful or serious purpose"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：frivolous = 无用的；不重要的。其余选项：A「错综复杂的」(干扰项)；B「（按法律规定等）必须的，强制的」(干扰项)；D「时间的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-029",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "fluke",
+  "options": {
+   "A": "大堆；大群；大量",
+   "B": "人类学家",
+   "C": "（知识、活动的）领域，范围，范畴",
+   "D": "偶然；侥幸；意外"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/fluːk/",
+   "en_def": "[C] (infml.) a lucky or an unusual thing that happens by accident, not because of planning or skill"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：fluke = 偶然；侥幸；意外。其余选项：A「大堆；大群；大量」(干扰项)；B「人类学家」(干扰项)；C「（知识、活动的）领域，范围，范畴」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-030",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "subconscious",
+  "options": {
+   "A": "下意识的；潜意识的",
+   "B": "最重要的；基本的",
+   "C": "澳大利亚土著的",
+   "D": "阴性的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌsʌbˈkɒnʃəs/",
+   "en_def": "(usu. before noun) connected with feelings that influence your behavior even though you are not aware of them"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：subconscious = 下意识的；潜意识的。其余选项：B「最重要的；基本的」(干扰项)；C「澳大利亚土著的」(干扰项)；D「阴性的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-031",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "masculine",
+  "options": {
+   "A": "无用的；不重要的",
+   "B": "阳性的",
+   "C": "锯齿状的",
+   "D": "遍布的；充斥各处的；弥漫的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈmæskjəlɪn/",
+   "en_def": "(grammar) belonging to a class of words that refer to male people or animals and often have a special form"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：masculine = 阳性的。其余选项：A「无用的；不重要的」(干扰项)；C「锯齿状的」(干扰项)；D「遍布的；充斥各处的；弥漫的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-032",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "feminine",
+  "options": {
+   "A": "据称的；号称的",
+   "B": "无用的；不重要的",
+   "C": "阴性的",
+   "D": "有方向感的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈfemənɪn/",
+   "en_def": "(grammar) belonging to a class of words that refer to female people or animals and often have a special form"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：feminine = 阴性的。其余选项：A「据称的；号称的」(干扰项)；B「无用的；不重要的」(干扰项)；D「有方向感的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-033",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "possessive",
+  "options": {
+   "A": "技艺；武艺；功绩",
+   "B": "（知识、活动的）领域，范围，范畴",
+   "C": "偶然；侥幸；意外",
+   "D": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/pəˈzesɪv/",
+   "en_def": "[C] an adjective, a pronoun, or a form of a word that expresses the fact that sth. belongs to sb. / sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：possessive = 所有格形容词（或代词等）；物主形容词（或代词等）；属有词。其余选项：A「技艺；武艺；功绩」(干扰项)；B「（知识、活动的）领域，范围，范畴」(干扰项)；C「偶然；侥幸；意外」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-034",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "numeral",
+  "options": {
+   "A": "数词；数字",
+   "B": "（相邻两者相似但起首与末尾截然不同的）连续体",
+   "C": "方向；目标；定向",
+   "D": "人类学家"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈnjuːmərəl/",
+   "en_def": "[C] a sign or symbol that represents a number"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：numeral = 数词；数字。其余选项：B「（相邻两者相似但起首与末尾截然不同的）连续体」(干扰项)；C「方向；目标；定向」(干扰项)；D「人类学家」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-035",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "jagged",
+  "options": {
+   "A": "遍布的；充斥各处的；弥漫的",
+   "B": "凹凸不平的；有尖突的；锯齿状的",
+   "C": "错综复杂的",
+   "D": "有方向感的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈdʒæɡɪd/",
+   "en_def": "having rough, pointed, often sharp edges"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：jagged = 凹凸不平的；有尖突的；锯齿状的。其余选项：A「遍布的；充斥各处的；弥漫的」(干扰项)；C「错综复杂的」(干扰项)；D「有方向感的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-036",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "serrated",
+  "options": {
+   "A": "（按法律规定等）必须的，强制的",
+   "B": "随机的；随意的",
+   "C": "锯齿状的",
+   "D": "据称的；号称的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/səˈreɪtɪd/",
+   "en_def": "having a series of sharp points on the edge like a saw"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：serrated = 锯齿状的。其余选项：A「（按法律规定等）必须的，强制的」(干扰项)；B「随机的；随意的」(干扰项)；D「据称的；号称的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-037",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "whereas",
+  "options": {
+   "A": "眼花缭乱的；炫目的",
+   "B": "大堆；大群；大量",
+   "C": "多得数不清的；很多的",
+   "D": "（用以比较或对比两个事实）然而，但是，尽管"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "连词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌweərˈæz/",
+   "en_def": "used to compare or contrast two facts"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：whereas = （用以比较或对比两个事实）然而，但是，尽管。其余选项：A「眼花缭乱的；炫目的」(干扰项)；B「大堆；大群；大量」(干扰项)；C「多得数不清的；很多的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-038",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "intricate",
+  "options": {
+   "A": "错综复杂的",
+   "B": "随机的；随意的",
+   "C": "锯齿状的",
+   "D": "阳性的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈɪntrɪkət/",
+   "en_def": "having a lot of different parts and small details that fit together"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：intricate = 错综复杂的。其余选项：B「随机的；随意的」(干扰项)；C「锯齿状的」(干扰项)；D「阳性的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-039",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "pervasive",
+  "options": {
+   "A": "阳性的",
+   "B": "遍布的；充斥各处的；弥漫的",
+   "C": "眼花缭乱的；炫目的",
+   "D": "有方向感的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/pəˈveɪsɪv/",
+   "en_def": "existing in all parts of a place or thing; spreading gradually to affect all parts of a place or thing"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：pervasive = 遍布的；充斥各处的；弥漫的。其余选项：A「阳性的」(干扰项)；C「眼花缭乱的；炫目的」(干扰项)；D「有方向感的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-040",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "underpinning",
+  "options": {
+   "A": "奉献；献身",
+   "B": "基础",
+   "C": "抄写员；作者",
+   "D": "证实；确认书；证明书"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˌʌndəˈpɪnɪŋ/",
+   "en_def": "[C, usu. pl.] sth. that serves as a foundation"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：underpinning = 基础。其余选项：A「奉献；献身」(干扰项)；C「抄写员；作者」(干扰项)；D「证实；确认书；证明书」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-041",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "succinct",
+  "options": {
+   "A": "不动摇的；坚定的；始终如一的",
+   "B": "固有的；内在的；本身的",
+   "C": "简明的；言简意赅的",
+   "D": "不相关的；粗鲁无礼的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/səkˈsɪŋkt/",
+   "en_def": "(approving) expressed clearly and in a few words"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：succinct = 简明的；言简意赅的。其余选项：A「不动摇的；坚定的；始终如一的」(干扰项)；B「固有的；内在的；本身的」(干扰项)；D「不相关的；粗鲁无礼的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-042",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "nutshell",
+  "options": {
+   "A": "雕像；雕塑品；雕刻品",
+   "B": "（尤指新的或艰苦的）努力，尝试",
+   "C": "承诺；许诺；保证",
+   "D": "坚果壳"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈnʌtʃel/",
+   "en_def": "[C] the hard outer part of a nut"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：nutshell = 坚果壳。其余选项：A「雕像；雕塑品；雕刻品」(干扰项)；B「（尤指新的或艰苦的）努力，尝试」(干扰项)；C「承诺；许诺；保证」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-043",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "probe",
+  "options": {
+   "A": "探究；盘问；追问",
+   "B": "确保；使确定",
+   "C": "描绘；描述",
+   "D": "详细解释；详细分析"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/prəʊb/",
+   "en_def": "(~ into sth.) to ask questions in order to find out secret or hidden information about sb. / sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：probe = 探究；盘问；追问。其余选项：B「确保；使确定」(干扰项)；C「描绘；描述」(干扰项)；D「详细解释；详细分析」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-044",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "mathematician",
+  "options": {
+   "A": "交响乐；交响曲",
+   "B": "数学家",
+   "C": "坚果壳",
+   "D": "承诺；许诺；保证"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˌmæθəməˈtɪʃn/",
+   "en_def": "[C] a person who is trained in the study of numbers and calculations"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：mathematician = 数学家。其余选项：A「交响乐；交响曲」(干扰项)；C「坚果壳」(干扰项)；D「承诺；许诺；保证」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-045",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "acknowledge",
+  "options": {
+   "A": "研究；调查",
+   "B": "阐释；说明；澄清",
+   "C": "承认（属实）",
+   "D": "探究；盘问；追问"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/əkˈnɒlɪdʒ/",
+   "en_def": "to accept that sth. is true"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：acknowledge = 承认（属实）。其余选项：A「研究；调查」(干扰项)；B「阐释；说明；澄清」(干扰项)；D「探究；盘问；追问」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-046",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "impertinent",
+  "options": {
+   "A": "值得赞扬（或嘉许）的",
+   "B": "进化的",
+   "C": "简明的；言简意赅的",
+   "D": "不相关的；粗鲁无礼的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ɪmˈpɜːtɪnənt/",
+   "en_def": "not directly relating to sth. being considered; rude and not showing respect for sb. older or more important"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：impertinent = 不相关的；粗鲁无礼的。其余选项：A「值得赞扬（或嘉许）的」(干扰项)；B「进化的」(干扰项)；C「简明的；言简意赅的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-047",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "intrinsic",
+  "options": {
+   "A": "固有的；内在的；本身的",
+   "B": "进化的",
+   "C": "值得赞扬（或嘉许）的",
+   "D": "不相关的；粗鲁无礼的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈtrɪnzɪk/",
+   "en_def": "(~ to sth.) being part of the real nature of sb. / sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：intrinsic = 固有的；内在的；本身的。其余选项：B「进化的」(干扰项)；C「值得赞扬（或嘉许）的」(干扰项)；D「不相关的；粗鲁无礼的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-048",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "constantly",
+  "options": {
+   "A": "自然地；自发地",
+   "B": "始终；一直；重复不断地",
+   "C": "内在地；固有地",
+   "D": "优雅地；超凡地"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈkɒnstəntli/",
+   "en_def": "all the time; repeatedly"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：constantly = 始终；一直；重复不断地。其余选项：A「自然地；自发地」(干扰项)；C「内在地；固有地」(干扰项)；D「优雅地；超凡地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-049",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "dedication",
+  "options": {
+   "A": "方面",
+   "B": "（权力、影响的）范围",
+   "C": "奉献；献身",
+   "D": "获奖者；荣誉获得者"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˌdedɪˈkeɪʃn/",
+   "en_def": "[U] (approving) (~ to sth.) the hard work and effort that sb. puts into an activity or a purpose because they think it is important"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：dedication = 奉献；献身。其余选项：A「方面」(干扰项)；B「（权力、影响的）范围」(干扰项)；D「获奖者；荣誉获得者」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-050",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "commendable",
+  "options": {
+   "A": "进化的",
+   "B": "简明的；言简意赅的",
+   "C": "固有的；内在的；本身的",
+   "D": "值得赞扬（或嘉许）的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/kəˈmendəbl/",
+   "en_def": "(fml.) deserving praise and approval"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：commendable = 值得赞扬（或嘉许）的。其余选项：A「进化的」(干扰项)；B「简明的；言简意赅的」(干扰项)；C「固有的；内在的；本身的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-051",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "reverence",
+  "options": {
+   "A": "尊敬；崇敬",
+   "B": "基础",
+   "C": "坚果壳",
+   "D": "丰富多彩的画面；挂毯；织锦；绣帷"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈrevərəns/",
+   "en_def": "[U] (fml.) (~ for sb. / sth.) a feeling of great respect or admiration for sb. / sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：reverence = 尊敬；崇敬。其余选项：B「基础」(干扰项)；C「坚果壳」(干扰项)；D「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-052",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "uphold",
+  "options": {
+   "A": "承认（属实）",
+   "B": "支持，维护（正义等）",
+   "C": "描绘；描述",
+   "D": "阐释；说明；澄清"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ʌpˈhəʊld/",
+   "en_def": "to support sth. that you think is right and make sure that it continues to exist"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：uphold = 支持，维护（正义等）。其余选项：A「承认（属实）」(干扰项)；C「描绘；描述」(干扰项)；D「阐释；说明；澄清」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-053",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "unwavering",
+  "options": {
+   "A": "固有的；内在的；本身的",
+   "B": "值得赞扬（或嘉许）的",
+   "C": "不动摇的；坚定的；始终如一的",
+   "D": "进化的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ʌnˈweɪvərɪŋ/",
+   "en_def": "(fml.) not changing or becoming weaker in any way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：unwavering = 不动摇的；坚定的；始终如一的。其余选项：A「固有的；内在的；本身的」(干扰项)；B「值得赞扬（或嘉许）的」(干扰项)；D「进化的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-054",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "commitment",
+  "options": {
+   "A": "微小的细节",
+   "B": "丰富多彩的画面；挂毯；织锦；绣帷",
+   "C": "基础",
+   "D": "承诺；许诺；保证"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/kəˈmɪtmənt/",
+   "en_def": "[C] (~ to sb. / sth.) a promise to do sth. or to behave in a particular way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：commitment = 承诺；许诺；保证。其余选项：A「微小的细节」(干扰项)；B「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)；C「基础」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-055",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "ultimately",
+  "options": {
+   "A": "最终；最后；终归",
+   "B": "奋力地",
+   "C": "令人不安地",
+   "D": "优雅地；超凡地"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈʌltɪmətli/",
+   "en_def": "in the end; finally"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：ultimately = 最终；最后；终归。其余选项：B「奋力地」(干扰项)；C「令人不安地」(干扰项)；D「优雅地；超凡地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-056",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "endeavor",
+  "options": {
+   "A": "尊敬；崇敬",
+   "B": "（尤指新的或艰苦的）努力，尝试",
+   "C": "雕像；雕塑品；雕刻品",
+   "D": "可能发生的事；偶发（或不测、意外）事件"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈdevə/",
+   "en_def": "[C, U] (fml.) an attempt to do sth., esp. sth. new or difficult"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：endeavor = （尤指新的或艰苦的）努力，尝试。其余选项：A「尊敬；崇敬」(干扰项)；C「雕像；雕塑品；雕刻品」(干扰项)；D「可能发生的事；偶发（或不测、意外）事件」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-057",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "investigate",
+  "options": {
+   "A": "确保；使确定",
+   "B": "实施；展现",
+   "C": "研究；调查",
+   "D": "描绘；描述"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈvestɪɡeɪt/",
+   "en_def": "to find out information and facts about a subject or problem by study or research"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：investigate = 研究；调查。其余选项：A「确保；使确定」(干扰项)；B「实施；展现」(干扰项)；D「描绘；描述」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-058",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "laureate",
+  "options": {
+   "A": "（工作或活动的）范围",
+   "B": "证实；确认书；证明书",
+   "C": "星系",
+   "D": "获奖者；荣誉获得者"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈlɒriət/",
+   "en_def": "[C] a person who has been given an official honor or prize for sth. important they have achieved"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：laureate = 获奖者；荣誉获得者。其余选项：A「（工作或活动的）范围」(干扰项)；B「证实；确认书；证明书」(干扰项)；C「星系」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-059",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "delve",
+  "options": {
+   "A": "探索；探究",
+   "B": "阐释；说明；澄清",
+   "C": "描绘；描述",
+   "D": "实施；展现"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/delv/",
+   "en_def": "(~ into sth.) to try hard to find out more information about sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：delve = 探索；探究。其余选项：B「阐释；说明；澄清」(干扰项)；C「描绘；描述」(干扰项)；D「实施；展现」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-060",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "quest",
+  "options": {
+   "A": "基础",
+   "B": "探索，寻找，追求（幸福等）",
+   "C": "承诺；许诺；保证",
+   "D": "可能发生的事；偶发（或不测、意外）事件"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/kwest/",
+   "en_def": "[C] (fml.) (literary) (~ for sth.) a long search for sth., esp. for some quality such as happiness"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：quest = 探索，寻找，追求（幸福等）。其余选项：A「基础」(干扰项)；C「承诺；许诺；保证」(干扰项)；D「可能发生的事；偶发（或不测、意外）事件」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-061",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "ambit",
+  "options": {
+   "A": "方面",
+   "B": "丰富多彩的画面；挂毯；织锦；绣帷",
+   "C": "（权力、影响的）范围",
+   "D": "获奖者；荣誉获得者"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈæmbɪt/",
+   "en_def": "(sing.) (fml.) the range or limit of sb.'s authority, influence, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：ambit = （权力、影响的）范围。其余选项：A「方面」(干扰项)；B「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)；D「获奖者；荣誉获得者」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-062",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "explicate",
+  "options": {
+   "A": "支持，维护（正义等）",
+   "B": "确保；使确定",
+   "C": "研究；调查",
+   "D": "详细解释；详细分析"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈeksplɪkeɪt/",
+   "en_def": "(fml.) to explain an idea in detail"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：explicate = 详细解释；详细分析。其余选项：A「支持，维护（正义等）」(干扰项)；B「确保；使确定」(干扰项)；C「研究；调查」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-063",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "enact",
+  "options": {
+   "A": "实施；展现",
+   "B": "探索；探究",
+   "C": "详细解释；详细分析",
+   "D": "确保；使确定"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ɪˈnækt/",
+   "en_def": "to put into practice"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：enact = 实施；展现。其余选项：B「探索；探究」(干扰项)；C「详细解释；详细分析」(干扰项)；D「确保；使确定」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-064",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "portray",
+  "options": {
+   "A": "支持，维护（正义等）",
+   "B": "描绘；描述",
+   "C": "实施；展现",
+   "D": "承认（属实）"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/pɔːˈtreɪ/",
+   "en_def": "to describe or represent sb. / sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：portray = 描绘；描述。其余选项：A「支持，维护（正义等）」(干扰项)；C「实施；展现」(干扰项)；D「承认（属实）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-065",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "galaxy",
+  "options": {
+   "A": "证实；确认书；证明书",
+   "B": "基础",
+   "C": "星系",
+   "D": "承诺；许诺；保证"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈɡæləksi/",
+   "en_def": "[C] one of the large groups of stars that make up the universe"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：galaxy = 星系。其余选项：A「证实；确认书；证明书」(干扰项)；B「基础」(干扰项)；D「承诺；许诺；保证」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-066",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "purview",
+  "options": {
+   "A": "微小的细节",
+   "B": "基础",
+   "C": "证实；确认书；证明书",
+   "D": "（工作或活动的）范围"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈpɜːvjuː/",
+   "en_def": "[U] (fml.) the range of operation or activity; scope"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：purview = （工作或活动的）范围。其余选项：A「微小的细节」(干扰项)；B「基础」(干扰项)；C「证实；确认书；证明书」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-067",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "symphony",
+  "options": {
+   "A": "交响乐；交响曲",
+   "B": "获奖者；荣誉获得者",
+   "C": "证实；确认书；证明书",
+   "D": "（尤指新的或艰苦的）努力，尝试"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈsɪmfəni/",
+   "en_def": "[C] a long complicated piece of music for a large orchestra, in three or four main parts (called movements)"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：symphony = 交响乐；交响曲。其余选项：B「获奖者；荣誉获得者」(干扰项)；C「证实；确认书；证明书」(干扰项)；D「（尤指新的或艰苦的）努力，尝试」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-068",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "sculpture",
+  "options": {
+   "A": "数学家",
+   "B": "雕像；雕塑品；雕刻品",
+   "C": "（权力、影响的）范围",
+   "D": "承诺；许诺；保证"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈskʌlptʃə/",
+   "en_def": "[C] a work of art that is a solid figure or an object made by carving or shaping wood, stone, clay, metal, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：sculpture = 雕像；雕塑品；雕刻品。其余选项：A「数学家」(干扰项)；C「（权力、影响的）范围」(干扰项)；D「承诺；许诺；保证」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-069",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "evolutionary",
+  "options": {
+   "A": "不动摇的；坚定的；始终如一的",
+   "B": "固有的；内在的；本身的",
+   "C": "进化的",
+   "D": "简明的；言简意赅的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˌiːvəˈluːʃənri/",
+   "en_def": "relating to the way in which plants and animals develop and change gradually over a long period of time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：evolutionary = 进化的。其余选项：A「不动摇的；坚定的；始终如一的」(干扰项)；B「固有的；内在的；本身的」(干扰项)；D「简明的；言简意赅的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-070",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "confirmation",
+  "options": {
+   "A": "丰富多彩的画面；挂毯；织锦；绣帷",
+   "B": "可能发生的事；偶发（或不测、意外）事件",
+   "C": "坚果壳",
+   "D": "证实；确认书；证明书"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˌkɒnfəˈmeɪʃn/",
+   "en_def": "[C] a statement, letter, etc. that shows that sth. is true, correct, or definite"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：confirmation = 证实；确认书；证明书。其余选项：A「丰富多彩的画面；挂毯；织锦；绣帷」(干扰项)；B「可能发生的事；偶发（或不测、意外）事件」(干扰项)；C「坚果壳」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-071",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "contingency",
+  "options": {
+   "A": "可能发生的事；偶发（或不测、意外）事件",
+   "B": "星系",
+   "C": "抄写员；作者",
+   "D": "（权力、影响的）范围"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/kənˈtɪndʒənsi/",
+   "en_def": "[C] an event that may or may not happen"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：contingency = 可能发生的事；偶发（或不测、意外）事件。其余选项：B「星系」(干扰项)；C「抄写员；作者」(干扰项)；D「（权力、影响的）范围」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-072",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "assure",
+  "options": {
+   "A": "研究；调查",
+   "B": "确保；使确定",
+   "C": "承认（属实）",
+   "D": "阐释；说明；澄清"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/əˈʃʊə/",
+   "en_def": "to make sth. certain to happen"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：assure = 确保；使确定。其余选项：A「研究；调查」(干扰项)；C「承认（属实）」(干扰项)；D「阐释；说明；澄清」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-073",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "minutiae",
+  "options": {
+   "A": "（权力、影响的）范围",
+   "B": "承诺；许诺；保证",
+   "C": "微小的细节",
+   "D": "尊敬；崇敬"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/maɪˈnjuːʃiaɪ/",
+   "en_def": "(pl.) very small or exact details"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：minutiae = 微小的细节。其余选项：A「（权力、影响的）范围」(干扰项)；B「承诺；许诺；保证」(干扰项)；D「尊敬；崇敬」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-074",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "trillion",
+  "options": {
+   "A": "眼花缭乱的；炫目的",
+   "B": "据称的；号称的",
+   "C": "争论；辩论；论战",
+   "D": "大量；无数"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "数词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈtrɪljən/",
+   "en_def": "(infml.) (a ~) a very large amount"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：trillion = 大量；无数。其余选项：A「眼花缭乱的；炫目的」(干扰项)；B「据称的；号称的」(干扰项)；C「争论；辩论；论战」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-075",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "scribe",
+  "options": {
+   "A": "抄写员；作者",
+   "B": "可能发生的事；偶发（或不测、意外）事件",
+   "C": "探索，寻找，追求（幸福等）",
+   "D": "交响乐；交响曲"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/skraɪb/",
+   "en_def": "[C] a person who made copies of written documents before the invention of printing; now referring to a writer"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：scribe = 抄写员；作者。其余选项：B「可能发生的事；偶发（或不测、意外）事件」(干扰项)；C「探索，寻找，追求（幸福等）」(干扰项)；D「交响乐；交响曲」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-076",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "unravel",
+  "options": {
+   "A": "支持，维护（正义等）",
+   "B": "阐释；说明；澄清",
+   "C": "探究；盘问；追问",
+   "D": "确保；使确定"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ʌnˈrævl/",
+   "en_def": "to explain sth. that is difficult to understand or is mysterious"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：unravel = 阐释；说明；澄清。其余选项：A「支持，维护（正义等）」(干扰项)；C「探究；盘问；追问」(干扰项)；D「确保；使确定」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-077",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "dimension",
+  "options": {
+   "A": "探索，寻找，追求（幸福等）",
+   "B": "微小的细节",
+   "C": "方面",
+   "D": "获奖者；荣誉获得者"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/daɪˈmenʃn/",
+   "en_def": "[C] an aspect or way of looking at or thinking about sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：dimension = 方面。其余选项：A「探索，寻找，追求（幸福等）」(干扰项)；B「微小的细节」(干扰项)；D「获奖者；荣誉获得者」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-078",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "tapestry",
+  "options": {
+   "A": "探索，寻找，追求（幸福等）",
+   "B": "抄写员；作者",
+   "C": "奉献；献身",
+   "D": "丰富多彩的画面；挂毯；织锦；绣帷"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈtæpəstri/",
+   "en_def": "[C, U] sth. that is made up of many different people and things; a picture or pattern that is made by weaving colored wool onto heavy cloth"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：tapestry = 丰富多彩的画面；挂毯；织锦；绣帷。其余选项：A「探索，寻找，追求（幸福等）」(干扰项)；B「抄写员；作者」(干扰项)；C「奉献；献身」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-079",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "rink",
+  "options": {
+   "A": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
+   "B": "蜂拥而至的某物",
+   "C": "（机构、组织等的）开端，创始",
+   "D": "溜冰场；溜冰馆"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/rɪŋk/",
+   "en_def": "[C] (also ice rink) a specially prepared flat surface of ice, where you can ice-skate; a building where there is an ice rink"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：rink = 溜冰场；溜冰馆。其余选项：A「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；B「蜂拥而至的某物」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-080",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "luminous",
+  "options": {
+   "A": "发光的；发亮的",
+   "B": "令人难以相信的",
+   "C": "可到达的；可使用的；可见到的",
+   "D": "（建筑物）高层的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈluːmɪnəs/",
+   "en_def": "giving out light"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：luminous = 发光的；发亮的。其余选项：B「令人难以相信的」(干扰项)；C「可到达的；可使用的；可见到的」(干扰项)；D「（建筑物）高层的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-081",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "architectural",
+  "options": {
+   "A": "中心的；很重要的",
+   "B": "建筑学的；建筑方面的",
+   "C": "有恶意的；恶毒的",
+   "D": "令人难以相信的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌɑːkɪˈtektʃərəl/",
+   "en_def": "relating to the style, design, and construction of buildings and other physical structures"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：architectural = 建筑学的；建筑方面的。其余选项：A「中心的；很重要的」(干扰项)；C「有恶意的；恶毒的」(干扰项)；D「令人难以相信的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-082",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "immaculate",
+  "options": {
+   "A": "（建筑物）高层的",
+   "B": "标志的；象征（性）的",
+   "C": "特别整洁的",
+   "D": "可到达的；可使用的；可见到的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪˈmækjələt/",
+   "en_def": "extremely clean and tidy"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：immaculate = 特别整洁的。其余选项：A「（建筑物）高层的」(干扰项)；B「标志的；象征（性）的」(干扰项)；D「可到达的；可使用的；可见到的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-083",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "high-rise",
+  "options": {
+   "A": "蔓延的；杂乱无序伸展的",
+   "B": "重要的；有价值的",
+   "C": "考古学的；考古的",
+   "D": "（建筑物）高层的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈhaɪ-raɪz/",
+   "en_def": "(only before noun) (of a building) very tall and having a lot of floors"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：high-rise = （建筑物）高层的。其余选项：A「蔓延的；杂乱无序伸展的」(干扰项)；B「重要的；有价值的」(干扰项)；C「考古学的；考古的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-084",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "complex",
+  "options": {
+   "A": "（类型相似的）建筑群",
+   "B": "欲做的事；待处理的问题、任务",
+   "C": "堵塞（物）；阻挡（物）",
+   "D": "生态系统"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈkɒmpleks/",
+   "en_def": "[C] a group of buildings of a similar type together in one place"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：complex = （类型相似的）建筑群。其余选项：B「欲做的事；待处理的问题、任务」(干扰项)；C「堵塞（物）；阻挡（物）」(干扰项)；D「生态系统」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-085",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "obstruction",
+  "options": {
+   "A": "好斗；好战",
+   "B": "堵塞（物）；阻挡（物）",
+   "C": "降水；降水量",
+   "D": "溜冰场；溜冰馆"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/əbˈstrʌkʃn/",
+   "en_def": "[C, U] the fact of blocking a road, an entrance, a passage, etc.; the thing that blocks it"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：obstruction = 堵塞（物）；阻挡（物）。其余选项：A「好斗；好战」(干扰项)；C「降水；降水量」(干扰项)；D「溜冰场；溜冰馆」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-086",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "stakeholder",
+  "options": {
+   "A": "涌现的事物；蜂拥而至的事物",
+   "B": "地标（有助于识别所处地点的大建筑物）",
+   "C": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
+   "D": "稳定（性）；稳固（性）"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈsteɪkˌhəʊldə/",
+   "en_def": "[C] a person or company that is involved in a particular organization, project, system, etc., esp. because they have invested money in it"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：stakeholder = （某组织、工程、体系等的）参与人，参与方；有权益关系者。其余选项：A「涌现的事物；蜂拥而至的事物」(干扰项)；B「地标（有助于识别所处地点的大建筑物）」(干扰项)；D「稳定（性）；稳固（性）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-087",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "strenuously",
+  "options": {
+   "A": "永久地",
+   "B": "内在地；固有地",
+   "C": "优雅地；超凡地",
+   "D": "奋力地"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈstrenjuəsli/",
+   "en_def": "in an active and determined manner"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：strenuously = 奋力地。其余选项：A「永久地」(干扰项)；B「内在地；固有地」(干扰项)；C「优雅地；超凡地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-088",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "decree",
+  "options": {
+   "A": "裁定；判决；颁布",
+   "B": "推迟；延缓",
+   "C": "使恶化；使加剧；使加重",
+   "D": "使陷于危险；危及"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/dɪˈkriː/",
+   "en_def": "to decide, judge, or order sth. officially"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：decree = 裁定；判决；颁布。其余选项：B「推迟；延缓」(干扰项)；C「使恶化；使加剧；使加重」(干扰项)；D「使陷于危险；危及」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-089",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "landmark",
+  "options": {
+   "A": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
+   "B": "地标（有助于识别所处地点的大建筑物）",
+   "C": "（机构、组织等的）开端，创始",
+   "D": "溜冰场；溜冰馆"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈlændmɑːk/",
+   "en_def": "[C] sth., such as a large building, that you can see clearly from a distance and that will help you to know where you are"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：landmark = 地标（有助于识别所处地点的大建筑物）。其余选项：A「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)；D「溜冰场；溜冰馆」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-090",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "permanently",
+  "options": {
+   "A": "内在地；固有地",
+   "B": "奋力地",
+   "C": "永久地",
+   "D": "不可否认地；无可争辩地"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈpɜːmənəntli/",
+   "en_def": "always, or for a very long time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：permanently = 永久地。其余选项：A「内在地；固有地」(干扰项)；B「奋力地」(干扰项)；D「不可否认地；无可争辩地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-091",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "ratify",
+  "options": {
+   "A": "困扰；威胁",
+   "B": "列入清单或登记册",
+   "C": "支持，拥护，赞成（信仰、政策等）",
+   "D": "正式批准；使正式生效"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈrætɪfaɪ/",
+   "en_def": "to make an agreement officially valid by voting for or signing it"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：ratify = 正式批准；使正式生效。其余选项：A「困扰；威胁」(干扰项)；B「列入清单或登记册」(干扰项)；C「支持，拥护，赞成（信仰、政策等）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-092",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "looting",
+  "options": {
+   "A": "（暴乱、火灾等后的）打劫，抢劫，劫掠",
+   "B": "溜冰场；溜冰馆",
+   "C": "（机构、组织等的）开端，创始",
+   "D": "涌现的事物；蜂拥而至的事物"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈluːtɪŋ/",
+   "en_def": "[U] the activity of stealing things from shops or buildings after a riot, fire, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：looting = （暴乱、火灾等后的）打劫，抢劫，劫掠。其余选项：B「溜冰场；溜冰馆」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)；D「涌现的事物；蜂拥而至的事物」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-093",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "inherently",
+  "options": {
+   "A": "永久地",
+   "B": "内在地；固有地",
+   "C": "奋力地",
+   "D": "不可否认地；无可争辩地"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈhɪərəntli/",
+   "en_def": "in a way that exists as a natural, necessary, or inseparable element or quality of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：inherently = 内在地；固有地。其余选项：A「永久地」(干扰项)；C「奋力地」(干扰项)；D「不可否认地；无可争辩地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-094",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "fraught",
+  "options": {
+   "A": "有恶意的；恶毒的",
+   "B": "重要的；有价值的",
+   "C": "焦虑的；忧虑的；担心的",
+   "D": "建筑学的；建筑方面的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/frɔːt/",
+   "en_def": "(esp. BrE) causing or feeling worry or anxiety"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：fraught = 焦虑的；忧虑的；担心的。其余选项：A「有恶意的；恶毒的」(干扰项)；B「重要的；有价值的」(干扰项)；D「建筑学的；建筑方面的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-095",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "proposition",
+  "options": {
+   "A": "生态系统",
+   "B": "好斗；好战",
+   "C": "溜冰场；溜冰馆",
+   "D": "欲做的事；待处理的问题、任务"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌprɒpəˈzɪʃn/",
+   "en_def": "[C] a thing that you intend to do; a problem or task to be dealt with"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：proposition = 欲做的事；待处理的问题、任务。其余选项：A「生态系统」(干扰项)；B「好斗；好战」(干扰项)；C「溜冰场；溜冰馆」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-096",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "inception",
+  "options": {
+   "A": "（机构、组织等的）开端，创始",
+   "B": "生物多样性",
+   "C": "生态系统",
+   "D": "溜冰场；溜冰馆"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈsepʃn/",
+   "en_def": "(sing.) (fml.) the start of an institution or organization, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：inception = （机构、组织等的）开端，创始。其余选项：B「生物多样性」(干扰项)；C「生态系统」(干扰项)；D「溜冰场；溜冰馆」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-097",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "emblematic",
+  "options": {
+   "A": "很大的；十分强烈的",
+   "B": "标志的；象征（性）的",
+   "C": "中心的；很重要的",
+   "D": "（地面或墙）泥土做的，土制的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌembləˈmætɪk/",
+   "en_def": "(~ of sth.) that represents or is a symbol of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：emblematic = 标志的；象征（性）的。其余选项：A「很大的；十分强烈的」(干扰项)；C「中心的；很重要的」(干扰项)；D「（地面或墙）泥土做的，土制的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-098",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "designation",
+  "options": {
+   "A": "稳定（性）；稳固（性）",
+   "B": "降水；降水量",
+   "C": "名称；头衔",
+   "D": "潟湖；环礁湖"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌdezɪɡˈneɪʃn/",
+   "en_def": "[C] a description, name, or title that is given to sb. or sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：designation = 名称；头衔。其余选项：A「稳定（性）；稳固（性）」(干扰项)；B「降水；降水量」(干扰项)；D「潟湖；环礁湖」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-099",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "deluge",
+  "options": {
+   "A": "名称；头衔",
+   "B": "热点；热闹场所",
+   "C": "（机构、组织等的）开端，创始",
+   "D": "涌现的事物；蜂拥而至的事物"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈdeljuːdʒ/",
+   "en_def": "[C, usu. sing.] a large number of things that happen or arrive at the same time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：deluge = 涌现的事物；蜂拥而至的事物。其余选项：A「名称；头衔」(干扰项)；B「热点；热闹场所」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-100",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "somnolent",
+  "options": {
+   "A": "安谧的；瞌睡的；困倦的",
+   "B": "骇人的；令人震惊的",
+   "C": "重要的；有价值的",
+   "D": "焦虑的；忧虑的；担心的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈsɒmnələnt/",
+   "en_def": "very peaceful and quiet; almost asleep"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：somnolent = 安谧的；瞌睡的；困倦的。其余选项：B「骇人的；令人震惊的」(干扰项)；C「重要的；有价值的」(干扰项)；D「焦虑的；忧虑的；担心的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-101",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "locale",
+  "options": {
+   "A": "稳定（性）；稳固（性）",
+   "B": "发生地点；现场",
+   "C": "蜂拥而至的某物",
+   "D": "好斗；好战"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ləʊˈkɑːl/",
+   "en_def": "[C] (fml.) (technical) a place where sth. happens"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：locale = 发生地点；现场。其余选项：A「稳定（性）；稳固（性）」(干扰项)；C「蜂拥而至的某物」(干扰项)；D「好斗；好战」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-102",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "accessible",
+  "options": {
+   "A": "考古学的；考古的",
+   "B": "安谧的；瞌睡的；困倦的",
+   "C": "可到达的；可使用的；可见到的",
+   "D": "焦虑的；忧虑的；担心的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/əkˈsesəbl/",
+   "en_def": "that can be reached, entered, used, seen, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：accessible = 可到达的；可使用的；可见到的。其余选项：A「考古学的；考古的」(干扰项)；B「安谧的；瞌睡的；困倦的」(干扰项)；D「焦虑的；忧虑的；担心的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-103",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "inscribe",
+  "options": {
+   "A": "使陷于危险；危及",
+   "B": "维持（生命、生存）；使稳定持续",
+   "C": "裁定；判决；颁布",
+   "D": "列入清单或登记册"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈskraɪb/",
+   "en_def": "to enter on a list or in a register"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：inscribe = 列入清单或登记册。其余选项：A「使陷于危险；危及」(干扰项)；B「维持（生命、生存）；使稳定持续」(干扰项)；C「裁定；判决；颁布」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-104",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "staggering",
+  "options": {
+   "A": "令人难以相信的",
+   "B": "焦虑的；忧虑的；担心的",
+   "C": "重要的；有价值的",
+   "D": "蔓延的；杂乱无序伸展的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈstæɡərɪŋ/",
+   "en_def": "so great, shocking, or surprising that it is difficult to believe"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：staggering = 令人难以相信的。其余选项：B「焦虑的；忧虑的；担心的」(干扰项)；C「重要的；有价值的」(干扰项)；D「蔓延的；杂乱无序伸展的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-105",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "sustain",
+  "options": {
+   "A": "承认（某事属实、合乎逻辑等）",
+   "B": "维持（生命、生存）；使稳定持续",
+   "C": "困扰；威胁",
+   "D": "推迟；延缓"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/səˈsteɪn/",
+   "en_def": "to provide enough of what sb. / sth. needs in order to live or exist; to make sth. continue for some time without becoming less"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：sustain = 维持（生命、生存）；使稳定持续。其余选项：A「承认（某事属实、合乎逻辑等）」(干扰项)；C「困扰；威胁」(干扰项)；D「推迟；延缓」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-106",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "concede",
+  "options": {
+   "A": "使免除（不愉快的经历）；使免受（不良影响）；隔离",
+   "B": "使恶化；使加剧；使加重",
+   "C": "承认（某事属实、合乎逻辑等）",
+   "D": "使陷于危险；危及"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/kənˈsiːd/",
+   "en_def": "to admit that sth. is true, logical, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：concede = 承认（某事属实、合乎逻辑等）。其余选项：A「使免除（不愉快的经历）；使免受（不良影响）；隔离」(干扰项)；B「使恶化；使加剧；使加重」(干扰项)；D「使陷于危险；危及」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-107",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "imperil",
+  "options": {
+   "A": "支持，拥护，赞成（信仰、政策等）",
+   "B": "困扰；威胁",
+   "C": "推迟；延缓",
+   "D": "使陷于危险；危及"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪmˈperəl/",
+   "en_def": "(fml.) to put sb. / sth. in danger"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：imperil = 使陷于危险；危及。其余选项：A「支持，拥护，赞成（信仰、政策等）」(干扰项)；B「困扰；威胁」(干扰项)；C「推迟；延缓」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-108",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "stability",
+  "options": {
+   "A": "稳定（性）；稳固（性）",
+   "B": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
+   "C": "降水；降水量",
+   "D": "热点；热闹场所"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/stəˈbɪləti/",
+   "en_def": "[U] the quality or state of being steady and not changing or being disturbed in any way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：stability = 稳定（性）；稳固（性）。其余选项：B「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；C「降水；降水量」(干扰项)；D「热点；热闹场所」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-109",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "insulate",
+  "options": {
+   "A": "推迟；延缓",
+   "B": "使免除（不愉快的经历）；使免受（不良影响）；隔离",
+   "C": "支持，拥护，赞成（信仰、政策等）",
+   "D": "裁定；判决；颁布"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈɪnsjuleɪt/",
+   "en_def": "(~ sb. / sth. from / against sth.) to protect sb. / sth. from unpleasant experiences or influences"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：insulate = 使免除（不愉快的经历）；使免受（不良影响）；隔离。其余选项：A「推迟；延缓」(干扰项)；C「支持，拥护，赞成（信仰、政策等）」(干扰项)；D「裁定；判决；颁布」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-110",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "malevolent",
+  "options": {
+   "A": "焦虑的；忧虑的；担心的",
+   "B": "（地面或墙）泥土做的，土制的",
+   "C": "有恶意的；恶毒的",
+   "D": "中心的；很重要的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/məˈlevələnt/",
+   "en_def": "(usu. before noun) having or showing a desire to harm other people"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：malevolent = 有恶意的；恶毒的。其余选项：A「焦虑的；忧虑的；担心的」(干扰项)；B「（地面或墙）泥土做的，土制的」(干扰项)；D「中心的；很重要的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-111",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "belligerence",
+  "options": {
+   "A": "发生地点；现场",
+   "B": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
+   "C": "地标（有助于识别所处地点的大建筑物）",
+   "D": "好斗；好战"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/bəˈlɪdʒərəns/",
+   "en_def": "[U] aggressive or warlike behavior"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：belligerence = 好斗；好战。其余选项：A「发生地点；现场」(干扰项)；B「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；C「地标（有助于识别所处地点的大建筑物）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-112",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "biodiversity",
+  "options": {
+   "A": "生物多样性",
+   "B": "（机构、组织等的）开端，创始",
+   "C": "潟湖；环礁湖",
+   "D": "名称；头衔"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+   "en_def": "[U] the existence of a large number of different kinds of animals and plants which make a balanced environment"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：biodiversity = 生物多样性。其余选项：B「（机构、组织等的）开端，创始」(干扰项)；C「潟湖；环礁湖」(干扰项)；D「名称；头衔」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-113",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "hotspot",
+  "options": {
+   "A": "（类型相似的）建筑群",
+   "B": "热点；热闹场所",
+   "C": "（机构、组织等的）开端，创始",
+   "D": "（某组织、工程、体系等的）参与人，参与方；有权益关系者"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈhɒtspɒt/",
+   "en_def": "[C] a place that is popular for entertainment or a particular activity"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：hotspot = 热点；热闹场所。其余选项：A「（类型相似的）建筑群」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)；D「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-114",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "archaeological",
+  "options": {
+   "A": "令人难以相信的",
+   "B": "非决定性的；无定论的；不确定的",
+   "C": "考古学的；考古的",
+   "D": "（地面或墙）泥土做的，土制的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌɑːkiəˈlɒdʒɪkl/",
+   "en_def": "of or relating to the study of ancient societies by examining what remains of their buildings, graves, tools, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：archaeological = 考古学的；考古的。其余选项：A「令人难以相信的」(干扰项)；B「非决定性的；无定论的；不确定的」(干扰项)；D「（地面或墙）泥土做的，土制的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-115",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "sprawling",
+  "options": {
+   "A": "有恶意的；恶毒的",
+   "B": "发光的；发亮的",
+   "C": "标志的；象征（性）的",
+   "D": "蔓延的；杂乱无序伸展的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈsprɔːlɪŋ/",
+   "en_def": "(only before noun) spreading in an untidy way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：sprawling = 蔓延的；杂乱无序伸展的。其余选项：A「有恶意的；恶毒的」(干扰项)；B「发光的；发亮的」(干扰项)；C「标志的；象征（性）的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-116",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "earthen",
+  "options": {
+   "A": "（地面或墙）泥土做的，土制的",
+   "B": "焦虑的；忧虑的；担心的",
+   "C": "发光的；发亮的",
+   "D": "特别整洁的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈɜːθn/",
+   "en_def": "(only before noun) (of floors or walls) made of earth"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：earthen = （地面或墙）泥土做的，土制的。其余选项：B「焦虑的；忧虑的；担心的」(干扰项)；C「发光的；发亮的」(干扰项)；D「特别整洁的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-117",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "intense",
+  "options": {
+   "A": "（建筑物）高层的",
+   "B": "很大的；十分强烈的",
+   "C": "焦虑的；忧虑的；担心的",
+   "D": "非决定性的；无定论的；不确定的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈtens/",
+   "en_def": "very great; very strong"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：intense = 很大的；十分强烈的。其余选项：A「（建筑物）高层的」(干扰项)；C「焦虑的；忧虑的；担心的」(干扰项)；D「非决定性的；无定论的；不确定的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-118",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "precipitation",
+  "options": {
+   "A": "名称；头衔",
+   "B": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
+   "C": "降水；降水量",
+   "D": "生物多样性"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/prɪˌsɪpɪˈteɪʃn/",
+   "en_def": "[U] (technical) rain, snow, etc. that falls; the amount of this that falls"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：precipitation = 降水；降水量。其余选项：A「名称；头衔」(干扰项)；B「（某组织、工程、体系等的）参与人，参与方；有权益关系者」(干扰项)；D「生物多样性」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-119",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "ecosystem",
+  "options": {
+   "A": "（暴乱、火灾等后的）打劫，抢劫，劫掠",
+   "B": "堵塞（物）；阻挡（物）",
+   "C": "（机构、组织等的）开端，创始",
+   "D": "生态系统"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈiːkəʊˌsɪstəm/",
+   "en_def": "[C] all the plants and living creatures in a particular area considered in relation to their physical environment"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：ecosystem = 生态系统。其余选项：A「（暴乱、火灾等后的）打劫，抢劫，劫掠」(干扰项)；B「堵塞（物）；阻挡（物）」(干扰项)；C「（机构、组织等的）开端，创始」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-120",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "defer",
+  "options": {
+   "A": "推迟；延缓",
+   "B": "困扰；威胁",
+   "C": "承认（某事属实、合乎逻辑等）",
+   "D": "使免除（不愉快的经历）；使免受（不良影响）；隔离"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/dɪˈfɜː/",
+   "en_def": "to delay sth. until a later time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：defer = 推迟；延缓。其余选项：B「困扰；威胁」(干扰项)；C「承认（某事属实、合乎逻辑等）」(干扰项)；D「使免除（不愉快的经历）；使免受（不良影响）；隔离」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-121",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "lagoon",
+  "options": {
+   "A": "地标（有助于识别所处地点的大建筑物）",
+   "B": "潟湖；环礁湖",
+   "C": "涌现的事物；蜂拥而至的事物",
+   "D": "好斗；好战"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ləˈɡuːn/",
+   "en_def": "[C] a lake of salt water that is separated from the sea by a reef or an area of rock or sand"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：lagoon = 潟湖；环礁湖。其余选项：A「地标（有助于识别所处地点的大建筑物）」(干扰项)；C「涌现的事物；蜂拥而至的事物」(干扰项)；D「好斗；好战」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-122",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "beset",
+  "options": {
+   "A": "使恶化；使加剧；使加重",
+   "B": "正式批准；使正式生效",
+   "C": "困扰；威胁",
+   "D": "裁定；判决；颁布"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/bɪˈset/",
+   "en_def": "(usu. passive) (fml.) to affect sb. / sth. in an unpleasant or a harmful way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：beset = 困扰；威胁。其余选项：A「使恶化；使加剧；使加重」(干扰项)；B「正式批准；使正式生效」(干扰项)；D「裁定；判决；颁布」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-123",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "stupefying",
+  "options": {
+   "A": "安谧的；瞌睡的；困倦的",
+   "B": "非决定性的；无定论的；不确定的",
+   "C": "（建筑物）高层的",
+   "D": "骇人的；令人震惊的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈstjuːpɪfaɪɪŋ/",
+   "en_def": "very surprising or shocking"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：stupefying = 骇人的；令人震惊的。其余选项：A「安谧的；瞌睡的；困倦的」(干扰项)；B「非决定性的；无定论的；不确定的」(干扰项)；C「（建筑物）高层的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-124",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "exacerbate",
+  "options": {
+   "A": "使恶化；使加剧；使加重",
+   "B": "列入清单或登记册",
+   "C": "推迟；延缓",
+   "D": "支持，拥护，赞成（信仰、政策等）"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪɡˈzæsəbeɪt/",
+   "en_def": "(fml.) to make sth. worse, esp. a disease or problem"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：exacerbate = 使恶化；使加剧；使加重。其余选项：B「列入清单或登记册」(干扰项)；C「推迟；延缓」(干扰项)；D「支持，拥护，赞成（信仰、政策等）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-125",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "avalanche",
+  "options": {
+   "A": "溜冰场；溜冰馆",
+   "B": "蜂拥而至的某物",
+   "C": "（类型相似的）建筑群",
+   "D": "生态系统"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈævəlɑːnʃ/",
+   "en_def": "[C] (an ~ of sth.) a very large quantity of things that all arrive or happen at the same time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：avalanche = 蜂拥而至的某物。其余选项：A「溜冰场；溜冰馆」(干扰项)；C「（类型相似的）建筑群」(干扰项)；D「生态系统」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-126",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "inconclusive",
+  "options": {
+   "A": "重要的；有价值的",
+   "B": "骇人的；令人震惊的",
+   "C": "非决定性的；无定论的；不确定的",
+   "D": "令人难以相信的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌɪnkənˈkluːsɪv/",
+   "en_def": "not leading to a definite decision or result"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：inconclusive = 非决定性的；无定论的；不确定的。其余选项：A「重要的；有价值的」(干扰项)；B「骇人的；令人震惊的」(干扰项)；D「令人难以相信的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-127",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "relevant",
+  "options": {
+   "A": "安谧的；瞌睡的；困倦的",
+   "B": "特别整洁的",
+   "C": "骇人的；令人震惊的",
+   "D": "重要的；有价值的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈreləvənt/",
+   "en_def": "important or significant in a situation or to sb."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：relevant = 重要的；有价值的。其余选项：A「安谧的；瞌睡的；困倦的」(干扰项)；B「特别整洁的」(干扰项)；C「骇人的；令人震惊的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-128",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "espouse",
+  "options": {
+   "A": "支持，拥护，赞成（信仰、政策等）",
+   "B": "正式批准；使正式生效",
+   "C": "使陷于危险；危及",
+   "D": "使恶化；使加剧；使加重"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪˈspaʊz/",
+   "en_def": "(fml.) to give your support to a belief, policy, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：espouse = 支持，拥护，赞成（信仰、政策等）。其余选项：B「正式批准；使正式生效」(干扰项)；C「使陷于危险；危及」(干扰项)；D「使恶化；使加剧；使加重」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-129",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "focal",
+  "options": {
+   "A": "有恶意的；恶毒的",
+   "B": "中心的；很重要的",
+   "C": "标志的；象征（性）的",
+   "D": "令人难以相信的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈfəʊkl/",
+   "en_def": "(only before noun) central; very important"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：focal = 中心的；很重要的。其余选项：A「有恶意的；恶毒的」(干扰项)；C「标志的；象征（性）的」(干扰项)；D「令人难以相信的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-130",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "icon",
+  "options": {
+   "A": "（具有某种气候的）地区；气候带",
+   "B": "象征物；图标",
+   "C": "赤蛱蝶",
+   "D": "死尸；尸体"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈaɪkɒn/",
+   "en_def": "[C] a symbol of a particular thing, idea, or way of life"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：icon = 象征物；图标。其余选项：A「（具有某种气候的）地区；气候带」(干扰项)；C「赤蛱蝶」(干扰项)；D「死尸；尸体」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-131",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "synonymous",
+  "options": {
+   "A": "（达到）顶峰的",
+   "B": "实利主义的；物质主义的",
+   "C": "等同于…的；与…密切联系的",
+   "D": "精美的；精致的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/sɪˈnɒnɪməs/",
+   "en_def": "closely associated (with) or suggestive (of)"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：synonymous = 等同于…的；与…密切联系的。其余选项：A「（达到）顶峰的」(干扰项)；B「实利主义的；物质主义的」(干扰项)；D「精美的；精致的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-132",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "unify",
+  "options": {
+   "A": "（鸟或昆虫）拍（翅），鼓（翼）",
+   "B": "积累；（使）增长",
+   "C": "鄙视；看不起",
+   "D": "联合；统一"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈjuːnɪfaɪ/",
+   "en_def": "to unite people or countries so that they will work together"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：unify = 联合；统一。其余选项：A「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)；B「积累；（使）增长」(干扰项)；C「鄙视；看不起」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-133",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "disparate",
+  "options": {
+   "A": "迥然不同的",
+   "B": "当代的",
+   "C": "（对…）熟悉的，适应的",
+   "D": "千变万化的；如万花筒般的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈdɪspərət/",
+   "en_def": "very different and not related to each other"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：disparate = 迥然不同的。其余选项：B「当代的」(干扰项)；C「（对…）熟悉的，适应的」(干扰项)；D「千变万化的；如万花筒般的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-134",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "bestow",
+  "options": {
+   "A": "联合；统一",
+   "B": "给予；授予",
+   "C": "积累；（使）增长",
+   "D": "辐射开来；向周围伸展"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/bɪˈstəʊ/",
+   "en_def": "(fml.) (~ sth. on / upon sb.) to give or present (an honor, a right, or a gift)"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：bestow = 给予；授予。其余选项：A「联合；统一」(干扰项)；C「积累；（使）增长」(干扰项)；D「辐射开来；向周围伸展」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-135",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "hypersensitive",
+  "options": {
+   "A": "小巧的；精致的",
+   "B": "（达到）顶峰的",
+   "C": "非常敏感的",
+   "D": "迥然不同的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌhaɪpəˈsensətɪv/",
+   "en_def": "extremely sensitive to certain substances"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：hypersensitive = 非常敏感的。其余选项：A「小巧的；精致的」(干扰项)；B「（达到）顶峰的」(干扰项)；D「迥然不同的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-136",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "exquisite",
+  "options": {
+   "A": "迥然不同的",
+   "B": "当代的",
+   "C": "令人惊叹的；壮观的",
+   "D": "精美的；精致的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ɪkˈskwɪzɪt/",
+   "en_def": "extremely beautiful or delicate"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：exquisite = 精美的；精致的。其余选项：A「迥然不同的」(干扰项)；B「当代的」(干扰项)；C「令人惊叹的；壮观的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-137",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "monarch butterfly",
+  "options": {
+   "A": "帝王蝶",
+   "B": "象征物；图标",
+   "C": "专著；专题论文",
+   "D": "（常指坏的）预兆，兆头"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈmɒnək/",
+   "en_def": ""
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：monarch butterfly = 帝王蝶。其余选项：B「象征物；图标」(干扰项)；C「专著；专题论文」(干扰项)；D「（常指坏的）预兆，兆头」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-138",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "alteration",
+  "options": {
+   "A": "（常指坏的）预兆，兆头",
+   "B": "改变；变化",
+   "C": "赤蛱蝶",
+   "D": "毛虫（蝴蝶或蛾的幼虫）"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌɔːltəˈreɪʃn/",
+   "en_def": "[C, U] a change to sth. that makes it different"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：alteration = 改变；变化。其余选项：A「（常指坏的）预兆，兆头」(干扰项)；C「赤蛱蝶」(干扰项)；D「毛虫（蝴蝶或蛾的幼虫）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-139",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "clime",
+  "options": {
+   "A": "赤蛱蝶",
+   "B": "象征意义",
+   "C": "（具有某种气候的）地区；气候带",
+   "D": "专著；专题论文"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/klaɪm/",
+   "en_def": "[C, usu. pl.] (literary) an area with particular weather conditions"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：clime = （具有某种气候的）地区；气候带。其余选项：A「赤蛱蝶」(干扰项)；B「象征意义」(干扰项)；D「专著；专题论文」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-140",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "precariousness",
+  "options": {
+   "A": "象征物；图标",
+   "B": "改变；变化",
+   "C": "茧",
+   "D": "不稳定的状态；不稳定性"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/prɪˈkeəriəsnəs/",
+   "en_def": "[U] the state of being unstable or dependent on change"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：precariousness = 不稳定的状态；不稳定性。其余选项：A「象征物；图标」(干扰项)；B「改变；变化」(干扰项)；C「茧」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-141",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "dainty",
+  "options": {
+   "A": "小巧的；精致的",
+   "B": "壮丽的；令人赞叹的",
+   "C": "快速飞动的",
+   "D": "易受惊的；反复无常的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈdeɪnti/",
+   "en_def": "delicately small and pretty"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：dainty = 小巧的；精致的。其余选项：B「壮丽的；令人赞叹的」(干扰项)；C「快速飞动的」(干扰项)；D「易受惊的；反复无常的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-142",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "skittish",
+  "options": {
+   "A": "精美的；精致的",
+   "B": "易受惊的；反复无常的",
+   "C": "实利主义的；物质主义的",
+   "D": "快速飞动的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈskɪtɪʃ/",
+   "en_def": "easily frightened and keeping changing"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：skittish = 易受惊的；反复无常的。其余选项：A「精美的；精致的」(干扰项)；C「实利主义的；物质主义的」(干扰项)；D「快速飞动的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-143",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "metamorphose",
+  "options": {
+   "A": "（使）分散；散开",
+   "B": "有效地利用；调动",
+   "C": "彻底改变；发生质变",
+   "D": "轻快游行；掠过"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌmetəˈmɔːfəʊz/",
+   "en_def": "(fml.) to change completely in form or nature"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：metamorphose = 彻底改变；发生质变。其余选项：A「（使）分散；散开」(干扰项)；B「有效地利用；调动」(干扰项)；D「轻快游行；掠过」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-144",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "caterpillar",
+  "options": {
+   "A": "不稳定的状态；不稳定性",
+   "B": "（帆布）画布",
+   "C": "专著；专题论文",
+   "D": "毛虫（蝴蝶或蛾的幼虫）"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈkætəpɪlə/",
+   "en_def": "[C] a small worm-like creature with legs, that develops into a butterfly or a moth"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：caterpillar = 毛虫（蝴蝶或蛾的幼虫）。其余选项：A「不稳定的状态；不稳定性」(干扰项)；B「（帆布）画布」(干扰项)；C「专著；专题论文」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-145",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "flit",
+  "options": {
+   "A": "轻快游行；掠过",
+   "B": "使激动",
+   "C": "积累；（使）增长",
+   "D": "联合；统一"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/flɪt/",
+   "en_def": "(flitted, flitted) to move lightly and quickly and not stay in one place for very long"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：flit = 轻快游行；掠过。其余选项：B「使激动」(干扰项)；C「积累；（使）增长」(干扰项)；D「联合；统一」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-146",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "flutter",
+  "options": {
+   "A": "（使）快速翻转；（使）迅速翻动",
+   "B": "（鸟或昆虫）拍（翅），鼓（翼）",
+   "C": "给予；授予",
+   "D": "（使）分散；散开"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈflʌtə/",
+   "en_def": "(of a bird or an insect) to move its wings quickly and lightly up and down"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：flutter = （鸟或昆虫）拍（翅），鼓（翼）。其余选项：A「（使）快速翻转；（使）迅速翻动」(干扰项)；C「给予；授予」(干扰项)；D「（使）分散；散开」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-147",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "instability",
+  "options": {
+   "A": "死尸；尸体",
+   "B": "赤蛱蝶",
+   "C": "不稳定（性）",
+   "D": "改变；变化"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌɪnstəˈbɪləti/",
+   "en_def": "[C, U] the quality of a situation that keeps changing, so that you are worried about what might happen"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：instability = 不稳定（性）。其余选项：A「死尸；尸体」(干扰项)；B「赤蛱蝶」(干扰项)；D「改变；变化」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-148",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "subservient",
+  "options": {
+   "A": "电影的",
+   "B": "当代的",
+   "C": "壮丽的；令人赞叹的",
+   "D": "次要的；从属的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/səbˈsɜːviənt/",
+   "en_def": "(fml.) less important than sth. else"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：subservient = 次要的；从属的。其余选项：A「电影的」(干扰项)；B「当代的」(干扰项)；C「壮丽的；令人赞叹的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-149",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "flip",
+  "options": {
+   "A": "（使）快速翻转；（使）迅速翻动",
+   "B": "给予；授予",
+   "C": "联合；统一",
+   "D": "彻底改变；发生质变"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/flɪp/",
+   "en_def": "(flipped, flipped) to (make sth.) turn over into a different position with a quick sudden movement"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：flip = （使）快速翻转；（使）迅速翻动。其余选项：B「给予；授予」(干扰项)；C「联合；统一」(干扰项)；D「彻底改变；发生质变」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-150",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "insubstantial",
+  "options": {
+   "A": "电影的",
+   "B": "不坚实的；虚幻的",
+   "C": "非常敏感的",
+   "D": "易受惊的；反复无常的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌɪnsəbˈstenʃl/",
+   "en_def": "(literary) not solid or real"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：insubstantial = 不坚实的；虚幻的。其余选项：A「电影的」(干扰项)；C「非常敏感的」(干扰项)；D「易受惊的；反复无常的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-151",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "fluttering",
+  "options": {
+   "A": "千变万化的；如万花筒般的",
+   "B": "壮丽的；令人赞叹的",
+   "C": "快速飞动的",
+   "D": "等同于…的；与…密切联系的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈflʌtərɪŋ/",
+   "en_def": "moving or flying quickly and lightly"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：fluttering = 快速飞动的。其余选项：A「千变万化的；如万花筒般的」(干扰项)；B「壮丽的；令人赞叹的」(干扰项)；D「等同于…的；与…密切联系的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-152",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "strikingly",
+  "options": {
+   "A": "不对称地；不匀称地",
+   "B": "优雅地；超凡地",
+   "C": "自然地；自发地",
+   "D": "引人注目地；异乎寻常地"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈstraɪkɪŋli/",
+   "en_def": "in a way that is very easy to notice"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：strikingly = 引人注目地；异乎寻常地。其余选项：A「不对称地；不匀称地」(干扰项)；B「优雅地；超凡地」(干扰项)；C「自然地；自发地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-153",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "treatise",
+  "options": {
+   "A": "专著；专题论文",
+   "B": "茧",
+   "C": "改变；变化",
+   "D": "短暂；转瞬即逝"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈtriːtɪs/",
+   "en_def": "[C] a serious book or article about a particular subject"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：treatise = 专著；专题论文。其余选项：B「茧」(干扰项)；C「改变；变化」(干扰项)；D「短暂；转瞬即逝」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-154",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "cocoon",
+  "options": {
+   "A": "大屠杀；残杀",
+   "B": "茧",
+   "C": "（帆布）画布",
+   "D": "改变；变化"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/kəˈkuːn/",
+   "en_def": "[C] a covering of silk threads that some insects, esp. moths, make to protect themselves before they become adults"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：cocoon = 茧。其余选项：A「大屠杀；残杀」(干扰项)；C「（帆布）画布」(干扰项)；D「改变；变化」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-155",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "corpse",
+  "options": {
+   "A": "赤蛱蝶",
+   "B": "改变；变化",
+   "C": "死尸；尸体",
+   "D": "不稳定的状态；不稳定性"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/kɔːps/",
+   "en_def": "[C] a dead body, esp. of a human"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：corpse = 死尸；尸体。其余选项：A「赤蛱蝶」(干扰项)；B「改变；变化」(干扰项)；D「不稳定的状态；不稳定性」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-156",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "materialistic",
+  "options": {
+   "A": "快速飞动的",
+   "B": "精美的；精致的",
+   "C": "当代的",
+   "D": "实利主义的；物质主义的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/məˌtɪəriəˈlɪstɪk/",
+   "en_def": "caring only about money and possessions rather than things relating to the mind and soul, such as art or religion"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：materialistic = 实利主义的；物质主义的。其余选项：A「快速飞动的」(干扰项)；B「精美的；精致的」(干扰项)；C「当代的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-157",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "red admiral",
+  "options": {
+   "A": "赤蛱蝶",
+   "B": "（帆布）画布",
+   "C": "象征意义",
+   "D": "不稳定的状态；不稳定性"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈædmərəl/",
+   "en_def": ""
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：red admiral = 赤蛱蝶。其余选项：B「（帆布）画布」(干扰项)；C「象征意义」(干扰项)；D「不稳定的状态；不稳定性」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-158",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "accrue",
+  "options": {
+   "A": "轻快游行；掠过",
+   "B": "积累；（使）增长",
+   "C": "联合；统一",
+   "D": "转变；转换"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/əˈkruː/",
+   "en_def": "to allow or make a sum of money or debts to grow over a period of time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：accrue = 积累；（使）增长。其余选项：A「轻快游行；掠过」(干扰项)；C「联合；统一」(干扰项)；D「转变；转换」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-159",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "spectacular",
+  "options": {
+   "A": "等同于…的；与…密切联系的",
+   "B": "电影的",
+   "C": "令人惊叹的；壮观的",
+   "D": "当代的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/spekˈtækjələ/",
+   "en_def": "very impressive and great"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：spectacular = 令人惊叹的；壮观的。其余选项：A「等同于…的；与…密切联系的」(干扰项)；B「电影的」(干扰项)；D「当代的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-160",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "transience",
+  "options": {
+   "A": "象征意义",
+   "B": "不稳定的状态；不稳定性",
+   "C": "死尸；尸体",
+   "D": "短暂；转瞬即逝"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈtrænziəns/",
+   "en_def": "[U] the fact that sth. continues for only a short time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：transience = 短暂；转瞬即逝。其余选项：A「象征意义」(干扰项)；B「不稳定的状态；不稳定性」(干扰项)；C「死尸；尸体」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-161",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "symbolism",
+  "options": {
+   "A": "象征意义",
+   "B": "（常指坏的）预兆，兆头",
+   "C": "帝王蝶",
+   "D": "不稳定（性）"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈsɪmbəlɪzəm/",
+   "en_def": "[U] an idea or a quality that sth. represents"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：symbolism = 象征意义。其余选项：B「（常指坏的）预兆，兆头」(干扰项)；C「帝王蝶」(干扰项)；D「不稳定（性）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-162",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "mutate",
+  "options": {
+   "A": "（鸟或昆虫）拍（翅），鼓（翼）",
+   "B": "转变；转换",
+   "C": "有效地利用；调动",
+   "D": "辐射开来；向周围伸展"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/mjuːˈteɪt/",
+   "en_def": "to change into a new form"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：mutate = 转变；转换。其余选项：A「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)；C「有效地利用；调动」(干扰项)；D「辐射开来；向周围伸展」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-163",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "disperse",
+  "options": {
+   "A": "联合；统一",
+   "B": "轻快游行；掠过",
+   "C": "（使）分散；散开",
+   "D": "转变；转换"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/dɪˈspɜːs/",
+   "en_def": "to move apart in different directions; to make sb. / sth. do this"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：disperse = （使）分散；散开。其余选项：A「联合；统一」(干扰项)；B「轻快游行；掠过」(干扰项)；D「转变；转换」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-164",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "asymmetrically",
+  "options": {
+   "A": "引人注目地；异乎寻常地",
+   "B": "优雅地；超凡地",
+   "C": "自然地；自发地",
+   "D": "不对称地；不匀称地"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌeɪsɪˈmetrɪkli/",
+   "en_def": "in a manner of having two sides that are different in size and shape"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：asymmetrically = 不对称地；不匀称地。其余选项：A「引人注目地；异乎寻常地」(干扰项)；B「优雅地；超凡地」(干扰项)；C「自然地；自发地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-165",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "canvas",
+  "options": {
+   "A": "（帆布）画布",
+   "B": "茧",
+   "C": "毛虫（蝴蝶或蛾的幼虫）",
+   "D": "赤蛱蝶"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈkænvəs/",
+   "en_def": "[C] a piece of cloth used for painting on"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：canvas = （帆布）画布。其余选项：B「茧」(干扰项)；C「毛虫（蝴蝶或蛾的幼虫）」(干扰项)；D「赤蛱蝶」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-166",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "despise",
+  "options": {
+   "A": "使激动",
+   "B": "鄙视；看不起",
+   "C": "彻底改变；发生质变",
+   "D": "（鸟或昆虫）拍（翅），鼓（翼）"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/dɪˈspaɪz/",
+   "en_def": "to dislike and have no respect for sb. / sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：despise = 鄙视；看不起。其余选项：A「使激动」(干扰项)；C「彻底改变；发生质变」(干扰项)；D「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-167",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "massacre",
+  "options": {
+   "A": "象征意义",
+   "B": "（艺术家的）全部作品",
+   "C": "大屠杀；残杀",
+   "D": "不稳定（性）"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈmæsəkə/",
+   "en_def": "[C, U] the killing of a large number of people at the same time and in a cruel way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：massacre = 大屠杀；残杀。其余选项：A「象征意义」(干扰项)；B「（艺术家的）全部作品」(干扰项)；D「不稳定（性）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-168",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "oeuvre",
+  "options": {
+   "A": "（帆布）画布",
+   "B": "不稳定（性）",
+   "C": "改变；变化",
+   "D": "（艺术家的）全部作品"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈɜːvrə/",
+   "en_def": "[C, usu. sing.] (literary) all the works of an artist"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：oeuvre = （艺术家的）全部作品。其余选项：A「（帆布）画布」(干扰项)；B「不稳定（性）」(干扰项)；C「改变；变化」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-169",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "harbinger",
+  "options": {
+   "A": "（常指坏的）预兆，兆头",
+   "B": "改变；变化",
+   "C": "茧",
+   "D": "象征意义"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈhɑːbɪndʒə/",
+   "en_def": "[C] (fml.) (literary) (~ of sth.) a sign that sth. is going to happen soon, often sth. bad"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：harbinger = （常指坏的）预兆，兆头。其余选项：B「改变；变化」(干扰项)；C「茧」(干扰项)；D「象征意义」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-170",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "contemporary",
+  "options": {
+   "A": "实利主义的；物质主义的",
+   "B": "当代的",
+   "C": "迥然不同的",
+   "D": "电影的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/kənˈtemprəri/",
+   "en_def": "modern or relating to the present time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：contemporary = 当代的。其余选项：A「实利主义的；物质主义的」(干扰项)；C「迥然不同的」(干扰项)；D「电影的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-171",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "culminating",
+  "options": {
+   "A": "迥然不同的",
+   "B": "易受惊的；反复无常的",
+   "C": "（达到）顶峰的",
+   "D": "实利主义的；物质主义的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈkʌlmɪneɪtɪŋ/",
+   "en_def": "reaching the highest point of development"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：culminating = （达到）顶峰的。其余选项：A「迥然不同的」(干扰项)；B「易受惊的；反复无常的」(干扰项)；D「实利主义的；物质主义的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-172",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "deploy",
+  "options": {
+   "A": "辐射开来；向周围伸展",
+   "B": "（鸟或昆虫）拍（翅），鼓（翼）",
+   "C": "彻底改变；发生质变",
+   "D": "有效地利用；调动"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/dɪˈplɔɪ/",
+   "en_def": "to use sth. effectively"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：deploy = 有效地利用；调动。其余选项：A「辐射开来；向周围伸展」(干扰项)；B「（鸟或昆虫）拍（翅），鼓（翼）」(干扰项)；C「彻底改变；发生质变」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-173",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "kaleidoscopic",
+  "options": {
+   "A": "千变万化的；如万花筒般的",
+   "B": "不坚实的；虚幻的",
+   "C": "（达到）顶峰的",
+   "D": "小巧的；精致的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/kəˌlaɪdəˈskɒpɪk/",
+   "en_def": "containing a lot of different parts, such as different colors, patterns, or shapes, that are always changing"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：kaleidoscopic = 千变万化的；如万花筒般的。其余选项：B「不坚实的；虚幻的」(干扰项)；C「（达到）顶峰的」(干扰项)；D「小巧的；精致的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-174",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "radiate",
+  "options": {
+   "A": "联合；统一",
+   "B": "辐射开来；向周围伸展",
+   "C": "彻底改变；发生质变",
+   "D": "积累；（使）增长"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈreɪdieɪt/",
+   "en_def": "to spread out in all directions from a central point"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：radiate = 辐射开来；向周围伸展。其余选项：A「联合；统一」(干扰项)；C「彻底改变；发生质变」(干扰项)；D「积累；（使）增长」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-175",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "cinematic",
+  "options": {
+   "A": "非常敏感的",
+   "B": "精美的；精致的",
+   "C": "电影的",
+   "D": "快速飞动的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌsɪnəˈmætɪk/",
+   "en_def": "relating to movies"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：cinematic = 电影的。其余选项：A「非常敏感的」(干扰项)；B「精美的；精致的」(干扰项)；D「快速飞动的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-176",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "sublime",
+  "options": {
+   "A": "非常敏感的",
+   "B": "电影的",
+   "C": "易受惊的；反复无常的",
+   "D": "壮丽的；令人赞叹的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/səˈblaɪm/",
+   "en_def": "of very high quality and causing great admiration"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：sublime = 壮丽的；令人赞叹的。其余选项：A「非常敏感的」(干扰项)；B「电影的」(干扰项)；C「易受惊的；反复无常的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-177",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "disconcertingly",
+  "options": {
+   "A": "令人不安地",
+   "B": "优雅地；超凡地",
+   "C": "内在地；固有地",
+   "D": "最终；最后；终归"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌdɪskənˈsɜːtɪŋli/",
+   "en_def": "in a manner of making you feel worried, confused, or surprised"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：disconcertingly = 令人不安地。其余选项：B「优雅地；超凡地」(干扰项)；C「内在地；固有地」(干扰项)；D「最终；最后；终归」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-178",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "electrify",
+  "options": {
+   "A": "彻底改变；发生质变",
+   "B": "使激动",
+   "C": "转变；转换",
+   "D": "给予；授予"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ɪˈlektrɪfaɪ/",
+   "en_def": "to make people feel very excited or interested"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：electrify = 使激动。其余选项：A「彻底改变；发生质变」(干扰项)；C「转变；转换」(干扰项)；D「给予；授予」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-179",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "ethereally",
+  "options": {
+   "A": "不对称地；不匀称地",
+   "B": "引人注目地；异乎寻常地",
+   "C": "优雅地；超凡地",
+   "D": "令人不安地"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ɪˈθɪəriəli/",
+   "en_def": "in a way that is extremely delicate and light that does not seem real"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：ethereally = 优雅地；超凡地。其余选项：A「不对称地；不匀称地」(干扰项)；B「引人注目地；异乎寻常地」(干扰项)；D「令人不安地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-180",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "attuned",
+  "options": {
+   "A": "易受惊的；反复无常的",
+   "B": "当代的",
+   "C": "小巧的；精致的",
+   "D": "（对…）熟悉的，适应的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/əˈtjuːnd/",
+   "en_def": "(not before noun) (~ to sb. / sth.) familiar with sb. / sth. so that you can understand or recognize them or it and act in an appropriate way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：attuned = （对…）熟悉的，适应的。其余选项：A「易受惊的；反复无常的」(干扰项)；B「当代的」(干扰项)；C「小巧的；精致的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-181",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "revitalization",
+  "options": {
+   "A": "（商品）运销，经销，分销",
+   "B": "幸福；福利",
+   "C": "刺激；激励；动机",
+   "D": "新生；复兴"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/riːˌvaɪtəlaɪˈzeɪʃn/",
+   "en_def": "[U] the process of making sth. grow, develop, or become successful again"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：revitalization = 新生；复兴。其余选项：A「（商品）运销，经销，分销」(干扰项)；B「幸福；福利」(干扰项)；C「刺激；激励；动机」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-182",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "persistent",
+  "options": {
+   "A": "持续存在的；继续发生的",
+   "B": "分隔的；隔开的",
+   "C": "机构的",
+   "D": "全面的；综合性的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/pəˈsɪstənt/",
+   "en_def": "continuing to exist or happen, esp. for longer than is usual or desirable"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：persistent = 持续存在的；继续发生的。其余选项：B「分隔的；隔开的」(干扰项)；C「机构的」(干扰项)；D「全面的；综合性的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-183",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "inevitable",
+  "options": {
+   "A": "有营养的；滋养的",
+   "B": "不可避免的；必然（发生）的",
+   "C": "整体的；全面的",
+   "D": "机构的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈevɪtəbl/",
+   "en_def": "certain to happen and impossible to avoid"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：inevitable = 不可避免的；必然（发生）的。其余选项：A「有营养的；滋养的」(干扰项)；C「整体的；全面的」(干扰项)；D「机构的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-184",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "inadequate",
+  "options": {
+   "A": "持续存在的；继续发生的",
+   "B": "多样化的",
+   "C": "不充分的；不足的；不够的",
+   "D": "有营养的；滋养的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈædɪkwət/",
+   "en_def": "not enough; not good enough"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：inadequate = 不充分的；不足的；不够的。其余选项：A「持续存在的；继续发生的」(干扰项)；B「多样化的」(干扰项)；D「有营养的；滋养的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-185",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "holistic",
+  "options": {
+   "A": "不可避免的；必然（发生）的",
+   "B": "分隔的；隔开的",
+   "C": "园艺（学）的",
+   "D": "整体的；全面的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/həʊˈlɪstɪk/",
+   "en_def": "(infml.) considering a whole thing or being to be more than a collection of parts"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：holistic = 整体的；全面的。其余选项：A「不可避免的；必然（发生）的」(干扰项)；B「分隔的；隔开的」(干扰项)；C「园艺（学）的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-186",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "leverage",
+  "options": {
+   "A": "最大限度地利用；最优化使用",
+   "B": "纠正；修正",
+   "C": "促进",
+   "D": "群聚；聚集；（人或物的）组，群，簇"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈliːvərɪdʒ/",
+   "en_def": "to use sth. to maximum advantage"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：leverage = 最大限度地利用；最优化使用。其余选项：B「纠正；修正」(干扰项)；C「促进」(干扰项)；D「群聚；聚集；（人或物的）组，群，簇」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-187",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "comprehensive",
+  "options": {
+   "A": "持续存在的；继续发生的",
+   "B": "全面的；综合性的",
+   "C": "园艺（学）的",
+   "D": "不充分的；不足的；不够的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌkɒmprɪˈhensɪv/",
+   "en_def": "including all the necessary facts, details, or problems that need to be dealt with"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：comprehensive = 全面的；综合性的。其余选项：A「持续存在的；继续发生的」(干扰项)；C「园艺（学）的」(干扰项)；D「不充分的；不足的；不够的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-188",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "foster",
+  "options": {
+   "A": "群聚；聚集；（人或物的）组，群，簇",
+   "B": "纠正；修正",
+   "C": "促进；鼓励；培养",
+   "D": "授权；给予…权力"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈfɒstə/",
+   "en_def": "to encourage sth. to develop"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：foster = 促进；鼓励；培养。其余选项：A「群聚；聚集；（人或物的）组，群，簇」(干扰项)；B「纠正；修正」(干扰项)；D「授权；给予…权力」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-189",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "prioritize",
+  "options": {
+   "A": "减轻；缓和",
+   "B": "促进；鼓励；培养",
+   "C": "（使）转移；（使）迁移",
+   "D": "优先考虑"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/praɪˈɒrətaɪz/",
+   "en_def": "(fml.) to treat sth. as being more important than other things"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：prioritize = 优先考虑。其余选项：A「减轻；缓和」(干扰项)；B「促进；鼓励；培养」(干扰项)；C「（使）转移；（使）迁移」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-190",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "linkage",
+  "options": {
+   "A": "联系；关联；连接",
+   "B": "滥伐森林",
+   "C": "（商品）运销，经销，分销",
+   "D": "刺激；激励；动机"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈlɪŋkɪdʒ/",
+   "en_def": "[C, U] a connection made between two or more things"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：linkage = 联系；关联；连接。其余选项：B「滥伐森林」(干扰项)；C「（商品）运销，经销，分销」(干扰项)；D「刺激；激励；动机」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-191",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "symbiotic",
+  "options": {
+   "A": "歪曲的；曲解的",
+   "B": "共生的；互惠互利的",
+   "C": "装发动机的；机动的",
+   "D": "园艺（学）的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌsɪmbaɪˈɒtɪk/",
+   "en_def": "relating to a relationship in which the people, organizations, or living things involved depend on each other"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：symbiotic = 共生的；互惠互利的。其余选项：A「歪曲的；曲解的」(干扰项)；C「装发动机的；机动的」(干扰项)；D「园艺（学）的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-192",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "springboard",
+  "options": {
+   "A": "滥伐森林",
+   "B": "依赖；依靠",
+   "C": "跳板；推动力",
+   "D": "新生；复兴"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈsprɪŋbɔːd/",
+   "en_def": "[C] sth. that helps you to start doing sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：springboard = 跳板；推动力。其余选项：A「滥伐森林」(干扰项)；B「依赖；依靠」(干扰项)；D「新生；复兴」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-193",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "facilitate",
+  "options": {
+   "A": "保留；保持",
+   "B": "最大限度地利用；最优化使用",
+   "C": "（使）转移；（使）迁移",
+   "D": "促进"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/fəˈsɪlɪteɪt/",
+   "en_def": "(fml.) to make it easier for a process or an activity to happen"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：facilitate = 促进。其余选项：A「保留；保持」(干扰项)；B「最大限度地利用；最优化使用」(干扰项)；C「（使）转移；（使）迁移」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-194",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "diversified",
+  "options": {
+   "A": "多样化的",
+   "B": "不可避免的；必然（发生）的",
+   "C": "持续存在的；继续发生的",
+   "D": "不充分的；不足的；不够的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/daɪˈvɜːsɪfaɪd/",
+   "en_def": "composed of distinct or unlike elements or qualities"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：diversified = 多样化的。其余选项：B「不可避免的；必然（发生）的」(干扰项)；C「持续存在的；继续发生的」(干扰项)；D「不充分的；不足的；不够的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-195",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "empower",
+  "options": {
+   "A": "减轻；缓和",
+   "B": "授权；给予…权力",
+   "C": "纠正；修正",
+   "D": "保留；保持"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ɪmˈpaʊə/",
+   "en_def": "(fml.) to give sb. the power or the authority to do sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：empower = 授权；给予…权力。其余选项：A「减轻；缓和」(干扰项)；C「纠正；修正」(干扰项)；D「保留；保持」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-196",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "compartmentalized",
+  "options": {
+   "A": "园艺（学）的",
+   "B": "歪曲的；曲解的",
+   "C": "分隔的；隔开的",
+   "D": "充满生机的；生气勃勃的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌkɒmpɑːtˈmentlaɪzd/",
+   "en_def": "suggesting a divided approach with different elements or aspects being kept separate or isolated from one another"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：compartmentalized = 分隔的；隔开的。其余选项：A「园艺（学）的」(干扰项)；B「歪曲的；曲解的」(干扰项)；D「充满生机的；生气勃勃的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-197",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "reliance",
+  "options": {
+   "A": "公共卫生；环境卫生",
+   "B": "批发",
+   "C": "居民；居住者",
+   "D": "依赖；依靠"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/rɪˈlaɪəns/",
+   "en_def": "[U] (~ on / upon sb. / sth.) the state of needing sb. / sth. in order to survive, be successful, etc.; the fact of being able to rely on sb. / sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：reliance = 依赖；依靠。其余选项：A「公共卫生；环境卫生」(干扰项)；B「批发」(干扰项)；C「居民；居住者」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-198",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "undeniably",
+  "options": {
+   "A": "不可否认地；无可争辩地",
+   "B": "永久地",
+   "C": "自然地；自发地",
+   "D": "奋力地"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌʌndɪˈnaɪəbli/",
+   "en_def": "in an unquestionable or obvious manner"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：undeniably = 不可否认地；无可争辩地。其余选项：B「永久地」(干扰项)；C「自然地；自发地」(干扰项)；D「奋力地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-199",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "nutritious",
+  "options": {
+   "A": "社会经济的",
+   "B": "有营养的；滋养的",
+   "C": "全面的；综合性的",
+   "D": "园艺（学）的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/njuːˈtrɪʃəs/",
+   "en_def": "(of food) full of the natural substances that your body needs to stay healthy or to grow properly"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：nutritious = 有营养的；滋养的。其余选项：A「社会经济的」(干扰项)；C「全面的；综合性的」(干扰项)；D「园艺（学）的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-200",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "horticultural",
+  "options": {
+   "A": "机构的",
+   "B": "多样化的",
+   "C": "园艺（学）的",
+   "D": "充满生机的；生气勃勃的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌhɔːtɪˈkʌltʃərəl/",
+   "en_def": "of or relating to the art or practice of garden cultivation and management"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：horticultural = 园艺（学）的。其余选项：A「机构的」(干扰项)；B「多样化的」(干扰项)；D「充满生机的；生气勃勃的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-201",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "wholesaling",
+  "options": {
+   "A": "获利（状况）；盈利（情况）",
+   "B": "滥伐森林",
+   "C": "幸福；福利",
+   "D": "批发"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈhəʊlseɪlɪŋ/",
+   "en_def": "[U] the activity of buying and selling goods in large quantities, esp. so they can be sold again to make a profit"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：wholesaling = 批发。其余选项：A「获利（状况）；盈利（情况）」(干扰项)；B「滥伐森林」(干扰项)；C「幸福；福利」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-202",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "welfare",
+  "options": {
+   "A": "幸福；福利",
+   "B": "新生；复兴",
+   "C": "批发",
+   "D": "刺激；激励；动机"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈwelfeə/",
+   "en_def": "[U] the general health, happiness, and safety of a person, an animal, or a group"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：welfare = 幸福；福利。其余选项：B「新生；复兴」(干扰项)；C「批发」(干扰项)；D「刺激；激励；动机」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-203",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "distorted",
+  "options": {
+   "A": "园艺（学）的",
+   "B": "歪曲的；曲解的",
+   "C": "整体的；全面的",
+   "D": "全面的；综合性的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/dɪˈstɔːtɪd/",
+   "en_def": "altered from a true, natural, or normal state, shape, or condition"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：distorted = 歪曲的；曲解的。其余选项：A「园艺（学）的」(干扰项)；C「整体的；全面的」(干扰项)；D「全面的；综合性的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-204",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "incentive",
+  "options": {
+   "A": "获利（状况）；盈利（情况）",
+   "B": "新生；复兴",
+   "C": "刺激；激励；动机",
+   "D": "幸福；福利"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈsentɪv/",
+   "en_def": "[C, U] sth. that encourages you to work harder, start a new activity, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：incentive = 刺激；激励；动机。其余选项：A「获利（状况）；盈利（情况）」(干扰项)；B「新生；复兴」(干扰项)；D「幸福；福利」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-205",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "institutional",
+  "options": {
+   "A": "全面的；综合性的",
+   "B": "共生的；互惠互利的",
+   "C": "社会经济的",
+   "D": "机构的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌɪnstɪˈtjuːʃənl/",
+   "en_def": "relating to a large organization, such as a university, bank, or church"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：institutional = 机构的。其余选项：A「全面的；综合性的」(干扰项)；B「共生的；互惠互利的」(干扰项)；C「社会经济的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-206",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "profitability",
+  "options": {
+   "A": "获利（状况）；盈利（情况）",
+   "B": "依赖；依靠",
+   "C": "刺激；激励；动机",
+   "D": "居民；居住者"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌprɒfɪtəˈbɪləti/",
+   "en_def": "[U] the quality of affording gain or benefit or profit"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：profitability = 获利（状况）；盈利（情况）。其余选项：B「依赖；依靠」(干扰项)；C「刺激；激励；动机」(干扰项)；D「居民；居住者」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-207",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "transition",
+  "options": {
+   "A": "最大限度地利用；最优化使用",
+   "B": "过渡；转变",
+   "C": "减轻；缓和",
+   "D": "促进"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/trænˈzɪʃn/",
+   "en_def": "to change from one state or stage to another"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：transition = 过渡；转变。其余选项：A「最大限度地利用；最优化使用」(干扰项)；C「减轻；缓和」(干扰项)；D「促进」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-208",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "sanitation",
+  "options": {
+   "A": "（商品）运销，经销，分销",
+   "B": "跳板；推动力",
+   "C": "公共卫生；环境卫生",
+   "D": "批发"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌsænɪˈteɪʃn/",
+   "en_def": "[U] the protection of public health by removing and treating waste, dirty water, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：sanitation = 公共卫生；环境卫生。其余选项：A「（商品）运销，经销，分销」(干扰项)；B「跳板；推动力」(干扰项)；D「批发」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-209",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "cluster",
+  "options": {
+   "A": "纠正；修正",
+   "B": "（使）转移；（使）迁移",
+   "C": "保留；保持",
+   "D": "群聚；聚集；（人或物的）组，群，簇"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈklʌstə/",
+   "en_def": "vi. to come together in a small group or groups; n. [C] a group of things of the same kind that are very close together"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：cluster = 群聚；聚集；（人或物的）组，群，簇。其余选项：A「纠正；修正」(干扰项)；B「（使）转移；（使）迁移」(干扰项)；C「保留；保持」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-210",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "transfer",
+  "options": {
+   "A": "（使）转移；（使）迁移",
+   "B": "保留；保持",
+   "C": "减轻；缓和",
+   "D": "纠正；修正"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/trænsˈfɜː/",
+   "en_def": "to move from one place to another, or to move sth. from one place to another"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：transfer = （使）转移；（使）迁移。其余选项：B「保留；保持」(干扰项)；C「减轻；缓和」(干扰项)；D「纠正；修正」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-211",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "motorized",
+  "options": {
+   "A": "整体的；全面的",
+   "B": "装发动机的；机动的",
+   "C": "社会经济的",
+   "D": "多样化的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈməʊtəraɪzd/",
+   "en_def": "(only before noun) having an engine, used esp. when sth. does not usu. have an engine"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：motorized = 装发动机的；机动的。其余选项：A「整体的；全面的」(干扰项)；C「社会经济的」(干扰项)；D「多样化的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-212",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "resident",
+  "options": {
+   "A": "幸福；福利",
+   "B": "依赖；依靠",
+   "C": "居民；居住者",
+   "D": "刺激；激励；动机"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈrezɪdənt/",
+   "en_def": "[C] sb. who lives or stays in a particular place"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：resident = 居民；居住者。其余选项：A「幸福；福利」(干扰项)；B「依赖；依靠」(干扰项)；D「刺激；激励；动机」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-213",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "distribution",
+  "options": {
+   "A": "联系；关联；连接",
+   "B": "公共卫生；环境卫生",
+   "C": "居民；居住者",
+   "D": "（商品）运销，经销，分销"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌdɪstrɪˈbjuːʃn/",
+   "en_def": "[U] the system of transporting and delivering goods"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：distribution = （商品）运销，经销，分销。其余选项：A「联系；关联；连接」(干扰项)；B「公共卫生；环境卫生」(干扰项)；C「居民；居住者」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-214",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "deforestation",
+  "options": {
+   "A": "滥伐森林",
+   "B": "跳板；推动力",
+   "C": "联系；关联；连接",
+   "D": "居民；居住者"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+   "en_def": "[U] the cutting or burning down of all the trees in an area"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：deforestation = 滥伐森林。其余选项：B「跳板；推动力」(干扰项)；C「联系；关联；连接」(干扰项)；D「居民；居住者」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-215",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "vibrant",
+  "options": {
+   "A": "全面的；综合性的",
+   "B": "充满生机的；生气勃勃的",
+   "C": "歪曲的；曲解的",
+   "D": "多样化的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈvaɪbrənt/",
+   "en_def": "full of life and energy"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：vibrant = 充满生机的；生气勃勃的。其余选项：A「全面的；综合性的」(干扰项)；C「歪曲的；曲解的」(干扰项)；D「多样化的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-216",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "retain",
+  "options": {
+   "A": "群聚；聚集；（人或物的）组，群，簇",
+   "B": "授权；给予…权力",
+   "C": "保留；保持",
+   "D": "纠正；修正"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/rɪˈteɪn/",
+   "en_def": "to keep sth. or continue to have sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：retain = 保留；保持。其余选项：A「群聚；聚集；（人或物的）组，群，簇」(干扰项)；B「授权；给予…权力」(干扰项)；D「纠正；修正」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-217",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "socioeconomic",
+  "options": {
+   "A": "分隔的；隔开的",
+   "B": "持续存在的；继续发生的",
+   "C": "园艺（学）的",
+   "D": "社会经济的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌsəʊsiəʊˌiːkəˈnɒmɪk/",
+   "en_def": "based on a combination of social and economic conditions"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：socioeconomic = 社会经济的。其余选项：A「分隔的；隔开的」(干扰项)；B「持续存在的；继续发生的」(干扰项)；C「园艺（学）的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-218",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "mitigate",
+  "options": {
+   "A": "减轻；缓和",
+   "B": "优先考虑",
+   "C": "过渡；转变",
+   "D": "授权；给予…权力"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈmɪtɪɡeɪt/",
+   "en_def": "(fml.) to make sth. less harmful, serious, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：mitigate = 减轻；缓和。其余选项：B「优先考虑」(干扰项)；C「过渡；转变」(干扰项)；D「授权；给予…权力」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-219",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "rectify",
+  "options": {
+   "A": "过渡；转变",
+   "B": "纠正；修正",
+   "C": "群聚；聚集；（人或物的）组，群，簇",
+   "D": "促进；鼓励；培养"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈrektɪfaɪ/",
+   "en_def": "to correct sth. that is wrong"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：rectify = 纠正；修正。其余选项：A「过渡；转变」(干扰项)；C「群聚；聚集；（人或物的）组，群，簇」(干扰项)；D「促进；鼓励；培养」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-220",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "touch on",
+  "options": {
+   "A": "参与讨论；（对…）发表意见",
+   "B": "对齐；一致",
+   "C": "涉及",
+   "D": "把…因素考虑进去"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "to refer to or discuss sth. briefly"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：touch on = 涉及。其余选项：A「参与讨论；（对…）发表意见」(干扰项)；B「对齐；一致」(干扰项)；D「把…因素考虑进去」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-221",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "weigh in on",
+  "options": {
+   "A": "涉及",
+   "B": "（尤指长期）使遭受，使经历，使蒙受",
+   "C": "将要进入特定状态",
+   "D": "参与讨论；（对…）发表意见"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "to give one's opinion or viewpoint on a particular subject or issue"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：weigh in on = 参与讨论；（对…）发表意见。其余选项：A「涉及」(干扰项)；B「（尤指长期）使遭受，使经历，使蒙受」(干扰项)；C「将要进入特定状态」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u1-222",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "line up",
+  "options": {
+   "A": "对齐；一致",
+   "B": "涉及",
+   "C": "将要进入特定状态",
+   "D": "任…处理；供…支配"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "to be in the correct position in relation to sth. else"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：line up = 对齐；一致。其余选项：B「涉及」(干扰项)；C「将要进入特定状态」(干扰项)；D「任…处理；供…支配」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-223",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "subject sb. / sth. to sth.",
+  "options": {
+   "A": "（尤指长期）使遭受，使经历，使蒙受",
+   "B": "告诉某人做某事；吩咐",
+   "C": "把…因素考虑进去",
+   "D": "谈及；就…而言"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "to make sb. / sth. experience, suffer, or be affected by sth. unpleasant"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：subject sb. / sth. to sth. = （尤指长期）使遭受，使经历，使蒙受。其余选项：B「告诉某人做某事；吩咐」(干扰项)；C「把…因素考虑进去」(干扰项)；D「谈及；就…而言」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u2-224",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "bid (bade bidden) sb. (to) do sth.",
+  "options": {
+   "A": "（尤指长期）使遭受，使经历，使蒙受",
+   "B": "告诉某人做某事；吩咐",
+   "C": "把…因素考虑进去",
+   "D": "参与讨论；（对…）发表意见"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "(old use) (literary) to tell sb. to do sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：bid (bade bidden) sb. (to) do sth. = 告诉某人做某事；吩咐。其余选项：A「（尤指长期）使遭受，使经历，使蒙受」(干扰项)；C「把…因素考虑进去」(干扰项)；D「参与讨论；（对…）发表意见」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-225",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "at one's disposal",
+  "options": {
+   "A": "起源于；来自",
+   "B": "任…处理；供…支配",
+   "C": "将要进入特定状态",
+   "D": "首当其冲"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "available for use as one prefers"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：at one's disposal = 任…处理；供…支配。其余选项：A「起源于；来自」(干扰项)；C「将要进入特定状态」(干扰项)；D「首当其冲」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u3-226",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "factor ... into",
+  "options": {
+   "A": "涉及",
+   "B": "告诉某人做某事；吩咐",
+   "C": "把…因素考虑进去",
+   "D": "起源于；来自"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "to consider or include sth. in a decision or calculation"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：factor ... into = 把…因素考虑进去。其余选项：A「涉及」(干扰项)；B「告诉某人做某事；吩咐」(干扰项)；D「起源于；来自」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-227",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "be steeped with",
+  "options": {
+   "A": "起源于；来自",
+   "B": "将要进入特定状态",
+   "C": "深深浸淫；饱含（某品质）",
+   "D": "参与讨论；（对…）发表意见"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "to have a lot of a particular quality"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：be steeped with = 深深浸淫；饱含（某品质）。其余选项：A「起源于；来自」(干扰项)；B「将要进入特定状态」(干扰项)；D「参与讨论；（对…）发表意见」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-228",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "stem from",
+  "options": {
+   "A": "将要进入特定状态",
+   "B": "深深浸淫；饱含（某品质）",
+   "C": "对齐；一致",
+   "D": "起源于；来自"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "to be the result of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：stem from = 起源于；来自。其余选项：A「将要进入特定状态」(干扰项)；B「深深浸淫；饱含（某品质）」(干扰项)；C「对齐；一致」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u4-229",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "on the cusp of",
+  "options": {
+   "A": "将要进入特定状态",
+   "B": "起源于；来自",
+   "C": "深深浸淫；饱含（某品质）",
+   "D": "谈及；就…而言"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "about to enter into a specific state"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：on the cusp of = 将要进入特定状态。其余选项：B「起源于；来自」(干扰项)；C「深深浸淫；饱含（某品质）」(干扰项)；D「谈及；就…而言」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-230",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "bear suffer the brunt of",
+  "options": {
+   "A": "首当其冲",
+   "B": "谈及；就…而言",
+   "C": "将要进入特定状态",
+   "D": "深深浸淫；饱含（某品质）"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "to receive the main force of sth. unpleasant"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：bear suffer the brunt of = 首当其冲。其余选项：B「谈及；就…而言」(干扰项)；C「将要进入特定状态」(干扰项)；D「深深浸淫；饱含（某品质）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-b-u5-231",
+  "bank": "english_basic",
+  "type": "single",
+  "stem": "in terms of",
+  "options": {
+   "A": "首当其冲",
+   "B": "谈及；就…而言",
+   "C": "（尤指长期）使遭受，使经历，使蒙受",
+   "D": "深深浸淫；饱含（某品质）"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "",
+   "en_def": "used to show what aspect of a subject you are talking or thinking about"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：in terms of = 谈及；就…而言。其余选项：A「首当其冲」(干扰项)；C「（尤指长期）使遭受，使经历，使蒙受」(干扰项)；D「深深浸淫；饱含（某品质）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-001",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "眼花缭乱的；炫目的",
+  "options": {},
+  "answer": [
+   "dazzling"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈdæzlɪŋ/",
+   "en_def": "amazingly impressive",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "dazzling = 眼花缭乱的；炫目的（形容词） /ˈdæzlɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-002",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "大堆；大群；大量",
+  "options": {},
+  "answer": [
+   "array"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/əˈreɪ/",
+   "en_def": "[C, usu. sing.] a group or collection of things or people, often one that is large or impressive",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "array = 大堆；大群；大量（名词） /əˈreɪ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-003",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "多得数不清的；很多的",
+  "options": {},
+  "answer": [
+   "innumerable"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ɪˈnjuːmərəbl/",
+   "en_def": "too many to be counted; very many",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "innumerable = 多得数不清的；很多的（形容词） /ɪˈnjuːmərəbl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-004",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "据称的；号称的",
+  "options": {},
+  "answer": [
+   "reputed"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/rɪˈpjuːtɪd/",
+   "en_def": "(not usu. before noun) (~ to be sth.) (~ to have done sth.) generally thought to be sth. or to have done sth., although this is not certain",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "reputed = 据称的；号称的（形容词） /rɪˈpjuːtɪd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-005",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "争论；辩论；论战",
+  "options": {},
+  "answer": [
+   "controversy"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈkɒntrəvɜːsi/",
+   "en_def": "[C, U] a serious argument about sth. that involves many people and continues for a long time",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "controversy = 争论；辩论；论战（名词） /ˈkɒntrəvɜːsi/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-006",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "人类学家",
+  "options": {},
+  "answer": [
+   "anthropologist"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌænθrəˈpɒlədʒɪst/",
+   "en_def": "[C] a person who carries a scientific study of people, their societies, cultures, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "anthropologist = 人类学家（名词） /ˌænθrəˈpɒlədʒɪst/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-007",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "以实验（或经验）为依据的；经验主义的",
+  "options": {},
+  "answer": [
+   "empirical"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ɪmˈpɪrɪkl/",
+   "en_def": "(usu. before noun) based on experiments or experience rather than ideas or theories",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "empirical = 以实验（或经验）为依据的；经验主义的（形容词） /ɪmˈpɪrɪkl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-008",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "居住；定居",
+  "options": {},
+  "answer": [
+   "reside"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/rɪˈzaɪd/",
+   "en_def": "(fml.) to live in a particular place",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "reside = 居住；定居（动词） /rɪˈzaɪd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-009",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "澳大利亚土著的",
+  "options": {},
+  "answer": [
+   "aboriginal"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌæbəˈrɪdʒənl/",
+   "en_def": "(also aboriginal) relating to the people living in Australia for generations from the very beginning",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "Aboriginal = 澳大利亚土著的（形容词） /ˌæbəˈrɪdʒənl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-010",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "最重要的；基本的",
+  "options": {},
+  "answer": [
+   "cardinal"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈkɑːdɪnl/",
+   "en_def": "(only before noun) (fml.) most important; having other things based on it",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "cardinal = 最重要的；基本的（形容词） /ˈkɑːdɪnl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-011",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "结果；后果",
+  "options": {},
+  "answer": [
+   "consequence"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈkɒnsɪkwəns/",
+   "en_def": "[C] a result of sth. that has happened",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "consequence = 结果；后果（名词） /ˈkɒnsɪkwəns/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-012",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "有方向感的",
+  "options": {},
+  "answer": [
+   "oriented"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈɔːrientɪd/",
+   "en_def": "being aware of sb.'s directional position, esp. the cardinal directions",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "oriented = 有方向感的（形容词） /ˈɔːrientɪd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-013",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "导航的",
+  "options": {},
+  "answer": [
+   "navigational"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌnævɪˈɡeɪʃənl/",
+   "en_def": "relating to the act of finding your way from one place to another",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "navigational = 导航的（形容词） /ˌnævɪˈɡeɪʃənl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-014",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "技艺；武艺；功绩",
+  "options": {},
+  "answer": [
+   "feat"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/fiːt/",
+   "en_def": "[C] (approving) an action or a piece of work that needs skill, strength, or courage",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "feat = 技艺；武艺；功绩（名词） /fiːt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-015",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "基础的；基本的",
+  "options": {},
+  "answer": [
+   "fundamental"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌfʌndəˈmentl/",
+   "en_def": "(~ to sth.) central; forming the necessary basis of sth.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "fundamental = 基础的；基本的（形容词） /ˌfʌndəˈmentl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-016",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（知识、活动的）领域，范围，范畴",
+  "options": {},
+  "answer": [
+   "domain"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/dəˈmeɪn/",
+   "en_def": "[C] an area of knowledge or activity, esp. one that sb. is responsible for",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "domain = （知识、活动的）领域，范围，范畴（名词） /dəˈmeɪn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-017",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "时间的",
+  "options": {},
+  "answer": [
+   "temporal"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈtempərəl/",
+   "en_def": "(fml.) connected with or limited by time",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "temporal = 时间的（形容词） /ˈtempərəl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-018",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "把（纸张等）变换位置，打乱次序",
+  "options": {},
+  "answer": [
+   "shuffle"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈʃʌfl/",
+   "en_def": "to move paper or things into different positions or a different order",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "shuffle = 把（纸张等）变换位置，打乱次序（动词） /ˈʃʌfl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-019",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "行进；前往",
+  "options": {},
+  "answer": [
+   "proceed"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/prəˈsiːd/",
+   "en_def": "to move or travel in a particular direction",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "proceed = 行进；前往（动词） /prəˈsiːd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-020",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "随机的；随意的",
+  "options": {},
+  "answer": [
+   "random"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈrændəm/",
+   "en_def": "(usu. before noun) done, chosen, etc. without sb. deciding in advance what is going to happen, or without any regular pattern",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "random = 随机的；随意的（形容词） /ˈrændəm/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-021",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "自然地；自发地",
+  "options": {},
+  "answer": [
+   "spontaneously"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/spɒnˈteɪniəsli/",
+   "en_def": "proceeding from natural feeling or native tendency without external constraint",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "spontaneously = 自然地；自发地（副词） /spɒnˈteɪniəsli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-022",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "方向；目标；定向",
+  "options": {},
+  "answer": [
+   "orientation"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌɔːriənˈteɪʃn/",
+   "en_def": "[C, U] the direction in which an object faces; the type of aims or interests that a person or an organization has; the act of directing your aims toward a particular thing",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "orientation = 方向；目标；定向（名词） /ˌɔːriənˈteɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-023",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "管闲事；干涉；干预",
+  "options": {},
+  "answer": [
+   "meddle"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈmedl/",
+   "en_def": "(disapproving) (~ in / with sth.) to become involved in sth. that does not concern you",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "meddle = 管闲事；干涉；干预（动词） /ˈmedl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-024",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "知觉；感知",
+  "options": {},
+  "answer": [
+   "perception"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/pəˈsepʃn/",
+   "en_def": "[U] (fml.) the way you notice things, esp. with the senses",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "perception = 知觉；感知（名词） /pəˈsepʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-025",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（相邻两者相似但起首与末尾截然不同的）连续体",
+  "options": {},
+  "answer": [
+   "continuum"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/kənˈtɪnjuəm/",
+   "en_def": "[C] (pl. continuums / continua /-juə/) a series of similar items in which each is almost the same as the ones next to it but the last is very different from the first",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "continuum = （相邻两者相似但起首与末尾截然不同的）连续体（名词） /kənˈtɪnjuəm/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-026",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "区别；辨别；区分",
+  "options": {},
+  "answer": [
+   "discriminate"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/dɪˈskrɪmɪneɪt/",
+   "en_def": "(~ between A and B) (~ A from B) to recognize that there is a difference between people or things; to show a difference between people or things",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "discriminate = 区别；辨别；区分（动词） /dɪˈskrɪmɪneɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-027",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（按法律规定等）必须的，强制的",
+  "options": {},
+  "answer": [
+   "obligatory"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/əˈblɪɡətəri/",
+   "en_def": "(fml.) (~ for sb.) (~ to do sth.) that you must do because of the law, rules, etc.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "obligatory = （按法律规定等）必须的，强制的（形容词） /əˈblɪɡətəri/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-028",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "无用的；不重要的",
+  "options": {},
+  "answer": [
+   "frivolous"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈfrɪvələs/",
+   "en_def": "having no useful or serious purpose",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "frivolous = 无用的；不重要的（形容词） /ˈfrɪvələs/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-029",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "偶然；侥幸；意外",
+  "options": {},
+  "answer": [
+   "fluke"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/fluːk/",
+   "en_def": "[C] (infml.) a lucky or an unusual thing that happens by accident, not because of planning or skill",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "fluke = 偶然；侥幸；意外（名词） /fluːk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-030",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "下意识的；潜意识的",
+  "options": {},
+  "answer": [
+   "subconscious"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌsʌbˈkɒnʃəs/",
+   "en_def": "(usu. before noun) connected with feelings that influence your behavior even though you are not aware of them",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "subconscious = 下意识的；潜意识的（形容词） /ˌsʌbˈkɒnʃəs/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-031",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "阳性的",
+  "options": {},
+  "answer": [
+   "masculine"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈmæskjəlɪn/",
+   "en_def": "(grammar) belonging to a class of words that refer to male people or animals and often have a special form",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "masculine = 阳性的（形容词） /ˈmæskjəlɪn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-032",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "阴性的",
+  "options": {},
+  "answer": [
+   "feminine"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈfemənɪn/",
+   "en_def": "(grammar) belonging to a class of words that refer to female people or animals and often have a special form",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "feminine = 阴性的（形容词） /ˈfemənɪn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-033",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "所有格形容词（或代词等）；物主形容词（或代词等）；属有词",
+  "options": {},
+  "answer": [
+   "possessive"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/pəˈzesɪv/",
+   "en_def": "[C] an adjective, a pronoun, or a form of a word that expresses the fact that sth. belongs to sb. / sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "possessive = 所有格形容词（或代词等）；物主形容词（或代词等）；属有词（名词） /pəˈzesɪv/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-034",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "数词；数字",
+  "options": {},
+  "answer": [
+   "numeral"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈnjuːmərəl/",
+   "en_def": "[C] a sign or symbol that represents a number",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "numeral = 数词；数字（名词） /ˈnjuːmərəl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-035",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "凹凸不平的；有尖突的；锯齿状的",
+  "options": {},
+  "answer": [
+   "jagged"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈdʒæɡɪd/",
+   "en_def": "having rough, pointed, often sharp edges",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "jagged = 凹凸不平的；有尖突的；锯齿状的（形容词） /ˈdʒæɡɪd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-036",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "锯齿状的",
+  "options": {},
+  "answer": [
+   "serrated"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/səˈreɪtɪd/",
+   "en_def": "having a series of sharp points on the edge like a saw",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "serrated = 锯齿状的（形容词） /səˈreɪtɪd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-037",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（用以比较或对比两个事实）然而，但是，尽管",
+  "options": {},
+  "answer": [
+   "whereas"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "连词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˌweərˈæz/",
+   "en_def": "used to compare or contrast two facts",
+   "pos": "连词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "whereas = （用以比较或对比两个事实）然而，但是，尽管（连词） /ˌweərˈæz/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-038",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "错综复杂的",
+  "options": {},
+  "answer": [
+   "intricate"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/ˈɪntrɪkət/",
+   "en_def": "having a lot of different parts and small details that fit together",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "intricate = 错综复杂的（形容词） /ˈɪntrɪkət/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u1-039",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "遍布的；充斥各处的；弥漫的",
+  "options": {},
+  "answer": [
+   "pervasive"
+  ],
+  "topic": "Unit 1",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading A",
+   "phonetic": "/pəˈveɪsɪv/",
+   "en_def": "existing in all parts of a place or thing; spreading gradually to affect all parts of a place or thing",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "pervasive = 遍布的；充斥各处的；弥漫的（形容词） /pəˈveɪsɪv/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-040",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "基础",
+  "options": {},
+  "answer": [
+   "underpinning"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˌʌndəˈpɪnɪŋ/",
+   "en_def": "[C, usu. pl.] sth. that serves as a foundation",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "underpinning = 基础（名词） /ˌʌndəˈpɪnɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-041",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "简明的；言简意赅的",
+  "options": {},
+  "answer": [
+   "succinct"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/səkˈsɪŋkt/",
+   "en_def": "(approving) expressed clearly and in a few words",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "succinct = 简明的；言简意赅的（形容词） /səkˈsɪŋkt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-042",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "坚果壳",
+  "options": {},
+  "answer": [
+   "nutshell"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈnʌtʃel/",
+   "en_def": "[C] the hard outer part of a nut",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "nutshell = 坚果壳（名词） /ˈnʌtʃel/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-043",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "探究；盘问；追问",
+  "options": {},
+  "answer": [
+   "probe"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/prəʊb/",
+   "en_def": "(~ into sth.) to ask questions in order to find out secret or hidden information about sb. / sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "probe = 探究；盘问；追问（动词） /prəʊb/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-044",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "数学家",
+  "options": {},
+  "answer": [
+   "mathematician"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˌmæθəməˈtɪʃn/",
+   "en_def": "[C] a person who is trained in the study of numbers and calculations",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "mathematician = 数学家（名词） /ˌmæθəməˈtɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-045",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "承认（属实）",
+  "options": {},
+  "answer": [
+   "acknowledge"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/əkˈnɒlɪdʒ/",
+   "en_def": "to accept that sth. is true",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "acknowledge = 承认（属实）（动词） /əkˈnɒlɪdʒ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-046",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "不相关的；粗鲁无礼的",
+  "options": {},
+  "answer": [
+   "impertinent"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ɪmˈpɜːtɪnənt/",
+   "en_def": "not directly relating to sth. being considered; rude and not showing respect for sb. older or more important",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "impertinent = 不相关的；粗鲁无礼的（形容词） /ɪmˈpɜːtɪnənt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-047",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "固有的；内在的；本身的",
+  "options": {},
+  "answer": [
+   "intrinsic"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈtrɪnzɪk/",
+   "en_def": "(~ to sth.) being part of the real nature of sb. / sth.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "intrinsic = 固有的；内在的；本身的（形容词） /ɪnˈtrɪnzɪk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-048",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "始终；一直；重复不断地",
+  "options": {},
+  "answer": [
+   "constantly"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈkɒnstəntli/",
+   "en_def": "all the time; repeatedly",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "constantly = 始终；一直；重复不断地（副词） /ˈkɒnstəntli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-049",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "奉献；献身",
+  "options": {},
+  "answer": [
+   "dedication"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˌdedɪˈkeɪʃn/",
+   "en_def": "[U] (approving) (~ to sth.) the hard work and effort that sb. puts into an activity or a purpose because they think it is important",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "dedication = 奉献；献身（名词） /ˌdedɪˈkeɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-050",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "值得赞扬（或嘉许）的",
+  "options": {},
+  "answer": [
+   "commendable"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/kəˈmendəbl/",
+   "en_def": "(fml.) deserving praise and approval",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "commendable = 值得赞扬（或嘉许）的（形容词） /kəˈmendəbl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-051",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "尊敬；崇敬",
+  "options": {},
+  "answer": [
+   "reverence"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈrevərəns/",
+   "en_def": "[U] (fml.) (~ for sb. / sth.) a feeling of great respect or admiration for sb. / sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "reverence = 尊敬；崇敬（名词） /ˈrevərəns/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-052",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "支持，维护（正义等）",
+  "options": {},
+  "answer": [
+   "uphold"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ʌpˈhəʊld/",
+   "en_def": "to support sth. that you think is right and make sure that it continues to exist",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "uphold = 支持，维护（正义等）（动词） /ʌpˈhəʊld/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-053",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "不动摇的；坚定的；始终如一的",
+  "options": {},
+  "answer": [
+   "unwavering"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ʌnˈweɪvərɪŋ/",
+   "en_def": "(fml.) not changing or becoming weaker in any way",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "unwavering = 不动摇的；坚定的；始终如一的（形容词） /ʌnˈweɪvərɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-054",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "承诺；许诺；保证",
+  "options": {},
+  "answer": [
+   "commitment"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/kəˈmɪtmənt/",
+   "en_def": "[C] (~ to sb. / sth.) a promise to do sth. or to behave in a particular way",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "commitment = 承诺；许诺；保证（名词） /kəˈmɪtmənt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-055",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "最终；最后；终归",
+  "options": {},
+  "answer": [
+   "ultimately"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈʌltɪmətli/",
+   "en_def": "in the end; finally",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ultimately = 最终；最后；终归（副词） /ˈʌltɪmətli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-056",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（尤指新的或艰苦的）努力，尝试",
+  "options": {},
+  "answer": [
+   "endeavor"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈdevə/",
+   "en_def": "[C, U] (fml.) an attempt to do sth., esp. sth. new or difficult",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "endeavor = （尤指新的或艰苦的）努力，尝试（名词） /ɪnˈdevə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-057",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "研究；调查",
+  "options": {},
+  "answer": [
+   "investigate"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈvestɪɡeɪt/",
+   "en_def": "to find out information and facts about a subject or problem by study or research",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "investigate = 研究；调查（动词） /ɪnˈvestɪɡeɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-058",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "获奖者；荣誉获得者",
+  "options": {},
+  "answer": [
+   "laureate"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈlɒriət/",
+   "en_def": "[C] a person who has been given an official honor or prize for sth. important they have achieved",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "laureate = 获奖者；荣誉获得者（名词） /ˈlɒriət/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-059",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "探索；探究",
+  "options": {},
+  "answer": [
+   "delve"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/delv/",
+   "en_def": "(~ into sth.) to try hard to find out more information about sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "delve = 探索；探究（动词） /delv/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-060",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "探索，寻找，追求（幸福等）",
+  "options": {},
+  "answer": [
+   "quest"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/kwest/",
+   "en_def": "[C] (fml.) (literary) (~ for sth.) a long search for sth., esp. for some quality such as happiness",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "quest = 探索，寻找，追求（幸福等）（名词） /kwest/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-061",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（权力、影响的）范围",
+  "options": {},
+  "answer": [
+   "ambit"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈæmbɪt/",
+   "en_def": "(sing.) (fml.) the range or limit of sb.'s authority, influence, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ambit = （权力、影响的）范围（名词） /ˈæmbɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-062",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "详细解释；详细分析",
+  "options": {},
+  "answer": [
+   "explicate"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈeksplɪkeɪt/",
+   "en_def": "(fml.) to explain an idea in detail",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "explicate = 详细解释；详细分析（动词） /ˈeksplɪkeɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-063",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "实施；展现",
+  "options": {},
+  "answer": [
+   "enact"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ɪˈnækt/",
+   "en_def": "to put into practice",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "enact = 实施；展现（动词） /ɪˈnækt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-064",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "描绘；描述",
+  "options": {},
+  "answer": [
+   "portray"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/pɔːˈtreɪ/",
+   "en_def": "to describe or represent sb. / sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "portray = 描绘；描述（动词） /pɔːˈtreɪ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-065",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "星系",
+  "options": {},
+  "answer": [
+   "galaxy"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈɡæləksi/",
+   "en_def": "[C] one of the large groups of stars that make up the universe",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "galaxy = 星系（名词） /ˈɡæləksi/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-066",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（工作或活动的）范围",
+  "options": {},
+  "answer": [
+   "purview"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈpɜːvjuː/",
+   "en_def": "[U] (fml.) the range of operation or activity; scope",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "purview = （工作或活动的）范围（名词） /ˈpɜːvjuː/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-067",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "交响乐；交响曲",
+  "options": {},
+  "answer": [
+   "symphony"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈsɪmfəni/",
+   "en_def": "[C] a long complicated piece of music for a large orchestra, in three or four main parts (called movements)",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "symphony = 交响乐；交响曲（名词） /ˈsɪmfəni/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-068",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "雕像；雕塑品；雕刻品",
+  "options": {},
+  "answer": [
+   "sculpture"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈskʌlptʃə/",
+   "en_def": "[C] a work of art that is a solid figure or an object made by carving or shaping wood, stone, clay, metal, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sculpture = 雕像；雕塑品；雕刻品（名词） /ˈskʌlptʃə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-069",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "进化的",
+  "options": {},
+  "answer": [
+   "evolutionary"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˌiːvəˈluːʃənri/",
+   "en_def": "relating to the way in which plants and animals develop and change gradually over a long period of time",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "evolutionary = 进化的（形容词） /ˌiːvəˈluːʃənri/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-070",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "证实；确认书；证明书",
+  "options": {},
+  "answer": [
+   "confirmation"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˌkɒnfəˈmeɪʃn/",
+   "en_def": "[C] a statement, letter, etc. that shows that sth. is true, correct, or definite",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "confirmation = 证实；确认书；证明书（名词） /ˌkɒnfəˈmeɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-071",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "可能发生的事；偶发（或不测、意外）事件",
+  "options": {},
+  "answer": [
+   "contingency"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/kənˈtɪndʒənsi/",
+   "en_def": "[C] an event that may or may not happen",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "contingency = 可能发生的事；偶发（或不测、意外）事件（名词） /kənˈtɪndʒənsi/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-072",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "确保；使确定",
+  "options": {},
+  "answer": [
+   "assure"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/əˈʃʊə/",
+   "en_def": "to make sth. certain to happen",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "assure = 确保；使确定（动词） /əˈʃʊə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-073",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "微小的细节",
+  "options": {},
+  "answer": [
+   "minutiae"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/maɪˈnjuːʃiaɪ/",
+   "en_def": "(pl.) very small or exact details",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "minutiae = 微小的细节（名词） /maɪˈnjuːʃiaɪ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-074",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "大量；无数",
+  "options": {},
+  "answer": [
+   "trillion"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "数词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈtrɪljən/",
+   "en_def": "(infml.) (a ~) a very large amount",
+   "pos": "数词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "trillion = 大量；无数（数词） /ˈtrɪljən/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-075",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "抄写员；作者",
+  "options": {},
+  "answer": [
+   "scribe"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/skraɪb/",
+   "en_def": "[C] a person who made copies of written documents before the invention of printing; now referring to a writer",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "scribe = 抄写员；作者（名词） /skraɪb/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-076",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "阐释；说明；澄清",
+  "options": {},
+  "answer": [
+   "unravel"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ʌnˈrævl/",
+   "en_def": "to explain sth. that is difficult to understand or is mysterious",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "unravel = 阐释；说明；澄清（动词） /ʌnˈrævl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-077",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "方面",
+  "options": {},
+  "answer": [
+   "dimension"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/daɪˈmenʃn/",
+   "en_def": "[C] an aspect or way of looking at or thinking about sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "dimension = 方面（名词） /daɪˈmenʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u2-078",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "丰富多彩的画面；挂毯；织锦；绣帷",
+  "options": {},
+  "answer": [
+   "tapestry"
+  ],
+  "topic": "Unit 2",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading A",
+   "phonetic": "/ˈtæpəstri/",
+   "en_def": "[C, U] sth. that is made up of many different people and things; a picture or pattern that is made by weaving colored wool onto heavy cloth",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "tapestry = 丰富多彩的画面；挂毯；织锦；绣帷（名词） /ˈtæpəstri/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-079",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "溜冰场；溜冰馆",
+  "options": {},
+  "answer": [
+   "rink"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/rɪŋk/",
+   "en_def": "[C] (also ice rink) a specially prepared flat surface of ice, where you can ice-skate; a building where there is an ice rink",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "rink = 溜冰场；溜冰馆（名词） /rɪŋk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-080",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "发光的；发亮的",
+  "options": {},
+  "answer": [
+   "luminous"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈluːmɪnəs/",
+   "en_def": "giving out light",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "luminous = 发光的；发亮的（形容词） /ˈluːmɪnəs/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-081",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "建筑学的；建筑方面的",
+  "options": {},
+  "answer": [
+   "architectural"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌɑːkɪˈtektʃərəl/",
+   "en_def": "relating to the style, design, and construction of buildings and other physical structures",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "architectural = 建筑学的；建筑方面的（形容词） /ˌɑːkɪˈtektʃərəl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-082",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "特别整洁的",
+  "options": {},
+  "answer": [
+   "immaculate"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪˈmækjələt/",
+   "en_def": "extremely clean and tidy",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "immaculate = 特别整洁的（形容词） /ɪˈmækjələt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-083",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（建筑物）高层的",
+  "options": {},
+  "answer": [
+   "high-rise"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈhaɪ-raɪz/",
+   "en_def": "(only before noun) (of a building) very tall and having a lot of floors",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "high-rise = （建筑物）高层的（形容词） /ˈhaɪ-raɪz/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-084",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（类型相似的）建筑群",
+  "options": {},
+  "answer": [
+   "complex"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈkɒmpleks/",
+   "en_def": "[C] a group of buildings of a similar type together in one place",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "complex = （类型相似的）建筑群（名词） /ˈkɒmpleks/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-085",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "堵塞（物）；阻挡（物）",
+  "options": {},
+  "answer": [
+   "obstruction"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/əbˈstrʌkʃn/",
+   "en_def": "[C, U] the fact of blocking a road, an entrance, a passage, etc.; the thing that blocks it",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "obstruction = 堵塞（物）；阻挡（物）（名词） /əbˈstrʌkʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-086",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（某组织、工程、体系等的）参与人，参与方；有权益关系者",
+  "options": {},
+  "answer": [
+   "stakeholder"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈsteɪkˌhəʊldə/",
+   "en_def": "[C] a person or company that is involved in a particular organization, project, system, etc., esp. because they have invested money in it",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "stakeholder = （某组织、工程、体系等的）参与人，参与方；有权益关系者（名词） /ˈsteɪkˌhəʊldə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-087",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "奋力地",
+  "options": {},
+  "answer": [
+   "strenuously"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈstrenjuəsli/",
+   "en_def": "in an active and determined manner",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "strenuously = 奋力地（副词） /ˈstrenjuəsli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-088",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "裁定；判决；颁布",
+  "options": {},
+  "answer": [
+   "decree"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/dɪˈkriː/",
+   "en_def": "to decide, judge, or order sth. officially",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "decree = 裁定；判决；颁布（动词） /dɪˈkriː/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-089",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "地标（有助于识别所处地点的大建筑物）",
+  "options": {},
+  "answer": [
+   "landmark"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈlændmɑːk/",
+   "en_def": "[C] sth., such as a large building, that you can see clearly from a distance and that will help you to know where you are",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "landmark = 地标（有助于识别所处地点的大建筑物）（名词） /ˈlændmɑːk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-090",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "永久地",
+  "options": {},
+  "answer": [
+   "permanently"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈpɜːmənəntli/",
+   "en_def": "always, or for a very long time",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "permanently = 永久地（副词） /ˈpɜːmənəntli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-091",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "正式批准；使正式生效",
+  "options": {},
+  "answer": [
+   "ratify"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈrætɪfaɪ/",
+   "en_def": "to make an agreement officially valid by voting for or signing it",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ratify = 正式批准；使正式生效（动词） /ˈrætɪfaɪ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-092",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（暴乱、火灾等后的）打劫，抢劫，劫掠",
+  "options": {},
+  "answer": [
+   "looting"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈluːtɪŋ/",
+   "en_def": "[U] the activity of stealing things from shops or buildings after a riot, fire, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "looting = （暴乱、火灾等后的）打劫，抢劫，劫掠（名词） /ˈluːtɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-093",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "内在地；固有地",
+  "options": {},
+  "answer": [
+   "inherently"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈhɪərəntli/",
+   "en_def": "in a way that exists as a natural, necessary, or inseparable element or quality of sth.",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "inherently = 内在地；固有地（副词） /ɪnˈhɪərəntli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-094",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "焦虑的；忧虑的；担心的",
+  "options": {},
+  "answer": [
+   "fraught"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/frɔːt/",
+   "en_def": "(esp. BrE) causing or feeling worry or anxiety",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "fraught = 焦虑的；忧虑的；担心的（形容词） /frɔːt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-095",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "欲做的事；待处理的问题、任务",
+  "options": {},
+  "answer": [
+   "proposition"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌprɒpəˈzɪʃn/",
+   "en_def": "[C] a thing that you intend to do; a problem or task to be dealt with",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "proposition = 欲做的事；待处理的问题、任务（名词） /ˌprɒpəˈzɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-096",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（机构、组织等的）开端，创始",
+  "options": {},
+  "answer": [
+   "inception"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈsepʃn/",
+   "en_def": "(sing.) (fml.) the start of an institution or organization, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "inception = （机构、组织等的）开端，创始（名词） /ɪnˈsepʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-097",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "标志的；象征（性）的",
+  "options": {},
+  "answer": [
+   "emblematic"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌembləˈmætɪk/",
+   "en_def": "(~ of sth.) that represents or is a symbol of sth.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "emblematic = 标志的；象征（性）的（形容词） /ˌembləˈmætɪk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-098",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "名称；头衔",
+  "options": {},
+  "answer": [
+   "designation"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌdezɪɡˈneɪʃn/",
+   "en_def": "[C] a description, name, or title that is given to sb. or sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "designation = 名称；头衔（名词） /ˌdezɪɡˈneɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-099",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "涌现的事物；蜂拥而至的事物",
+  "options": {},
+  "answer": [
+   "deluge"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈdeljuːdʒ/",
+   "en_def": "[C, usu. sing.] a large number of things that happen or arrive at the same time",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "deluge = 涌现的事物；蜂拥而至的事物（名词） /ˈdeljuːdʒ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-100",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "安谧的；瞌睡的；困倦的",
+  "options": {},
+  "answer": [
+   "somnolent"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈsɒmnələnt/",
+   "en_def": "very peaceful and quiet; almost asleep",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "somnolent = 安谧的；瞌睡的；困倦的（形容词） /ˈsɒmnələnt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-101",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "发生地点；现场",
+  "options": {},
+  "answer": [
+   "locale"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ləʊˈkɑːl/",
+   "en_def": "[C] (fml.) (technical) a place where sth. happens",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "locale = 发生地点；现场（名词） /ləʊˈkɑːl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-102",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "可到达的；可使用的；可见到的",
+  "options": {},
+  "answer": [
+   "accessible"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/əkˈsesəbl/",
+   "en_def": "that can be reached, entered, used, seen, etc.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "accessible = 可到达的；可使用的；可见到的（形容词） /əkˈsesəbl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-103",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "列入清单或登记册",
+  "options": {},
+  "answer": [
+   "inscribe"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈskraɪb/",
+   "en_def": "to enter on a list or in a register",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "inscribe = 列入清单或登记册（动词） /ɪnˈskraɪb/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-104",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "令人难以相信的",
+  "options": {},
+  "answer": [
+   "staggering"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈstæɡərɪŋ/",
+   "en_def": "so great, shocking, or surprising that it is difficult to believe",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "staggering = 令人难以相信的（形容词） /ˈstæɡərɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-105",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "维持（生命、生存）；使稳定持续",
+  "options": {},
+  "answer": [
+   "sustain"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/səˈsteɪn/",
+   "en_def": "to provide enough of what sb. / sth. needs in order to live or exist; to make sth. continue for some time without becoming less",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sustain = 维持（生命、生存）；使稳定持续（动词） /səˈsteɪn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-106",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "承认（某事属实、合乎逻辑等）",
+  "options": {},
+  "answer": [
+   "concede"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/kənˈsiːd/",
+   "en_def": "to admit that sth. is true, logical, etc.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "concede = 承认（某事属实、合乎逻辑等）（动词） /kənˈsiːd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-107",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "使陷于危险；危及",
+  "options": {},
+  "answer": [
+   "imperil"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪmˈperəl/",
+   "en_def": "(fml.) to put sb. / sth. in danger",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "imperil = 使陷于危险；危及（动词） /ɪmˈperəl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-108",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "稳定（性）；稳固（性）",
+  "options": {},
+  "answer": [
+   "stability"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/stəˈbɪləti/",
+   "en_def": "[U] the quality or state of being steady and not changing or being disturbed in any way",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "stability = 稳定（性）；稳固（性）（名词） /stəˈbɪləti/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-109",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "使免除（不愉快的经历）；使免受（不良影响）；隔离",
+  "options": {},
+  "answer": [
+   "insulate"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈɪnsjuleɪt/",
+   "en_def": "(~ sb. / sth. from / against sth.) to protect sb. / sth. from unpleasant experiences or influences",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "insulate = 使免除（不愉快的经历）；使免受（不良影响）；隔离（动词） /ˈɪnsjuleɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-110",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "有恶意的；恶毒的",
+  "options": {},
+  "answer": [
+   "malevolent"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/məˈlevələnt/",
+   "en_def": "(usu. before noun) having or showing a desire to harm other people",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "malevolent = 有恶意的；恶毒的（形容词） /məˈlevələnt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-111",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "好斗；好战",
+  "options": {},
+  "answer": [
+   "belligerence"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/bəˈlɪdʒərəns/",
+   "en_def": "[U] aggressive or warlike behavior",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "belligerence = 好斗；好战（名词） /bəˈlɪdʒərəns/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-112",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "生物多样性",
+  "options": {},
+  "answer": [
+   "biodiversity"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+   "en_def": "[U] the existence of a large number of different kinds of animals and plants which make a balanced environment",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "biodiversity = 生物多样性（名词） /ˌbaɪəʊdaɪˈvɜːsəti/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-113",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "热点；热闹场所",
+  "options": {},
+  "answer": [
+   "hotspot"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈhɒtspɒt/",
+   "en_def": "[C] a place that is popular for entertainment or a particular activity",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "hotspot = 热点；热闹场所（名词） /ˈhɒtspɒt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-114",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "考古学的；考古的",
+  "options": {},
+  "answer": [
+   "archaeological"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌɑːkiəˈlɒdʒɪkl/",
+   "en_def": "of or relating to the study of ancient societies by examining what remains of their buildings, graves, tools, etc.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "archaeological = 考古学的；考古的（形容词） /ˌɑːkiəˈlɒdʒɪkl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-115",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "蔓延的；杂乱无序伸展的",
+  "options": {},
+  "answer": [
+   "sprawling"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈsprɔːlɪŋ/",
+   "en_def": "(only before noun) spreading in an untidy way",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sprawling = 蔓延的；杂乱无序伸展的（形容词） /ˈsprɔːlɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-116",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（地面或墙）泥土做的，土制的",
+  "options": {},
+  "answer": [
+   "earthen"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈɜːθn/",
+   "en_def": "(only before noun) (of floors or walls) made of earth",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "earthen = （地面或墙）泥土做的，土制的（形容词） /ˈɜːθn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-117",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "很大的；十分强烈的",
+  "options": {},
+  "answer": [
+   "intense"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈtens/",
+   "en_def": "very great; very strong",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "intense = 很大的；十分强烈的（形容词） /ɪnˈtens/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-118",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "降水；降水量",
+  "options": {},
+  "answer": [
+   "precipitation"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/prɪˌsɪpɪˈteɪʃn/",
+   "en_def": "[U] (technical) rain, snow, etc. that falls; the amount of this that falls",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "precipitation = 降水；降水量（名词） /prɪˌsɪpɪˈteɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-119",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "生态系统",
+  "options": {},
+  "answer": [
+   "ecosystem"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈiːkəʊˌsɪstəm/",
+   "en_def": "[C] all the plants and living creatures in a particular area considered in relation to their physical environment",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ecosystem = 生态系统（名词） /ˈiːkəʊˌsɪstəm/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-120",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "推迟；延缓",
+  "options": {},
+  "answer": [
+   "defer"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/dɪˈfɜː/",
+   "en_def": "to delay sth. until a later time",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "defer = 推迟；延缓（动词） /dɪˈfɜː/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-121",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "潟湖；环礁湖",
+  "options": {},
+  "answer": [
+   "lagoon"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ləˈɡuːn/",
+   "en_def": "[C] a lake of salt water that is separated from the sea by a reef or an area of rock or sand",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "lagoon = 潟湖；环礁湖（名词） /ləˈɡuːn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-122",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "困扰；威胁",
+  "options": {},
+  "answer": [
+   "beset"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/bɪˈset/",
+   "en_def": "(usu. passive) (fml.) to affect sb. / sth. in an unpleasant or a harmful way",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "beset = 困扰；威胁（动词） /bɪˈset/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-123",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "骇人的；令人震惊的",
+  "options": {},
+  "answer": [
+   "stupefying"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈstjuːpɪfaɪɪŋ/",
+   "en_def": "very surprising or shocking",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "stupefying = 骇人的；令人震惊的（形容词） /ˈstjuːpɪfaɪɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-124",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "使恶化；使加剧；使加重",
+  "options": {},
+  "answer": [
+   "exacerbate"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪɡˈzæsəbeɪt/",
+   "en_def": "(fml.) to make sth. worse, esp. a disease or problem",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "exacerbate = 使恶化；使加剧；使加重（动词） /ɪɡˈzæsəbeɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-125",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "蜂拥而至的某物",
+  "options": {},
+  "answer": [
+   "avalanche"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈævəlɑːnʃ/",
+   "en_def": "[C] (an ~ of sth.) a very large quantity of things that all arrive or happen at the same time",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "avalanche = 蜂拥而至的某物（名词） /ˈævəlɑːnʃ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-126",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "非决定性的；无定论的；不确定的",
+  "options": {},
+  "answer": [
+   "inconclusive"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˌɪnkənˈkluːsɪv/",
+   "en_def": "not leading to a definite decision or result",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "inconclusive = 非决定性的；无定论的；不确定的（形容词） /ˌɪnkənˈkluːsɪv/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-127",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "重要的；有价值的",
+  "options": {},
+  "answer": [
+   "relevant"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈreləvənt/",
+   "en_def": "important or significant in a situation or to sb.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "relevant = 重要的；有价值的（形容词） /ˈreləvənt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-128",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "支持，拥护，赞成（信仰、政策等）",
+  "options": {},
+  "answer": [
+   "espouse"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ɪˈspaʊz/",
+   "en_def": "(fml.) to give your support to a belief, policy, etc.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "espouse = 支持，拥护，赞成（信仰、政策等）（动词） /ɪˈspaʊz/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u3-129",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "中心的；很重要的",
+  "options": {},
+  "answer": [
+   "focal"
+  ],
+  "topic": "Unit 3",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading A",
+   "phonetic": "/ˈfəʊkl/",
+   "en_def": "(only before noun) central; very important",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "focal = 中心的；很重要的（形容词） /ˈfəʊkl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-130",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "象征物；图标",
+  "options": {},
+  "answer": [
+   "icon"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈaɪkɒn/",
+   "en_def": "[C] a symbol of a particular thing, idea, or way of life",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "icon = 象征物；图标（名词） /ˈaɪkɒn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-131",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "等同于…的；与…密切联系的",
+  "options": {},
+  "answer": [
+   "synonymous"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/sɪˈnɒnɪməs/",
+   "en_def": "closely associated (with) or suggestive (of)",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "synonymous = 等同于…的；与…密切联系的（形容词） /sɪˈnɒnɪməs/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-132",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "联合；统一",
+  "options": {},
+  "answer": [
+   "unify"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈjuːnɪfaɪ/",
+   "en_def": "to unite people or countries so that they will work together",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "unify = 联合；统一（动词） /ˈjuːnɪfaɪ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-133",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "迥然不同的",
+  "options": {},
+  "answer": [
+   "disparate"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈdɪspərət/",
+   "en_def": "very different and not related to each other",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "disparate = 迥然不同的（形容词） /ˈdɪspərət/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-134",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "给予；授予",
+  "options": {},
+  "answer": [
+   "bestow"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/bɪˈstəʊ/",
+   "en_def": "(fml.) (~ sth. on / upon sb.) to give or present (an honor, a right, or a gift)",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "bestow = 给予；授予（动词） /bɪˈstəʊ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-135",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "非常敏感的",
+  "options": {},
+  "answer": [
+   "hypersensitive"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌhaɪpəˈsensətɪv/",
+   "en_def": "extremely sensitive to certain substances",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "hypersensitive = 非常敏感的（形容词） /ˌhaɪpəˈsensətɪv/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-136",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "精美的；精致的",
+  "options": {},
+  "answer": [
+   "exquisite"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ɪkˈskwɪzɪt/",
+   "en_def": "extremely beautiful or delicate",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "exquisite = 精美的；精致的（形容词） /ɪkˈskwɪzɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-137",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "帝王蝶",
+  "options": {},
+  "answer": [
+   "monarch butterfly"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈmɒnək/",
+   "en_def": "",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "monarch butterfly = 帝王蝶（名词） /ˈmɒnək/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-138",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "改变；变化",
+  "options": {},
+  "answer": [
+   "alteration"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌɔːltəˈreɪʃn/",
+   "en_def": "[C, U] a change to sth. that makes it different",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "alteration = 改变；变化（名词） /ˌɔːltəˈreɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-139",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（具有某种气候的）地区；气候带",
+  "options": {},
+  "answer": [
+   "clime"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/klaɪm/",
+   "en_def": "[C, usu. pl.] (literary) an area with particular weather conditions",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "clime = （具有某种气候的）地区；气候带（名词） /klaɪm/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-140",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "不稳定的状态；不稳定性",
+  "options": {},
+  "answer": [
+   "precariousness"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/prɪˈkeəriəsnəs/",
+   "en_def": "[U] the state of being unstable or dependent on change",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "precariousness = 不稳定的状态；不稳定性（名词） /prɪˈkeəriəsnəs/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-141",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "小巧的；精致的",
+  "options": {},
+  "answer": [
+   "dainty"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈdeɪnti/",
+   "en_def": "delicately small and pretty",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "dainty = 小巧的；精致的（形容词） /ˈdeɪnti/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-142",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "易受惊的；反复无常的",
+  "options": {},
+  "answer": [
+   "skittish"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈskɪtɪʃ/",
+   "en_def": "easily frightened and keeping changing",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "skittish = 易受惊的；反复无常的（形容词） /ˈskɪtɪʃ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-143",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "彻底改变；发生质变",
+  "options": {},
+  "answer": [
+   "metamorphose"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌmetəˈmɔːfəʊz/",
+   "en_def": "(fml.) to change completely in form or nature",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "metamorphose = 彻底改变；发生质变（动词） /ˌmetəˈmɔːfəʊz/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-144",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "毛虫（蝴蝶或蛾的幼虫）",
+  "options": {},
+  "answer": [
+   "caterpillar"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈkætəpɪlə/",
+   "en_def": "[C] a small worm-like creature with legs, that develops into a butterfly or a moth",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "caterpillar = 毛虫（蝴蝶或蛾的幼虫）（名词） /ˈkætəpɪlə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-145",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "轻快游行；掠过",
+  "options": {},
+  "answer": [
+   "flit"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/flɪt/",
+   "en_def": "(flitted, flitted) to move lightly and quickly and not stay in one place for very long",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "flit = 轻快游行；掠过（动词） /flɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-146",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（鸟或昆虫）拍（翅），鼓（翼）",
+  "options": {},
+  "answer": [
+   "flutter"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈflʌtə/",
+   "en_def": "(of a bird or an insect) to move its wings quickly and lightly up and down",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "flutter = （鸟或昆虫）拍（翅），鼓（翼）（动词） /ˈflʌtə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-147",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "不稳定（性）",
+  "options": {},
+  "answer": [
+   "instability"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌɪnstəˈbɪləti/",
+   "en_def": "[C, U] the quality of a situation that keeps changing, so that you are worried about what might happen",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "instability = 不稳定（性）（名词） /ˌɪnstəˈbɪləti/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-148",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "次要的；从属的",
+  "options": {},
+  "answer": [
+   "subservient"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/səbˈsɜːviənt/",
+   "en_def": "(fml.) less important than sth. else",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "subservient = 次要的；从属的（形容词） /səbˈsɜːviənt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-149",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（使）快速翻转；（使）迅速翻动",
+  "options": {},
+  "answer": [
+   "flip"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/flɪp/",
+   "en_def": "(flipped, flipped) to (make sth.) turn over into a different position with a quick sudden movement",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "flip = （使）快速翻转；（使）迅速翻动（动词） /flɪp/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-150",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "不坚实的；虚幻的",
+  "options": {},
+  "answer": [
+   "insubstantial"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌɪnsəbˈstenʃl/",
+   "en_def": "(literary) not solid or real",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "insubstantial = 不坚实的；虚幻的（形容词） /ˌɪnsəbˈstenʃl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-151",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "快速飞动的",
+  "options": {},
+  "answer": [
+   "fluttering"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈflʌtərɪŋ/",
+   "en_def": "moving or flying quickly and lightly",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "fluttering = 快速飞动的（形容词） /ˈflʌtərɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-152",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "引人注目地；异乎寻常地",
+  "options": {},
+  "answer": [
+   "strikingly"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈstraɪkɪŋli/",
+   "en_def": "in a way that is very easy to notice",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "strikingly = 引人注目地；异乎寻常地（副词） /ˈstraɪkɪŋli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-153",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "专著；专题论文",
+  "options": {},
+  "answer": [
+   "treatise"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈtriːtɪs/",
+   "en_def": "[C] a serious book or article about a particular subject",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "treatise = 专著；专题论文（名词） /ˈtriːtɪs/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-154",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "茧",
+  "options": {},
+  "answer": [
+   "cocoon"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/kəˈkuːn/",
+   "en_def": "[C] a covering of silk threads that some insects, esp. moths, make to protect themselves before they become adults",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "cocoon = 茧（名词） /kəˈkuːn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-155",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "死尸；尸体",
+  "options": {},
+  "answer": [
+   "corpse"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/kɔːps/",
+   "en_def": "[C] a dead body, esp. of a human",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "corpse = 死尸；尸体（名词） /kɔːps/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-156",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "实利主义的；物质主义的",
+  "options": {},
+  "answer": [
+   "materialistic"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/məˌtɪəriəˈlɪstɪk/",
+   "en_def": "caring only about money and possessions rather than things relating to the mind and soul, such as art or religion",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "materialistic = 实利主义的；物质主义的（形容词） /məˌtɪəriəˈlɪstɪk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-157",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "赤蛱蝶",
+  "options": {},
+  "answer": [
+   "red admiral"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈædmərəl/",
+   "en_def": "",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "red admiral = 赤蛱蝶（名词） /ˈædmərəl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-158",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "积累；（使）增长",
+  "options": {},
+  "answer": [
+   "accrue"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/əˈkruː/",
+   "en_def": "to allow or make a sum of money or debts to grow over a period of time",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "accrue = 积累；（使）增长（动词） /əˈkruː/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-159",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "令人惊叹的；壮观的",
+  "options": {},
+  "answer": [
+   "spectacular"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/spekˈtækjələ/",
+   "en_def": "very impressive and great",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "spectacular = 令人惊叹的；壮观的（形容词） /spekˈtækjələ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-160",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "短暂；转瞬即逝",
+  "options": {},
+  "answer": [
+   "transience"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈtrænziəns/",
+   "en_def": "[U] the fact that sth. continues for only a short time",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "transience = 短暂；转瞬即逝（名词） /ˈtrænziəns/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-161",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "象征意义",
+  "options": {},
+  "answer": [
+   "symbolism"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈsɪmbəlɪzəm/",
+   "en_def": "[U] an idea or a quality that sth. represents",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "symbolism = 象征意义（名词） /ˈsɪmbəlɪzəm/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-162",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "转变；转换",
+  "options": {},
+  "answer": [
+   "mutate"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/mjuːˈteɪt/",
+   "en_def": "to change into a new form",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "mutate = 转变；转换（动词） /mjuːˈteɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-163",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（使）分散；散开",
+  "options": {},
+  "answer": [
+   "disperse"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/dɪˈspɜːs/",
+   "en_def": "to move apart in different directions; to make sb. / sth. do this",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "disperse = （使）分散；散开（动词） /dɪˈspɜːs/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-164",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "不对称地；不匀称地",
+  "options": {},
+  "answer": [
+   "asymmetrically"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌeɪsɪˈmetrɪkli/",
+   "en_def": "in a manner of having two sides that are different in size and shape",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "asymmetrically = 不对称地；不匀称地（副词） /ˌeɪsɪˈmetrɪkli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-165",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（帆布）画布",
+  "options": {},
+  "answer": [
+   "canvas"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈkænvəs/",
+   "en_def": "[C] a piece of cloth used for painting on",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "canvas = （帆布）画布（名词） /ˈkænvəs/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-166",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "鄙视；看不起",
+  "options": {},
+  "answer": [
+   "despise"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/dɪˈspaɪz/",
+   "en_def": "to dislike and have no respect for sb. / sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "despise = 鄙视；看不起（动词） /dɪˈspaɪz/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-167",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "大屠杀；残杀",
+  "options": {},
+  "answer": [
+   "massacre"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈmæsəkə/",
+   "en_def": "[C, U] the killing of a large number of people at the same time and in a cruel way",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "massacre = 大屠杀；残杀（名词） /ˈmæsəkə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-168",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（艺术家的）全部作品",
+  "options": {},
+  "answer": [
+   "oeuvre"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈɜːvrə/",
+   "en_def": "[C, usu. sing.] (literary) all the works of an artist",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "oeuvre = （艺术家的）全部作品（名词） /ˈɜːvrə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-169",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（常指坏的）预兆，兆头",
+  "options": {},
+  "answer": [
+   "harbinger"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈhɑːbɪndʒə/",
+   "en_def": "[C] (fml.) (literary) (~ of sth.) a sign that sth. is going to happen soon, often sth. bad",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "harbinger = （常指坏的）预兆，兆头（名词） /ˈhɑːbɪndʒə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-170",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "当代的",
+  "options": {},
+  "answer": [
+   "contemporary"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/kənˈtemprəri/",
+   "en_def": "modern or relating to the present time",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "contemporary = 当代的（形容词） /kənˈtemprəri/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-171",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（达到）顶峰的",
+  "options": {},
+  "answer": [
+   "culminating"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈkʌlmɪneɪtɪŋ/",
+   "en_def": "reaching the highest point of development",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "culminating = （达到）顶峰的（形容词） /ˈkʌlmɪneɪtɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-172",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "有效地利用；调动",
+  "options": {},
+  "answer": [
+   "deploy"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/dɪˈplɔɪ/",
+   "en_def": "to use sth. effectively",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "deploy = 有效地利用；调动（动词） /dɪˈplɔɪ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-173",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "千变万化的；如万花筒般的",
+  "options": {},
+  "answer": [
+   "kaleidoscopic"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/kəˌlaɪdəˈskɒpɪk/",
+   "en_def": "containing a lot of different parts, such as different colors, patterns, or shapes, that are always changing",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "kaleidoscopic = 千变万化的；如万花筒般的（形容词） /kəˌlaɪdəˈskɒpɪk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-174",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "辐射开来；向周围伸展",
+  "options": {},
+  "answer": [
+   "radiate"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˈreɪdieɪt/",
+   "en_def": "to spread out in all directions from a central point",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "radiate = 辐射开来；向周围伸展（动词） /ˈreɪdieɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-175",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "电影的",
+  "options": {},
+  "answer": [
+   "cinematic"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌsɪnəˈmætɪk/",
+   "en_def": "relating to movies",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "cinematic = 电影的（形容词） /ˌsɪnəˈmætɪk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-176",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "壮丽的；令人赞叹的",
+  "options": {},
+  "answer": [
+   "sublime"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/səˈblaɪm/",
+   "en_def": "of very high quality and causing great admiration",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sublime = 壮丽的；令人赞叹的（形容词） /səˈblaɪm/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-177",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "令人不安地",
+  "options": {},
+  "answer": [
+   "disconcertingly"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ˌdɪskənˈsɜːtɪŋli/",
+   "en_def": "in a manner of making you feel worried, confused, or surprised",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "disconcertingly = 令人不安地（副词） /ˌdɪskənˈsɜːtɪŋli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-178",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "使激动",
+  "options": {},
+  "answer": [
+   "electrify"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ɪˈlektrɪfaɪ/",
+   "en_def": "to make people feel very excited or interested",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "electrify = 使激动（动词） /ɪˈlektrɪfaɪ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-179",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "优雅地；超凡地",
+  "options": {},
+  "answer": [
+   "ethereally"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/ɪˈθɪəriəli/",
+   "en_def": "in a way that is extremely delicate and light that does not seem real",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ethereally = 优雅地；超凡地（副词） /ɪˈθɪəriəli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u4-180",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（对…）熟悉的，适应的",
+  "options": {},
+  "answer": [
+   "attuned"
+  ],
+  "topic": "Unit 4",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading A",
+   "phonetic": "/əˈtjuːnd/",
+   "en_def": "(not before noun) (~ to sb. / sth.) familiar with sb. / sth. so that you can understand or recognize them or it and act in an appropriate way",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "attuned = （对…）熟悉的，适应的（形容词） /əˈtjuːnd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-181",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "新生；复兴",
+  "options": {},
+  "answer": [
+   "revitalization"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/riːˌvaɪtəlaɪˈzeɪʃn/",
+   "en_def": "[U] the process of making sth. grow, develop, or become successful again",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "revitalization = 新生；复兴（名词） /riːˌvaɪtəlaɪˈzeɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-182",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "持续存在的；继续发生的",
+  "options": {},
+  "answer": [
+   "persistent"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/pəˈsɪstənt/",
+   "en_def": "continuing to exist or happen, esp. for longer than is usual or desirable",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "persistent = 持续存在的；继续发生的（形容词） /pəˈsɪstənt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-183",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "不可避免的；必然（发生）的",
+  "options": {},
+  "answer": [
+   "inevitable"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈevɪtəbl/",
+   "en_def": "certain to happen and impossible to avoid",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "inevitable = 不可避免的；必然（发生）的（形容词） /ɪnˈevɪtəbl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-184",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "不充分的；不足的；不够的",
+  "options": {},
+  "answer": [
+   "inadequate"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈædɪkwət/",
+   "en_def": "not enough; not good enough",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "inadequate = 不充分的；不足的；不够的（形容词） /ɪnˈædɪkwət/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-185",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "整体的；全面的",
+  "options": {},
+  "answer": [
+   "holistic"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/həʊˈlɪstɪk/",
+   "en_def": "(infml.) considering a whole thing or being to be more than a collection of parts",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "holistic = 整体的；全面的（形容词） /həʊˈlɪstɪk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-186",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "最大限度地利用；最优化使用",
+  "options": {},
+  "answer": [
+   "leverage"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈliːvərɪdʒ/",
+   "en_def": "to use sth. to maximum advantage",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "leverage = 最大限度地利用；最优化使用（动词） /ˈliːvərɪdʒ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-187",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "全面的；综合性的",
+  "options": {},
+  "answer": [
+   "comprehensive"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌkɒmprɪˈhensɪv/",
+   "en_def": "including all the necessary facts, details, or problems that need to be dealt with",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "comprehensive = 全面的；综合性的（形容词） /ˌkɒmprɪˈhensɪv/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-188",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "促进；鼓励；培养",
+  "options": {},
+  "answer": [
+   "foster"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈfɒstə/",
+   "en_def": "to encourage sth. to develop",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "foster = 促进；鼓励；培养（动词） /ˈfɒstə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-189",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "优先考虑",
+  "options": {},
+  "answer": [
+   "prioritize"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/praɪˈɒrətaɪz/",
+   "en_def": "(fml.) to treat sth. as being more important than other things",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "prioritize = 优先考虑（动词） /praɪˈɒrətaɪz/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-190",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "联系；关联；连接",
+  "options": {},
+  "answer": [
+   "linkage"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈlɪŋkɪdʒ/",
+   "en_def": "[C, U] a connection made between two or more things",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "linkage = 联系；关联；连接（名词） /ˈlɪŋkɪdʒ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-191",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "共生的；互惠互利的",
+  "options": {},
+  "answer": [
+   "symbiotic"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌsɪmbaɪˈɒtɪk/",
+   "en_def": "relating to a relationship in which the people, organizations, or living things involved depend on each other",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "symbiotic = 共生的；互惠互利的（形容词） /ˌsɪmbaɪˈɒtɪk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-192",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "跳板；推动力",
+  "options": {},
+  "answer": [
+   "springboard"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈsprɪŋbɔːd/",
+   "en_def": "[C] sth. that helps you to start doing sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "springboard = 跳板；推动力（名词） /ˈsprɪŋbɔːd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-193",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "促进",
+  "options": {},
+  "answer": [
+   "facilitate"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/fəˈsɪlɪteɪt/",
+   "en_def": "(fml.) to make it easier for a process or an activity to happen",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "facilitate = 促进（动词） /fəˈsɪlɪteɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-194",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "多样化的",
+  "options": {},
+  "answer": [
+   "diversified"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/daɪˈvɜːsɪfaɪd/",
+   "en_def": "composed of distinct or unlike elements or qualities",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "diversified = 多样化的（形容词） /daɪˈvɜːsɪfaɪd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-195",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "授权；给予…权力",
+  "options": {},
+  "answer": [
+   "empower"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ɪmˈpaʊə/",
+   "en_def": "(fml.) to give sb. the power or the authority to do sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "empower = 授权；给予…权力（动词） /ɪmˈpaʊə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-196",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "分隔的；隔开的",
+  "options": {},
+  "answer": [
+   "compartmentalized"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌkɒmpɑːtˈmentlaɪzd/",
+   "en_def": "suggesting a divided approach with different elements or aspects being kept separate or isolated from one another",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "compartmentalized = 分隔的；隔开的（形容词） /ˌkɒmpɑːtˈmentlaɪzd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-197",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "依赖；依靠",
+  "options": {},
+  "answer": [
+   "reliance"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/rɪˈlaɪəns/",
+   "en_def": "[U] (~ on / upon sb. / sth.) the state of needing sb. / sth. in order to survive, be successful, etc.; the fact of being able to rely on sb. / sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "reliance = 依赖；依靠（名词） /rɪˈlaɪəns/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-198",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "不可否认地；无可争辩地",
+  "options": {},
+  "answer": [
+   "undeniably"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌʌndɪˈnaɪəbli/",
+   "en_def": "in an unquestionable or obvious manner",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "undeniably = 不可否认地；无可争辩地（副词） /ˌʌndɪˈnaɪəbli/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-199",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "有营养的；滋养的",
+  "options": {},
+  "answer": [
+   "nutritious"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/njuːˈtrɪʃəs/",
+   "en_def": "(of food) full of the natural substances that your body needs to stay healthy or to grow properly",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "nutritious = 有营养的；滋养的（形容词） /njuːˈtrɪʃəs/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-200",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "园艺（学）的",
+  "options": {},
+  "answer": [
+   "horticultural"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌhɔːtɪˈkʌltʃərəl/",
+   "en_def": "of or relating to the art or practice of garden cultivation and management",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "horticultural = 园艺（学）的（形容词） /ˌhɔːtɪˈkʌltʃərəl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-201",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "批发",
+  "options": {},
+  "answer": [
+   "wholesaling"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈhəʊlseɪlɪŋ/",
+   "en_def": "[U] the activity of buying and selling goods in large quantities, esp. so they can be sold again to make a profit",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "wholesaling = 批发（名词） /ˈhəʊlseɪlɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-202",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "幸福；福利",
+  "options": {},
+  "answer": [
+   "welfare"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈwelfeə/",
+   "en_def": "[U] the general health, happiness, and safety of a person, an animal, or a group",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "welfare = 幸福；福利（名词） /ˈwelfeə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-203",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "歪曲的；曲解的",
+  "options": {},
+  "answer": [
+   "distorted"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/dɪˈstɔːtɪd/",
+   "en_def": "altered from a true, natural, or normal state, shape, or condition",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "distorted = 歪曲的；曲解的（形容词） /dɪˈstɔːtɪd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-204",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "刺激；激励；动机",
+  "options": {},
+  "answer": [
+   "incentive"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ɪnˈsentɪv/",
+   "en_def": "[C, U] sth. that encourages you to work harder, start a new activity, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "incentive = 刺激；激励；动机（名词） /ɪnˈsentɪv/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-205",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "机构的",
+  "options": {},
+  "answer": [
+   "institutional"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌɪnstɪˈtjuːʃənl/",
+   "en_def": "relating to a large organization, such as a university, bank, or church",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "institutional = 机构的（形容词） /ˌɪnstɪˈtjuːʃənl/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-206",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "获利（状况）；盈利（情况）",
+  "options": {},
+  "answer": [
+   "profitability"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌprɒfɪtəˈbɪləti/",
+   "en_def": "[U] the quality of affording gain or benefit or profit",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "profitability = 获利（状况）；盈利（情况）（名词） /ˌprɒfɪtəˈbɪləti/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-207",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "过渡；转变",
+  "options": {},
+  "answer": [
+   "transition"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/trænˈzɪʃn/",
+   "en_def": "to change from one state or stage to another",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "transition = 过渡；转变（动词） /trænˈzɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-208",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "公共卫生；环境卫生",
+  "options": {},
+  "answer": [
+   "sanitation"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌsænɪˈteɪʃn/",
+   "en_def": "[U] the protection of public health by removing and treating waste, dirty water, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sanitation = 公共卫生；环境卫生（名词） /ˌsænɪˈteɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-209",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "群聚；聚集；（人或物的）组，群，簇",
+  "options": {},
+  "answer": [
+   "cluster"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈklʌstə/",
+   "en_def": "vi. to come together in a small group or groups; n. [C] a group of things of the same kind that are very close together",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "cluster = 群聚；聚集；（人或物的）组，群，簇（动词） /ˈklʌstə/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-210",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（使）转移；（使）迁移",
+  "options": {},
+  "answer": [
+   "transfer"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/trænsˈfɜː/",
+   "en_def": "to move from one place to another, or to move sth. from one place to another",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "transfer = （使）转移；（使）迁移（动词） /trænsˈfɜː/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-211",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "装发动机的；机动的",
+  "options": {},
+  "answer": [
+   "motorized"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈməʊtəraɪzd/",
+   "en_def": "(only before noun) having an engine, used esp. when sth. does not usu. have an engine",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "motorized = 装发动机的；机动的（形容词） /ˈməʊtəraɪzd/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-212",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "居民；居住者",
+  "options": {},
+  "answer": [
+   "resident"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈrezɪdənt/",
+   "en_def": "[C] sb. who lives or stays in a particular place",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "resident = 居民；居住者（名词） /ˈrezɪdənt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-213",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "（商品）运销，经销，分销",
+  "options": {},
+  "answer": [
+   "distribution"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌdɪstrɪˈbjuːʃn/",
+   "en_def": "[U] the system of transporting and delivering goods",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "distribution = （商品）运销，经销，分销（名词） /ˌdɪstrɪˈbjuːʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-214",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "滥伐森林",
+  "options": {},
+  "answer": [
+   "deforestation"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+   "en_def": "[U] the cutting or burning down of all the trees in an area",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "deforestation = 滥伐森林（名词） /ˌdiːˌfɒrɪˈsteɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-215",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "充满生机的；生气勃勃的",
+  "options": {},
+  "answer": [
+   "vibrant"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈvaɪbrənt/",
+   "en_def": "full of life and energy",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "vibrant = 充满生机的；生气勃勃的（形容词） /ˈvaɪbrənt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-216",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "保留；保持",
+  "options": {},
+  "answer": [
+   "retain"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/rɪˈteɪn/",
+   "en_def": "to keep sth. or continue to have sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "retain = 保留；保持（动词） /rɪˈteɪn/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-217",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "社会经济的",
+  "options": {},
+  "answer": [
+   "socioeconomic"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˌsəʊsiəʊˌiːkəˈnɒmɪk/",
+   "en_def": "based on a combination of social and economic conditions",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "socioeconomic = 社会经济的（形容词） /ˌsəʊsiəʊˌiːkəˈnɒmɪk/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-218",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "减轻；缓和",
+  "options": {},
+  "answer": [
+   "mitigate"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈmɪtɪɡeɪt/",
+   "en_def": "(fml.) to make sth. less harmful, serious, etc.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "mitigate = 减轻；缓和（动词） /ˈmɪtɪɡeɪt/",
+  "version": 2
+ },
+ {
+  "id": "en-a-u5-219",
+  "bank": "english_advanced",
+  "type": "spell",
+  "stem": "纠正；修正",
+  "options": {},
+  "answer": [
+   "rectify"
+  ],
+  "topic": "Unit 5",
+  "tags": [
+   "Reading A",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading A",
+   "phonetic": "/ˈrektɪfaɪ/",
+   "en_def": "to correct sth. that is wrong",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "rectify = 纠正；修正（动词） /ˈrektɪfaɪ/",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-001",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "linguistic",
+  "options": {
+   "A": "各部分密切协调的；综合的；完整统一的",
+   "B": "假设的；假定的",
+   "C": "明显的；可论证的",
+   "D": "语言的；语言学的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/lɪŋˈɡwɪstɪk/",
+   "en_def": "connected with language or the scientific study of language"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：linguistic = 语言的；语言学的。其余选项：A「各部分密切协调的；综合的；完整统一的」(干扰项)；B「假设的；假定的」(干扰项)；C「明显的；可论证的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-002",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "interdependent",
+  "options": {
+   "A": "（各部分）相互依存的，相互依赖的",
+   "B": "假设的；假定的",
+   "C": "静止的；静态的；停滞的",
+   "D": "先天的；天生的；与生俱来的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/ˌɪntədɪˈpendənt/",
+   "en_def": "consisting of parts that depend on each other"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：interdependent = （各部分）相互依存的，相互依赖的。其余选项：B「假设的；假定的」(干扰项)；C「静止的；静态的；停滞的」(干扰项)；D「先天的；天生的；与生俱来的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-003",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "hypothetical",
+  "options": {
+   "A": "语言的；语言学的",
+   "B": "假设的；假定的",
+   "C": "句法的",
+   "D": "哲学的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/ˌhaɪpəˈθetɪkl/",
+   "en_def": "based on situations or ideas which are possible and imagined rather than real and true"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：hypothetical = 假设的；假定的。其余选项：A「语言的；语言学的」(干扰项)；C「句法的」(干扰项)；D「哲学的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-004",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "phenomenon",
+  "options": {
+   "A": "形而上学；玄学",
+   "B": "属性；性质；特征",
+   "C": "现象",
+   "D": "独立存在物；实体"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/fɪˈnɒmɪnən/",
+   "en_def": "[C] (pl. phenomena /-ɪnə/) a fact or an event in nature or society, esp. one that is not fully understood"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：phenomenon = 现象。其余选项：A「形而上学；玄学」(干扰项)；B「属性；性质；特征」(干扰项)；D「独立存在物；实体」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-005",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "psychologist",
+  "options": {
+   "A": "十字路口",
+   "B": "（动词的）时（态）",
+   "C": "对句（相连的两行长度相等的诗句）；对联",
+   "D": "心理学家；心理学研究者"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/saɪˈkɒlədʒɪst/",
+   "en_def": "[C] a person who studies the human mind and tries to explain why people behave in the way that they do"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：psychologist = 心理学家；心理学研究者。其余选项：A「十字路口」(干扰项)；B「（动词的）时（态）」(干扰项)；C「对句（相连的两行长度相等的诗句）；对联」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-006",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "innate",
+  "options": {
+   "A": "先天的；天生的；与生俱来的",
+   "B": "（各部分）相互依存的，相互依赖的",
+   "C": "明显的；可论证的",
+   "D": "假设的；假定的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/ɪˈneɪt/",
+   "en_def": "(of a quality, feeling, etc.) that you have when you are born"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：innate = 先天的；天生的；与生俱来的。其余选项：B「（各部分）相互依存的，相互依赖的」(干扰项)；C「明显的；可论证的」(干扰项)；D「假设的；假定的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-007",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "vice versa",
+  "options": {
+   "A": "符合语言习惯地；使用惯用语句地；惯用地",
+   "B": "反之亦然",
+   "C": "因此；由此",
+   "D": "无法说明；费解地"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/ˌvaɪs ˈvɜːsə/",
+   "en_def": "used to say that the opposite of what you have just said is also true"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：vice versa = 反之亦然。其余选项：A「符合语言习惯地；使用惯用语句地；惯用地」(干扰项)；C「因此；由此」(干扰项)；D「无法说明；费解地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-008",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "hold true",
+  "options": {
+   "A": "成为…的证据；证明",
+   "B": "由…组成",
+   "C": "适用；有效",
+   "D": "按表面意思"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "",
+   "en_def": "to remain accurate, valid, or correct over time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：hold true = 适用；有效。其余选项：A「成为…的证据；证明」(干扰项)；B「由…组成」(干扰项)；D「按表面意思」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-009",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "integrated",
+  "options": {
+   "A": "隐喻的；含比喻的；比喻性的",
+   "B": "简约主义的；极简抽象派艺术的；极简抽象派风格的",
+   "C": "物质的；有形的；实体的",
+   "D": "各部分密切协调的；综合的；完整统一的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈɪntɪɡreɪtɪd/",
+   "en_def": "(usu. before noun) in which many different parts are closely connected and work successfully together"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：integrated = 各部分密切协调的；综合的；完整统一的。其余选项：A「隐喻的；含比喻的；比喻性的」(干扰项)；B「简约主义的；极简抽象派艺术的；极简抽象派风格的」(干扰项)；C「物质的；有形的；实体的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-010",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "constitute",
+  "options": {
+   "A": "组成；构成",
+   "B": "使产生，唤起，引起（感情或想象）",
+   "C": "（从…中）得到，获得",
+   "D": "象征；是…的象征；代表"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈkɒnstɪtjuːt/",
+   "en_def": "to be the parts that together form sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：constitute = 组成；构成。其余选项：B「使产生，唤起，引起（感情或想象）」(干扰项)；C「（从…中）得到，获得」(干扰项)；D「象征；是…的象征；代表」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-011",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "syntactic",
+  "options": {
+   "A": "简约主义的；极简抽象派艺术的；极简抽象派风格的",
+   "B": "句法的",
+   "C": "隐喻的；含比喻的；比喻性的",
+   "D": "明显的；可论证的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/sɪnˈtæktɪk/",
+   "en_def": "relating to the grammatical arrangement of words in a sentence"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：syntactic = 句法的。其余选项：A「简约主义的；极简抽象派艺术的；极简抽象派风格的」(干扰项)；C「隐喻的；含比喻的；比喻性的」(干扰项)；D「明显的；可论证的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-012",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "inflection",
+  "options": {
+   "A": "标点符号；标点符号用法",
+   "B": "独立存在物；实体",
+   "C": "（尤指词尾的）屈折变化",
+   "D": "现象"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈflekʃn/",
+   "en_def": "[C, U] (esp. BrE inflexion) a change in the form of a word, esp. the ending, according to its grammatical function in a sentence"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：inflection = （尤指词尾的）屈折变化。其余选项：A「标点符号；标点符号用法」(干扰项)；B「独立存在物；实体」(干扰项)；D「现象」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-013",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "tense",
+  "options": {
+   "A": "顶点；巅峰",
+   "B": "现象",
+   "C": "标点符号；标点符号用法",
+   "D": "（动词的）时（态）"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/tens/",
+   "en_def": "[C] (grammar) a set of forms taken by a verb to indicate the time (and sometimes also the continuance or completeness) of the action in relation to the time of the utterance"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：tense = （动词的）时（态）。其余选项：A「顶点；巅峰」(干扰项)；B「现象」(干扰项)；C「标点符号；标点符号用法」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-014",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "punctuation",
+  "options": {
+   "A": "标点符号；标点符号用法",
+   "B": "对句（相连的两行长度相等的诗句）；对联",
+   "C": "形而上学；玄学",
+   "D": "（尤指词尾的）屈折变化"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌpʌŋktʃuˈeɪʃn/",
+   "en_def": "[U] the marks used in writing that divide sentences and phrases; the system of using these marks"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：punctuation = 标点符号；标点符号用法。其余选项：B「对句（相连的两行长度相等的诗句）；对联」(干扰项)；C「形而上学；玄学」(干扰项)；D「（尤指词尾的）屈折变化」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-015",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "couplet",
+  "options": {
+   "A": "（动词的）时（态）",
+   "B": "对句（相连的两行长度相等的诗句）；对联",
+   "C": "标点符号；标点符号用法",
+   "D": "十字路口"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈkʌplət/",
+   "en_def": "[C] two lines of poetry of equal length one after the other"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：couplet = 对句（相连的两行长度相等的诗句）；对联。其余选项：A「（动词的）时（态）」(干扰项)；C「标点符号；标点符号用法」(干扰项)；D「十字路口」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-016",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "inscription",
+  "options": {
+   "A": "标点符号；标点符号用法",
+   "B": "（动词的）时（态）",
+   "C": "（石头或金属上）刻写的文字，铭刻，碑文",
+   "D": "心理学家；心理学研究者"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈskrɪpʃn/",
+   "en_def": "[C] words cut in stone or metal"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：inscription = （石头或金属上）刻写的文字，铭刻，碑文。其余选项：A「标点符号；标点符号用法」(干扰项)；B「（动词的）时（态）」(干扰项)；D「心理学家；心理学研究者」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-017",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "crossroads",
+  "options": {
+   "A": "属性；性质；特征",
+   "B": "顶点；巅峰",
+   "C": "（尤指词尾的）屈折变化",
+   "D": "十字路口"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈkrɒsrəʊdz/",
+   "en_def": "[C] a place where two roads meet and cross each other"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：crossroads = 十字路口。其余选项：A「属性；性质；特征」(干扰项)；B「顶点；巅峰」(干扰项)；C「（尤指词尾的）屈折变化」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-018",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "derive",
+  "options": {
+   "A": "（从…中）得到，获得",
+   "B": "想象；想出（主意、计划等）；构想",
+   "C": "组成；构成",
+   "D": "使产生，唤起，引起（感情或想象）"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/dɪˈraɪv/",
+   "en_def": "(~ sth. from sth.) to get sth. from sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：derive = （从…中）得到，获得。其余选项：B「想象；想出（主意、计划等）；构想」(干扰项)；C「组成；构成」(干扰项)；D「使产生，唤起，引起（感情或想象）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-019",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "idiomatically",
+  "options": {
+   "A": "反之亦然",
+   "B": "符合语言习惯地；使用惯用语句地；惯用地",
+   "C": "能适应新情况地；灵活地；以可变通的方式",
+   "D": "因此；由此"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌɪdiəˈmætɪkli/",
+   "en_def": "relating to or conforming to idioms"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：idiomatically = 符合语言习惯地；使用惯用语句地；惯用地。其余选项：A「反之亦然」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)；D「因此；由此」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-020",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "invoke",
+  "options": {
+   "A": "（从…中）得到，获得",
+   "B": "组成；构成",
+   "C": "使产生，唤起，引起（感情或想象）",
+   "D": "将…理解为；将…视为"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈvəʊk/",
+   "en_def": "to make sb. have a particular feeling or imagine a particular scene"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：invoke = 使产生，唤起，引起（感情或想象）。其余选项：A「（从…中）得到，获得」(干扰项)；B「组成；构成」(干扰项)；D「将…理解为；将…视为」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-021",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "demonstrable",
+  "options": {
+   "A": "先天的；天生的；与生俱来的",
+   "B": "（各部分）相互依存的，相互依赖的",
+   "C": "语言的；语言学的",
+   "D": "明显的；可论证的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/dɪˈmɒnstrəbl/",
+   "en_def": "clearly apparent or capable of being logically proved"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：demonstrable = 明显的；可论证的。其余选项：A「先天的；天生的；与生俱来的」(干扰项)；B「（各部分）相互依存的，相互依赖的」(干扰项)；C「语言的；语言学的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-022",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "symbolize",
+  "options": {
+   "A": "象征；是…的象征；代表",
+   "B": "组成；构成",
+   "C": "（使）加速，加快",
+   "D": "引诱；吸引"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈsɪmbəlaɪz/",
+   "en_def": "to use one element to represent or evoke complex or abstract ideas beyond its literal interpretation"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：symbolize = 象征；是…的象征；代表。其余选项：B「组成；构成」(干扰项)；C「（使）加速，加快」(干扰项)；D「引诱；吸引」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-023",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "metaphorical",
+  "options": {
+   "A": "各部分密切协调的；综合的；完整统一的",
+   "B": "隐喻的；含比喻的；比喻性的",
+   "C": "物质的；有形的；实体的",
+   "D": "语言的；语言学的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌmetəˈfɒrɪkl/",
+   "en_def": "relating to language that represents one thing as another to emphasize a likened quality or deeper significance"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：metaphorical = 隐喻的；含比喻的；比喻性的。其余选项：A「各部分密切协调的；综合的；完整统一的」(干扰项)；C「物质的；有形的；实体的」(干扰项)；D「语言的；语言学的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-024",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "corporeal",
+  "options": {
+   "A": "明显的；可论证的",
+   "B": "哲学的",
+   "C": "物质的；有形的；实体的",
+   "D": "（各部分）相互依存的，相互依赖的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/kɔːˈpɔːriəl/",
+   "en_def": "that can be touched; physical rather than spiritual"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：corporeal = 物质的；有形的；实体的。其余选项：A「明显的；可论证的」(干扰项)；B「哲学的」(干扰项)；D「（各部分）相互依存的，相互依赖的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-025",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "culmination",
+  "options": {
+   "A": "十字路口",
+   "B": "形而上学；玄学",
+   "C": "独立存在物；实体",
+   "D": "顶点；巅峰"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌkʌlmɪˈneɪʃn/",
+   "en_def": "(sing.) (fml.) the highest point or end of sth., usu. happening after a long time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：culmination = 顶点；巅峰。其余选项：A「十字路口」(干扰项)；B「形而上学；玄学」(干扰项)；C「独立存在物；实体」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-026",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "component",
+  "options": {
+   "A": "组成部分；成分；部件",
+   "B": "（尤指词尾的）屈折变化",
+   "C": "顶点；巅峰",
+   "D": "（动词的）时（态）"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/kəmˈpəʊnənt/",
+   "en_def": "[C] one of several parts of which sth. is made"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：component = 组成部分；成分；部件。其余选项：B「（尤指词尾的）屈折变化」(干扰项)；C「顶点；巅峰」(干扰项)；D「（动词的）时（态）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-027",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "attribute",
+  "options": {
+   "A": "（尤指词尾的）屈折变化",
+   "B": "属性；性质；特征",
+   "C": "独立存在物；实体",
+   "D": "对句（相连的两行长度相等的诗句）；对联"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈætrɪbjuːt/",
+   "en_def": "[C] a quality or feature of sb. / sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：attribute = 属性；性质；特征。其余选项：A「（尤指词尾的）屈折变化」(干扰项)；C「独立存在物；实体」(干扰项)；D「对句（相连的两行长度相等的诗句）；对联」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-028",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "conceive",
+  "options": {
+   "A": "（从…中）得到，获得",
+   "B": "使用；利用",
+   "C": "想象；想出（主意、计划等）；构想",
+   "D": "监视；检查；跟踪调查"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/kənˈsiːv/",
+   "en_def": "(fml.) to form an idea, a plan, etc. in your mind; to imagine sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：conceive = 想象；想出（主意、计划等）；构想。其余选项：A「（从…中）得到，获得」(干扰项)；B「使用；利用」(干扰项)；D「监视；检查；跟踪调查」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-029",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "static",
+  "options": {
+   "A": "假设的；假定的",
+   "B": "语言的；语言学的",
+   "C": "句法的",
+   "D": "静止的；静态的；停滞的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈstætɪk/",
+   "en_def": "not moving, changing, or developing"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：static = 静止的；静态的；停滞的。其余选项：A「假设的；假定的」(干扰项)；B「语言的；语言学的」(干扰项)；C「句法的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-030",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "metaphysics",
+  "options": {
+   "A": "形而上学；玄学",
+   "B": "顶点；巅峰",
+   "C": "对句（相连的两行长度相等的诗句）；对联",
+   "D": "属性；性质；特征"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌmetəˈfɪzɪks/",
+   "en_def": "[U] the branch of philosophy that deals with the nature of existence, truth, and knowledge"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：metaphysics = 形而上学；玄学。其余选项：B「顶点；巅峰」(干扰项)；C「对句（相连的两行长度相等的诗句）；对联」(干扰项)；D「属性；性质；特征」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-031",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "entity",
+  "options": {
+   "A": "组成部分；成分；部件",
+   "B": "独立存在物；实体",
+   "C": "属性；性质；特征",
+   "D": "现象"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈentəti/",
+   "en_def": "[C] (fml.) sth. that exists separately from other things and has its own identity"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：entity = 独立存在物；实体。其余选项：A「组成部分；成分；部件」(干扰项)；C「属性；性质；特征」(干扰项)；D「现象」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-032",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "minimalist",
+  "options": {
+   "A": "物质的；有形的；实体的",
+   "B": "句法的",
+   "C": "简约主义的；极简抽象派艺术的；极简抽象派风格的",
+   "D": "静止的；静态的；停滞的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈmɪnɪməlɪst/",
+   "en_def": "relating to a style in art and design that emphasizes extreme simplicity and the removal of all but the essential elements"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：minimalist = 简约主义的；极简抽象派艺术的；极简抽象派风格的。其余选项：A「物质的；有形的；实体的」(干扰项)；B「句法的」(干扰项)；D「静止的；静态的；停滞的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-033",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "philosophical",
+  "options": {
+   "A": "各部分密切协调的；综合的；完整统一的",
+   "B": "假设的；假定的",
+   "C": "静止的；静态的；停滞的",
+   "D": "哲学的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌfɪləˈsɒfɪkl/",
+   "en_def": "relating to the critical examination of the fundamental nature of knowledge, reality, and existence, often approached through reasoning and questioning"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：philosophical = 哲学的。其余选项：A「各部分密切协调的；综合的；完整统一的」(干扰项)；B「假设的；假定的」(干扰项)；C「静止的；静态的；停滞的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-034",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "be composed of",
+  "options": {
+   "A": "由…组成",
+   "B": "适用；有效",
+   "C": "追溯",
+   "D": "按表面意思"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "to be formed from several parts, elements, or members"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：be composed of = 由…组成。其余选项：B「适用；有效」(干扰项)；C「追溯」(干扰项)；D「按表面意思」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-035",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "consist of",
+  "options": {
+   "A": "适用；有效",
+   "B": "由…组成",
+   "C": "（范围）涉及；（距离）延伸；（时间）延续",
+   "D": "看到；获得"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "to be made up of specific components or elements"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：consist of = 由…组成。其余选项：A「适用；有效」(干扰项)；C「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；D「看到；获得」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u1-036",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "be a testament to",
+  "options": {
+   "A": "适用；有效",
+   "B": "与生俱来；不可改变",
+   "C": "成为…的证据；证明",
+   "D": "充满"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "to serve as evidence that sth. else exists or is real"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：be a testament to = 成为…的证据；证明。其余选项：A「适用；有效」(干扰项)；B「与生俱来；不可改变」(干扰项)；D「充满」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-037",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "perspective",
+  "options": {
+   "A": "礼节；程序；仪式",
+   "B": "措辞；用语；用词",
+   "C": "态度；视角",
+   "D": "注解者；注释者"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/pəˈspektɪv/",
+   "en_def": "[C] (~ on sth.) a particular attitude toward sth.; a way of thinking about sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：perspective = 态度；视角。其余选项：A「礼节；程序；仪式」(干扰项)；B「措辞；用语；用词」(干扰项)；D「注解者；注释者」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-038",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "receptor",
+  "options": {
+   "A": "杂乱；杂乱的东西",
+   "B": "得体的举止；有分寸的行为",
+   "C": "坟墓；冢",
+   "D": "感受器"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/rɪˈseptə/",
+   "en_def": "[C] (biology) a sense organ or nerve ending in the body that reacts to changes such as heat or cold and makes the body react in a particular way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：receptor = 感受器。其余选项：A「杂乱；杂乱的东西」(干扰项)；B「得体的举止；有分寸的行为」(干扰项)；C「坟墓；冢」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-039",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "clutter",
+  "options": {
+   "A": "杂乱；杂乱的东西",
+   "B": "慰藉；安慰",
+   "C": "注解者；注释者",
+   "D": "（艺术、文学、科学等的）研究院，学会"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˈklʌtə/",
+   "en_def": "[U] (disapproving) a state of confusion; a lot of things in an untidy state, esp. things that are not necessary or are not being used"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：clutter = 杂乱；杂乱的东西。其余选项：B「慰藉；安慰」(干扰项)；C「注解者；注释者」(干扰项)；D「（艺术、文学、科学等的）研究院，学会」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-040",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "concise",
+  "options": {
+   "A": "十足的；名副其实的；不折不扣的",
+   "B": "简练的；言简意赅的",
+   "C": "匿名的；不具名的",
+   "D": "难忘的；值得纪念的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/kənˈsaɪs/",
+   "en_def": "giving only the information that is necessary and important, using few words"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：concise = 简练的；言简意赅的。其余选项：A「十足的；名副其实的；不折不扣的」(干扰项)；C「匿名的；不具名的」(干扰项)；D「难忘的；值得纪念的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-041",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "memorable",
+  "options": {
+   "A": "匿名的；不具名的",
+   "B": "（尤指居住在一起的人）共享的，共有的，共用的",
+   "C": "难忘的；值得纪念的",
+   "D": "简练的；言简意赅的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˈmemərəbl/",
+   "en_def": "special, good or unusual and therefore worth remembering or easy to remember"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：memorable = 难忘的；值得纪念的。其余选项：A「匿名的；不具名的」(干扰项)；B「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)；D「简练的；言简意赅的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-042",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "articulate",
+  "options": {
+   "A": "召唤",
+   "B": "减少；（使）减弱；降低",
+   "C": "倡导；支持",
+   "D": "清楚说明"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ɑːˈtɪkjuleɪt/",
+   "en_def": "(fml.) to express or explain one's thoughts or feelings clearly in words"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：articulate = 清楚说明。其余选项：A「召唤」(干扰项)；B「减少；（使）减弱；降低」(干扰项)；C「倡导；支持」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-043",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "physically",
+  "options": {
+   "A": "身体上",
+   "B": "能适应新情况地；灵活地；以可变通的方式",
+   "C": "令人吃惊地；非凡地",
+   "D": "据称；据传"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˈfɪzɪkli/",
+   "en_def": "in a way that is connected with a person's body rather than their mind"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：physically = 身体上。其余选项：B「能适应新情况地；灵活地；以可变通的方式」(干扰项)；C「令人吃惊地；非凡地」(干扰项)；D「据称；据传」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-044",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "summon",
+  "options": {
+   "A": "（用规则条例）约束，控制，管理",
+   "B": "召唤",
+   "C": "倡导；支持",
+   "D": "减少；（使）减弱；降低"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˈsʌmən/",
+   "en_def": "(fml.) to order sb. to come to you"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：summon = 召唤。其余选项：A「（用规则条例）约束，控制，管理」(干扰项)；C「倡导；支持」(干扰项)；D「减少；（使）减弱；降低」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-045",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "awaken",
+  "options": {
+   "A": "强制执行，强行实施（法律或规定）",
+   "B": "（用规则条例）约束，控制，管理",
+   "C": "唤醒",
+   "D": "纪念；怀念"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/əˈweɪkən/",
+   "en_def": "to cause people to start having a feeling"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：awaken = 唤醒。其余选项：A「强制执行，强行实施（法律或规定）」(干扰项)；B「（用规则条例）约束，控制，管理」(干扰项)；D「纪念；怀念」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-046",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "perfunctory",
+  "options": {
+   "A": "（尤指居住在一起的人）共享的，共有的，共用的",
+   "B": "难以控制的；任性的",
+   "C": "难忘的；值得纪念的",
+   "D": "敷衍的；草率的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/pəˈfʌŋktəri/",
+   "en_def": "(fml.) (of an action) done as a duty or habit, without real interest, attention, or feeling"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：perfunctory = 敷衍的；草率的。其余选项：A「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)；B「难以控制的；任性的」(干扰项)；C「难忘的；值得纪念的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-047",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "ambiguity",
+  "options": {
+   "A": "模糊性；不明确（的事物）",
+   "B": "注解者；注释者",
+   "C": "得体的举止；有分寸的行为",
+   "D": "哀诗；挽歌"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˌæmbɪˈɡjuːəti/",
+   "en_def": "[C, U] the state of being unclear, confusing, or not certain; things that produce this effect"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：ambiguity = 模糊性；不明确（的事物）。其余选项：B「注解者；注释者」(干扰项)；C「得体的举止；有分寸的行为」(干扰项)；D「哀诗；挽歌」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-048",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "consolation",
+  "options": {
+   "A": "典故；间接提到；暗指",
+   "B": "慰藉；安慰",
+   "C": "（对古物的）发掘，挖掘",
+   "D": "颂词；颂文"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˌkɒnsəˈleɪʃn/",
+   "en_def": "[C, U] sth. that makes you feel better when you are unhappy or disappointed"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：consolation = 慰藉；安慰。其余选项：A「典故；间接提到；暗指」(干扰项)；C「（对古物的）发掘，挖掘」(干扰项)；D「颂词；颂文」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-049",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "console",
+  "options": {
+   "A": "唤醒",
+   "B": "减少；（使）减弱；降低",
+   "C": "安慰；慰藉",
+   "D": "纪念；怀念"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/kənˈsəʊl/",
+   "en_def": "(~ sb. with sth.) to give comfort or sympathy to sb. who is unhappy or disappointed"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：console = 安慰；慰藉。其余选项：A「唤醒」(干扰项)；B「减少；（使）减弱；降低」(干扰项)；D「纪念；怀念」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-050",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "commemorate",
+  "options": {
+   "A": "倡导；支持",
+   "B": "召唤",
+   "C": "调整；使一致",
+   "D": "纪念；怀念"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/kəˈmeməreɪt/",
+   "en_def": "to remind people of an important person or event from the past with a special action or object; to exist to remind people of a person or an event from the past"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：commemorate = 纪念；怀念。其余选项：A「倡导；支持」(干扰项)；B「召唤」(干扰项)；C「调整；使一致」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-051",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "be hardwired in",
+  "options": {
+   "A": "与生俱来；不可改变",
+   "B": "（对…）保持警觉的",
+   "C": "按表面意思",
+   "D": "追溯"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "",
+   "en_def": "(of traits, behaviors, or responses, etc.) to be inherent in an individual or a system"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：be hardwired in = 与生俱来；不可改变。其余选项：B「（对…）保持警觉的」(干扰项)；C「按表面意思」(干扰项)；D「追溯」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-052",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "by extension",
+  "options": {
+   "A": "追溯",
+   "B": "由此可推；再则",
+   "C": "（对…）保持警觉的",
+   "D": "按表面意思"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "",
+   "en_def": "applying a concept to related areas beyond the original scope"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：by extension = 由此可推；再则。其余选项：A「追溯」(干扰项)；C「（对…）保持警觉的」(干扰项)；D「按表面意思」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-053",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "alert to",
+  "options": {
+   "A": "追溯",
+   "B": "由此可推；再则",
+   "C": "（对…）保持警觉的",
+   "D": "与生俱来；不可改变"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "",
+   "en_def": "being aware or watchful of sth. carefully"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：alert to = （对…）保持警觉的。其余选项：A「追溯」(干扰项)；B「由此可推；再则」(干扰项)；D「与生俱来；不可改变」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-054",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "antiquity",
+  "options": {
+   "A": "（基于情感的）观点，看法，情绪",
+   "B": "哀诗；挽歌",
+   "C": "条件；环境；状况",
+   "D": "古代（尤指古希腊和古罗马时期）"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ænˈtɪkwəti/",
+   "en_def": "[U] the ancient past, esp. the times of the Greeks and Romans"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：antiquity = 古代（尤指古希腊和古罗马时期）。其余选项：A「（基于情感的）观点，看法，情绪」(干扰项)；B「哀诗；挽歌」(干扰项)；C「条件；环境；状况」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-055",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "anthology",
+  "options": {
+   "A": "（不同作家作品的）选集，文集",
+   "B": "形象化描述；意象",
+   "C": "（基于情感的）观点，看法，情绪",
+   "D": "教化；启迪；陶冶"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ænˈθɒlədʒi/",
+   "en_def": "[C] a collection of poems, stories, etc. that have been written by different people and published together in a book"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：anthology = （不同作家作品的）选集，文集。其余选项：B「形象化描述；意象」(干扰项)；C「（基于情感的）观点，看法，情绪」(干扰项)；D「教化；启迪；陶冶」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-056",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "compile",
+  "options": {
+   "A": "倡导；支持",
+   "B": "编写（书、列表、报告等）；编纂",
+   "C": "强制执行，强行实施（法律或规定）",
+   "D": "调整；使一致"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/kəmˈpaɪl/",
+   "en_def": "to produce a book, list, report, etc. by bringing together different items, articles, songs, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：compile = 编写（书、列表、报告等）；编纂。其余选项：A「倡导；支持」(干扰项)；C「强制执行，强行实施（法律或规定）」(干扰项)；D「调整；使一致」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-057",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "duplicate",
+  "options": {
+   "A": "（基于情感的）观点，看法，情绪",
+   "B": "叙事诗；史诗",
+   "C": "完全一样的东西；复制品；副本",
+   "D": "赞美诗"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈdjuːplɪkət/",
+   "en_def": "[C] one of two or more things that are the same in every detail"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：duplicate = 完全一样的东西；复制品；副本。其余选项：A「（基于情感的）观点，看法，情绪」(干扰项)；B「叙事诗；史诗」(干扰项)；D「赞美诗」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-058",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "ritual",
+  "options": {
+   "A": "条件；环境；状况",
+   "B": "典故；间接提到；暗指",
+   "C": "古代（尤指古希腊和古罗马时期）",
+   "D": "礼节；程序；仪式"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈrɪtʃuəl/",
+   "en_def": "[C, U] a series of actions that are always performed in the same way, esp. as part of a religious ceremony"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：ritual = 礼节；程序；仪式。其余选项：A「条件；环境；状况」(干扰项)；B「典故；间接提到；暗指」(干扰项)；C「古代（尤指古希腊和古罗马时期）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-059",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "academy",
+  "options": {
+   "A": "（艺术、文学、科学等的）研究院，学会",
+   "B": "教化；启迪；陶冶",
+   "C": "得体的举止；有分寸的行为",
+   "D": "杂乱；杂乱的东西"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/əˈkædəmi/",
+   "en_def": "[C] (usu. Academy) a type of official organization which aims to encourage and develop art, literature, science, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：academy = （艺术、文学、科学等的）研究院，学会。其余选项：B「教化；启迪；陶冶」(干扰项)；C「得体的举止；有分寸的行为」(干扰项)；D「杂乱；杂乱的东西」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-060",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "epic",
+  "options": {
+   "A": "教化；启迪；陶冶",
+   "B": "叙事诗；史诗",
+   "C": "（基于情感的）观点，看法，情绪",
+   "D": "注释；解释；评注"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈepɪk/",
+   "en_def": "[C, U] a long poem about the actions of great men and women or about a nation's history; this style of poetry"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：epic = 叙事诗；史诗。其余选项：A「教化；启迪；陶冶」(干扰项)；C「（基于情感的）观点，看法，情绪」(干扰项)；D「注释；解释；评注」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-061",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "communal",
+  "options": {
+   "A": "古代的；早期的",
+   "B": "极相似的；同时发生的",
+   "C": "（尤指居住在一起的人）共享的，共有的，共用的",
+   "D": "简单的；易懂的；坦率的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/kəˈmjuːnl/",
+   "en_def": "shared by or for the use of a number of people, esp. people who live together"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：communal = （尤指居住在一起的人）共享的，共有的，共用的。其余选项：A「古代的；早期的」(干扰项)；B「极相似的；同时发生的」(干扰项)；D「简单的；易懂的；坦率的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-062",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "commentary",
+  "options": {
+   "A": "典故；间接提到；暗指",
+   "B": "杂乱；杂乱的东西",
+   "C": "（对古物的）发掘，挖掘",
+   "D": "注释；解释；评注"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈkɒməntri/",
+   "en_def": "[C] a written explanation or discussion of sth. such as a book or a play"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：commentary = 注释；解释；评注。其余选项：A「典故；间接提到；暗指」(干扰项)；B「杂乱；杂乱的东西」(干扰项)；C「（对古物的）发掘，挖掘」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-063",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "circumstance",
+  "options": {
+   "A": "条件；环境；状况",
+   "B": "模糊性；不明确（的事物）",
+   "C": "典故；间接提到；暗指",
+   "D": "态度；视角"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈsɜːkəmstəns/",
+   "en_def": "[C, usu. pl.] the conditions and facts that are connected with and affect a situation, an event, or an action"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：circumstance = 条件；环境；状况。其余选项：B「模糊性；不明确（的事物）」(干扰项)；C「典故；间接提到；暗指」(干扰项)；D「态度；视角」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-064",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "edification",
+  "options": {
+   "A": "礼节；程序；仪式",
+   "B": "教化；启迪；陶冶",
+   "C": "细小但重要的地方；微妙之处",
+   "D": "感受器"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˌedɪfɪˈkeɪʃn/",
+   "en_def": "[U] (fml.) the improvement of sb.'s mind or character"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：edification = 教化；启迪；陶冶。其余选项：A「礼节；程序；仪式」(干扰项)；C「细小但重要的地方；微妙之处」(干扰项)；D「感受器」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-065",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "hymn",
+  "options": {
+   "A": "教化；启迪；陶冶",
+   "B": "感受器",
+   "C": "赞美诗",
+   "D": "措辞；用语；用词"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/hɪm/",
+   "en_def": "[C] a song of praise"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：hymn = 赞美诗。其余选项：A「教化；启迪；陶冶」(干扰项)；B「感受器」(干扰项)；D「措辞；用语；用词」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-066",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "eulogy",
+  "options": {
+   "A": "（对古物的）发掘，挖掘",
+   "B": "礼节；程序；仪式",
+   "C": "细小但重要的地方；微妙之处",
+   "D": "颂词；颂文"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈjuːlədʒi/",
+   "en_def": "[C] a speech or piece of writing praising sb. / sth. very much"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：eulogy = 颂词；颂文。其余选项：A「（对古物的）发掘，挖掘」(干扰项)；B「礼节；程序；仪式」(干扰项)；C「细小但重要的地方；微妙之处」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-067",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "purportedly",
+  "options": {
+   "A": "据称；据传",
+   "B": "欺骗性地；误导地",
+   "C": "能适应新情况地；灵活地；以可变通的方式",
+   "D": "因此；由此"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/pɜːˈpɔːtɪdli/",
+   "en_def": "in a way that is stated to be true, although this may not be the case"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：purportedly = 据称；据传。其余选项：B「欺骗性地；误导地」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)；D「因此；由此」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-068",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "aromatic",
+  "options": {
+   "A": "古代的；早期的",
+   "B": "芳香的；有香味的",
+   "C": "匿名的；不具名的",
+   "D": "十足的；名副其实的；不折不扣的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˌærəˈmætɪk/",
+   "en_def": "having a pleasant noticeable smell"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：aromatic = 芳香的；有香味的。其余选项：A「古代的；早期的」(干扰项)；C「匿名的；不具名的」(干扰项)；D「十足的；名副其实的；不折不扣的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-069",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "rite",
+  "options": {
+   "A": "注解者；注释者",
+   "B": "条件；环境；状况",
+   "C": "（宗教等的）仪式，典礼",
+   "D": "措辞；用语；用词"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/raɪt/",
+   "en_def": "[C] a ceremony performed by a particular group of people, often for religious purposes"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：rite = （宗教等的）仪式，典礼。其余选项：A「注解者；注释者」(干扰项)；B「条件；环境；状况」(干扰项)；D「措辞；用语；用词」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-070",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "regulate",
+  "options": {
+   "A": "纪念；怀念",
+   "B": "调整；使一致",
+   "C": "减少；（使）减弱；降低",
+   "D": "（用规则条例）约束，控制，管理"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈreɡjuleɪt/",
+   "en_def": "to control sth. by means of rule"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：regulate = （用规则条例）约束，控制，管理。其余选项：A「纪念；怀念」(干扰项)；B「调整；使一致」(干扰项)；C「减少；（使）减弱；降低」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-071",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "enforce",
+  "options": {
+   "A": "强制执行，强行实施（法律或规定）",
+   "B": "清楚说明",
+   "C": "唤醒",
+   "D": "调整；使一致"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈfɔːs/",
+   "en_def": "to make sure that people obey a particular law or rule"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：enforce = 强制执行，强行实施（法律或规定）。其余选项：B「清楚说明」(干扰项)；C「唤醒」(干扰项)；D「调整；使一致」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-072",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "expansive",
+  "options": {
+   "A": "简单的；易懂的；坦率的",
+   "B": "广泛的；全面的",
+   "C": "（尤指居住在一起的人）共享的，共有的，共用的",
+   "D": "难忘的；值得纪念的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ɪkˈspænsɪv/",
+   "en_def": "covering a large subject area, rather than trying to be exact and use few words"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：expansive = 广泛的；全面的。其余选项：A「简单的；易懂的；坦率的」(干扰项)；C「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)；D「难忘的；值得纪念的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-073",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "archaic",
+  "options": {
+   "A": "难忘的；值得纪念的",
+   "B": "十足的；名副其实的；不折不扣的",
+   "C": "古代的；早期的",
+   "D": "难以控制的；任性的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ɑːˈkeɪɪk/",
+   "en_def": "from a much earlier or ancient period of history"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：archaic = 古代的；早期的。其余选项：A「难忘的；值得纪念的」(干扰项)；B「十足的；名副其实的；不折不扣的」(干扰项)；D「难以控制的；任性的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-074",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "straightforward",
+  "options": {
+   "A": "难忘的；值得纪念的",
+   "B": "古代的；早期的",
+   "C": "难以控制的；任性的",
+   "D": "简单的；易懂的；坦率的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˌstreɪtˈfɔːwəd/",
+   "en_def": "easy to do or to understand; honest and open, not hiding anything"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：straightforward = 简单的；易懂的；坦率的。其余选项：A「难忘的；值得纪念的」(干扰项)；B「古代的；早期的」(干扰项)；C「难以控制的；任性的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-075",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "deceptively",
+  "options": {
+   "A": "欺骗性地；误导地",
+   "B": "据称；据传",
+   "C": "能适应新情况地；灵活地；以可变通的方式",
+   "D": "身体上"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/dɪˈseptɪvli/",
+   "en_def": "in a way that makes you believe sth. that is not true"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：deceptively = 欺骗性地；误导地。其余选项：B「据称；据传」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)；D「身体上」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-076",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "lament",
+  "options": {
+   "A": "条件；环境；状况",
+   "B": "哀诗；挽歌",
+   "C": "措辞；用语；用词",
+   "D": "细小但重要的地方；微妙之处"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ləˈment/",
+   "en_def": "[C] (fml.) a song, piece of music, or sth. you say, that expresses a feeling of sadness"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：lament = 哀诗；挽歌。其余选项：A「条件；环境；状况」(干扰项)；C「措辞；用语；用词」(干扰项)；D「细小但重要的地方；微妙之处」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-077",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "align",
+  "options": {
+   "A": "纪念；怀念",
+   "B": "倡导；支持",
+   "C": "调整；使一致",
+   "D": "召唤"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/əˈlaɪn/",
+   "en_def": "(~ sth. with / to sth.) to organize or change sth. so that it has the right relationship to sth. else"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：align = 调整；使一致。其余选项：A「纪念；怀念」(干扰项)；B「倡导；支持」(干扰项)；D「召唤」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-078",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "hence",
+  "options": {
+   "A": "欺骗性地；误导地",
+   "B": "身体上",
+   "C": "能适应新情况地；灵活地；以可变通的方式",
+   "D": "因此；由此"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/hens/",
+   "en_def": "(fml.) for this reason"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：hence = 因此；由此。其余选项：A「欺骗性地；误导地」(干扰项)；B「身体上」(干扰项)；C「能适应新情况地；灵活地；以可变通的方式」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-079",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "diction",
+  "options": {
+   "A": "措辞；用语；用词",
+   "B": "注释；解释；评注",
+   "C": "慰藉；安慰",
+   "D": "诱惑力；引诱力；吸引力"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈdɪkʃn/",
+   "en_def": "[U] the choice and use of words in literature"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：diction = 措辞；用语；用词。其余选项：B「注释；解释；评注」(干扰项)；C「慰藉；安慰」(干扰项)；D「诱惑力；引诱力；吸引力」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-080",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "advocate",
+  "options": {
+   "A": "（用规则条例）约束，控制，管理",
+   "B": "倡导；支持",
+   "C": "强制执行，强行实施（法律或规定）",
+   "D": "清楚说明"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈædvəkeɪt/",
+   "en_def": "to publicly support a particular way of doing sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：advocate = 倡导；支持。其余选项：A「（用规则条例）约束，控制，管理」(干扰项)；C「强制执行，强行实施（法律或规定）」(干扰项)；D「清楚说明」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-081",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "veritable",
+  "options": {
+   "A": "广泛的；全面的",
+   "B": "简练的；言简意赅的",
+   "C": "十足的；名副其实的；不折不扣的",
+   "D": "（尤指居住在一起的人）共享的，共有的，共用的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈverɪtəbl/",
+   "en_def": "(only before noun) rightly named or called; real"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：veritable = 十足的；名副其实的；不折不扣的。其余选项：A「广泛的；全面的」(干扰项)；B「简练的；言简意赅的」(干扰项)；D「（尤指居住在一起的人）共享的，共有的，共用的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-082",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "excavation",
+  "options": {
+   "A": "形象化描述；意象",
+   "B": "得体的举止；有分寸的行为",
+   "C": "条件；环境；状况",
+   "D": "（对古物的）发掘，挖掘"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˌekskəˈveɪʃn/",
+   "en_def": "[C, U] the activity of digging in the ground to look for old buildings or objects that have been buried for a long time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：excavation = （对古物的）发掘，挖掘。其余选项：A「形象化描述；意象」(干扰项)；B「得体的举止；有分寸的行为」(干扰项)；C「条件；环境；状况」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-083",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "commentator",
+  "options": {
+   "A": "注解者；注释者",
+   "B": "杂乱；杂乱的东西",
+   "C": "（基于情感的）观点，看法，情绪",
+   "D": "（不同作家作品的）选集，文集"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈkɒmənteɪtə/",
+   "en_def": "[C] one who provides written explanations or discussions of sth. such as a book or a play"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：commentator = 注解者；注释者。其余选项：B「杂乱；杂乱的东西」(干扰项)；C「（基于情感的）观点，看法，情绪」(干扰项)；D「（不同作家作品的）选集，文集」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-084",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "imagery",
+  "options": {
+   "A": "诱惑力；引诱力；吸引力",
+   "B": "形象化描述；意象",
+   "C": "感受器",
+   "D": "哀诗；挽歌"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈɪmɪdʒəri/",
+   "en_def": "[U] language that produces pictures in the minds of people reading or listening"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：imagery = 形象化描述；意象。其余选项：A「诱惑力；引诱力；吸引力」(干扰项)；C「感受器」(干扰项)；D「哀诗；挽歌」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-085",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "parallel",
+  "options": {
+   "A": "难忘的；值得纪念的",
+   "B": "古代的；早期的",
+   "C": "极相似的；同时发生的",
+   "D": "难以控制的；任性的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈpærəlel/",
+   "en_def": "very similar or taking place at the same time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：parallel = 极相似的；同时发生的。其余选项：A「难忘的；值得纪念的」(干扰项)；B「古代的；早期的」(干扰项)；D「难以控制的；任性的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-086",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "allusion",
+  "options": {
+   "A": "注释；解释；评注",
+   "B": "得体的举止；有分寸的行为",
+   "C": "（对古物的）发掘，挖掘",
+   "D": "典故；间接提到；暗指"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/əˈluːʒn/",
+   "en_def": "[C, U] (~ to sb. / sth.) sth. that is said or written that refers to or mentions another person or subject in an indirect way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：allusion = 典故；间接提到；暗指。其余选项：A「注释；解释；评注」(干扰项)；B「得体的举止；有分寸的行为」(干扰项)；C「（对古物的）发掘，挖掘」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-087",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "remarkably",
+  "options": {
+   "A": "令人吃惊地；非凡地",
+   "B": "据称；据传",
+   "C": "欺骗性地；误导地",
+   "D": "身体上"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/rɪˈmɑːkəbli/",
+   "en_def": "in an unusual or a surprising way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：remarkably = 令人吃惊地；非凡地。其余选项：B「据称；据传」(干扰项)；C「欺骗性地；误导地」(干扰项)；D「身体上」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-088",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "sentiment",
+  "options": {
+   "A": "坟墓；冢",
+   "B": "（基于情感的）观点，看法，情绪",
+   "C": "注解者；注释者",
+   "D": "态度；视角"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈsentɪmənt/",
+   "en_def": "[C, U] a feeling or an opinion, esp. one based on emotions"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：sentiment = （基于情感的）观点，看法，情绪。其余选项：A「坟墓；冢」(干扰项)；C「注解者；注释者」(干扰项)；D「态度；视角」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-089",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "tomb",
+  "options": {
+   "A": "模糊性；不明确（的事物）",
+   "B": "教化；启迪；陶冶",
+   "C": "坟墓；冢",
+   "D": "得体的举止；有分寸的行为"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/tuːm/",
+   "en_def": "[C] a large grave, esp. one built of stone above or below the ground"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：tomb = 坟墓；冢。其余选项：A「模糊性；不明确（的事物）」(干扰项)；B「教化；启迪；陶冶」(干扰项)；D「得体的举止；有分寸的行为」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-090",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "manuscript",
+  "options": {
+   "A": "注解者；注释者",
+   "B": "注释；解释；评注",
+   "C": "细小但重要的地方；微妙之处",
+   "D": "（印刷术发明以前书籍或文献的）手写本，手抄本"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈmænjuskrɪpt/",
+   "en_def": "[C] a very old book or document that was written by hand before printing was invented"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：manuscript = （印刷术发明以前书籍或文献的）手写本，手抄本。其余选项：A「注解者；注释者」(干扰项)；B「注释；解释；评注」(干扰项)；C「细小但重要的地方；微妙之处」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-091",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "allure",
+  "options": {
+   "A": "诱惑力；引诱力；吸引力",
+   "B": "礼节；程序；仪式",
+   "C": "（宗教等的）仪式，典礼",
+   "D": "条件；环境；状况"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/əˈljʊə/",
+   "en_def": "[U] the quality of being attractive and exciting"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：allure = 诱惑力；引诱力；吸引力。其余选项：B「礼节；程序；仪式」(干扰项)；C「（宗教等的）仪式，典礼」(干扰项)；D「条件；环境；状况」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-092",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "propriety",
+  "options": {
+   "A": "（对古物的）发掘，挖掘",
+   "B": "得体的举止；有分寸的行为",
+   "C": "（艺术、文学、科学等的）研究院，学会",
+   "D": "慰藉；安慰"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/prəˈpraɪəti/",
+   "en_def": "[U] moral and social behavior that is considered to be correct and acceptable"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：propriety = 得体的举止；有分寸的行为。其余选项：A「（对古物的）发掘，挖掘」(干扰项)；C「（艺术、文学、科学等的）研究院，学会」(干扰项)；D「慰藉；安慰」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-093",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "subtlety",
+  "options": {
+   "A": "教化；启迪；陶冶",
+   "B": "礼节；程序；仪式",
+   "C": "细小但重要的地方；微妙之处",
+   "D": "坟墓；冢"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈsʌtlti/",
+   "en_def": "[C, usu. pl.] the small but important details or aspects of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：subtlety = 细小但重要的地方；微妙之处。其余选项：A「教化；启迪；陶冶」(干扰项)；B「礼节；程序；仪式」(干扰项)；D「坟墓；冢」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-094",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "anonymous",
+  "options": {
+   "A": "极相似的；同时发生的",
+   "B": "简单的；易懂的；坦率的",
+   "C": "敷衍的；草率的",
+   "D": "匿名的；不具名的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/əˈnɒnɪməs/",
+   "en_def": "written, given, made, etc. by sb. who does not want their name to be known or made public"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：anonymous = 匿名的；不具名的。其余选项：A「极相似的；同时发生的」(干扰项)；B「简单的；易懂的；坦率的」(干扰项)；C「敷衍的；草率的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-095",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "diminish",
+  "options": {
+   "A": "减少；（使）减弱；降低",
+   "B": "编写（书、列表、报告等）；编纂",
+   "C": "纪念；怀念",
+   "D": "（用规则条例）约束，控制，管理"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/dɪˈmɪnɪʃ/",
+   "en_def": "to become or to make sth. become smaller, weaker, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：diminish = 减少；（使）减弱；降低。其余选项：B「编写（书、列表、报告等）；编纂」(干扰项)；C「纪念；怀念」(干扰项)；D「（用规则条例）约束，控制，管理」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-096",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "wayward",
+  "options": {
+   "A": "简练的；言简意赅的",
+   "B": "难以控制的；任性的",
+   "C": "极相似的；同时发生的",
+   "D": "古代的；早期的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈweɪwəd/",
+   "en_def": "difficult to control"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：wayward = 难以控制的；任性的。其余选项：A「简练的；言简意赅的」(干扰项)；C「极相似的；同时发生的」(干扰项)；D「古代的；早期的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-097",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "flexibly",
+  "options": {
+   "A": "因此；由此",
+   "B": "据称；据传",
+   "C": "能适应新情况地；灵活地；以可变通的方式",
+   "D": "欺骗性地；误导地"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈfleksəbli/",
+   "en_def": "in a way that is able to change to suit new conditions or situations"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：flexibly = 能适应新情况地；灵活地；以可变通的方式。其余选项：A「因此；由此」(干扰项)；B「据称；据传」(干扰项)；D「欺骗性地；误导地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-098",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "date back (to)",
+  "options": {
+   "A": "由此可推；再则",
+   "B": "按表面意思",
+   "C": "与生俱来；不可改变",
+   "D": "追溯"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "to start or be made at a particular time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：date back (to) = 追溯。其余选项：A「由此可推；再则」(干扰项)；B「按表面意思」(干扰项)；C「与生俱来；不可改变」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u2-099",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "at face value",
+  "options": {
+   "A": "按表面意思",
+   "B": "（对…）保持警觉的",
+   "C": "由此可推；再则",
+   "D": "追溯"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "accepting or appreciating sth. based on its apparent, straightforward qualities, without deeper analysis or interpretation"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：at face value = 按表面意思。其余选项：B「（对…）保持警觉的」(干扰项)；C「由此可推；再则」(干扰项)；D「追溯」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-100",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "pandemic",
+  "options": {
+   "A": "（全国或全球性）流行病，大流行病",
+   "B": "壮观的场面",
+   "C": "空想家",
+   "D": "山脊；山脉"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/pænˈdemɪk/",
+   "en_def": "[C] a disease that spreads over a whole country or the whole world"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：pandemic = （全国或全球性）流行病，大流行病。其余选项：B「壮观的场面」(干扰项)；C「空想家」(干扰项)；D「山脊；山脉」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-101",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "noteworthy",
+  "options": {
+   "A": "遥远的",
+   "B": "值得注意的；显著的；重要的",
+   "C": "热带的；来自热带的；产于热带的",
+   "D": "松树的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈnəʊtˌwɜːði/",
+   "en_def": "deserving to be noticed or to receive attention because it is unusual, important, or interesting"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：noteworthy = 值得注意的；显著的；重要的。其余选项：A「遥远的」(干扰项)；C「热带的；来自热带的；产于热带的」(干扰项)；D「松树的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-102",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "coral",
+  "options": {
+   "A": "刺绣；刺绣图案；刺绣品",
+   "B": "洞察力；眼光",
+   "C": "珊瑚",
+   "D": "行为举止不拘泥成规者；放荡不羁的艺术家"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈkɒrəl/",
+   "en_def": "[U] a hard substance that is red, pink, or white in color, and that forms on the bottom of the sea from the bones of very small creatures"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：coral = 珊瑚。其余选项：A「刺绣；刺绣图案；刺绣品」(干扰项)；B「洞察力；眼光」(干扰项)；D「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-103",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "reef",
+  "options": {
+   "A": "游牧部落的人",
+   "B": "行为举止不拘泥成规者；放荡不羁的艺术家",
+   "C": "意识形态；思想体系",
+   "D": "礁；礁脉"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/riːf/",
+   "en_def": "[C] a long line of rocks or sand near the surface of the sea"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：reef = 礁；礁脉。其余选项：A「游牧部落的人」(干扰项)；B「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)；C「意识形态；思想体系」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-104",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "convention",
+  "options": {
+   "A": "（国家或首脑间的）公约，协定，协议",
+   "B": "壮观的场面",
+   "C": "马鞍",
+   "D": "珊瑚"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/kənˈvenʃn/",
+   "en_def": "[C] an official agreement between countries or leaders"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：convention = （国家或首脑间的）公约，协定，协议。其余选项：B「壮观的场面」(干扰项)；C「马鞍」(干扰项)；D「珊瑚」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-105",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "mound",
+  "options": {
+   "A": "珊瑚",
+   "B": "小山冈",
+   "C": "洞察力；眼光",
+   "D": "（全国或全球性）流行病，大流行病"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/maʊnd/",
+   "en_def": "[C] a small hill"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：mound = 小山冈。其余选项：A「珊瑚」(干扰项)；C「洞察力；眼光」(干扰项)；D「（全国或全球性）流行病，大流行病」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-106",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "delta",
+  "options": {
+   "A": "（全国或全球性）流行病，大流行病",
+   "B": "土匪",
+   "C": "三角洲",
+   "D": "主体；大部分"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈdeltə/",
+   "en_def": "[C] an area of land, shaped like a triangle, where a river has split into several smaller rivers before entering the sea"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：delta = 三角洲。其余选项：A「（全国或全球性）流行病，大流行病」(干扰项)；B「土匪」(干扰项)；D「主体；大部分」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-107",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "virtually",
+  "options": {
+   "A": "因此；由此",
+   "B": "符合语言习惯地；使用惯用语句地；惯用地",
+   "C": "身体上",
+   "D": "模拟地；虚拟地"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈvɜːtʃuəli/",
+   "en_def": "by the use of computer software that makes sth. appear to exist"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：virtually = 模拟地；虚拟地。其余选项：A「因此；由此」(干扰项)；B「符合语言习惯地；使用惯用语句地；惯用地」(干扰项)；C「身体上」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-108",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "nominate",
+  "options": {
+   "A": "提名；推荐",
+   "B": "承担；从事；负责",
+   "C": "交叉往返",
+   "D": "（吃力地）攀登，攀爬"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈnɒmɪneɪt/",
+   "en_def": "to formally suggest sb. / sth. for an important role, prize, position, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：nominate = 提名；推荐。其余选项：B「承担；从事；负责」(干扰项)；C「交叉往返」(干扰项)；D「（吃力地）攀登，攀爬」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-109",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "criterion",
+  "options": {
+   "A": "（靠垫、窗帘、衣服等的）流苏，穗，缨",
+   "B": "（判断的）标准",
+   "C": "礁；礁脉",
+   "D": "壮观的场面"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/kraɪˈtɪəriən/",
+   "en_def": "[C] (pl. criteria /-riə/) a standard by which you judge or decide sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：criterion = （判断的）标准。其余选项：A「（靠垫、窗帘、衣服等的）流苏，穗，缨」(干扰项)；C「礁；礁脉」(干扰项)；D「壮观的场面」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-110",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "submission",
+  "options": {
+   "A": "群众；民众",
+   "B": "（判断的）标准",
+   "C": "提交（物）",
+   "D": "热门地方"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/səbˈmɪʃn/",
+   "en_def": "[C, U] the document, etc. that you give; the act of giving a document, proposal, etc. to sb. in authority so that they can study or consider it"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：submission = 提交（物）。其余选项：A「群众；民众」(干扰项)；B「（判断的）标准」(干扰项)；D「热门地方」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-111",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "preempt",
+  "options": {
+   "A": "催促；督促；鼓动",
+   "B": "徜徉；闲逛；漫步",
+   "C": "喘气",
+   "D": "预先制止"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/priˈempt/",
+   "en_def": "to prevent sth. from happening by doing sth. that makes it unnecessary or impossible"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：preempt = 预先制止。其余选项：A「催促；督促；鼓动」(干扰项)；B「徜徉；闲逛；漫步」(干扰项)；C「喘气」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-112",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "annual",
+  "options": {
+   "A": "年度的；每年的；一年一次的",
+   "B": "值得注意的；显著的；重要的",
+   "C": "热带的；来自热带的；产于热带的",
+   "D": "（绘画、写作等手法）非写实的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈænjuəl/",
+   "en_def": "happening or done once every year"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：annual = 年度的；每年的；一年一次的。其余选项：B「值得注意的；显著的；重要的」(干扰项)；C「热带的；来自热带的；产于热带的」(干扰项)；D「（绘画、写作等手法）非写实的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-113",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "monitor",
+  "options": {
+   "A": "喘气",
+   "B": "监视；检查；跟踪调查",
+   "C": "横越；穿过",
+   "D": "催促；督促；鼓动"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈmɒnɪtə/",
+   "en_def": "to watch and check sth. over a period of time in order to see how it develops, so that you can make any necessary changes"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：monitor = 监视；检查；跟踪调查。其余选项：A「喘气」(干扰项)；C「横越；穿过」(干扰项)；D「催促；督促；鼓动」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-114",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "prestige",
+  "options": {
+   "A": "礁；礁脉",
+   "B": "超新星",
+   "C": "威信；声望；威望",
+   "D": "偷猎；偷捕"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/preˈstiːʒ/",
+   "en_def": "[U] the respect and admiration that sb. / sth. has because of their social position or what they have done"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：prestige = 威信；声望；威望。其余选项：A「礁；礁脉」(干扰项)；B「超新星」(干扰项)；D「偷猎；偷捕」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-115",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "tropical",
+  "options": {
+   "A": "（绘画、写作等手法）非写实的",
+   "B": "持续存在的；仍在进行的；不断发展的",
+   "C": "强劲有活力的",
+   "D": "热带的；来自热带的；产于热带的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈtrɒpɪkl/",
+   "en_def": "coming from or existing in the hottest parts of the world"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：tropical = 热带的；来自热带的；产于热带的。其余选项：A「（绘画、写作等手法）非写实的」(干扰项)；B「持续存在的；仍在进行的；不断发展的」(干扰项)；C「强劲有活力的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-116",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "ongoing",
+  "options": {
+   "A": "持续存在的；仍在进行的；不断发展的",
+   "B": "遥远的",
+   "C": "值得注意的；显著的；重要的",
+   "D": "强劲有活力的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈɒnˌɡəʊɪŋ/",
+   "en_def": "(usu. before noun) continuing to exist or develop"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：ongoing = 持续存在的；仍在进行的；不断发展的。其余选项：B「遥远的」(干扰项)；C「值得注意的；显著的；重要的」(干扰项)；D「强劲有活力的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-117",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "poaching",
+  "options": {
+   "A": "礁；礁脉",
+   "B": "偷猎；偷捕",
+   "C": "游牧部落的人",
+   "D": "背包客"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈpəʊtʃɪŋ/",
+   "en_def": "[U] the activity of illegally hunting birds, animals, or fish on sb. else's property or without permission"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：poaching = 偷猎；偷捕。其余选项：A「礁；礁脉」(干扰项)；C「游牧部落的人」(干扰项)；D「背包客」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-118",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "exploitation",
+  "options": {
+   "A": "（判断的）标准",
+   "B": "空想家",
+   "C": "开发；利用；开采",
+   "D": "书法；书法字"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˌeksplɔɪˈteɪʃn/",
+   "en_def": "[U] the use of land, oil, minerals, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：exploitation = 开发；利用；开采。其余选项：A「（判断的）标准」(干扰项)；B「空想家」(干扰项)；D「书法；书法字」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-119",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "depict",
+  "options": {
+   "A": "承担；从事；负责",
+   "B": "催促；督促；鼓动",
+   "C": "悬；挂；吊",
+   "D": "刻画；描述；描写"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/dɪˈpɪkt/",
+   "en_def": "(fml.) to give an impression of sth. in words or with a picture"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：depict = 刻画；描述；描写。其余选项：A「承担；从事；负责」(干扰项)；B「催促；督促；鼓动」(干扰项)；C「悬；挂；吊」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-120",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "crag",
+  "options": {
+   "A": "悬崖；峭壁；绝壁",
+   "B": "迷宫",
+   "C": "与别人合不来的人；行为（或思想）怪异的人",
+   "D": "守护神"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/kræɡ/",
+   "en_def": "[C] a high steep rough mass of rock"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：crag = 悬崖；峭壁；绝壁。其余选项：B「迷宫」(干扰项)；C「与别人合不来的人；行为（或思想）怪异的人」(干扰项)；D「守护神」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-121",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "southerly",
+  "options": {
+   "A": "持续存在的；仍在进行的；不断发展的",
+   "B": "南方的；向南的；南部的",
+   "C": "植物学的",
+   "D": "强劲有活力的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈsʌðəli/",
+   "en_def": "(only before noun) in or toward the south"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：southerly = 南方的；向南的；南部的。其余选项：A「持续存在的；仍在进行的；不断发展的」(干扰项)；C「植物学的」(干扰项)；D「强劲有活力的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-122",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "maze",
+  "options": {
+   "A": "（全国或全球性）流行病，大流行病",
+   "B": "博学家；博学大师",
+   "C": "迷宫",
+   "D": "植物学"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/meɪz/",
+   "en_def": "[C] a system of paths separated by walls or hedges built in a park or garden, that is designed so that it is difficult to find one's way through"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：maze = 迷宫。其余选项：A「（全国或全球性）流行病，大流行病」(干扰项)；B「博学家；博学大师」(干扰项)；D「植物学」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-123",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "cobbled",
+  "options": {
+   "A": "年度的；每年的；一年一次的",
+   "B": "根本的；潜在的；隐含的",
+   "C": "（绘画、写作等手法）非写实的",
+   "D": "（空地、车行道）用小圆石铺成的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈkɒbld/",
+   "en_def": "(of an area or a roadway) paved with small round stones"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：cobbled = （空地、车行道）用小圆石铺成的。其余选项：A「年度的；每年的；一年一次的」(干扰项)；B「根本的；潜在的；隐含的」(干扰项)；C「（绘画、写作等手法）非写实的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-124",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "blaze",
+  "options": {
+   "A": "开辟（道路）；开创（先河）",
+   "B": "悬；挂；吊",
+   "C": "提名；推荐",
+   "D": "交叉往返"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/bleɪz/",
+   "en_def": "(~ a route / trail) to be the first to do or to discover sth. that others follow"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：blaze = 开辟（道路）；开创（先河）。其余选项：B「悬；挂；吊」(干扰项)；C「提名；推荐」(干扰项)；D「交叉往返」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-125",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "zigzag",
+  "options": {
+   "A": "行为举止不拘泥成规者；放荡不羁的艺术家",
+   "B": "锯齿形线条（或形状）；之字形",
+   "C": "（国家或首脑间的）公约，协定，协议",
+   "D": "（有孔的）珠子"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈzɪɡzæɡ/",
+   "en_def": "[C] a line or pattern that looks like a series of letter Zs as it bends to the left and then to the right again"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：zigzag = 锯齿形线条（或形状）；之字形。其余选项：A「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)；C「（国家或首脑间的）公约，协定，协议」(干扰项)；D「（有孔的）珠子」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-126",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "sturdy",
+  "options": {
+   "A": "越来越快的",
+   "B": "（工艺）精制的，改进的",
+   "C": "（人、动物或身体）强壮的，健壮的",
+   "D": "值得注意的；显著的；重要的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈstɜːdi/",
+   "en_def": "(of people and animals, or their bodies) physically strong and healthy"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：sturdy = （人、动物或身体）强壮的，健壮的。其余选项：A「越来越快的」(干扰项)；B「（工艺）精制的，改进的」(干扰项)；D「值得注意的；显著的；重要的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-127",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "pony",
+  "options": {
+   "A": "金字塔形的物体（或一堆东西）",
+   "B": "（有孔的）珠子",
+   "C": "热门地方",
+   "D": "小型马；矮马"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈpəʊni/",
+   "en_def": "[C] a type of small horse"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：pony = 小型马；矮马。其余选项：A「金字塔形的物体（或一堆东西）」(干扰项)；B「（有孔的）珠子」(干扰项)；C「热门地方」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-128",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "mule",
+  "options": {
+   "A": "骡子",
+   "B": "马鞍",
+   "C": "金字塔形的物体（或一堆东西）",
+   "D": "珊瑚"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/mjuːl/",
+   "en_def": "[C] an animal that has a horse and a donkey as parents, used esp. for carrying loads"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：mule = 骡子。其余选项：B「马鞍」(干扰项)；C「金字塔形的物体（或一堆东西）」(干扰项)；D「珊瑚」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-129",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "yak",
+  "options": {
+   "A": "守护神",
+   "B": "牦牛",
+   "C": "洞察力；眼光",
+   "D": "土匪"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/jæk/",
+   "en_def": "[C] an animal of the cow family, with long horns and long hair, that lives in central Asia"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：yak = 牦牛。其余选项：A「守护神」(干扰项)；C「洞察力；眼光」(干扰项)；D「土匪」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-130",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "far-flung",
+  "options": {
+   "A": "表意的；表意字构成的",
+   "B": "值得注意的；显著的；重要的",
+   "C": "遥远的",
+   "D": "持续存在的；仍在进行的；不断发展的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌfɑːˈflʌŋ/",
+   "en_def": "(usu. before noun) (literary) being a long distance away"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：far-flung = 遥远的。其余选项：A「表意的；表意字构成的」(干扰项)；B「值得注意的；显著的；重要的」(干扰项)；D「持续存在的；仍在进行的；不断发展的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-131",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "scale",
+  "options": {
+   "A": "喘气",
+   "B": "徜徉；闲逛；漫步",
+   "C": "大量生产；大批涌现",
+   "D": "攀登；到达…顶点"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/skeɪl/",
+   "en_def": "(fml.) to climb to the top of sth. very high and steep"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：scale = 攀登；到达…顶点。其余选项：A「喘气」(干扰项)；B「徜徉；闲逛；漫步」(干扰项)；C「大量生产；大批涌现」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-132",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "tassel",
+  "options": {
+   "A": "（靠垫、窗帘、衣服等的）流苏，穗，缨",
+   "B": "小型马；矮马",
+   "C": "守护神",
+   "D": "珊瑚"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈtæsl/",
+   "en_def": "[C] a bunch of threads that are tied together at one end and hang from cushion, curtains, clothes, etc. as a decoration"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：tassel = （靠垫、窗帘、衣服等的）流苏，穗，缨。其余选项：B「小型马；矮马」(干扰项)；C「守护神」(干扰项)；D「珊瑚」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-133",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "bandit",
+  "options": {
+   "A": "博学家；博学大师",
+   "B": "土匪",
+   "C": "（国家或首脑间的）公约，协定，协议",
+   "D": "主体；大部分"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈbændɪt/",
+   "en_def": "[C] a member of an armed group of thieves who attack travelers"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：bandit = 土匪。其余选项：A「博学家；博学大师」(干扰项)；C「（国家或首脑间的）公约，协定，协议」(干扰项)；D「主体；大部分」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-134",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "musket",
+  "options": {
+   "A": "（有柄有嘴的）壶，罐",
+   "B": "礁；礁脉",
+   "C": "滑膛枪；火枪",
+   "D": "壮观的场面"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈmʌskɪt/",
+   "en_def": "[C] an early type of gun with a long barrel, which was used before rifles were invented"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：musket = 滑膛枪；火枪。其余选项：A「（有柄有嘴的）壶，罐」(干扰项)；B「礁；礁脉」(干扰项)；D「壮观的场面」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-135",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "supernova",
+  "options": {
+   "A": "迷宫",
+   "B": "热门地方",
+   "C": "书法；书法字",
+   "D": "超新星"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌsuːpəˈnəʊvə/",
+   "en_def": "[C] (pl. supernovas / supernovae /-viː/) (astronomy) a star that suddenly becomes much brighter because it is exploding"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：supernova = 超新星。其余选项：A「迷宫」(干扰项)；B「热门地方」(干扰项)；C「书法；书法字」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-136",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "nomad",
+  "options": {
+   "A": "游牧部落的人",
+   "B": "热门地方",
+   "C": "（判断的）标准",
+   "D": "（有柄有嘴的）壶，罐"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈnəʊmæd/",
+   "en_def": "[C] a member of a community that moves with its animals from place to place"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：nomad = 游牧部落的人。其余选项：B「热门地方」(干扰项)；C「（判断的）标准」(干扰项)；D「（有柄有嘴的）壶，罐」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-137",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "bohemian",
+  "options": {
+   "A": "壮观的场面",
+   "B": "行为举止不拘泥成规者；放荡不羁的艺术家",
+   "C": "植物学",
+   "D": "（有柄有嘴的）壶，罐"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/bəʊˈhiːmiən/",
+   "en_def": "[C] a person, often sb. who is involved with the arts, who lives in a very informal way without following accepted rules of behavior"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：bohemian = 行为举止不拘泥成规者；放荡不羁的艺术家。其余选项：A「壮观的场面」(干扰项)；C「植物学」(干扰项)；D「（有柄有嘴的）壶，罐」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-138",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "misfit",
+  "options": {
+   "A": "悬崖；峭壁；绝壁",
+   "B": "（有孔的）珠子",
+   "C": "与别人合不来的人；行为（或思想）怪异的人",
+   "D": "主体；大部分"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈmɪsˌfɪt/",
+   "en_def": "[C] a person who is not accepted by a particular group of people, esp. because their behavior or their ideas are very different"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：misfit = 与别人合不来的人；行为（或思想）怪异的人。其余选项：A「悬崖；峭壁；绝壁」(干扰项)；B「（有孔的）珠子」(干扰项)；D「主体；大部分」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-139",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "roam",
+  "options": {
+   "A": "承担；从事；负责",
+   "B": "大量生产；大批涌现",
+   "C": "分发；分配",
+   "D": "徜徉；闲逛；漫步"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/rəʊm/",
+   "en_def": "to walk or travel around an area without any definite aim or direction"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：roam = 徜徉；闲逛；漫步。其余选项：A「承担；从事；负责」(干扰项)；B「大量生产；大批涌现」(干扰项)；C「分发；分配」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-140",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "crisscross",
+  "options": {
+   "A": "交叉往返",
+   "B": "喘气",
+   "C": "悬；挂；吊",
+   "D": "（吃力地）攀登，攀爬"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈkrɪskrɒs/",
+   "en_def": "to travel from one side to the other and back again many times, following different routes"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：crisscross = 交叉往返。其余选项：B「喘气」(干扰项)；C「悬；挂；吊」(干扰项)；D「（吃力地）攀登，攀爬」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-141",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "botany",
+  "options": {
+   "A": "威信；声望；威望",
+   "B": "植物学",
+   "C": "小型马；矮马",
+   "D": "（有柄有嘴的）壶，罐"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈbɒtəni/",
+   "en_def": "[U] the scientific study of plants and their structure"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：botany = 植物学。其余选项：A「威信；声望；威望」(干扰项)；C「小型马；矮马」(干扰项)；D「（有柄有嘴的）壶，罐」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-142",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "spawn",
+  "options": {
+   "A": "预先制止",
+   "B": "交叉往返",
+   "C": "大量生产；大批涌现",
+   "D": "攀登；到达…顶点"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/spɔːn/",
+   "en_def": "to produce or generate sth., esp. in large numbers"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：spawn = 大量生产；大批涌现。其余选项：A「预先制止」(干扰项)；B「交叉往返」(干扰项)；D「攀登；到达…顶点」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-143",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "undertake",
+  "options": {
+   "A": "大量生产；大批涌现",
+   "B": "提名；推荐",
+   "C": "分发；分配",
+   "D": "承担；从事；负责"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌʌndəˈteɪk/",
+   "en_def": "(fml.) to make oneself responsible for sth. and start doing it"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：undertake = 承担；从事；负责。其余选项：A「大量生产；大批涌现」(干扰项)；B「提名；推荐」(干扰项)；C「分发；分配」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-144",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "traverse",
+  "options": {
+   "A": "横越；穿过",
+   "B": "攀登；到达…顶点",
+   "C": "交叉往返",
+   "D": "徜徉；闲逛；漫步"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/trəˈvɜːs/",
+   "en_def": "(fml.) to cross an area of land or water"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：traverse = 横越；穿过。其余选项：B「攀登；到达…顶点」(干扰项)；C「交叉往返」(干扰项)；D「徜徉；闲逛；漫步」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-145",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "clamber",
+  "options": {
+   "A": "喘气",
+   "B": "（吃力地）攀登，攀爬",
+   "C": "使用；利用",
+   "D": "催促；督促；鼓动"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈklæmbə/",
+   "en_def": "(~ up) to climb or move with difficulty or a lot of effort, using your hands and feet"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：clamber = （吃力地）攀登，攀爬。其余选项：A「喘气」(干扰项)；C「使用；利用」(干扰项)；D「催促；督促；鼓动」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-146",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "jug",
+  "options": {
+   "A": "偷猎；偷捕",
+   "B": "主体；大部分",
+   "C": "（有柄有嘴的）壶，罐",
+   "D": "珊瑚"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/dʒʌɡ/",
+   "en_def": "[C] (BrE) (AmE pitcher) a container with a handle and a lip, for holding and pouring liquids"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：jug = （有柄有嘴的）壶，罐。其余选项：A「偷猎；偷捕」(干扰项)；B「主体；大部分」(干扰项)；D「珊瑚」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-147",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "patron saint",
+  "options": {
+   "A": "书法；书法字",
+   "B": "偷猎；偷捕",
+   "C": "意识形态；思想体系",
+   "D": "守护神"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌpeɪtrən ˈseɪnt/",
+   "en_def": "[C] someone believed to give special protection to a place or a group of people"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：patron saint = 守护神。其余选项：A「书法；书法字」(干扰项)；B「偷猎；偷捕」(干扰项)；C「意识形态；思想体系」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-148",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "backpacker",
+  "options": {
+   "A": "背包客",
+   "B": "小型马；矮马",
+   "C": "三角洲",
+   "D": "提交（物）"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈbækˌpækə/",
+   "en_def": "[C] a person who goes traveling for pleasure, usu. with not very much money and with a bag on their back"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：backpacker = 背包客。其余选项：B「小型马；矮马」(干扰项)；C「三角洲」(干扰项)；D「提交（物）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-149",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "bead",
+  "options": {
+   "A": "刺绣；刺绣图案；刺绣品",
+   "B": "（有孔的）珠子",
+   "C": "滑膛枪；火枪",
+   "D": "开发；利用；开采"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/biːd/",
+   "en_def": "[C] a small piece of glass, wood, etc. with a hole through it, that can be put on a string with others of the same type and worn as jewelry, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：bead = （有孔的）珠子。其余选项：A「刺绣；刺绣图案；刺绣品」(干扰项)；C「滑膛枪；火枪」(干扰项)；D「开发；利用；开采」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-150",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "prod",
+  "options": {
+   "A": "分发；分配",
+   "B": "开辟（道路）；开创（先河）",
+   "C": "催促；督促；鼓动",
+   "D": "刻画；描述；描写"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/prɒd/",
+   "en_def": "(~ sb. into sth. / into doing sth.) to try to make sb. do sth., esp. when they are unwilling"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：prod = 催促；督促；鼓动。其余选项：A「分发；分配」(干扰项)；B「开辟（道路）；开创（先河）」(干扰项)；D「刻画；描述；描写」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-151",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "sling",
+  "options": {
+   "A": "使用；利用",
+   "B": "横越；穿过",
+   "C": "（吃力地）攀登，攀爬",
+   "D": "挂；吊"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/slɪŋ/",
+   "en_def": "(slung, slung) (usu. passive) to put sth. somewhere where it hangs loosely"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：sling = 挂；吊。其余选项：A「使用；利用」(干扰项)；B「横越；穿过」(干扰项)；C「（吃力地）攀登，攀爬」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-152",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "saddle",
+  "options": {
+   "A": "马鞍",
+   "B": "珊瑚",
+   "C": "土匪",
+   "D": "（判断的）标准"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈsædl/",
+   "en_def": "[C] a leather seat for a rider on a horse"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：saddle = 马鞍。其余选项：B「珊瑚」(干扰项)；C「土匪」(干扰项)；D「（判断的）标准」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-153",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "iconoclast",
+  "options": {
+   "A": "锯齿形线条（或形状）；之字形",
+   "B": "批评传统信仰（或习俗、思想）的人；反传统者",
+   "C": "植物学",
+   "D": "（靠垫、窗帘、衣服等的）流苏，穗，缨"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/aɪˈkɒnəklæst/",
+   "en_def": "[C] (fml.) a person who criticizes popular beliefs or established customs and ideas"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：iconoclast = 批评传统信仰（或习俗、思想）的人；反传统者。其余选项：A「锯齿形线条（或形状）；之字形」(干扰项)；C「植物学」(干扰项)；D「（靠垫、窗帘、衣服等的）流苏，穗，缨」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-154",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "bulk",
+  "options": {
+   "A": "土匪",
+   "B": "威信；声望；威望",
+   "C": "主体；大部分",
+   "D": "与别人合不来的人；行为（或思想）怪异的人"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/bʌlk/",
+   "en_def": "(sing.) (the ~ of sth.) the main part of sth.; most of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：bulk = 主体；大部分。其余选项：A「土匪」(干扰项)；B「威信；声望；威望」(干扰项)；D「与别人合不来的人；行为（或思想）怪异的人」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-155",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "polymath",
+  "options": {
+   "A": "（有柄有嘴的）壶，罐",
+   "B": "超新星",
+   "C": "小山冈",
+   "D": "博学家；博学大师"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈpɒlimæθ/",
+   "en_def": "[C] (fml., approving) a person who knows a lot about many different subjects"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：polymath = 博学家；博学大师。其余选项：A「（有柄有嘴的）壶，罐」(干扰项)；B「超新星」(干扰项)；C「小山冈」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-156",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "botanical",
+  "options": {
+   "A": "植物学的",
+   "B": "南方的；向南的；南部的",
+   "C": "年度的；每年的；一年一次的",
+   "D": "（工艺）精制的，改进的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/bəˈtænɪkl/",
+   "en_def": "relating to the scientific study of plants"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：botanical = 植物学的。其余选项：B「南方的；向南的；南部的」(干扰项)；C「年度的；每年的；一年一次的」(干扰项)；D「（工艺）精制的，改进的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-157",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "ideographic",
+  "options": {
+   "A": "宏伟的；华而不实的",
+   "B": "表意的；表意字构成的",
+   "C": "（绘画、写作等手法）非写实的",
+   "D": "（工艺）精制的，改进的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌɪdiəˈɡræfɪk/",
+   "en_def": "of or relating to or consisting of symbols that are used in a writing system to represent the idea of things"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：ideographic = 表意的；表意字构成的。其余选项：A「宏伟的；华而不实的」(干扰项)；C「（绘画、写作等手法）非写实的」(干扰项)；D「（工艺）精制的，改进的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-158",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "utopian",
+  "options": {
+   "A": "小型马；矮马",
+   "B": "刺绣；刺绣图案；刺绣品",
+   "C": "空想家",
+   "D": "书法；书法字"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/juːˈtəʊpiən/",
+   "en_def": "[C] a person with idealistic beliefs"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：utopian = 空想家。其余选项：A「小型马；矮马」(干扰项)；B「刺绣；刺绣图案；刺绣品」(干扰项)；D「书法；书法字」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-159",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "distribute",
+  "options": {
+   "A": "提名；推荐",
+   "B": "开辟（道路）；开创（先河）",
+   "C": "交叉往返",
+   "D": "分发；分配"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/dɪˈstrɪbjuːt/",
+   "en_def": "(~ sth. to / among sb. / sth.) to give things to a large number of people; to share sth. between a number of people"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：distribute = 分发；分配。其余选项：A「提名；推荐」(干扰项)；B「开辟（道路）；开创（先河）」(干扰项)；C「交叉往返」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-160",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "mecca",
+  "options": {
+   "A": "热门地方",
+   "B": "书法；书法字",
+   "C": "小山冈",
+   "D": "与别人合不来的人；行为（或思想）怪异的人"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈmekə/",
+   "en_def": "[C] (also Mecca) a place that many people like to visit, esp. for a particular reason"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：mecca = 热门地方。其余选项：B「书法；书法字」(干扰项)；C「小山冈」(干扰项)；D「与别人合不来的人；行为（或思想）怪异的人」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-161",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "huff",
+  "options": {
+   "A": "使用；利用",
+   "B": "喘气",
+   "C": "大量生产；大批涌现",
+   "D": "悬；挂；吊"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/hʌf/",
+   "en_def": "to blow out loudly"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：huff = 喘气。其余选项：A「使用；利用」(干扰项)；C「大量生产；大批涌现」(干扰项)；D「悬；挂；吊」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-162",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "piney",
+  "options": {
+   "A": "遥远的",
+   "B": "越来越快的",
+   "C": "松树的",
+   "D": "（工艺）精制的，改进的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈpaɪni/",
+   "en_def": "relating to pine trees, tall forest trees with leaves like needles"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：piney = 松树的。其余选项：A「遥远的」(干扰项)；B「越来越快的」(干扰项)；D「（工艺）精制的，改进的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-163",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "ridge",
+  "options": {
+   "A": "珊瑚",
+   "B": "洞察力；眼光",
+   "C": "金字塔形的物体（或一堆东西）",
+   "D": "山脊；山脉"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/rɪdʒ/",
+   "en_def": "[C] a narrow area of high land along the top of a line of hills; a high pointed area near the top of a mountain"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：ridge = 山脊；山脉。其余选项：A「珊瑚」(干扰项)；B「洞察力；眼光」(干扰项)；C「金字塔形的物体（或一堆东西）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-164",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "pyramid",
+  "options": {
+   "A": "金字塔形的物体（或一堆东西）",
+   "B": "偷猎；偷捕",
+   "C": "行为举止不拘泥成规者；放荡不羁的艺术家",
+   "D": "空想家"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈpɪrəmɪd/",
+   "en_def": "[C] a pile of objects with a flat base and sloping triangular sides that meet at a point"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：pyramid = 金字塔形的物体（或一堆东西）。其余选项：B「偷猎；偷捕」(干扰项)；C「行为举止不拘泥成规者；放荡不羁的艺术家」(干扰项)；D「空想家」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-165",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "suspend",
+  "options": {
+   "A": "大量生产；大批涌现",
+   "B": "悬；挂；吊",
+   "C": "刻画；描述；描写",
+   "D": "横越；穿过"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/səˈspend/",
+   "en_def": "(~ sb. / sth. from sth.) to hang sth. from sth. else"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：suspend = 悬；挂；吊。其余选项：A「大量生产；大批涌现」(干扰项)；C「刻画；描述；描写」(干扰项)；D「横越；穿过」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-166",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "sinewy",
+  "options": {
+   "A": "松树的",
+   "B": "值得注意的；显著的；重要的",
+   "C": "强劲有活力的",
+   "D": "（绘画、写作等手法）非写实的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈsɪnjuːi/",
+   "en_def": "strong and vigorous"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：sinewy = 强劲有活力的。其余选项：A「松树的」(干扰项)；B「值得注意的；显著的；重要的」(干扰项)；D「（绘画、写作等手法）非写实的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-167",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "utilize",
+  "options": {
+   "A": "刻画；描述；描写",
+   "B": "交叉往返",
+   "C": "提名；推荐",
+   "D": "使用；利用"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈjuːtɪlaɪz/",
+   "en_def": "(fml.) (~ sth. as sth.) to use sth., esp. for a practical purpose"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：utilize = 使用；利用。其余选项：A「刻画；描述；描写」(干扰项)；B「交叉往返」(干扰项)；C「提名；推荐」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-168",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "(the) masses",
+  "options": {
+   "A": "群众；民众",
+   "B": "意识形态；思想体系",
+   "C": "提交（物）",
+   "D": "（判断的）标准"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈmæsɪz/",
+   "en_def": "(pl.) the ordinary people in society, in contrast to the leaders or the highly educated people"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：(the) masses = 群众；民众。其余选项：B「意识形态；思想体系」(干扰项)；C「提交（物）」(干扰项)；D「（判断的）标准」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-169",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "ideology",
+  "options": {
+   "A": "守护神",
+   "B": "意识形态；思想体系",
+   "C": "书法；书法字",
+   "D": "开发；利用；开采"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌaɪdiˈɒlədʒi/",
+   "en_def": "[C, U] (pl. ideologies) a set of beliefs on which people base their actions"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：ideology = 意识形态；思想体系。其余选项：A「守护神」(干扰项)；C「书法；书法字」(干扰项)；D「开发；利用；开采」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-170",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "underlying",
+  "options": {
+   "A": "越来越快的",
+   "B": "持续存在的；仍在进行的；不断发展的",
+   "C": "根本的；潜在的；隐含的",
+   "D": "值得注意的；显著的；重要的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌʌndəˈlaɪɪŋ/",
+   "en_def": "important in a situation but not always easily noticed or stated clearly"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：underlying = 根本的；潜在的；隐含的。其余选项：A「越来越快的」(干扰项)；B「持续存在的；仍在进行的；不断发展的」(干扰项)；D「值得注意的；显著的；重要的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-171",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "calligraphy",
+  "options": {
+   "A": "骡子",
+   "B": "牦牛",
+   "C": "礁；礁脉",
+   "D": "书法；书法字"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/kəˈlɪɡrəfi/",
+   "en_def": "[U] beautiful handwriting people do with a special pen or brush; the art of producing this"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：calligraphy = 书法；书法字。其余选项：A「骡子」(干扰项)；B「牦牛」(干扰项)；C「礁；礁脉」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-172",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "refined",
+  "options": {
+   "A": "（工艺）精制的，改进的",
+   "B": "表意的；表意字构成的",
+   "C": "松树的",
+   "D": "植物学的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/rɪˈfaɪnd/",
+   "en_def": "(usu. before noun) (of a process) carefully developed and therefore very efficient or elegant"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：refined = （工艺）精制的，改进的。其余选项：B「表意的；表意字构成的」(干扰项)；C「松树的」(干扰项)；D「植物学的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-173",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "stylized",
+  "options": {
+   "A": "植物学的",
+   "B": "（绘画、写作等手法）非写实的",
+   "C": "持续存在的；仍在进行的；不断发展的",
+   "D": "表意的；表意字构成的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈstaɪlaɪzd/",
+   "en_def": "drawn, written, or performed in an artificial style that does not look natural or real, but that is still pleasant to look at"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：stylized = （绘画、写作等手法）非写实的。其余选项：A「植物学的」(干扰项)；C「持续存在的；仍在进行的；不断发展的」(干扰项)；D「表意的；表意字构成的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-174",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "embroidery",
+  "options": {
+   "A": "热门地方",
+   "B": "山脊；山脉",
+   "C": "刺绣；刺绣图案；刺绣品",
+   "D": "偷猎；偷捕"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ɪmˈbrɔɪdəri/",
+   "en_def": "[C, U] (pl. embroideries) the skill or activity of sewing patterns onto cloth; a pattern sewn onto cloth or cloth with patterns sewn onto it"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：embroidery = 刺绣；刺绣图案；刺绣品。其余选项：A「热门地方」(干扰项)；B「山脊；山脉」(干扰项)；D「偷猎；偷捕」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-175",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "insight",
+  "options": {
+   "A": "骡子",
+   "B": "珊瑚",
+   "C": "意识形态；思想体系",
+   "D": "洞察力；眼光"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈɪnsaɪt/",
+   "en_def": "[U] the ability to see and understand the truth about people or situations"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：insight = 洞察力；眼光。其余选项：A「骡子」(干扰项)；B「珊瑚」(干扰项)；C「意识形态；思想体系」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-176",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "manifest",
+  "options": {
+   "A": "显现；使人注意到",
+   "B": "喘气",
+   "C": "催促；督促；鼓动",
+   "D": "预先制止"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈmænɪfest/",
+   "en_def": "(fml.) (~ itself in sth.) to appear or become noticeable"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：manifest = 显现；使人注意到。其余选项：B「喘气」(干扰项)；C「催促；督促；鼓动」(干扰项)；D「预先制止」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-177",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "exponential",
+  "options": {
+   "A": "根本的；潜在的；隐含的",
+   "B": "越来越快的",
+   "C": "松树的",
+   "D": "宏伟的；华而不实的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌekspəˈnenʃl/",
+   "en_def": "(fml.) (of a rate of increase) becoming faster and faster"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：exponential = 越来越快的。其余选项：A「根本的；潜在的；隐含的」(干扰项)；C「松树的」(干扰项)；D「宏伟的；华而不实的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-178",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "grandiose",
+  "options": {
+   "A": "热带的；来自热带的；产于热带的",
+   "B": "（人、动物或身体）强壮的，健壮的",
+   "C": "宏伟的；华而不实的",
+   "D": "强劲有活力的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈɡrændiəʊs/",
+   "en_def": "(disapproving) seeming very impressive but too large, complicated, expensive, etc. to be practical or possible"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：grandiose = 宏伟的；华而不实的。其余选项：A「热带的；来自热带的；产于热带的」(干扰项)；B「（人、动物或身体）强壮的，健壮的」(干扰项)；D「强劲有活力的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-179",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "spectacle",
+  "options": {
+   "A": "背包客",
+   "B": "空想家",
+   "C": "开发；利用；开采",
+   "D": "壮观的场面"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈspektəkl/",
+   "en_def": "[C] a performance or an event that is very impressive and exciting to look at"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：spectacle = 壮观的场面。其余选项：A「背包客」(干扰项)；B「空想家」(干扰项)；C「开发；利用；开采」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-180",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "in the service of",
+  "options": {
+   "A": "为…服务",
+   "B": "看到；获得",
+   "C": "（范围）涉及；（距离）延伸；（时间）延续",
+   "D": "充满"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "doing useful work or official duties for an organization, country, important person, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：in the service of = 为…服务。其余选项：B「看到；获得」(干扰项)；C「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；D「充满」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-181",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "make money off (of) sth.",
+  "options": {
+   "A": "看到；获得",
+   "B": "从…中赚钱",
+   "C": "（范围）涉及；（距离）延伸；（时间）延续",
+   "D": "充分展现最佳素质；公平对待"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "to make a profit through sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：make money off (of) sth. = 从…中赚钱。其余选项：A「看到；获得」(干扰项)；C「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；D「充分展现最佳素质；公平对待」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u3-182",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "lay one's eyes / hands on",
+  "options": {
+   "A": "为…服务",
+   "B": "从…中赚钱",
+   "C": "看到；获得",
+   "D": "成为…的证据；证明"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "to see or get sb. / sth., esp. for the first time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：lay one's eyes / hands on = 看到；获得。其余选项：A「为…服务」(干扰项)；B「从…中赚钱」(干扰项)；D「成为…的证据；证明」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-183",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "vigorously",
+  "options": {
+   "A": "无法说明；费解地",
+   "B": "格外地；特别地",
+   "C": "积极地；有活力地",
+   "D": "模拟地；虚拟地"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈvɪɡərəsli/",
+   "en_def": "acting with a lot of energy, strength, or determination"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：vigorously = 积极地；有活力地。其余选项：A「无法说明；费解地」(干扰项)；B「格外地；特别地」(干扰项)；D「模拟地；虚拟地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-184",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "glee",
+  "options": {
+   "A": "创新；革新；新观念",
+   "B": "菊花",
+   "C": "部分",
+   "D": "高兴；欢喜"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ɡliː/",
+   "en_def": "[U] a feeling of happiness"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：glee = 高兴；欢喜。其余选项：A「创新；革新；新观念」(干扰项)；B「菊花」(干扰项)；C「部分」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-185",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "reluctance",
+  "options": {
+   "A": "勉强；不情愿",
+   "B": "创新；革新；新观念",
+   "C": "菊花",
+   "D": "（彻底的）变化"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/rɪˈlʌktəns/",
+   "en_def": "[U] unwillingness to do sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：reluctance = 勉强；不情愿。其余选项：B「创新；革新；新观念」(干扰项)；C「菊花」(干扰项)；D「（彻底的）变化」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-186",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "innovation",
+  "options": {
+   "A": "脆弱；易碎（性）",
+   "B": "创新；革新；新观念",
+   "C": "喧嚷；吵闹声",
+   "D": "（彻底的）变化"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˌɪnəˈveɪʃn/",
+   "en_def": "[U] the introduction of new ideas, methods, or things"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：innovation = 创新；革新；新观念。其余选项：A「脆弱；易碎（性）」(干扰项)；C「喧嚷；吵闹声」(干扰项)；D「（彻底的）变化」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-187",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "primal",
+  "options": {
+   "A": "冥想的；沉思的",
+   "B": "（对以后的发展）有重大意义的，影响深远的",
+   "C": "原始的；最初的；本能的",
+   "D": "粗略的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈpraɪml/",
+   "en_def": "(only before noun) (fml.) connected with the earliest origins of life; very basic"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：primal = 原始的；最初的；本能的。其余选项：A「冥想的；沉思的」(干扰项)；B「（对以后的发展）有重大意义的，影响深远的」(干扰项)；D「粗略的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-188",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "mechanism",
+  "options": {
+   "A": "勉强；不情愿",
+   "B": "高兴；欢喜",
+   "C": "菊花",
+   "D": "方法；机制"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈmekənɪzəm/",
+   "en_def": "[C] a method or a system for achieving sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：mechanism = 方法；机制。其余选项：A「勉强；不情愿」(干扰项)；B「高兴；欢喜」(干扰项)；C「菊花」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-189",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "hieroglyphics",
+  "options": {
+   "A": "象形文字",
+   "B": "脆弱；易碎（性）",
+   "C": "习性；言谈举止",
+   "D": "融合；结合"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˌhaɪərəˈɡlɪfɪks/",
+   "en_def": "(pl.) pictures or symbols used to represent words or parts of words, esp. in the ancient Egyptian writing system"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：hieroglyphics = 象形文字。其余选项：B「脆弱；易碎（性）」(干扰项)；C「习性；言谈举止」(干扰项)；D「融合；结合」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-190",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "fragility",
+  "options": {
+   "A": "约定的条件；规定",
+   "B": "脆弱；易碎（性）",
+   "C": "部分",
+   "D": "（彻底的）变化"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/frəˈdʒɪləti/",
+   "en_def": "[U] the fact of being weak and uncertain; the fact of being easy to destroy or harm"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：fragility = 脆弱；易碎（性）。其余选项：A「约定的条件；规定」(干扰项)；C「部分」(干扰项)；D「（彻底的）变化」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-191",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "subtle",
+  "options": {
+   "A": "合适的；恰当的",
+   "B": "（对以后的发展）有重大意义的，影响深远的",
+   "C": "不易察觉的；微妙的",
+   "D": "本体论的；实体论的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈsʌtl/",
+   "en_def": "(often approving) not very noticeable or obvious"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：subtle = 不易察觉的；微妙的。其余选项：A「合适的；恰当的」(干扰项)；B「（对以后的发展）有重大意义的，影响深远的」(干扰项)；D「本体论的；实体论的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-192",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "simplistic",
+  "options": {
+   "A": "敏锐的；深刻的",
+   "B": "冥想的；沉思的",
+   "C": "有生产力的；有生殖力的",
+   "D": "（把问题、局面等）过分简单化的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/sɪmˈplɪstɪk/",
+   "en_def": "(disapproving) making a problem, situation, etc. seem less difficult or complicated than it really is"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：simplistic = （把问题、局面等）过分简单化的。其余选项：A「敏锐的；深刻的」(干扰项)；B「冥想的；沉思的」(干扰项)；C「有生产力的；有生殖力的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-193",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "mannerism",
+  "options": {
+   "A": "习性；言谈举止",
+   "B": "微观世界；缩影",
+   "C": "勉强；不情愿",
+   "D": "限制；约束"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈmænərɪzəm/",
+   "en_def": "[C] a particular habit or way of speaking or behaving that sb. has but is not aware of"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：mannerism = 习性；言谈举止。其余选项：B「微观世界；缩影」(干扰项)；C「勉强；不情愿」(干扰项)；D「限制；约束」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-194",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "constraint",
+  "options": {
+   "A": "微观世界；缩影",
+   "B": "限制；约束",
+   "C": "菊花",
+   "D": "创新；革新；新观念"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/kənˈstreɪnt/",
+   "en_def": "[C] a thing that limits or restricts your freedom to do sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：constraint = 限制；约束。其余选项：A「微观世界；缩影」(干扰项)；C「菊花」(干扰项)；D「创新；革新；新观念」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-195",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "appropriate",
+  "options": {
+   "A": "粗略的",
+   "B": "先前的；较早的",
+   "C": "合适的；恰当的",
+   "D": "（对以后的发展）有重大意义的，影响深远的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/əˈprəʊpri-ət/",
+   "en_def": "suitable, acceptable or correct for the particular circumstances"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：appropriate = 合适的；恰当的。其余选项：A「粗略的」(干扰项)；B「先前的；较早的」(干扰项)；D「（对以后的发展）有重大意义的，影响深远的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-196",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "accelerate",
+  "options": {
+   "A": "融合；合并",
+   "B": "冥想；沉思",
+   "C": "强制执行，强行实施（法律或规定）",
+   "D": "（使）加速，加快"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/əkˈseləreɪt/",
+   "en_def": "to happen or to make sth. happen faster or earlier than expected"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：accelerate = （使）加速，加快。其余选项：A「融合；合并」(干扰项)；B「冥想；沉思」(干扰项)；C「强制执行，强行实施（法律或规定）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-197",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "prior",
+  "options": {
+   "A": "先前的；较早的",
+   "B": "不可或缺的；必需的",
+   "C": "合适的；恰当的",
+   "D": "不易察觉的；微妙的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈpraɪə/",
+   "en_def": "happening or existing before sth. else or before a particular time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：prior = 先前的；较早的。其余选项：B「不可或缺的；必需的」(干扰项)；C「合适的；恰当的」(干扰项)；D「不易察觉的；微妙的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-198",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "acute",
+  "options": {
+   "A": "冥想的；沉思的",
+   "B": "敏锐的；深刻的",
+   "C": "有生产力的；有生殖力的",
+   "D": "概念的；观念的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/əˈkjuːt/",
+   "en_def": "intelligent and quick to notice and understand things"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：acute = 敏锐的；深刻的。其余选项：A「冥想的；沉思的」(干扰项)；C「有生产力的；有生殖力的」(干扰项)；D「概念的；观念的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-199",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "stipulation",
+  "options": {
+   "A": "（彻底的）变化",
+   "B": "方法；机制",
+   "C": "约定的条件；规定",
+   "D": "勉强；不情愿"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˌstɪpjuˈleɪʃn/",
+   "en_def": "[C, U] (fml.) a clear and definite statement that sth. must be done, or about how it must be done"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：stipulation = 约定的条件；规定。其余选项：A「（彻底的）变化」(干扰项)；B「方法；机制」(干扰项)；D「勉强；不情愿」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-200",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "pertain to",
+  "options": {
+   "A": "成立；出现",
+   "B": "由此可推；再则",
+   "C": "追溯",
+   "D": "与…相关；关于"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "",
+   "en_def": "to be connected with sth. / sb."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：pertain to = 与…相关；关于。其余选项：A「成立；出现」(干扰项)；B「由此可推；再则」(干扰项)；C「追溯」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-201",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "lay the groundwork for",
+  "options": {
+   "A": "为…打下基础",
+   "B": "成立；出现",
+   "C": "与生俱来；不可改变",
+   "D": "（范围）涉及；（距离）延伸；（时间）延续"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "",
+   "en_def": "to prepare the foundation for future actions or developments"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：lay the groundwork for = 为…打下基础。其余选项：B「成立；出现」(干扰项)；C「与生俱来；不可改变」(干扰项)；D「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-202",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "meld",
+  "options": {
+   "A": "冥想；沉思",
+   "B": "融合；合并",
+   "C": "使具有，注入（某特性）",
+   "D": "（使）加速，加快"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/meld/",
+   "en_def": "to combine with sth. else"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：meld = 融合；合并。其余选项：A「冥想；沉思」(干扰项)；C「使具有，注入（某特性）」(干扰项)；D「（使）加速，加快」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-203",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "notably",
+  "options": {
+   "A": "积极地；有活力地",
+   "B": "无法说明；费解地",
+   "C": "格外地；特别地",
+   "D": "身体上"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈnəʊtəbli/",
+   "en_def": "used to say that a person or thing is a typical example or the most important example of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：notably = 格外地；特别地。其余选项：A「积极地；有活力地」(干扰项)；B「无法说明；费解地」(干扰项)；D「身体上」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-204",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "seminal",
+  "options": {
+   "A": "（把问题、局面等）过分简单化的",
+   "B": "合适的；恰当的",
+   "C": "不可或缺的；必需的",
+   "D": "（对以后的发展）有重大意义的，影响深远的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈsemɪnl/",
+   "en_def": "(fml.) very important and having a strong influence on later developments"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：seminal = （对以后的发展）有重大意义的，影响深远的。其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；B「合适的；恰当的」(干扰项)；C「不可或缺的；必需的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-205",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "racket",
+  "options": {
+   "A": "喧嚷；吵闹声",
+   "B": "宇宙论",
+   "C": "方法；机制",
+   "D": "（彻底的）变化"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈrækɪt/",
+   "en_def": "(sing.) (infml.) a loud unpleasant noise"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：racket = 喧嚷；吵闹声。其余选项：B「宇宙论」(干扰项)；C「方法；机制」(干扰项)；D「（彻底的）变化」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-206",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "chrysanthemum",
+  "options": {
+   "A": "限制；约束",
+   "B": "菊花",
+   "C": "习性；言谈举止",
+   "D": "脆弱；易碎（性）"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/krɪˈsænθəməm/",
+   "en_def": "[C] a large, brightly colored garden flower that is shaped like a ball and made up of many long narrow petals"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：chrysanthemum = 菊花。其余选项：A「限制；约束」(干扰项)；C「习性；言谈举止」(干扰项)；D「脆弱；易碎（性）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-207",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "scroll",
+  "options": {
+   "A": "（彻底的）变化",
+   "B": "勉强；不情愿",
+   "C": "（供书写的）长卷纸，卷轴",
+   "D": "方法；机制"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/skrəʊl/",
+   "en_def": "[C] a long roll of paper for writing on"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：scroll = （供书写的）长卷纸，卷轴。其余选项：A「（彻底的）变化」(干扰项)；B「勉强；不情愿」(干扰项)；D「方法；机制」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-208",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "cursory",
+  "options": {
+   "A": "有生产力的；有生殖力的",
+   "B": "冥想的；沉思的",
+   "C": "合适的；恰当的",
+   "D": "粗略的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈkɜːsəri/",
+   "en_def": "done very quickly without much attention to details"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：cursory = 粗略的。其余选项：A「有生产力的；有生殖力的」(干扰项)；B「冥想的；沉思的」(干扰项)；C「合适的；恰当的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-209",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "conceptual",
+  "options": {
+   "A": "概念的；观念的",
+   "B": "粗略的",
+   "C": "冥想的；沉思的",
+   "D": "（对以后的发展）有重大意义的，影响深远的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/kənˈseptʃuəl/",
+   "en_def": "related to or based on ideas"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：conceptual = 概念的；观念的。其余选项：B「粗略的」(干扰项)；C「冥想的；沉思的」(干扰项)；D「（对以后的发展）有重大意义的，影响深远的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-210",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "cosmology",
+  "options": {
+   "A": "喧嚷；吵闹声",
+   "B": "宇宙论",
+   "C": "象形文字",
+   "D": "融合；结合"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/kɒzˈmɒlədʒi/",
+   "en_def": "[C] an account or a theory about the origin and nature of the universe"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：cosmology = 宇宙论。其余选项：A「喧嚷；吵闹声」(干扰项)；C「象形文字」(干扰项)；D「融合；结合」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-211",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "inexplicably",
+  "options": {
+   "A": "格外地；特别地",
+   "B": "积极地；有活力地",
+   "C": "无法说明；费解地",
+   "D": "模拟地；虚拟地"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˌɪnɪkˈsplɪkəbli/",
+   "en_def": "in a way that cannot be explained or understood"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：inexplicably = 无法说明；费解地。其余选项：A「格外地；特别地」(干扰项)；B「积极地；有活力地」(干扰项)；D「模拟地；虚拟地」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-212",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "generative",
+  "options": {
+   "A": "（对以后的发展）有重大意义的，影响深远的",
+   "B": "不可或缺的；必需的",
+   "C": "先前的；较早的",
+   "D": "有生产力的；有生殖力的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈdʒenərətɪv/",
+   "en_def": "(fml.) able to produce sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：generative = 有生产力的；有生殖力的。其余选项：A「（对以后的发展）有重大意义的，影响深远的」(干扰项)；B「不可或缺的；必需的」(干扰项)；C「先前的；较早的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-213",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "transformation",
+  "options": {
+   "A": "（彻底的）变化",
+   "B": "勉强；不情愿",
+   "C": "（供书写的）长卷纸，卷轴",
+   "D": "脆弱；易碎（性）"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˌtrænsfəˈmeɪʃn/",
+   "en_def": "[C, U] a complete change in sb. / sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：transformation = （彻底的）变化。其余选项：B「勉强；不情愿」(干扰项)；C「（供书写的）长卷纸，卷轴」(干扰项)；D「脆弱；易碎（性）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-214",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "void",
+  "options": {
+   "A": "限制；约束",
+   "B": "空白；空虚",
+   "C": "创新；革新；新观念",
+   "D": "脆弱；易碎（性）"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/vɔɪd/",
+   "en_def": "(usu. sing.) (fml.) (literary) a large empty space where nothing exists"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：void = 空白；空虚。其余选项：A「限制；约束」(干扰项)；C「创新；革新；新观念」(干扰项)；D「脆弱；易碎（性）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-215",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "burgeon",
+  "options": {
+   "A": "使…合并；结合",
+   "B": "使具有，注入（某特性）",
+   "C": "迅速生长；快速发展",
+   "D": "融合；合并"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈbɜːdʒən/",
+   "en_def": "(fml.) to grow or develop quickly"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：burgeon = 迅速生长；快速发展。其余选项：A「使…合并；结合」(干扰项)；B「使具有，注入（某特性）」(干扰项)；D「融合；合并」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-216",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "ontological",
+  "options": {
+   "A": "敏锐的；深刻的",
+   "B": "不易察觉的；微妙的",
+   "C": "根深蒂固的；难以根除的",
+   "D": "本体论的；实体论的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˌɒntəˈlɒdʒɪkl/",
+   "en_def": "connected with the branch of philosophy that deals with the nature of existence"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：ontological = 本体论的；实体论的。其余选项：A「敏锐的；深刻的」(干扰项)；B「不易察觉的；微妙的」(干扰项)；C「根深蒂固的；难以根除的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-217",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "infuse",
+  "options": {
+   "A": "使具有，注入（某特性）",
+   "B": "融合；合并",
+   "C": "迅速生长；快速发展",
+   "D": "冥想；沉思"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈfjuːz/",
+   "en_def": "to make sb. / sth. have a particular quality"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：infuse = 使具有，注入（某特性）。其余选项：B「融合；合并」(干扰项)；C「迅速生长；快速发展」(干扰项)；D「冥想；沉思」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-218",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "portion",
+  "options": {
+   "A": "（彻底的）变化",
+   "B": "部分",
+   "C": "方法；机制",
+   "D": "微观世界；缩影"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈpɔːʃn/",
+   "en_def": "[C] one part of sth. larger"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：portion = 部分。其余选项：A「（彻底的）变化」(干扰项)；C「方法；机制」(干扰项)；D「微观世界；缩影」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-219",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "integral",
+  "options": {
+   "A": "（把问题、局面等）过分简单化的",
+   "B": "本体论的；实体论的",
+   "C": "不可或缺的；必需的",
+   "D": "原始的；最初的；本能的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈɪntɪɡrəl/",
+   "en_def": "being an essential part of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：integral = 不可或缺的；必需的。其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；B「本体论的；实体论的」(干扰项)；D「原始的；最初的；本能的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-220",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "meditate",
+  "options": {
+   "A": "迅速生长；快速发展",
+   "B": "融合；合并",
+   "C": "使具有，注入（某特性）",
+   "D": "冥想；沉思"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈmedɪteɪt/",
+   "en_def": "to think deeply, usu. in silence, esp. for religious reasons or in order to make your mind calm"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：meditate = 冥想；沉思。其余选项：A「迅速生长；快速发展」(干扰项)；B「融合；合并」(干扰项)；C「使具有，注入（某特性）」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-221",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "merge",
+  "options": {
+   "A": "使…合并；结合",
+   "B": "迅速生长；快速发展",
+   "C": "冥想；沉思",
+   "D": "改善；加强"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/mɜːdʒ/",
+   "en_def": "(~ A with B) to make two or more things combine to become one"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：merge = 使…合并；结合。其余选项：B「迅速生长；快速发展」(干扰项)；C「冥想；沉思」(干扰项)；D「改善；加强」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-222",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "microcosm",
+  "options": {
+   "A": "方法；机制",
+   "B": "微观世界；缩影",
+   "C": "勉强；不情愿",
+   "D": "高兴；欢喜"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈmaɪkrəʊkɒzəm/",
+   "en_def": "[C] a small group, society, or place that has all the features and qualities of sth. much larger"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：microcosm = 微观世界；缩影。其余选项：A「方法；机制」(干扰项)；C「勉强；不情愿」(干扰项)；D「高兴；欢喜」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-223",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "meditative",
+  "options": {
+   "A": "（把问题、局面等）过分简单化的",
+   "B": "本体论的；实体论的",
+   "C": "冥想的；沉思的",
+   "D": "原始的；最初的；本能的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈmedɪtətɪv/",
+   "en_def": "(fml.) thinking deeply and seriously about sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：meditative = 冥想的；沉思的。其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；B「本体论的；实体论的」(干扰项)；D「原始的；最初的；本能的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-224",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "ingrained",
+  "options": {
+   "A": "不易察觉的；微妙的",
+   "B": "粗略的",
+   "C": "有生产力的；有生殖力的",
+   "D": "根深蒂固的；难以根除的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈɡreɪnd/",
+   "en_def": "(of a habit, an attitude, etc.) that has existed for a long time and is therefore difficult to change"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：ingrained = 根深蒂固的；难以根除的。其余选项：A「不易察觉的；微妙的」(干扰项)；B「粗略的」(干扰项)；C「有生产力的；有生殖力的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-225",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "integration",
+  "options": {
+   "A": "融合；结合",
+   "B": "习性；言谈举止",
+   "C": "勉强；不情愿",
+   "D": "（供书写的）长卷纸，卷轴"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˌɪntɪˈɡreɪʃn/",
+   "en_def": "[C, U] the act or process of combining two or more things so that they work together effectively"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：integration = 融合；结合。其余选项：B「习性；言谈举止」(干扰项)；C「勉强；不情愿」(干扰项)；D「（供书写的）长卷纸，卷轴」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-226",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "inexhaustible",
+  "options": {
+   "A": "（把问题、局面等）过分简单化的",
+   "B": "用之不竭的；无穷无尽的",
+   "C": "粗略的",
+   "D": "根深蒂固的；难以根除的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˌɪnɪɡˈzɔːstəbl/",
+   "en_def": "existing in such large amounts that it cannot be finished or used up"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：inexhaustible = 用之不竭的；无穷无尽的。其余选项：A「（把问题、局面等）过分简单化的」(干扰项)；C「粗略的」(干扰项)；D「根深蒂固的；难以根除的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u4-227",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "come into existence",
+  "options": {
+   "A": "与…相关；关于",
+   "B": "为…打下基础",
+   "C": "成立；出现",
+   "D": "与生俱来；不可改变"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "to start to exist"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：come into existence = 成立；出现。其余选项：A「与…相关；关于」(干扰项)；B「为…打下基础」(干扰项)；D「与生俱来；不可改变」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-228",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "undernourished",
+  "options": {
+   "A": "被边缘化的；被排斥的",
+   "B": "清澈的；透明的",
+   "C": "营养不良的",
+   "D": "神圣的；神的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˌʌndəˈnʌrɪʃt/",
+   "en_def": "in bad health because of a lack of food or a lack of the right type of food"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：undernourished = 营养不良的。其余选项：A「被边缘化的；被排斥的」(干扰项)；B「清澈的；透明的」(干扰项)；D「神圣的；神的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-229",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "asymmetry",
+  "options": {
+   "A": "宁静；安宁",
+   "B": "规则；规章",
+   "C": "重建；改造",
+   "D": "不对称"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/eɪˈsɪmətri/",
+   "en_def": "[C, U] the appearance or condition that sth. has when its two sides are different in shape, size, or style"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：asymmetry = 不对称。其余选项：A「宁静；安宁」(干扰项)；B「规则；规章」(干扰项)；C「重建；改造」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-230",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "incur",
+  "options": {
+   "A": "引致，带来（成本、花费等）；蒙受",
+   "B": "保护；保卫",
+   "C": "重新分配；再分配",
+   "D": "将…理解为；将…视为"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ɪnˈkɜː/",
+   "en_def": "to bring upon oneself sth. undesirable or unpleasant, like a debt or a penalty"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：incur = 引致，带来（成本、花费等）；蒙受。其余选项：B「保护；保卫」(干扰项)；C「重新分配；再分配」(干扰项)；D「将…理解为；将…视为」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-231",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "volume",
+  "options": {
+   "A": "公平；公正",
+   "B": "量；额",
+   "C": "指导方针；指导原则；准则",
+   "D": "庄园；地产"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈvɒljuːm/",
+   "en_def": "[C, usu. sing., U] the amount of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：volume = 量；额。其余选项：A「公平；公正」(干扰项)；C「指导方针；指导原则；准则」(干扰项)；D「庄园；地产」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-232",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "equity",
+  "options": {
+   "A": "转折点；分水岭",
+   "B": "出版；发行",
+   "C": "公平；公正",
+   "D": "创业（精神）；企业家精神"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈekwəti/",
+   "en_def": "[U] (fml.) a situation in which everyone is treated equally"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：equity = 公平；公正。其余选项：A「转折点；分水岭」(干扰项)；B「出版；发行」(干扰项)；D「创业（精神）；企业家精神」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-233",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "smallholder",
+  "options": {
+   "A": "矛盾；不一致",
+   "B": "公平；公正",
+   "C": "污水管；下水道",
+   "D": "小农场主；小农业经营者"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈsmɔːlˌhəʊldə/",
+   "en_def": "[C] a person who owns or rents a small piece of land for farming"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：smallholder = 小农场主；小农业经营者。其余选项：A「矛盾；不一致」(干扰项)；B「公平；公正」(干扰项)；C「污水管；下水道」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-234",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "marginalized",
+  "options": {
+   "A": "被边缘化的；被排斥的",
+   "B": "根本的；彻底的；完全的",
+   "C": "繁荣的；兴旺的",
+   "D": "审美的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈmɑːdʒɪnəlaɪzd/",
+   "en_def": "placed in a position of little or no importance, influence, or power"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：marginalized = 被边缘化的；被排斥的。其余选项：B「根本的；彻底的；完全的」(干扰项)；C「繁荣的；兴旺的」(干扰项)；D「审美的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-235",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "agribusiness",
+  "options": {
+   "A": "规则；规章",
+   "B": "农业综合企业；农业综合经营",
+   "C": "庄园；地产",
+   "D": "档案；档案馆；档案室"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈæɡriˌbɪznəs/",
+   "en_def": "[C, U] an industry concerned with the production and sale of farm products, esp. involving large companies"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：agribusiness = 农业综合企业；农业综合经营。其余选项：A「规则；规章」(干扰项)；C「庄园；地产」(干扰项)；D「档案；档案馆；档案室」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-236",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "creditworthiness",
+  "options": {
+   "A": "农业综合企业；农业综合经营",
+   "B": "小农场主；小农业经营者",
+   "C": "信誉；信用",
+   "D": "重建；改造"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈkredɪtˌwɜːðinəs/",
+   "en_def": "[U] the degree to which a person or company is deemed suitable for receiving financial credit based on their past payment reliability"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：creditworthiness = 信誉；信用。其余选项：A「农业综合企业；农业综合经营」(干扰项)；B「小农场主；小农业经营者」(干扰项)；D「重建；改造」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-237",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "sufficient",
+  "options": {
+   "A": "繁荣的；兴旺的",
+   "B": "神圣的；神的",
+   "C": "使精神振奋的",
+   "D": "足够的；充足的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/səˈfɪʃnt/",
+   "en_def": "enough for a particular purpose; as much as you need"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：sufficient = 足够的；充足的。其余选项：A「繁荣的；兴旺的」(干扰项)；B「神圣的；神的」(干扰项)；C「使精神振奋的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-238",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "governance",
+  "options": {
+   "A": "管理；治理",
+   "B": "档案；档案馆；档案室",
+   "C": "基础设施；基础建设",
+   "D": "指导方针；指导原则；准则"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈɡʌvənəns/",
+   "en_def": "[U] the activity of controlling or directing sth. (such as a country or an organization)"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：governance = 管理；治理。其余选项：B「档案；档案馆；档案室」(干扰项)；C「基础设施；基础建设」(干扰项)；D「指导方针；指导原则；准则」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-239",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "tempt",
+  "options": {
+   "A": "将…理解为；将…视为",
+   "B": "引诱；吸引",
+   "C": "包围；围住",
+   "D": "改善；加强"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/tempt/",
+   "en_def": "to attract sb. or to make sb. want to do or have sth., even if they know it is wrong"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：tempt = 引诱；吸引。其余选项：A「将…理解为；将…视为」(干扰项)；C「包围；围住」(干扰项)；D「改善；加强」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-240",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "infrastructure",
+  "options": {
+   "A": "污水管；下水道",
+   "B": "量；额",
+   "C": "基础设施；基础建设",
+   "D": "管理；治理"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈɪnfrəˌstrʌktʃə/",
+   "en_def": "[C, U] the basic systems and services that are necessary for a country or an organization to run smoothly"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：infrastructure = 基础设施；基础建设。其余选项：A「污水管；下水道」(干扰项)；B「量；额」(干扰项)；D「管理；治理」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-241",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "innovative",
+  "options": {
+   "A": "清澈的；透明的",
+   "B": "赤贫的",
+   "C": "营养不良的",
+   "D": "引进新思想的；采用新方法的；革新的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈɪnəvətɪv/",
+   "en_def": "introducing or using new ideas, ways of doing sth., etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：innovative = 引进新思想的；采用新方法的；革新的。其余选项：A「清澈的；透明的」(干扰项)；B「赤贫的」(干扰项)；C「营养不良的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-242",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "entrepreneurship",
+  "options": {
+   "A": "创业（精神）；企业家精神",
+   "B": "规则；规章",
+   "C": "重建；改造",
+   "D": "宁静；安宁"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˌɒntrəprəˈnɜːʃɪp/",
+   "en_def": "[U] skill in starting new businesses, esp. when this involves seeing new opportunities"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：entrepreneurship = 创业（精神）；企业家精神。其余选项：B「规则；规章」(干扰项)；C「重建；改造」(干扰项)；D「宁静；安宁」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-243",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "estate",
+  "options": {
+   "A": "商品",
+   "B": "庄园；地产",
+   "C": "规则；规章",
+   "D": "农业综合企业；农业综合经营"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪˈsteɪt/",
+   "en_def": "[C] a large area of land in the country, usu. with one large house on it and one owner"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：estate = 庄园；地产。其余选项：A「商品」(干扰项)；C「规则；规章」(干扰项)；D「农业综合企业；农业综合经营」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-244",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "laconic",
+  "options": {
+   "A": "足够的；充足的",
+   "B": "营养不良的",
+   "C": "简洁的；言简意赅的",
+   "D": "前所未有的；史无前例的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ləˈkɒnɪk/",
+   "en_def": "using only a few words to say sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：laconic = 简洁的；言简意赅的。其余选项：A「足够的；充足的」(干扰项)；B「营养不良的」(干扰项)；D「前所未有的；史无前例的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-245",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "enclose",
+  "options": {
+   "A": "调和；协调",
+   "B": "重新分配；再分配",
+   "C": "摧毁；拆除",
+   "D": "包围；围住"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈkləʊz/",
+   "en_def": "to surround sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：enclose = 包围；围住。其余选项：A「调和；协调」(干扰项)；B「重新分配；再分配」(干扰项)；C「摧毁；拆除」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-246",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "sacred",
+  "options": {
+   "A": "神圣的；神的",
+   "B": "无形的",
+   "C": "前所未有的；史无前例的",
+   "D": "严格的；缜密的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈseɪkrɪd/",
+   "en_def": "relating to a god or a religion"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：sacred = 神圣的；神的。其余选项：B「无形的」(干扰项)；C「前所未有的；史无前例的」(干扰项)；D「严格的；缜密的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-247",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "prefecture",
+  "options": {
+   "A": "不对称",
+   "B": "地方行政区域；省；县",
+   "C": "量；额",
+   "D": "（建筑物的）摧毁，拆除"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈpriːfektʃuə/",
+   "en_def": "[C] a large area which has its own local government in some countries"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：prefecture = 地方行政区域；省；县。其余选项：A「不对称」(干扰项)；C「量；额」(干扰项)；D「（建筑物的）摧毁，拆除」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-248",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "watershed",
+  "options": {
+   "A": "指导方针；指导原则；准则",
+   "B": "商品",
+   "C": "转折点；分水岭",
+   "D": "创业（精神）；企业家精神"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈwɔːtəʃed/",
+   "en_def": "[C] an event or a period of time that marks an important change"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：watershed = 转折点；分水岭。其余选项：A「指导方针；指导原则；准则」(干扰项)；B「商品」(干扰项)；D「创业（精神）；企业家精神」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-249",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "radical",
+  "options": {
+   "A": "前所未有的；史无前例的",
+   "B": "被边缘化的；被排斥的",
+   "C": "赤贫的",
+   "D": "根本的；彻底的；完全的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈrædɪkl/",
+   "en_def": "concerning the most basic and important parts of sth.; thorough and complete"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：radical = 根本的；彻底的；完全的。其余选项：A「前所未有的；史无前例的」(干扰项)；B「被边缘化的；被排斥的」(干扰项)；C「赤贫的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-250",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "unbalanced",
+  "options": {
+   "A": "不平衡的",
+   "B": "清澈的；透明的",
+   "C": "繁荣的；兴旺的",
+   "D": "被边缘化的；被排斥的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌʌnˈbælənst/",
+   "en_def": "giving too much or too little importance to one part or aspect of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：unbalanced = 不平衡的。其余选项：B「清澈的；透明的」(干扰项)；C「繁荣的；兴旺的」(干扰项)；D「被边缘化的；被排斥的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-251",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "contradiction",
+  "options": {
+   "A": "公平；公正",
+   "B": "矛盾；不一致",
+   "C": "遗产",
+   "D": "出版；发行"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌkɒntrəˈdɪkʃn/",
+   "en_def": "[C] a lack of agreement between facts, opinions, actions, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：contradiction = 矛盾；不一致。其余选项：A「公平；公正」(干扰项)；C「遗产」(干扰项)；D「出版；发行」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-252",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "sewer",
+  "options": {
+   "A": "商品",
+   "B": "（建筑物的）摧毁，拆除",
+   "C": "污水管；下水道",
+   "D": "公平；公正"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈsjuːə/",
+   "en_def": "[C] a pipe or a passage under the ground that carries away waste material and used water from houses, factories, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：sewer = 污水管；下水道。其余选项：A「商品」(干扰项)；B「（建筑物的）摧毁，拆除」(干扰项)；D「公平；公正」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-253",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "alleviate",
+  "options": {
+   "A": "引诱；吸引",
+   "B": "担保；保证",
+   "C": "改善；加强",
+   "D": "减轻，缓解（痛苦等）"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/əˈliːvieɪt/",
+   "en_def": "to make sth. less painful or difficult to deal with"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：alleviate = 减轻，缓解（痛苦等）。其余选项：A「引诱；吸引」(干扰项)；B「担保；保证」(干扰项)；C「改善；加强」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-254",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "impoverished",
+  "options": {
+   "A": "赤贫的",
+   "B": "清澈的；透明的",
+   "C": "简洁的；言简意赅的",
+   "D": "足够的；充足的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪmˈpɒvərɪʃt/",
+   "en_def": "very poor"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：impoverished = 赤贫的。其余选项：B「清澈的；透明的」(干扰项)；C「简洁的；言简意赅的」(干扰项)；D「足够的；充足的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-255",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "redistribute",
+  "options": {
+   "A": "保护；保卫",
+   "B": "重新分配；再分配",
+   "C": "减轻，缓解（痛苦等）",
+   "D": "包围；围住"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌriːdɪˈstrɪbjuːt/",
+   "en_def": "to share sth. out among people in a different way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：redistribute = 重新分配；再分配。其余选项：A「保护；保卫」(干扰项)；C「减轻，缓解（痛苦等）」(干扰项)；D「包围；围住」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-256",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "pastoral",
+  "options": {
+   "A": "独特的；特别的；有特色的",
+   "B": "清澈的；透明的",
+   "C": "田园式的",
+   "D": "根本的；彻底的；完全的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈpɑːstərəl/",
+   "en_def": "typical of the simple peaceful life in the country"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：pastoral = 田园式的。其余选项：A「独特的；特别的；有特色的」(干扰项)；B「清澈的；透明的」(干扰项)；D「根本的；彻底的；完全的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-257",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "archive",
+  "options": {
+   "A": "小村庄",
+   "B": "地方行政区域；省；县",
+   "C": "矛盾；不一致",
+   "D": "档案；档案馆；档案室"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈɑːkaɪv/",
+   "en_def": "[C] a collection of historical documents or records of a government, a family, a place, or an organization; the place where these records are stored"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：archive = 档案；档案馆；档案室。其余选项：A「小村庄」(干扰项)；B「地方行政区域；省；县」(干扰项)；C「矛盾；不一致」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-258",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "legacy",
+  "options": {
+   "A": "遗产",
+   "B": "基础设施；基础建设",
+   "C": "（建筑物的）摧毁，拆除",
+   "D": "矛盾；不一致"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈleɡəsi/",
+   "en_def": "[C] sth. that happens or exists as a result of things that happened at an earlier time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：legacy = 遗产。其余选项：B「基础设施；基础建设」(干扰项)；C「（建筑物的）摧毁，拆除」(干扰项)；D「矛盾；不一致」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-259",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "encompass",
+  "options": {
+   "A": "调和；协调",
+   "B": "包括；包含",
+   "C": "摧毁；拆除",
+   "D": "保护；保卫"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈkʌmpəs/",
+   "en_def": "to include a wide range of ideas, subjects, etc."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：encompass = 包括；包含。其余选项：A「调和；协调」(干扰项)；C「摧毁；拆除」(干扰项)；D「保护；保卫」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-260",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "publication",
+  "options": {
+   "A": "遗产",
+   "B": "庄园；地产",
+   "C": "出版；发行",
+   "D": "农业综合企业；农业综合经营"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌpʌblɪˈkeɪʃn/",
+   "en_def": "[U] the process of printing a book, magazine, etc. and offering it for sale"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：publication = 出版；发行。其余选项：A「遗产」(干扰项)；B「庄园；地产」(干扰项)；D「农业综合企业；农业综合经营」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-261",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "rigorous",
+  "options": {
+   "A": "繁荣的；兴旺的",
+   "B": "清澈的；透明的",
+   "C": "引进新思想的；采用新方法的；革新的",
+   "D": "严格的；缜密的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈrɪɡərəs/",
+   "en_def": "careful, thorough, and exact"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：rigorous = 严格的；缜密的。其余选项：A「繁荣的；兴旺的」(干扰项)；B「清澈的；透明的」(干扰项)；C「引进新思想的；采用新方法的；革新的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-262",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "intangible",
+  "options": {
+   "A": "无形的",
+   "B": "邮政的；邮寄的",
+   "C": "田园式的",
+   "D": "被边缘化的；被排斥的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈtændʒəbl/",
+   "en_def": "influencing you but cannot be physically felt"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：intangible = 无形的。其余选项：B「邮政的；邮寄的」(干扰项)；C「田园式的」(干扰项)；D「被边缘化的；被排斥的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-263",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "guideline",
+  "options": {
+   "A": "基础设施；基础建设",
+   "B": "指导方针；指导原则；准则",
+   "C": "樟脑",
+   "D": "出版；发行"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈɡaɪdlaɪn/",
+   "en_def": "[C, usu. pl.] rules or instructions about the best way to do sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：guideline = 指导方针；指导原则；准则。其余选项：A「基础设施；基础建设」(干扰项)；C「樟脑」(干扰项)；D「出版；发行」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-264",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "regulation",
+  "options": {
+   "A": "量；额",
+   "B": "小村庄",
+   "C": "规则；规章",
+   "D": "重建；改造"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌreɡjuˈleɪʃn/",
+   "en_def": "[C, usu. pl.] an official rule or order"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：regulation = 规则；规章。其余选项：A「量；额」(干扰项)；B「小村庄」(干扰项)；D「重建；改造」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-265",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "panoramic",
+  "options": {
+   "A": "相互补充的；相辅相成的",
+   "B": "邮政的；邮寄的",
+   "C": "神圣的；神的",
+   "D": "全景的；远景的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌpænəˈræmɪk/",
+   "en_def": "relating to a wide, comprehensive view that covers all aspects or parts of a subject or scene"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：panoramic = 全景的；远景的。其余选项：A「相互补充的；相辅相成的」(干扰项)；B「邮政的；邮寄的」(干扰项)；C「神圣的；神的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-266",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "postal",
+  "options": {
+   "A": "邮政的；邮寄的",
+   "B": "独特的；特别的；有特色的",
+   "C": "神圣的；神的",
+   "D": "被边缘化的；被排斥的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈpəʊstl/",
+   "en_def": "relating to the official system which takes letters from one place to another"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：postal = 邮政的；邮寄的。其余选项：B「独特的；特别的；有特色的」(干扰项)；C「神圣的；神的」(干扰项)；D「被边缘化的；被排斥的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-267",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "demolition",
+  "options": {
+   "A": "不对称",
+   "B": "（建筑物的）摧毁，拆除",
+   "C": "小农场主；小农业经营者",
+   "D": "创业（精神）；企业家精神"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌdeməˈlɪʃn/",
+   "en_def": "[C, U] the act of destroying sth., or the state of being destroyed"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：demolition = （建筑物的）摧毁，拆除。其余选项：A「不对称」(干扰项)；C「小农场主；小农业经营者」(干扰项)；D「创业（精神）；企业家精神」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-268",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "reconstruction",
+  "options": {
+   "A": "宁静；安宁",
+   "B": "樟脑",
+   "C": "重建；改造",
+   "D": "出版；发行"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌriːkənˈstrʌkʃn/",
+   "en_def": "[C, U] a copy of sth. that no longer exists; the process of building or creating sth. again that has been damaged or destroyed"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：reconstruction = 重建；改造。其余选项：A「宁静；安宁」(干扰项)；B「樟脑」(干扰项)；D「出版；发行」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-269",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "bolster",
+  "options": {
+   "A": "将…理解为；将…视为",
+   "B": "担保；保证",
+   "C": "引诱；吸引",
+   "D": "改善；加强"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈbəʊlstə/",
+   "en_def": "to improve sth. or make it stronger"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：bolster = 改善；加强。其余选项：A「将…理解为；将…视为」(干扰项)；B「担保；保证」(干扰项)；C「引诱；吸引」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-270",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "guarantee",
+  "options": {
+   "A": "担保；保证",
+   "B": "重新分配；再分配",
+   "C": "引诱；吸引",
+   "D": "调和；协调"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌɡærənˈtiː/",
+   "en_def": "to promise to do sth. or to promise that sth. will happen"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：guarantee = 担保；保证。其余选项：B「重新分配；再分配」(干扰项)；C「引诱；吸引」(干扰项)；D「调和；协调」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-271",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "safeguard",
+  "options": {
+   "A": "将…理解为；将…视为",
+   "B": "保护；保卫",
+   "C": "摧毁；拆除",
+   "D": "引致，带来（成本、花费等）；蒙受"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈseɪfɡɑːd/",
+   "en_def": "(fml.) to protect sth. from harm or damage"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：safeguard = 保护；保卫。其余选项：A「将…理解为；将…视为」(干扰项)；C「摧毁；拆除」(干扰项)；D「引致，带来（成本、花费等）；蒙受」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-272",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "demolish",
+  "options": {
+   "A": "担保；保证",
+   "B": "引致，带来（成本、花费等）；蒙受",
+   "C": "摧毁；拆除",
+   "D": "包围；围住"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/dɪˈmɒlɪʃ/",
+   "en_def": "to completely destroy a building"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：demolish = 摧毁；拆除。其余选项：A「担保；保证」(干扰项)；B「引致，带来（成本、花费等）；蒙受」(干扰项)；D「包围；围住」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-273",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "hamlet",
+  "options": {
+   "A": "管理；治理",
+   "B": "农业综合企业；农业综合经营",
+   "C": "宁静；安宁",
+   "D": "小村庄"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈhæmlət/",
+   "en_def": "[C] a very small village"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：hamlet = 小村庄。其余选项：A「管理；治理」(干扰项)；B「农业综合企业；农业综合经营」(干扰项)；C「宁静；安宁」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-274",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "distinctive",
+  "options": {
+   "A": "独特的；特别的；有特色的",
+   "B": "邮政的；邮寄的",
+   "C": "足够的；充足的",
+   "D": "繁荣的；兴旺的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/dɪˈstɪŋktɪv/",
+   "en_def": "having a special quality, character, or appearance that is different and easy to recognize"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：distinctive = 独特的；特别的；有特色的。其余选项：B「邮政的；邮寄的」(干扰项)；C「足够的；充足的」(干扰项)；D「繁荣的；兴旺的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-275",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "perceive",
+  "options": {
+   "A": "担保；保证",
+   "B": "将…理解为；将…视为",
+   "C": "调和；协调",
+   "D": "包括；包含"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/pəˈsiːv/",
+   "en_def": "to understand or think of sb. / sth. in a particular way"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：perceive = 将…理解为；将…视为。其余选项：A「担保；保证」(干扰项)；C「调和；协调」(干扰项)；D「包括；包含」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-276",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "commodity",
+  "options": {
+   "A": "宁静；安宁",
+   "B": "农业综合企业；农业综合经营",
+   "C": "商品",
+   "D": "规则；规章"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/kəˈmɒdəti/",
+   "en_def": "[C] a product that is bought and sold"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：commodity = 商品。其余选项：A「宁静；安宁」(干扰项)；B「农业综合企业；农业综合经营」(干扰项)；D「规则；规章」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-277",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "complementary",
+  "options": {
+   "A": "独特的；特别的；有特色的",
+   "B": "无形的",
+   "C": "被边缘化的；被排斥的",
+   "D": "相互补充的；相辅相成的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌkɒmplɪˈmentri/",
+   "en_def": "relating to things that are different but make a good combination"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：complementary = 相互补充的；相辅相成的。其余选项：A「独特的；特别的；有特色的」(干扰项)；B「无形的」(干扰项)；C「被边缘化的；被排斥的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-278",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "aesthetic",
+  "options": {
+   "A": "审美的",
+   "B": "简洁的；言简意赅的",
+   "C": "足够的；充足的",
+   "D": "根本的；彻底的；完全的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/iːsˈθetɪk/",
+   "en_def": "connected with beauty and art and the understanding of beautiful things"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：aesthetic = 审美的。其余选项：B「简洁的；言简意赅的」(干扰项)；C「足够的；充足的」(干扰项)；D「根本的；彻底的；完全的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-279",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "unprecedented",
+  "options": {
+   "A": "严格的；缜密的",
+   "B": "前所未有的；史无前例的",
+   "C": "审美的",
+   "D": "邮政的；邮寄的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ʌnˈpresɪdentɪd/",
+   "en_def": "never having happened before, or never having happened so much"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：unprecedented = 前所未有的；史无前例的。其余选项：A「严格的；缜密的」(干扰项)；C「审美的」(干扰项)；D「邮政的；邮寄的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-280",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "reconcile",
+  "options": {
+   "A": "包括；包含",
+   "B": "保护；保卫",
+   "C": "调和；协调",
+   "D": "引致，带来（成本、花费等）；蒙受"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈrekənsaɪl/",
+   "en_def": "(~ sth. with sth.) to find an acceptable way of dealing with two or more ideas, needs, etc. that seem to be opposed to each other"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：reconcile = 调和；协调。其余选项：A「包括；包含」(干扰项)；B「保护；保卫」(干扰项)；D「引致，带来（成本、花费等）；蒙受」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-281",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "camphor",
+  "options": {
+   "A": "地方行政区域；省；县",
+   "B": "庄园；地产",
+   "C": "规则；规章",
+   "D": "樟脑"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈkæmfə/",
+   "en_def": "[U] a white substance with a strong smell, used esp. to keep insects away"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：camphor = 樟脑。其余选项：A「地方行政区域；省；县」(干扰项)；B「庄园；地产」(干扰项)；C「规则；规章」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-282",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "lucid",
+  "options": {
+   "A": "清澈的；透明的",
+   "B": "审美的",
+   "C": "简洁的；言简意赅的",
+   "D": "不平衡的"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈluːsɪd/",
+   "en_def": "clear, transparent"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：lucid = 清澈的；透明的。其余选项：B「审美的」(干扰项)；C「简洁的；言简意赅的」(干扰项)；D「不平衡的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-283",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "lush",
+  "options": {
+   "A": "审美的",
+   "B": "葱郁的；草木茂盛的",
+   "C": "神圣的；神的",
+   "D": "无形的"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/lʌʃ/",
+   "en_def": "having a lot of very healthy grass or plants"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：lush = 葱郁的；草木茂盛的。其余选项：A「审美的」(干扰项)；C「神圣的；神的」(干扰项)；D「无形的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-284",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "invigorating",
+  "options": {
+   "A": "严格的；缜密的",
+   "B": "被边缘化的；被排斥的",
+   "C": "使精神振奋的",
+   "D": "相互补充的；相辅相成的"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈvɪɡəreɪtɪŋ/",
+   "en_def": "making people feel healthier, stronger, and energetic"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：invigorating = 使精神振奋的。其余选项：A「严格的；缜密的」(干扰项)；B「被边缘化的；被排斥的」(干扰项)；D「相互补充的；相辅相成的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-285",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "prosperous",
+  "options": {
+   "A": "严格的；缜密的",
+   "B": "足够的；充足的",
+   "C": "赤贫的",
+   "D": "繁荣的；兴旺的"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈprɒspərəs/",
+   "en_def": "rich and successful"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：prosperous = 繁荣的；兴旺的。其余选项：A「严格的；缜密的」(干扰项)；B「足够的；充足的」(干扰项)；C「赤贫的」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-286",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "tranquility",
+  "options": {
+   "A": "宁静；安宁",
+   "B": "（建筑物的）摧毁，拆除",
+   "C": "庄园；地产",
+   "D": "基础设施；基础建设"
+  },
+  "answer": [
+   "A"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/træŋˈkwɪləti/",
+   "en_def": "[U] a state of peace and quiet"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 A：tranquility = 宁静；安宁。其余选项：B「（建筑物的）摧毁，拆除」(干扰项)；C「庄园；地产」(干扰项)；D「基础设施；基础建设」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-287",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "do justice to",
+  "options": {
+   "A": "（范围）涉及；（距离）延伸；（时间）延续",
+   "B": "充分展现最佳素质；公平对待",
+   "C": "由…组成",
+   "D": "与生俱来；不可改变"
+  },
+  "answer": [
+   "B"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "to treat or represent sb. / sth. fairly, esp. in a way that shows how good, attractive, etc. they are"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 B：do justice to = 充分展现最佳素质；公平对待。其余选项：A「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；C「由…组成」(干扰项)；D「与生俱来；不可改变」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-288",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "be brimming with",
+  "options": {
+   "A": "（范围）涉及；（距离）延伸；（时间）延续",
+   "B": "为…打下基础",
+   "C": "充满",
+   "D": "由…组成"
+  },
+  "answer": [
+   "C"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "to be full of sth."
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 C：be brimming with = 充满。其余选项：A「（范围）涉及；（距离）延伸；（时间）延续」(干扰项)；B「为…打下基础」(干扰项)；D「由…组成」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enbo-u5-289",
+  "bank": "english_basic_other",
+  "type": "single",
+  "stem": "extend to",
+  "options": {
+   "A": "充分展现最佳素质；公平对待",
+   "B": "充满",
+   "C": "由…组成",
+   "D": "（范围）涉及；（距离）延伸；（时间）延续"
+  },
+  "answer": [
+   "D"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "短语"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "",
+   "en_def": "to cover a particular area, distance, or length of time"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "正确答案 D：extend to = （范围）涉及；（距离）延伸；（时间）延续。其余选项：A「充分展现最佳素质；公平对待」(干扰项)；B「充满」(干扰项)；C「由…组成」(干扰项)",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-001",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "语言的；语言学的",
+  "options": {},
+  "answer": [
+   "linguistic"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/lɪŋˈɡwɪstɪk/",
+   "en_def": "connected with language or the scientific study of language",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "linguistic = 语言的；语言学的（形容词） /lɪŋˈɡwɪstɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-002",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（各部分）相互依存的，相互依赖的",
+  "options": {},
+  "answer": [
+   "interdependent"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/ˌɪntədɪˈpendənt/",
+   "en_def": "consisting of parts that depend on each other",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "interdependent = （各部分）相互依存的，相互依赖的（形容词） /ˌɪntədɪˈpendənt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-003",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "假设的；假定的",
+  "options": {},
+  "answer": [
+   "hypothetical"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/ˌhaɪpəˈθetɪkl/",
+   "en_def": "based on situations or ideas which are possible and imagined rather than real and true",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "hypothetical = 假设的；假定的（形容词） /ˌhaɪpəˈθetɪkl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-004",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "现象",
+  "options": {},
+  "answer": [
+   "phenomenon"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/fɪˈnɒmɪnən/",
+   "en_def": "[C] (pl. phenomena /-ɪnə/) a fact or an event in nature or society, esp. one that is not fully understood",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "phenomenon = 现象（名词） /fɪˈnɒmɪnən/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-005",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "心理学家；心理学研究者",
+  "options": {},
+  "answer": [
+   "psychologist"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/saɪˈkɒlədʒɪst/",
+   "en_def": "[C] a person who studies the human mind and tries to explain why people behave in the way that they do",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "psychologist = 心理学家；心理学研究者（名词） /saɪˈkɒlədʒɪst/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-006",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "先天的；天生的；与生俱来的",
+  "options": {},
+  "answer": [
+   "innate"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/ɪˈneɪt/",
+   "en_def": "(of a quality, feeling, etc.) that you have when you are born",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "innate = 先天的；天生的；与生俱来的（形容词） /ɪˈneɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-007",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "反之亦然",
+  "options": {},
+  "answer": [
+   "vice versa"
+  ],
+  "topic": "Unit 1 · Viewing",
+  "tags": [
+   "Viewing",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Viewing",
+   "phonetic": "/ˌvaɪs ˈvɜːsə/",
+   "en_def": "used to say that the opposite of what you have just said is also true",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "vice versa = 反之亦然（副词） /ˌvaɪs ˈvɜːsə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-008",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "各部分密切协调的；综合的；完整统一的",
+  "options": {},
+  "answer": [
+   "integrated"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈɪntɪɡreɪtɪd/",
+   "en_def": "(usu. before noun) in which many different parts are closely connected and work successfully together",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "integrated = 各部分密切协调的；综合的；完整统一的（形容词） /ˈɪntɪɡreɪtɪd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-009",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "组成；构成",
+  "options": {},
+  "answer": [
+   "constitute"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈkɒnstɪtjuːt/",
+   "en_def": "to be the parts that together form sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "constitute = 组成；构成（动词） /ˈkɒnstɪtjuːt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-010",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "句法的",
+  "options": {},
+  "answer": [
+   "syntactic"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/sɪnˈtæktɪk/",
+   "en_def": "relating to the grammatical arrangement of words in a sentence",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "syntactic = 句法的（形容词） /sɪnˈtæktɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-011",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（尤指词尾的）屈折变化",
+  "options": {},
+  "answer": [
+   "inflection"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈflekʃn/",
+   "en_def": "[C, U] (esp. BrE inflexion) a change in the form of a word, esp. the ending, according to its grammatical function in a sentence",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "inflection = （尤指词尾的）屈折变化（名词） /ɪnˈflekʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-012",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（动词的）时（态）",
+  "options": {},
+  "answer": [
+   "tense"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/tens/",
+   "en_def": "[C] (grammar) a set of forms taken by a verb to indicate the time (and sometimes also the continuance or completeness) of the action in relation to the time of the utterance",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "tense = （动词的）时（态）（名词） /tens/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-013",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "标点符号；标点符号用法",
+  "options": {},
+  "answer": [
+   "punctuation"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌpʌŋktʃuˈeɪʃn/",
+   "en_def": "[U] the marks used in writing that divide sentences and phrases; the system of using these marks",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "punctuation = 标点符号；标点符号用法（名词） /ˌpʌŋktʃuˈeɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-014",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "对句（相连的两行长度相等的诗句）；对联",
+  "options": {},
+  "answer": [
+   "couplet"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈkʌplət/",
+   "en_def": "[C] two lines of poetry of equal length one after the other",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "couplet = 对句（相连的两行长度相等的诗句）；对联（名词） /ˈkʌplət/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-015",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（石头或金属上）刻写的文字，铭刻，碑文",
+  "options": {},
+  "answer": [
+   "inscription"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈskrɪpʃn/",
+   "en_def": "[C] words cut in stone or metal",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "inscription = （石头或金属上）刻写的文字，铭刻，碑文（名词） /ɪnˈskrɪpʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-016",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "十字路口",
+  "options": {},
+  "answer": [
+   "crossroads"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈkrɒsrəʊdz/",
+   "en_def": "[C] a place where two roads meet and cross each other",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "crossroads = 十字路口（名词） /ˈkrɒsrəʊdz/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-017",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（从…中）得到，获得",
+  "options": {},
+  "answer": [
+   "derive"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/dɪˈraɪv/",
+   "en_def": "(~ sth. from sth.) to get sth. from sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "derive = （从…中）得到，获得（动词） /dɪˈraɪv/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-018",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "符合语言习惯地；使用惯用语句地；惯用地",
+  "options": {},
+  "answer": [
+   "idiomatically"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌɪdiəˈmætɪkli/",
+   "en_def": "relating to or conforming to idioms",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "idiomatically = 符合语言习惯地；使用惯用语句地；惯用地（副词） /ˌɪdiəˈmætɪkli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-019",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "使产生，唤起，引起（感情或想象）",
+  "options": {},
+  "answer": [
+   "invoke"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈvəʊk/",
+   "en_def": "to make sb. have a particular feeling or imagine a particular scene",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "invoke = 使产生，唤起，引起（感情或想象）（动词） /ɪnˈvəʊk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-020",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "明显的；可论证的",
+  "options": {},
+  "answer": [
+   "demonstrable"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/dɪˈmɒnstrəbl/",
+   "en_def": "clearly apparent or capable of being logically proved",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "demonstrable = 明显的；可论证的（形容词） /dɪˈmɒnstrəbl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-021",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "象征；是…的象征；代表",
+  "options": {},
+  "answer": [
+   "symbolize"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈsɪmbəlaɪz/",
+   "en_def": "to use one element to represent or evoke complex or abstract ideas beyond its literal interpretation",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "symbolize = 象征；是…的象征；代表（动词） /ˈsɪmbəlaɪz/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-022",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "隐喻的；含比喻的；比喻性的",
+  "options": {},
+  "answer": [
+   "metaphorical"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌmetəˈfɒrɪkl/",
+   "en_def": "relating to language that represents one thing as another to emphasize a likened quality or deeper significance",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "metaphorical = 隐喻的；含比喻的；比喻性的（形容词） /ˌmetəˈfɒrɪkl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-023",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "物质的；有形的；实体的",
+  "options": {},
+  "answer": [
+   "corporeal"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/kɔːˈpɔːriəl/",
+   "en_def": "that can be touched; physical rather than spiritual",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "corporeal = 物质的；有形的；实体的（形容词） /kɔːˈpɔːriəl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-024",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "顶点；巅峰",
+  "options": {},
+  "answer": [
+   "culmination"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌkʌlmɪˈneɪʃn/",
+   "en_def": "(sing.) (fml.) the highest point or end of sth., usu. happening after a long time",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "culmination = 顶点；巅峰（名词） /ˌkʌlmɪˈneɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-025",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "组成部分；成分；部件",
+  "options": {},
+  "answer": [
+   "component"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/kəmˈpəʊnənt/",
+   "en_def": "[C] one of several parts of which sth. is made",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "component = 组成部分；成分；部件（名词） /kəmˈpəʊnənt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-026",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "属性；性质；特征",
+  "options": {},
+  "answer": [
+   "attribute"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈætrɪbjuːt/",
+   "en_def": "[C] a quality or feature of sb. / sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "attribute = 属性；性质；特征（名词） /ˈætrɪbjuːt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-027",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "想象；想出（主意、计划等）；构想",
+  "options": {},
+  "answer": [
+   "conceive"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/kənˈsiːv/",
+   "en_def": "(fml.) to form an idea, a plan, etc. in your mind; to imagine sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "conceive = 想象；想出（主意、计划等）；构想（动词） /kənˈsiːv/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-028",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "静止的；静态的；停滞的",
+  "options": {},
+  "answer": [
+   "static"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈstætɪk/",
+   "en_def": "not moving, changing, or developing",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "static = 静止的；静态的；停滞的（形容词） /ˈstætɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-029",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "形而上学；玄学",
+  "options": {},
+  "answer": [
+   "metaphysics"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌmetəˈfɪzɪks/",
+   "en_def": "[U] the branch of philosophy that deals with the nature of existence, truth, and knowledge",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "metaphysics = 形而上学；玄学（名词） /ˌmetəˈfɪzɪks/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-030",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "独立存在物；实体",
+  "options": {},
+  "answer": [
+   "entity"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈentəti/",
+   "en_def": "[C] (fml.) sth. that exists separately from other things and has its own identity",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "entity = 独立存在物；实体（名词） /ˈentəti/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-031",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "简约主义的；极简抽象派艺术的；极简抽象派风格的",
+  "options": {},
+  "answer": [
+   "minimalist"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˈmɪnɪməlɪst/",
+   "en_def": "relating to a style in art and design that emphasizes extreme simplicity and the removal of all but the essential elements",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "minimalist = 简约主义的；极简抽象派艺术的；极简抽象派风格的（形容词） /ˈmɪnɪməlɪst/",
+  "version": 2
+ },
+ {
+  "id": "enao-u1-032",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "哲学的",
+  "options": {},
+  "answer": [
+   "philosophical"
+  ],
+  "topic": "Unit 1 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 1,
+   "section": "Reading B",
+   "phonetic": "/ˌfɪləˈsɒfɪkl/",
+   "en_def": "relating to the critical examination of the fundamental nature of knowledge, reality, and existence, often approached through reasoning and questioning",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "philosophical = 哲学的（形容词） /ˌfɪləˈsɒfɪkl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-033",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "态度；视角",
+  "options": {},
+  "answer": [
+   "perspective"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/pəˈspektɪv/",
+   "en_def": "[C] (~ on sth.) a particular attitude toward sth.; a way of thinking about sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "perspective = 态度；视角（名词） /pəˈspektɪv/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-034",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "感受器",
+  "options": {},
+  "answer": [
+   "receptor"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/rɪˈseptə/",
+   "en_def": "[C] (biology) a sense organ or nerve ending in the body that reacts to changes such as heat or cold and makes the body react in a particular way",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "receptor = 感受器（名词） /rɪˈseptə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-035",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "杂乱；杂乱的东西",
+  "options": {},
+  "answer": [
+   "clutter"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˈklʌtə/",
+   "en_def": "[U] (disapproving) a state of confusion; a lot of things in an untidy state, esp. things that are not necessary or are not being used",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "clutter = 杂乱；杂乱的东西（名词） /ˈklʌtə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-036",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "简练的；言简意赅的",
+  "options": {},
+  "answer": [
+   "concise"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/kənˈsaɪs/",
+   "en_def": "giving only the information that is necessary and important, using few words",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "concise = 简练的；言简意赅的（形容词） /kənˈsaɪs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-037",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "难忘的；值得纪念的",
+  "options": {},
+  "answer": [
+   "memorable"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˈmemərəbl/",
+   "en_def": "special, good or unusual and therefore worth remembering or easy to remember",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "memorable = 难忘的；值得纪念的（形容词） /ˈmemərəbl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-038",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "清楚说明",
+  "options": {},
+  "answer": [
+   "articulate"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ɑːˈtɪkjuleɪt/",
+   "en_def": "(fml.) to express or explain one's thoughts or feelings clearly in words",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "articulate = 清楚说明（动词） /ɑːˈtɪkjuleɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-039",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "身体上",
+  "options": {},
+  "answer": [
+   "physically"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˈfɪzɪkli/",
+   "en_def": "in a way that is connected with a person's body rather than their mind",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "physically = 身体上（副词） /ˈfɪzɪkli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-040",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "召唤",
+  "options": {},
+  "answer": [
+   "summon"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˈsʌmən/",
+   "en_def": "(fml.) to order sb. to come to you",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "summon = 召唤（动词） /ˈsʌmən/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-041",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "唤醒",
+  "options": {},
+  "answer": [
+   "awaken"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/əˈweɪkən/",
+   "en_def": "to cause people to start having a feeling",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "awaken = 唤醒（动词） /əˈweɪkən/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-042",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "敷衍的；草率的",
+  "options": {},
+  "answer": [
+   "perfunctory"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/pəˈfʌŋktəri/",
+   "en_def": "(fml.) (of an action) done as a duty or habit, without real interest, attention, or feeling",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "perfunctory = 敷衍的；草率的（形容词） /pəˈfʌŋktəri/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-043",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "模糊性；不明确（的事物）",
+  "options": {},
+  "answer": [
+   "ambiguity"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˌæmbɪˈɡjuːəti/",
+   "en_def": "[C, U] the state of being unclear, confusing, or not certain; things that produce this effect",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ambiguity = 模糊性；不明确（的事物）（名词） /ˌæmbɪˈɡjuːəti/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-044",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "慰藉；安慰",
+  "options": {},
+  "answer": [
+   "consolation"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/ˌkɒnsəˈleɪʃn/",
+   "en_def": "[C, U] sth. that makes you feel better when you are unhappy or disappointed",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "consolation = 慰藉；安慰（名词） /ˌkɒnsəˈleɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-045",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "安慰；慰藉",
+  "options": {},
+  "answer": [
+   "console"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/kənˈsəʊl/",
+   "en_def": "(~ sb. with sth.) to give comfort or sympathy to sb. who is unhappy or disappointed",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "console = 安慰；慰藉（动词） /kənˈsəʊl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-046",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "纪念；怀念",
+  "options": {},
+  "answer": [
+   "commemorate"
+  ],
+  "topic": "Unit 2 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Viewing",
+   "phonetic": "/kəˈmeməreɪt/",
+   "en_def": "to remind people of an important person or event from the past with a special action or object; to exist to remind people of a person or an event from the past",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "commemorate = 纪念；怀念（动词） /kəˈmeməreɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-047",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "古代（尤指古希腊和古罗马时期）",
+  "options": {},
+  "answer": [
+   "antiquity"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ænˈtɪkwəti/",
+   "en_def": "[U] the ancient past, esp. the times of the Greeks and Romans",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "antiquity = 古代（尤指古希腊和古罗马时期）（名词） /ænˈtɪkwəti/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-048",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（不同作家作品的）选集，文集",
+  "options": {},
+  "answer": [
+   "anthology"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ænˈθɒlədʒi/",
+   "en_def": "[C] a collection of poems, stories, etc. that have been written by different people and published together in a book",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "anthology = （不同作家作品的）选集，文集（名词） /ænˈθɒlədʒi/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-049",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "编写（书、列表、报告等）；编纂",
+  "options": {},
+  "answer": [
+   "compile"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/kəmˈpaɪl/",
+   "en_def": "to produce a book, list, report, etc. by bringing together different items, articles, songs, etc.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "compile = 编写（书、列表、报告等）；编纂（动词） /kəmˈpaɪl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-050",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "完全一样的东西；复制品；副本",
+  "options": {},
+  "answer": [
+   "duplicate"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈdjuːplɪkət/",
+   "en_def": "[C] one of two or more things that are the same in every detail",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "duplicate = 完全一样的东西；复制品；副本（名词） /ˈdjuːplɪkət/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-051",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "礼节；程序；仪式",
+  "options": {},
+  "answer": [
+   "ritual"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈrɪtʃuəl/",
+   "en_def": "[C, U] a series of actions that are always performed in the same way, esp. as part of a religious ceremony",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ritual = 礼节；程序；仪式（名词） /ˈrɪtʃuəl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-052",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（艺术、文学、科学等的）研究院，学会",
+  "options": {},
+  "answer": [
+   "academy"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/əˈkædəmi/",
+   "en_def": "[C] (usu. Academy) a type of official organization which aims to encourage and develop art, literature, science, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "academy = （艺术、文学、科学等的）研究院，学会（名词） /əˈkædəmi/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-053",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "叙事诗；史诗",
+  "options": {},
+  "answer": [
+   "epic"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈepɪk/",
+   "en_def": "[C, U] a long poem about the actions of great men and women or about a nation's history; this style of poetry",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "epic = 叙事诗；史诗（名词） /ˈepɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-054",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（尤指居住在一起的人）共享的，共有的，共用的",
+  "options": {},
+  "answer": [
+   "communal"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/kəˈmjuːnl/",
+   "en_def": "shared by or for the use of a number of people, esp. people who live together",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "communal = （尤指居住在一起的人）共享的，共有的，共用的（形容词） /kəˈmjuːnl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-055",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "注释；解释；评注",
+  "options": {},
+  "answer": [
+   "commentary"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈkɒməntri/",
+   "en_def": "[C] a written explanation or discussion of sth. such as a book or a play",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "commentary = 注释；解释；评注（名词） /ˈkɒməntri/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-056",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "条件；环境；状况",
+  "options": {},
+  "answer": [
+   "circumstance"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈsɜːkəmstəns/",
+   "en_def": "[C, usu. pl.] the conditions and facts that are connected with and affect a situation, an event, or an action",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "circumstance = 条件；环境；状况（名词） /ˈsɜːkəmstəns/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-057",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "教化；启迪；陶冶",
+  "options": {},
+  "answer": [
+   "edification"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˌedɪfɪˈkeɪʃn/",
+   "en_def": "[U] (fml.) the improvement of sb.'s mind or character",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "edification = 教化；启迪；陶冶（名词） /ˌedɪfɪˈkeɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-058",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "赞美诗",
+  "options": {},
+  "answer": [
+   "hymn"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/hɪm/",
+   "en_def": "[C] a song of praise",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "hymn = 赞美诗（名词） /hɪm/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-059",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "颂词；颂文",
+  "options": {},
+  "answer": [
+   "eulogy"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈjuːlədʒi/",
+   "en_def": "[C] a speech or piece of writing praising sb. / sth. very much",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "eulogy = 颂词；颂文（名词） /ˈjuːlədʒi/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-060",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "据称；据传",
+  "options": {},
+  "answer": [
+   "purportedly"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/pɜːˈpɔːtɪdli/",
+   "en_def": "in a way that is stated to be true, although this may not be the case",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "purportedly = 据称；据传（副词） /pɜːˈpɔːtɪdli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-061",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "芳香的；有香味的",
+  "options": {},
+  "answer": [
+   "aromatic"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˌærəˈmætɪk/",
+   "en_def": "having a pleasant noticeable smell",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "aromatic = 芳香的；有香味的（形容词） /ˌærəˈmætɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-062",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（宗教等的）仪式，典礼",
+  "options": {},
+  "answer": [
+   "rite"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/raɪt/",
+   "en_def": "[C] a ceremony performed by a particular group of people, often for religious purposes",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "rite = （宗教等的）仪式，典礼（名词） /raɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-063",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（用规则条例）约束，控制，管理",
+  "options": {},
+  "answer": [
+   "regulate"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈreɡjuleɪt/",
+   "en_def": "to control sth. by means of rule",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "regulate = （用规则条例）约束，控制，管理（动词） /ˈreɡjuleɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-064",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "强制执行，强行实施（法律或规定）",
+  "options": {},
+  "answer": [
+   "enforce"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈfɔːs/",
+   "en_def": "to make sure that people obey a particular law or rule",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "enforce = 强制执行，强行实施（法律或规定）（动词） /ɪnˈfɔːs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-065",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "广泛的；全面的",
+  "options": {},
+  "answer": [
+   "expansive"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ɪkˈspænsɪv/",
+   "en_def": "covering a large subject area, rather than trying to be exact and use few words",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "expansive = 广泛的；全面的（形容词） /ɪkˈspænsɪv/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-066",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "古代的；早期的",
+  "options": {},
+  "answer": [
+   "archaic"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ɑːˈkeɪɪk/",
+   "en_def": "from a much earlier or ancient period of history",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "archaic = 古代的；早期的（形容词） /ɑːˈkeɪɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-067",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "简单的；易懂的；坦率的",
+  "options": {},
+  "answer": [
+   "straightforward"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˌstreɪtˈfɔːwəd/",
+   "en_def": "easy to do or to understand; honest and open, not hiding anything",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "straightforward = 简单的；易懂的；坦率的（形容词） /ˌstreɪtˈfɔːwəd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-068",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "欺骗性地；误导地",
+  "options": {},
+  "answer": [
+   "deceptively"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/dɪˈseptɪvli/",
+   "en_def": "in a way that makes you believe sth. that is not true",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "deceptively = 欺骗性地；误导地（副词） /dɪˈseptɪvli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-069",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "哀诗；挽歌",
+  "options": {},
+  "answer": [
+   "lament"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ləˈment/",
+   "en_def": "[C] (fml.) a song, piece of music, or sth. you say, that expresses a feeling of sadness",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "lament = 哀诗；挽歌（名词） /ləˈment/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-070",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "调整；使一致",
+  "options": {},
+  "answer": [
+   "align"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/əˈlaɪn/",
+   "en_def": "(~ sth. with / to sth.) to organize or change sth. so that it has the right relationship to sth. else",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "align = 调整；使一致（动词） /əˈlaɪn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-071",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "因此；由此",
+  "options": {},
+  "answer": [
+   "hence"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/hens/",
+   "en_def": "(fml.) for this reason",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "hence = 因此；由此（副词） /hens/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-072",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "措辞；用语；用词",
+  "options": {},
+  "answer": [
+   "diction"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈdɪkʃn/",
+   "en_def": "[U] the choice and use of words in literature",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "diction = 措辞；用语；用词（名词） /ˈdɪkʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-073",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "倡导；支持",
+  "options": {},
+  "answer": [
+   "advocate"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈædvəkeɪt/",
+   "en_def": "to publicly support a particular way of doing sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "advocate = 倡导；支持（动词） /ˈædvəkeɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-074",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "十足的；名副其实的；不折不扣的",
+  "options": {},
+  "answer": [
+   "veritable"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈverɪtəbl/",
+   "en_def": "(only before noun) rightly named or called; real",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "veritable = 十足的；名副其实的；不折不扣的（形容词） /ˈverɪtəbl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-075",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（对古物的）发掘，挖掘",
+  "options": {},
+  "answer": [
+   "excavation"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˌekskəˈveɪʃn/",
+   "en_def": "[C, U] the activity of digging in the ground to look for old buildings or objects that have been buried for a long time",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "excavation = （对古物的）发掘，挖掘（名词） /ˌekskəˈveɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-076",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "注解者；注释者",
+  "options": {},
+  "answer": [
+   "commentator"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈkɒmənteɪtə/",
+   "en_def": "[C] one who provides written explanations or discussions of sth. such as a book or a play",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "commentator = 注解者；注释者（名词） /ˈkɒmənteɪtə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-077",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "形象化描述；意象",
+  "options": {},
+  "answer": [
+   "imagery"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈɪmɪdʒəri/",
+   "en_def": "[U] language that produces pictures in the minds of people reading or listening",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "imagery = 形象化描述；意象（名词） /ˈɪmɪdʒəri/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-078",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "极相似的；同时发生的",
+  "options": {},
+  "answer": [
+   "parallel"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈpærəlel/",
+   "en_def": "very similar or taking place at the same time",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "parallel = 极相似的；同时发生的（形容词） /ˈpærəlel/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-079",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "典故；间接提到；暗指",
+  "options": {},
+  "answer": [
+   "allusion"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/əˈluːʒn/",
+   "en_def": "[C, U] (~ to sb. / sth.) sth. that is said or written that refers to or mentions another person or subject in an indirect way",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "allusion = 典故；间接提到；暗指（名词） /əˈluːʒn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-080",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "令人吃惊地；非凡地",
+  "options": {},
+  "answer": [
+   "remarkably"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/rɪˈmɑːkəbli/",
+   "en_def": "in an unusual or a surprising way",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "remarkably = 令人吃惊地；非凡地（副词） /rɪˈmɑːkəbli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-081",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（基于情感的）观点，看法，情绪",
+  "options": {},
+  "answer": [
+   "sentiment"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈsentɪmənt/",
+   "en_def": "[C, U] a feeling or an opinion, esp. one based on emotions",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sentiment = （基于情感的）观点，看法，情绪（名词） /ˈsentɪmənt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-082",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "坟墓；冢",
+  "options": {},
+  "answer": [
+   "tomb"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/tuːm/",
+   "en_def": "[C] a large grave, esp. one built of stone above or below the ground",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "tomb = 坟墓；冢（名词） /tuːm/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-083",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（印刷术发明以前书籍或文献的）手写本，手抄本",
+  "options": {},
+  "answer": [
+   "manuscript"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈmænjuskrɪpt/",
+   "en_def": "[C] a very old book or document that was written by hand before printing was invented",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "manuscript = （印刷术发明以前书籍或文献的）手写本，手抄本（名词） /ˈmænjuskrɪpt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-084",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "诱惑力；引诱力；吸引力",
+  "options": {},
+  "answer": [
+   "allure"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/əˈljʊə/",
+   "en_def": "[U] the quality of being attractive and exciting",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "allure = 诱惑力；引诱力；吸引力（名词） /əˈljʊə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-085",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "得体的举止；有分寸的行为",
+  "options": {},
+  "answer": [
+   "propriety"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/prəˈpraɪəti/",
+   "en_def": "[U] moral and social behavior that is considered to be correct and acceptable",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "propriety = 得体的举止；有分寸的行为（名词） /prəˈpraɪəti/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-086",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "细小但重要的地方；微妙之处",
+  "options": {},
+  "answer": [
+   "subtlety"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈsʌtlti/",
+   "en_def": "[C, usu. pl.] the small but important details or aspects of sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "subtlety = 细小但重要的地方；微妙之处（名词） /ˈsʌtlti/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-087",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "匿名的；不具名的",
+  "options": {},
+  "answer": [
+   "anonymous"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/əˈnɒnɪməs/",
+   "en_def": "written, given, made, etc. by sb. who does not want their name to be known or made public",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "anonymous = 匿名的；不具名的（形容词） /əˈnɒnɪməs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-088",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "减少；（使）减弱；降低",
+  "options": {},
+  "answer": [
+   "diminish"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/dɪˈmɪnɪʃ/",
+   "en_def": "to become or to make sth. become smaller, weaker, etc.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "diminish = 减少；（使）减弱；降低（动词） /dɪˈmɪnɪʃ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-089",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "难以控制的；任性的",
+  "options": {},
+  "answer": [
+   "wayward"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈweɪwəd/",
+   "en_def": "difficult to control",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "wayward = 难以控制的；任性的（形容词） /ˈweɪwəd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u2-090",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "能适应新情况地；灵活地；以可变通的方式",
+  "options": {},
+  "answer": [
+   "flexibly"
+  ],
+  "topic": "Unit 2 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 2,
+   "section": "Reading B",
+   "phonetic": "/ˈfleksəbli/",
+   "en_def": "in a way that is able to change to suit new conditions or situations",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "flexibly = 能适应新情况地；灵活地；以可变通的方式（副词） /ˈfleksəbli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-091",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（全国或全球性）流行病，大流行病",
+  "options": {},
+  "answer": [
+   "pandemic"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/pænˈdemɪk/",
+   "en_def": "[C] a disease that spreads over a whole country or the whole world",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "pandemic = （全国或全球性）流行病，大流行病（名词） /pænˈdemɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-092",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "值得注意的；显著的；重要的",
+  "options": {},
+  "answer": [
+   "noteworthy"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈnəʊtˌwɜːði/",
+   "en_def": "deserving to be noticed or to receive attention because it is unusual, important, or interesting",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "noteworthy = 值得注意的；显著的；重要的（形容词） /ˈnəʊtˌwɜːði/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-093",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "珊瑚",
+  "options": {},
+  "answer": [
+   "coral"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈkɒrəl/",
+   "en_def": "[U] a hard substance that is red, pink, or white in color, and that forms on the bottom of the sea from the bones of very small creatures",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "coral = 珊瑚（名词） /ˈkɒrəl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-094",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "礁；礁脉",
+  "options": {},
+  "answer": [
+   "reef"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/riːf/",
+   "en_def": "[C] a long line of rocks or sand near the surface of the sea",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "reef = 礁；礁脉（名词） /riːf/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-095",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（国家或首脑间的）公约，协定，协议",
+  "options": {},
+  "answer": [
+   "convention"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/kənˈvenʃn/",
+   "en_def": "[C] an official agreement between countries or leaders",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "convention = （国家或首脑间的）公约，协定，协议（名词） /kənˈvenʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-096",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "小山冈",
+  "options": {},
+  "answer": [
+   "mound"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/maʊnd/",
+   "en_def": "[C] a small hill",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "mound = 小山冈（名词） /maʊnd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-097",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "三角洲",
+  "options": {},
+  "answer": [
+   "delta"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈdeltə/",
+   "en_def": "[C] an area of land, shaped like a triangle, where a river has split into several smaller rivers before entering the sea",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "delta = 三角洲（名词） /ˈdeltə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-098",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "模拟地；虚拟地",
+  "options": {},
+  "answer": [
+   "virtually"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈvɜːtʃuəli/",
+   "en_def": "by the use of computer software that makes sth. appear to exist",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "virtually = 模拟地；虚拟地（副词） /ˈvɜːtʃuəli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-099",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "提名；推荐",
+  "options": {},
+  "answer": [
+   "nominate"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈnɒmɪneɪt/",
+   "en_def": "to formally suggest sb. / sth. for an important role, prize, position, etc.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "nominate = 提名；推荐（动词） /ˈnɒmɪneɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-100",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（判断的）标准",
+  "options": {},
+  "answer": [
+   "criterion"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/kraɪˈtɪəriən/",
+   "en_def": "[C] (pl. criteria /-riə/) a standard by which you judge or decide sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "criterion = （判断的）标准（名词） /kraɪˈtɪəriən/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-101",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "提交（物）",
+  "options": {},
+  "answer": [
+   "submission"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/səbˈmɪʃn/",
+   "en_def": "[C, U] the document, etc. that you give; the act of giving a document, proposal, etc. to sb. in authority so that they can study or consider it",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "submission = 提交（物）（名词） /səbˈmɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-102",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "预先制止",
+  "options": {},
+  "answer": [
+   "preempt"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/priˈempt/",
+   "en_def": "to prevent sth. from happening by doing sth. that makes it unnecessary or impossible",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "preempt = 预先制止（动词） /priˈempt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-103",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "年度的；每年的；一年一次的",
+  "options": {},
+  "answer": [
+   "annual"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈænjuəl/",
+   "en_def": "happening or done once every year",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "annual = 年度的；每年的；一年一次的（形容词） /ˈænjuəl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-104",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "监视；检查；跟踪调查",
+  "options": {},
+  "answer": [
+   "monitor"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈmɒnɪtə/",
+   "en_def": "to watch and check sth. over a period of time in order to see how it develops, so that you can make any necessary changes",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "monitor = 监视；检查；跟踪调查（动词） /ˈmɒnɪtə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-105",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "威信；声望；威望",
+  "options": {},
+  "answer": [
+   "prestige"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/preˈstiːʒ/",
+   "en_def": "[U] the respect and admiration that sb. / sth. has because of their social position or what they have done",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "prestige = 威信；声望；威望（名词） /preˈstiːʒ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-106",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "热带的；来自热带的；产于热带的",
+  "options": {},
+  "answer": [
+   "tropical"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈtrɒpɪkl/",
+   "en_def": "coming from or existing in the hottest parts of the world",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "tropical = 热带的；来自热带的；产于热带的（形容词） /ˈtrɒpɪkl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-107",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "持续存在的；仍在进行的；不断发展的",
+  "options": {},
+  "answer": [
+   "ongoing"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈɒnˌɡəʊɪŋ/",
+   "en_def": "(usu. before noun) continuing to exist or develop",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ongoing = 持续存在的；仍在进行的；不断发展的（形容词） /ˈɒnˌɡəʊɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-108",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "偷猎；偷捕",
+  "options": {},
+  "answer": [
+   "poaching"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˈpəʊtʃɪŋ/",
+   "en_def": "[U] the activity of illegally hunting birds, animals, or fish on sb. else's property or without permission",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "poaching = 偷猎；偷捕（名词） /ˈpəʊtʃɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-109",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "开发；利用；开采",
+  "options": {},
+  "answer": [
+   "exploitation"
+  ],
+  "topic": "Unit 3 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Viewing",
+   "phonetic": "/ˌeksplɔɪˈteɪʃn/",
+   "en_def": "[U] the use of land, oil, minerals, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "exploitation = 开发；利用；开采（名词） /ˌeksplɔɪˈteɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-110",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "刻画；描述；描写",
+  "options": {},
+  "answer": [
+   "depict"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/dɪˈpɪkt/",
+   "en_def": "(fml.) to give an impression of sth. in words or with a picture",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "depict = 刻画；描述；描写（动词） /dɪˈpɪkt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-111",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "悬崖；峭壁；绝壁",
+  "options": {},
+  "answer": [
+   "crag"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/kræɡ/",
+   "en_def": "[C] a high steep rough mass of rock",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "crag = 悬崖；峭壁；绝壁（名词） /kræɡ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-112",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "南方的；向南的；南部的",
+  "options": {},
+  "answer": [
+   "southerly"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈsʌðəli/",
+   "en_def": "(only before noun) in or toward the south",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "southerly = 南方的；向南的；南部的（形容词） /ˈsʌðəli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-113",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "迷宫",
+  "options": {},
+  "answer": [
+   "maze"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/meɪz/",
+   "en_def": "[C] a system of paths separated by walls or hedges built in a park or garden, that is designed so that it is difficult to find one's way through",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "maze = 迷宫（名词） /meɪz/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-114",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（空地、车行道）用小圆石铺成的",
+  "options": {},
+  "answer": [
+   "cobbled"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈkɒbld/",
+   "en_def": "(of an area or a roadway) paved with small round stones",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "cobbled = （空地、车行道）用小圆石铺成的（形容词） /ˈkɒbld/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-115",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "开辟（道路）；开创（先河）",
+  "options": {},
+  "answer": [
+   "blaze"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/bleɪz/",
+   "en_def": "(~ a route / trail) to be the first to do or to discover sth. that others follow",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "blaze = 开辟（道路）；开创（先河）（动词） /bleɪz/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-116",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "锯齿形线条（或形状）；之字形",
+  "options": {},
+  "answer": [
+   "zigzag"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈzɪɡzæɡ/",
+   "en_def": "[C] a line or pattern that looks like a series of letter Zs as it bends to the left and then to the right again",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "zigzag = 锯齿形线条（或形状）；之字形（名词） /ˈzɪɡzæɡ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-117",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（人、动物或身体）强壮的，健壮的",
+  "options": {},
+  "answer": [
+   "sturdy"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈstɜːdi/",
+   "en_def": "(of people and animals, or their bodies) physically strong and healthy",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sturdy = （人、动物或身体）强壮的，健壮的（形容词） /ˈstɜːdi/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-118",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "小型马；矮马",
+  "options": {},
+  "answer": [
+   "pony"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈpəʊni/",
+   "en_def": "[C] a type of small horse",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "pony = 小型马；矮马（名词） /ˈpəʊni/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-119",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "骡子",
+  "options": {},
+  "answer": [
+   "mule"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/mjuːl/",
+   "en_def": "[C] an animal that has a horse and a donkey as parents, used esp. for carrying loads",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "mule = 骡子（名词） /mjuːl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-120",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "牦牛",
+  "options": {},
+  "answer": [
+   "yak"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/jæk/",
+   "en_def": "[C] an animal of the cow family, with long horns and long hair, that lives in central Asia",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "yak = 牦牛（名词） /jæk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-121",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "遥远的",
+  "options": {},
+  "answer": [
+   "far-flung"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌfɑːˈflʌŋ/",
+   "en_def": "(usu. before noun) (literary) being a long distance away",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "far-flung = 遥远的（形容词） /ˌfɑːˈflʌŋ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-122",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "攀登；到达…顶点",
+  "options": {},
+  "answer": [
+   "scale"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/skeɪl/",
+   "en_def": "(fml.) to climb to the top of sth. very high and steep",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "scale = 攀登；到达…顶点（动词） /skeɪl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-123",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（靠垫、窗帘、衣服等的）流苏，穗，缨",
+  "options": {},
+  "answer": [
+   "tassel"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈtæsl/",
+   "en_def": "[C] a bunch of threads that are tied together at one end and hang from cushion, curtains, clothes, etc. as a decoration",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "tassel = （靠垫、窗帘、衣服等的）流苏，穗，缨（名词） /ˈtæsl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-124",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "土匪",
+  "options": {},
+  "answer": [
+   "bandit"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈbændɪt/",
+   "en_def": "[C] a member of an armed group of thieves who attack travelers",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "bandit = 土匪（名词） /ˈbændɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-125",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "滑膛枪；火枪",
+  "options": {},
+  "answer": [
+   "musket"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈmʌskɪt/",
+   "en_def": "[C] an early type of gun with a long barrel, which was used before rifles were invented",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "musket = 滑膛枪；火枪（名词） /ˈmʌskɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-126",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "超新星",
+  "options": {},
+  "answer": [
+   "supernova"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌsuːpəˈnəʊvə/",
+   "en_def": "[C] (pl. supernovas / supernovae /-viː/) (astronomy) a star that suddenly becomes much brighter because it is exploding",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "supernova = 超新星（名词） /ˌsuːpəˈnəʊvə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-127",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "游牧部落的人",
+  "options": {},
+  "answer": [
+   "nomad"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈnəʊmæd/",
+   "en_def": "[C] a member of a community that moves with its animals from place to place",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "nomad = 游牧部落的人（名词） /ˈnəʊmæd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-128",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "行为举止不拘泥成规者；放荡不羁的艺术家",
+  "options": {},
+  "answer": [
+   "bohemian"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/bəʊˈhiːmiən/",
+   "en_def": "[C] a person, often sb. who is involved with the arts, who lives in a very informal way without following accepted rules of behavior",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "bohemian = 行为举止不拘泥成规者；放荡不羁的艺术家（名词） /bəʊˈhiːmiən/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-129",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "与别人合不来的人；行为（或思想）怪异的人",
+  "options": {},
+  "answer": [
+   "misfit"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈmɪsˌfɪt/",
+   "en_def": "[C] a person who is not accepted by a particular group of people, esp. because their behavior or their ideas are very different",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "misfit = 与别人合不来的人；行为（或思想）怪异的人（名词） /ˈmɪsˌfɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-130",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "徜徉；闲逛；漫步",
+  "options": {},
+  "answer": [
+   "roam"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/rəʊm/",
+   "en_def": "to walk or travel around an area without any definite aim or direction",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "roam = 徜徉；闲逛；漫步（动词） /rəʊm/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-131",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "交叉往返",
+  "options": {},
+  "answer": [
+   "crisscross"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈkrɪskrɒs/",
+   "en_def": "to travel from one side to the other and back again many times, following different routes",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "crisscross = 交叉往返（动词） /ˈkrɪskrɒs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-132",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "植物学",
+  "options": {},
+  "answer": [
+   "botany"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈbɒtəni/",
+   "en_def": "[U] the scientific study of plants and their structure",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "botany = 植物学（名词） /ˈbɒtəni/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-133",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "大量生产；大批涌现",
+  "options": {},
+  "answer": [
+   "spawn"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/spɔːn/",
+   "en_def": "to produce or generate sth., esp. in large numbers",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "spawn = 大量生产；大批涌现（动词） /spɔːn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-134",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "承担；从事；负责",
+  "options": {},
+  "answer": [
+   "undertake"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌʌndəˈteɪk/",
+   "en_def": "(fml.) to make oneself responsible for sth. and start doing it",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "undertake = 承担；从事；负责（动词） /ˌʌndəˈteɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-135",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "横越；穿过",
+  "options": {},
+  "answer": [
+   "traverse"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/trəˈvɜːs/",
+   "en_def": "(fml.) to cross an area of land or water",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "traverse = 横越；穿过（动词） /trəˈvɜːs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-136",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（吃力地）攀登，攀爬",
+  "options": {},
+  "answer": [
+   "clamber"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈklæmbə/",
+   "en_def": "(~ up) to climb or move with difficulty or a lot of effort, using your hands and feet",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "clamber = （吃力地）攀登，攀爬（动词） /ˈklæmbə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-137",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（有柄有嘴的）壶，罐",
+  "options": {},
+  "answer": [
+   "jug"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/dʒʌɡ/",
+   "en_def": "[C] (BrE) (AmE pitcher) a container with a handle and a lip, for holding and pouring liquids",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "jug = （有柄有嘴的）壶，罐（名词） /dʒʌɡ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-138",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "守护神",
+  "options": {},
+  "answer": [
+   "patron saint"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌpeɪtrən ˈseɪnt/",
+   "en_def": "[C] someone believed to give special protection to a place or a group of people",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "patron saint = 守护神（名词） /ˌpeɪtrən ˈseɪnt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-139",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "背包客",
+  "options": {},
+  "answer": [
+   "backpacker"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈbækˌpækə/",
+   "en_def": "[C] a person who goes traveling for pleasure, usu. with not very much money and with a bag on their back",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "backpacker = 背包客（名词） /ˈbækˌpækə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-140",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（有孔的）珠子",
+  "options": {},
+  "answer": [
+   "bead"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/biːd/",
+   "en_def": "[C] a small piece of glass, wood, etc. with a hole through it, that can be put on a string with others of the same type and worn as jewelry, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "bead = （有孔的）珠子（名词） /biːd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-141",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "催促；督促；鼓动",
+  "options": {},
+  "answer": [
+   "prod"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/prɒd/",
+   "en_def": "(~ sb. into sth. / into doing sth.) to try to make sb. do sth., esp. when they are unwilling",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "prod = 催促；督促；鼓动（动词） /prɒd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-142",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "挂；吊",
+  "options": {},
+  "answer": [
+   "sling"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/slɪŋ/",
+   "en_def": "(slung, slung) (usu. passive) to put sth. somewhere where it hangs loosely",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sling = 挂；吊（动词） /slɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-143",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "马鞍",
+  "options": {},
+  "answer": [
+   "saddle"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈsædl/",
+   "en_def": "[C] a leather seat for a rider on a horse",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "saddle = 马鞍（名词） /ˈsædl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-144",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "批评传统信仰（或习俗、思想）的人；反传统者",
+  "options": {},
+  "answer": [
+   "iconoclast"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/aɪˈkɒnəklæst/",
+   "en_def": "[C] (fml.) a person who criticizes popular beliefs or established customs and ideas",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "iconoclast = 批评传统信仰（或习俗、思想）的人；反传统者（名词） /aɪˈkɒnəklæst/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-145",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "主体；大部分",
+  "options": {},
+  "answer": [
+   "bulk"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/bʌlk/",
+   "en_def": "(sing.) (the ~ of sth.) the main part of sth.; most of sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "bulk = 主体；大部分（名词） /bʌlk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-146",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "博学家；博学大师",
+  "options": {},
+  "answer": [
+   "polymath"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈpɒlimæθ/",
+   "en_def": "[C] (fml., approving) a person who knows a lot about many different subjects",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "polymath = 博学家；博学大师（名词） /ˈpɒlimæθ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-147",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "植物学的",
+  "options": {},
+  "answer": [
+   "botanical"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/bəˈtænɪkl/",
+   "en_def": "relating to the scientific study of plants",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "botanical = 植物学的（形容词） /bəˈtænɪkl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-148",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "表意的；表意字构成的",
+  "options": {},
+  "answer": [
+   "ideographic"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌɪdiəˈɡræfɪk/",
+   "en_def": "of or relating to or consisting of symbols that are used in a writing system to represent the idea of things",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ideographic = 表意的；表意字构成的（形容词） /ˌɪdiəˈɡræfɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-149",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "空想家",
+  "options": {},
+  "answer": [
+   "utopian"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/juːˈtəʊpiən/",
+   "en_def": "[C] a person with idealistic beliefs",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "utopian = 空想家（名词） /juːˈtəʊpiən/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-150",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "分发；分配",
+  "options": {},
+  "answer": [
+   "distribute"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/dɪˈstrɪbjuːt/",
+   "en_def": "(~ sth. to / among sb. / sth.) to give things to a large number of people; to share sth. between a number of people",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "distribute = 分发；分配（动词） /dɪˈstrɪbjuːt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-151",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "热门地方",
+  "options": {},
+  "answer": [
+   "mecca"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈmekə/",
+   "en_def": "[C] (also Mecca) a place that many people like to visit, esp. for a particular reason",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "mecca = 热门地方（名词） /ˈmekə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-152",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "喘气",
+  "options": {},
+  "answer": [
+   "huff"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/hʌf/",
+   "en_def": "to blow out loudly",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "huff = 喘气（动词） /hʌf/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-153",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "松树的",
+  "options": {},
+  "answer": [
+   "piney"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈpaɪni/",
+   "en_def": "relating to pine trees, tall forest trees with leaves like needles",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "piney = 松树的（形容词） /ˈpaɪni/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-154",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "山脊；山脉",
+  "options": {},
+  "answer": [
+   "ridge"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/rɪdʒ/",
+   "en_def": "[C] a narrow area of high land along the top of a line of hills; a high pointed area near the top of a mountain",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ridge = 山脊；山脉（名词） /rɪdʒ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-155",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "金字塔形的物体（或一堆东西）",
+  "options": {},
+  "answer": [
+   "pyramid"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈpɪrəmɪd/",
+   "en_def": "[C] a pile of objects with a flat base and sloping triangular sides that meet at a point",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "pyramid = 金字塔形的物体（或一堆东西）（名词） /ˈpɪrəmɪd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-156",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "悬；挂；吊",
+  "options": {},
+  "answer": [
+   "suspend"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/səˈspend/",
+   "en_def": "(~ sb. / sth. from sth.) to hang sth. from sth. else",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "suspend = 悬；挂；吊（动词） /səˈspend/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-157",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "强劲有活力的",
+  "options": {},
+  "answer": [
+   "sinewy"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈsɪnjuːi/",
+   "en_def": "strong and vigorous",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sinewy = 强劲有活力的（形容词） /ˈsɪnjuːi/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-158",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "使用；利用",
+  "options": {},
+  "answer": [
+   "utilize"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈjuːtɪlaɪz/",
+   "en_def": "(fml.) (~ sth. as sth.) to use sth., esp. for a practical purpose",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "utilize = 使用；利用（动词） /ˈjuːtɪlaɪz/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-159",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "群众；民众",
+  "options": {},
+  "answer": [
+   "(the) masses"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈmæsɪz/",
+   "en_def": "(pl.) the ordinary people in society, in contrast to the leaders or the highly educated people",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "(the) masses = 群众；民众（名词） /ˈmæsɪz/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-160",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "意识形态；思想体系",
+  "options": {},
+  "answer": [
+   "ideology"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌaɪdiˈɒlədʒi/",
+   "en_def": "[C, U] (pl. ideologies) a set of beliefs on which people base their actions",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ideology = 意识形态；思想体系（名词） /ˌaɪdiˈɒlədʒi/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-161",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "根本的；潜在的；隐含的",
+  "options": {},
+  "answer": [
+   "underlying"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌʌndəˈlaɪɪŋ/",
+   "en_def": "important in a situation but not always easily noticed or stated clearly",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "underlying = 根本的；潜在的；隐含的（形容词） /ˌʌndəˈlaɪɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-162",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "书法；书法字",
+  "options": {},
+  "answer": [
+   "calligraphy"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/kəˈlɪɡrəfi/",
+   "en_def": "[U] beautiful handwriting people do with a special pen or brush; the art of producing this",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "calligraphy = 书法；书法字（名词） /kəˈlɪɡrəfi/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-163",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（工艺）精制的，改进的",
+  "options": {},
+  "answer": [
+   "refined"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/rɪˈfaɪnd/",
+   "en_def": "(usu. before noun) (of a process) carefully developed and therefore very efficient or elegant",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "refined = （工艺）精制的，改进的（形容词） /rɪˈfaɪnd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-164",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（绘画、写作等手法）非写实的",
+  "options": {},
+  "answer": [
+   "stylized"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈstaɪlaɪzd/",
+   "en_def": "drawn, written, or performed in an artificial style that does not look natural or real, but that is still pleasant to look at",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "stylized = （绘画、写作等手法）非写实的（形容词） /ˈstaɪlaɪzd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-165",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "刺绣；刺绣图案；刺绣品",
+  "options": {},
+  "answer": [
+   "embroidery"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ɪmˈbrɔɪdəri/",
+   "en_def": "[C, U] (pl. embroideries) the skill or activity of sewing patterns onto cloth; a pattern sewn onto cloth or cloth with patterns sewn onto it",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "embroidery = 刺绣；刺绣图案；刺绣品（名词） /ɪmˈbrɔɪdəri/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-166",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "洞察力；眼光",
+  "options": {},
+  "answer": [
+   "insight"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈɪnsaɪt/",
+   "en_def": "[U] the ability to see and understand the truth about people or situations",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "insight = 洞察力；眼光（名词） /ˈɪnsaɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-167",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "显现；使人注意到",
+  "options": {},
+  "answer": [
+   "manifest"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈmænɪfest/",
+   "en_def": "(fml.) (~ itself in sth.) to appear or become noticeable",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "manifest = 显现；使人注意到（动词） /ˈmænɪfest/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-168",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "越来越快的",
+  "options": {},
+  "answer": [
+   "exponential"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˌekspəˈnenʃl/",
+   "en_def": "(fml.) (of a rate of increase) becoming faster and faster",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "exponential = 越来越快的（形容词） /ˌekspəˈnenʃl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-169",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "宏伟的；华而不实的",
+  "options": {},
+  "answer": [
+   "grandiose"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈɡrændiəʊs/",
+   "en_def": "(disapproving) seeming very impressive but too large, complicated, expensive, etc. to be practical or possible",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "grandiose = 宏伟的；华而不实的（形容词） /ˈɡrændiəʊs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u3-170",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "壮观的场面",
+  "options": {},
+  "answer": [
+   "spectacle"
+  ],
+  "topic": "Unit 3 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 3,
+   "section": "Reading B",
+   "phonetic": "/ˈspektəkl/",
+   "en_def": "[C] a performance or an event that is very impressive and exciting to look at",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "spectacle = 壮观的场面（名词） /ˈspektəkl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-171",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "积极地；有活力地",
+  "options": {},
+  "answer": [
+   "vigorously"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈvɪɡərəsli/",
+   "en_def": "acting with a lot of energy, strength, or determination",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "vigorously = 积极地；有活力地（副词） /ˈvɪɡərəsli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-172",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "高兴；欢喜",
+  "options": {},
+  "answer": [
+   "glee"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ɡliː/",
+   "en_def": "[U] a feeling of happiness",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "glee = 高兴；欢喜（名词） /ɡliː/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-173",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "勉强；不情愿",
+  "options": {},
+  "answer": [
+   "reluctance"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/rɪˈlʌktəns/",
+   "en_def": "[U] unwillingness to do sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "reluctance = 勉强；不情愿（名词） /rɪˈlʌktəns/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-174",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "创新；革新；新观念",
+  "options": {},
+  "answer": [
+   "innovation"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˌɪnəˈveɪʃn/",
+   "en_def": "[U] the introduction of new ideas, methods, or things",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "innovation = 创新；革新；新观念（名词） /ˌɪnəˈveɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-175",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "原始的；最初的；本能的",
+  "options": {},
+  "answer": [
+   "primal"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈpraɪml/",
+   "en_def": "(only before noun) (fml.) connected with the earliest origins of life; very basic",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "primal = 原始的；最初的；本能的（形容词） /ˈpraɪml/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-176",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "方法；机制",
+  "options": {},
+  "answer": [
+   "mechanism"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈmekənɪzəm/",
+   "en_def": "[C] a method or a system for achieving sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "mechanism = 方法；机制（名词） /ˈmekənɪzəm/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-177",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "象形文字",
+  "options": {},
+  "answer": [
+   "hieroglyphics"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˌhaɪərəˈɡlɪfɪks/",
+   "en_def": "(pl.) pictures or symbols used to represent words or parts of words, esp. in the ancient Egyptian writing system",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "hieroglyphics = 象形文字（名词） /ˌhaɪərəˈɡlɪfɪks/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-178",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "脆弱；易碎（性）",
+  "options": {},
+  "answer": [
+   "fragility"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/frəˈdʒɪləti/",
+   "en_def": "[U] the fact of being weak and uncertain; the fact of being easy to destroy or harm",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "fragility = 脆弱；易碎（性）（名词） /frəˈdʒɪləti/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-179",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "不易察觉的；微妙的",
+  "options": {},
+  "answer": [
+   "subtle"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈsʌtl/",
+   "en_def": "(often approving) not very noticeable or obvious",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "subtle = 不易察觉的；微妙的（形容词） /ˈsʌtl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-180",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（把问题、局面等）过分简单化的",
+  "options": {},
+  "answer": [
+   "simplistic"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/sɪmˈplɪstɪk/",
+   "en_def": "(disapproving) making a problem, situation, etc. seem less difficult or complicated than it really is",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "simplistic = （把问题、局面等）过分简单化的（形容词） /sɪmˈplɪstɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-181",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "习性；言谈举止",
+  "options": {},
+  "answer": [
+   "mannerism"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈmænərɪzəm/",
+   "en_def": "[C] a particular habit or way of speaking or behaving that sb. has but is not aware of",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "mannerism = 习性；言谈举止（名词） /ˈmænərɪzəm/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-182",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "限制；约束",
+  "options": {},
+  "answer": [
+   "constraint"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/kənˈstreɪnt/",
+   "en_def": "[C] a thing that limits or restricts your freedom to do sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "constraint = 限制；约束（名词） /kənˈstreɪnt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-183",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "合适的；恰当的",
+  "options": {},
+  "answer": [
+   "appropriate"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/əˈprəʊpri-ət/",
+   "en_def": "suitable, acceptable or correct for the particular circumstances",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "appropriate = 合适的；恰当的（形容词） /əˈprəʊpri-ət/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-184",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（使）加速，加快",
+  "options": {},
+  "answer": [
+   "accelerate"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/əkˈseləreɪt/",
+   "en_def": "to happen or to make sth. happen faster or earlier than expected",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "accelerate = （使）加速，加快（动词） /əkˈseləreɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-185",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "先前的；较早的",
+  "options": {},
+  "answer": [
+   "prior"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˈpraɪə/",
+   "en_def": "happening or existing before sth. else or before a particular time",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "prior = 先前的；较早的（形容词） /ˈpraɪə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-186",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "敏锐的；深刻的",
+  "options": {},
+  "answer": [
+   "acute"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/əˈkjuːt/",
+   "en_def": "intelligent and quick to notice and understand things",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "acute = 敏锐的；深刻的（形容词） /əˈkjuːt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-187",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "约定的条件；规定",
+  "options": {},
+  "answer": [
+   "stipulation"
+  ],
+  "topic": "Unit 4 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Viewing",
+   "phonetic": "/ˌstɪpjuˈleɪʃn/",
+   "en_def": "[C, U] (fml.) a clear and definite statement that sth. must be done, or about how it must be done",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "stipulation = 约定的条件；规定（名词） /ˌstɪpjuˈleɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-188",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "融合；合并",
+  "options": {},
+  "answer": [
+   "meld"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/meld/",
+   "en_def": "to combine with sth. else",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "meld = 融合；合并（动词） /meld/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-189",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "格外地；特别地",
+  "options": {},
+  "answer": [
+   "notably"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈnəʊtəbli/",
+   "en_def": "used to say that a person or thing is a typical example or the most important example of sth.",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "notably = 格外地；特别地（副词） /ˈnəʊtəbli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-190",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（对以后的发展）有重大意义的，影响深远的",
+  "options": {},
+  "answer": [
+   "seminal"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈsemɪnl/",
+   "en_def": "(fml.) very important and having a strong influence on later developments",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "seminal = （对以后的发展）有重大意义的，影响深远的（形容词） /ˈsemɪnl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-191",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "喧嚷；吵闹声",
+  "options": {},
+  "answer": [
+   "racket"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈrækɪt/",
+   "en_def": "(sing.) (infml.) a loud unpleasant noise",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "racket = 喧嚷；吵闹声（名词） /ˈrækɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-192",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "菊花",
+  "options": {},
+  "answer": [
+   "chrysanthemum"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/krɪˈsænθəməm/",
+   "en_def": "[C] a large, brightly colored garden flower that is shaped like a ball and made up of many long narrow petals",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "chrysanthemum = 菊花（名词） /krɪˈsænθəməm/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-193",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（供书写的）长卷纸，卷轴",
+  "options": {},
+  "answer": [
+   "scroll"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/skrəʊl/",
+   "en_def": "[C] a long roll of paper for writing on",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "scroll = （供书写的）长卷纸，卷轴（名词） /skrəʊl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-194",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "粗略的",
+  "options": {},
+  "answer": [
+   "cursory"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈkɜːsəri/",
+   "en_def": "done very quickly without much attention to details",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "cursory = 粗略的（形容词） /ˈkɜːsəri/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-195",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "概念的；观念的",
+  "options": {},
+  "answer": [
+   "conceptual"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/kənˈseptʃuəl/",
+   "en_def": "related to or based on ideas",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "conceptual = 概念的；观念的（形容词） /kənˈseptʃuəl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-196",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "宇宙论",
+  "options": {},
+  "answer": [
+   "cosmology"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/kɒzˈmɒlədʒi/",
+   "en_def": "[C] an account or a theory about the origin and nature of the universe",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "cosmology = 宇宙论（名词） /kɒzˈmɒlədʒi/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-197",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "无法说明；费解地",
+  "options": {},
+  "answer": [
+   "inexplicably"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "副词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˌɪnɪkˈsplɪkəbli/",
+   "en_def": "in a way that cannot be explained or understood",
+   "pos": "副词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "inexplicably = 无法说明；费解地（副词） /ˌɪnɪkˈsplɪkəbli/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-198",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "有生产力的；有生殖力的",
+  "options": {},
+  "answer": [
+   "generative"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈdʒenərətɪv/",
+   "en_def": "(fml.) able to produce sth.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "generative = 有生产力的；有生殖力的（形容词） /ˈdʒenərətɪv/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-199",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（彻底的）变化",
+  "options": {},
+  "answer": [
+   "transformation"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˌtrænsfəˈmeɪʃn/",
+   "en_def": "[C, U] a complete change in sb. / sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "transformation = （彻底的）变化（名词） /ˌtrænsfəˈmeɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-200",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "空白；空虚",
+  "options": {},
+  "answer": [
+   "void"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/vɔɪd/",
+   "en_def": "(usu. sing.) (fml.) (literary) a large empty space where nothing exists",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "void = 空白；空虚（名词） /vɔɪd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-201",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "迅速生长；快速发展",
+  "options": {},
+  "answer": [
+   "burgeon"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈbɜːdʒən/",
+   "en_def": "(fml.) to grow or develop quickly",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "burgeon = 迅速生长；快速发展（动词） /ˈbɜːdʒən/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-202",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "本体论的；实体论的",
+  "options": {},
+  "answer": [
+   "ontological"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˌɒntəˈlɒdʒɪkl/",
+   "en_def": "connected with the branch of philosophy that deals with the nature of existence",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ontological = 本体论的；实体论的（形容词） /ˌɒntəˈlɒdʒɪkl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-203",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "使具有，注入（某特性）",
+  "options": {},
+  "answer": [
+   "infuse"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈfjuːz/",
+   "en_def": "to make sb. / sth. have a particular quality",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "infuse = 使具有，注入（某特性）（动词） /ɪnˈfjuːz/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-204",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "部分",
+  "options": {},
+  "answer": [
+   "portion"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈpɔːʃn/",
+   "en_def": "[C] one part of sth. larger",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "portion = 部分（名词） /ˈpɔːʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-205",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "不可或缺的；必需的",
+  "options": {},
+  "answer": [
+   "integral"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈɪntɪɡrəl/",
+   "en_def": "being an essential part of sth.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "integral = 不可或缺的；必需的（形容词） /ˈɪntɪɡrəl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-206",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "冥想；沉思",
+  "options": {},
+  "answer": [
+   "meditate"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈmedɪteɪt/",
+   "en_def": "to think deeply, usu. in silence, esp. for religious reasons or in order to make your mind calm",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "meditate = 冥想；沉思（动词） /ˈmedɪteɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-207",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "使…合并；结合",
+  "options": {},
+  "answer": [
+   "merge"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/mɜːdʒ/",
+   "en_def": "(~ A with B) to make two or more things combine to become one",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "merge = 使…合并；结合（动词） /mɜːdʒ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-208",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "微观世界；缩影",
+  "options": {},
+  "answer": [
+   "microcosm"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈmaɪkrəʊkɒzəm/",
+   "en_def": "[C] a small group, society, or place that has all the features and qualities of sth. much larger",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "microcosm = 微观世界；缩影（名词） /ˈmaɪkrəʊkɒzəm/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-209",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "冥想的；沉思的",
+  "options": {},
+  "answer": [
+   "meditative"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˈmedɪtətɪv/",
+   "en_def": "(fml.) thinking deeply and seriously about sth.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "meditative = 冥想的；沉思的（形容词） /ˈmedɪtətɪv/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-210",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "根深蒂固的；难以根除的",
+  "options": {},
+  "answer": [
+   "ingrained"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈɡreɪnd/",
+   "en_def": "(of a habit, an attitude, etc.) that has existed for a long time and is therefore difficult to change",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "ingrained = 根深蒂固的；难以根除的（形容词） /ɪnˈɡreɪnd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-211",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "融合；结合",
+  "options": {},
+  "answer": [
+   "integration"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˌɪntɪˈɡreɪʃn/",
+   "en_def": "[C, U] the act or process of combining two or more things so that they work together effectively",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "integration = 融合；结合（名词） /ˌɪntɪˈɡreɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u4-212",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "用之不竭的；无穷无尽的",
+  "options": {},
+  "answer": [
+   "inexhaustible"
+  ],
+  "topic": "Unit 4 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 4,
+   "section": "Reading B",
+   "phonetic": "/ˌɪnɪɡˈzɔːstəbl/",
+   "en_def": "existing in such large amounts that it cannot be finished or used up",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "inexhaustible = 用之不竭的；无穷无尽的（形容词） /ˌɪnɪɡˈzɔːstəbl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-213",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "营养不良的",
+  "options": {},
+  "answer": [
+   "undernourished"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˌʌndəˈnʌrɪʃt/",
+   "en_def": "in bad health because of a lack of food or a lack of the right type of food",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "undernourished = 营养不良的（形容词） /ˌʌndəˈnʌrɪʃt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-214",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "不对称",
+  "options": {},
+  "answer": [
+   "asymmetry"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/eɪˈsɪmətri/",
+   "en_def": "[C, U] the appearance or condition that sth. has when its two sides are different in shape, size, or style",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "asymmetry = 不对称（名词） /eɪˈsɪmətri/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-215",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "引致，带来（成本、花费等）；蒙受",
+  "options": {},
+  "answer": [
+   "incur"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ɪnˈkɜː/",
+   "en_def": "to bring upon oneself sth. undesirable or unpleasant, like a debt or a penalty",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "incur = 引致，带来（成本、花费等）；蒙受（动词） /ɪnˈkɜː/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-216",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "量；额",
+  "options": {},
+  "answer": [
+   "volume"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈvɒljuːm/",
+   "en_def": "[C, usu. sing., U] the amount of sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "volume = 量；额（名词） /ˈvɒljuːm/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-217",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "公平；公正",
+  "options": {},
+  "answer": [
+   "equity"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈekwəti/",
+   "en_def": "[U] (fml.) a situation in which everyone is treated equally",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "equity = 公平；公正（名词） /ˈekwəti/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-218",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "小农场主；小农业经营者",
+  "options": {},
+  "answer": [
+   "smallholder"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈsmɔːlˌhəʊldə/",
+   "en_def": "[C] a person who owns or rents a small piece of land for farming",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "smallholder = 小农场主；小农业经营者（名词） /ˈsmɔːlˌhəʊldə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-219",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "被边缘化的；被排斥的",
+  "options": {},
+  "answer": [
+   "marginalized"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈmɑːdʒɪnəlaɪzd/",
+   "en_def": "placed in a position of little or no importance, influence, or power",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "marginalized = 被边缘化的；被排斥的（形容词） /ˈmɑːdʒɪnəlaɪzd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-220",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "农业综合企业；农业综合经营",
+  "options": {},
+  "answer": [
+   "agribusiness"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈæɡriˌbɪznəs/",
+   "en_def": "[C, U] an industry concerned with the production and sale of farm products, esp. involving large companies",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "agribusiness = 农业综合企业；农业综合经营（名词） /ˈæɡriˌbɪznəs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-221",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "信誉；信用",
+  "options": {},
+  "answer": [
+   "creditworthiness"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈkredɪtˌwɜːðinəs/",
+   "en_def": "[U] the degree to which a person or company is deemed suitable for receiving financial credit based on their past payment reliability",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "creditworthiness = 信誉；信用（名词） /ˈkredɪtˌwɜːðinəs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-222",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "足够的；充足的",
+  "options": {},
+  "answer": [
+   "sufficient"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/səˈfɪʃnt/",
+   "en_def": "enough for a particular purpose; as much as you need",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sufficient = 足够的；充足的（形容词） /səˈfɪʃnt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-223",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "管理；治理",
+  "options": {},
+  "answer": [
+   "governance"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈɡʌvənəns/",
+   "en_def": "[U] the activity of controlling or directing sth. (such as a country or an organization)",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "governance = 管理；治理（名词） /ˈɡʌvənəns/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-224",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "引诱；吸引",
+  "options": {},
+  "answer": [
+   "tempt"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/tempt/",
+   "en_def": "to attract sb. or to make sb. want to do or have sth., even if they know it is wrong",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "tempt = 引诱；吸引（动词） /tempt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-225",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "基础设施；基础建设",
+  "options": {},
+  "answer": [
+   "infrastructure"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈɪnfrəˌstrʌktʃə/",
+   "en_def": "[C, U] the basic systems and services that are necessary for a country or an organization to run smoothly",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "infrastructure = 基础设施；基础建设（名词） /ˈɪnfrəˌstrʌktʃə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-226",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "引进新思想的；采用新方法的；革新的",
+  "options": {},
+  "answer": [
+   "innovative"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˈɪnəvətɪv/",
+   "en_def": "introducing or using new ideas, ways of doing sth., etc.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "innovative = 引进新思想的；采用新方法的；革新的（形容词） /ˈɪnəvətɪv/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-227",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "创业（精神）；企业家精神",
+  "options": {},
+  "answer": [
+   "entrepreneurship"
+  ],
+  "topic": "Unit 5 · Viewing",
+  "tags": [
+   "Viewing",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Viewing",
+   "phonetic": "/ˌɒntrəprəˈnɜːʃɪp/",
+   "en_def": "[U] skill in starting new businesses, esp. when this involves seeing new opportunities",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "entrepreneurship = 创业（精神）；企业家精神（名词） /ˌɒntrəprəˈnɜːʃɪp/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-228",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "庄园；地产",
+  "options": {},
+  "answer": [
+   "estate"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪˈsteɪt/",
+   "en_def": "[C] a large area of land in the country, usu. with one large house on it and one owner",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "estate = 庄园；地产（名词） /ɪˈsteɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-229",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "简洁的；言简意赅的",
+  "options": {},
+  "answer": [
+   "laconic"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ləˈkɒnɪk/",
+   "en_def": "using only a few words to say sth.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "laconic = 简洁的；言简意赅的（形容词） /ləˈkɒnɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-230",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "包围；围住",
+  "options": {},
+  "answer": [
+   "enclose"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈkləʊz/",
+   "en_def": "to surround sth.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "enclose = 包围；围住（动词） /ɪnˈkləʊz/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-231",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "神圣的；神的",
+  "options": {},
+  "answer": [
+   "sacred"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈseɪkrɪd/",
+   "en_def": "relating to a god or a religion",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sacred = 神圣的；神的（形容词） /ˈseɪkrɪd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-232",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "地方行政区域；省；县",
+  "options": {},
+  "answer": [
+   "prefecture"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈpriːfektʃuə/",
+   "en_def": "[C] a large area which has its own local government in some countries",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "prefecture = 地方行政区域；省；县（名词） /ˈpriːfektʃuə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-233",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "转折点；分水岭",
+  "options": {},
+  "answer": [
+   "watershed"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈwɔːtəʃed/",
+   "en_def": "[C] an event or a period of time that marks an important change",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "watershed = 转折点；分水岭（名词） /ˈwɔːtəʃed/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-234",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "根本的；彻底的；完全的",
+  "options": {},
+  "answer": [
+   "radical"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈrædɪkl/",
+   "en_def": "concerning the most basic and important parts of sth.; thorough and complete",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "radical = 根本的；彻底的；完全的（形容词） /ˈrædɪkl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-235",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "不平衡的",
+  "options": {},
+  "answer": [
+   "unbalanced"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌʌnˈbælənst/",
+   "en_def": "giving too much or too little importance to one part or aspect of sth.",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "unbalanced = 不平衡的（形容词） /ˌʌnˈbælənst/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-236",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "矛盾；不一致",
+  "options": {},
+  "answer": [
+   "contradiction"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌkɒntrəˈdɪkʃn/",
+   "en_def": "[C] a lack of agreement between facts, opinions, actions, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "contradiction = 矛盾；不一致（名词） /ˌkɒntrəˈdɪkʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-237",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "污水管；下水道",
+  "options": {},
+  "answer": [
+   "sewer"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈsjuːə/",
+   "en_def": "[C] a pipe or a passage under the ground that carries away waste material and used water from houses, factories, etc.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "sewer = 污水管；下水道（名词） /ˈsjuːə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-238",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "减轻，缓解（痛苦等）",
+  "options": {},
+  "answer": [
+   "alleviate"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/əˈliːvieɪt/",
+   "en_def": "to make sth. less painful or difficult to deal with",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "alleviate = 减轻，缓解（痛苦等）（动词） /əˈliːvieɪt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-239",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "赤贫的",
+  "options": {},
+  "answer": [
+   "impoverished"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪmˈpɒvərɪʃt/",
+   "en_def": "very poor",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "impoverished = 赤贫的（形容词） /ɪmˈpɒvərɪʃt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-240",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "重新分配；再分配",
+  "options": {},
+  "answer": [
+   "redistribute"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌriːdɪˈstrɪbjuːt/",
+   "en_def": "to share sth. out among people in a different way",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "redistribute = 重新分配；再分配（动词） /ˌriːdɪˈstrɪbjuːt/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-241",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "田园式的",
+  "options": {},
+  "answer": [
+   "pastoral"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈpɑːstərəl/",
+   "en_def": "typical of the simple peaceful life in the country",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "pastoral = 田园式的（形容词） /ˈpɑːstərəl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-242",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "档案；档案馆；档案室",
+  "options": {},
+  "answer": [
+   "archive"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈɑːkaɪv/",
+   "en_def": "[C] a collection of historical documents or records of a government, a family, a place, or an organization; the place where these records are stored",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "archive = 档案；档案馆；档案室（名词） /ˈɑːkaɪv/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-243",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "遗产",
+  "options": {},
+  "answer": [
+   "legacy"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈleɡəsi/",
+   "en_def": "[C] sth. that happens or exists as a result of things that happened at an earlier time",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "legacy = 遗产（名词） /ˈleɡəsi/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-244",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "包括；包含",
+  "options": {},
+  "answer": [
+   "encompass"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈkʌmpəs/",
+   "en_def": "to include a wide range of ideas, subjects, etc.",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "encompass = 包括；包含（动词） /ɪnˈkʌmpəs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-245",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "出版；发行",
+  "options": {},
+  "answer": [
+   "publication"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌpʌblɪˈkeɪʃn/",
+   "en_def": "[U] the process of printing a book, magazine, etc. and offering it for sale",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "publication = 出版；发行（名词） /ˌpʌblɪˈkeɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-246",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "严格的；缜密的",
+  "options": {},
+  "answer": [
+   "rigorous"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈrɪɡərəs/",
+   "en_def": "careful, thorough, and exact",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "rigorous = 严格的；缜密的（形容词） /ˈrɪɡərəs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-247",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "无形的",
+  "options": {},
+  "answer": [
+   "intangible"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈtændʒəbl/",
+   "en_def": "influencing you but cannot be physically felt",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "intangible = 无形的（形容词） /ɪnˈtændʒəbl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-248",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "指导方针；指导原则；准则",
+  "options": {},
+  "answer": [
+   "guideline"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈɡaɪdlaɪn/",
+   "en_def": "[C, usu. pl.] rules or instructions about the best way to do sth.",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "guideline = 指导方针；指导原则；准则（名词） /ˈɡaɪdlaɪn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-249",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "规则；规章",
+  "options": {},
+  "answer": [
+   "regulation"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌreɡjuˈleɪʃn/",
+   "en_def": "[C, usu. pl.] an official rule or order",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "regulation = 规则；规章（名词） /ˌreɡjuˈleɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-250",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "全景的；远景的",
+  "options": {},
+  "answer": [
+   "panoramic"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌpænəˈræmɪk/",
+   "en_def": "relating to a wide, comprehensive view that covers all aspects or parts of a subject or scene",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "panoramic = 全景的；远景的（形容词） /ˌpænəˈræmɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-251",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "邮政的；邮寄的",
+  "options": {},
+  "answer": [
+   "postal"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈpəʊstl/",
+   "en_def": "relating to the official system which takes letters from one place to another",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "postal = 邮政的；邮寄的（形容词） /ˈpəʊstl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-252",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "（建筑物的）摧毁，拆除",
+  "options": {},
+  "answer": [
+   "demolition"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌdeməˈlɪʃn/",
+   "en_def": "[C, U] the act of destroying sth., or the state of being destroyed",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "demolition = （建筑物的）摧毁，拆除（名词） /ˌdeməˈlɪʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-253",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "重建；改造",
+  "options": {},
+  "answer": [
+   "reconstruction"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌriːkənˈstrʌkʃn/",
+   "en_def": "[C, U] a copy of sth. that no longer exists; the process of building or creating sth. again that has been damaged or destroyed",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "reconstruction = 重建；改造（名词） /ˌriːkənˈstrʌkʃn/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-254",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "改善；加强",
+  "options": {},
+  "answer": [
+   "bolster"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈbəʊlstə/",
+   "en_def": "to improve sth. or make it stronger",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "bolster = 改善；加强（动词） /ˈbəʊlstə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-255",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "担保；保证",
+  "options": {},
+  "answer": [
+   "guarantee"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌɡærənˈtiː/",
+   "en_def": "to promise to do sth. or to promise that sth. will happen",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "guarantee = 担保；保证（动词） /ˌɡærənˈtiː/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-256",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "保护；保卫",
+  "options": {},
+  "answer": [
+   "safeguard"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈseɪfɡɑːd/",
+   "en_def": "(fml.) to protect sth. from harm or damage",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "safeguard = 保护；保卫（动词） /ˈseɪfɡɑːd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-257",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "摧毁；拆除",
+  "options": {},
+  "answer": [
+   "demolish"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/dɪˈmɒlɪʃ/",
+   "en_def": "to completely destroy a building",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "demolish = 摧毁；拆除（动词） /dɪˈmɒlɪʃ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-258",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "小村庄",
+  "options": {},
+  "answer": [
+   "hamlet"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈhæmlət/",
+   "en_def": "[C] a very small village",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "hamlet = 小村庄（名词） /ˈhæmlət/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-259",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "独特的；特别的；有特色的",
+  "options": {},
+  "answer": [
+   "distinctive"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/dɪˈstɪŋktɪv/",
+   "en_def": "having a special quality, character, or appearance that is different and easy to recognize",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "distinctive = 独特的；特别的；有特色的（形容词） /dɪˈstɪŋktɪv/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-260",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "将…理解为；将…视为",
+  "options": {},
+  "answer": [
+   "perceive"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/pəˈsiːv/",
+   "en_def": "to understand or think of sb. / sth. in a particular way",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "perceive = 将…理解为；将…视为（动词） /pəˈsiːv/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-261",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "商品",
+  "options": {},
+  "answer": [
+   "commodity"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/kəˈmɒdəti/",
+   "en_def": "[C] a product that is bought and sold",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "commodity = 商品（名词） /kəˈmɒdəti/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-262",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "相互补充的；相辅相成的",
+  "options": {},
+  "answer": [
+   "complementary"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˌkɒmplɪˈmentri/",
+   "en_def": "relating to things that are different but make a good combination",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "complementary = 相互补充的；相辅相成的（形容词） /ˌkɒmplɪˈmentri/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-263",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "审美的",
+  "options": {},
+  "answer": [
+   "aesthetic"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/iːsˈθetɪk/",
+   "en_def": "connected with beauty and art and the understanding of beautiful things",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "aesthetic = 审美的（形容词） /iːsˈθetɪk/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-264",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "前所未有的；史无前例的",
+  "options": {},
+  "answer": [
+   "unprecedented"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ʌnˈpresɪdentɪd/",
+   "en_def": "never having happened before, or never having happened so much",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "unprecedented = 前所未有的；史无前例的（形容词） /ʌnˈpresɪdentɪd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-265",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "调和；协调",
+  "options": {},
+  "answer": [
+   "reconcile"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "动词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈrekənsaɪl/",
+   "en_def": "(~ sth. with sth.) to find an acceptable way of dealing with two or more ideas, needs, etc. that seem to be opposed to each other",
+   "pos": "动词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "reconcile = 调和；协调（动词） /ˈrekənsaɪl/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-266",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "樟脑",
+  "options": {},
+  "answer": [
+   "camphor"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈkæmfə/",
+   "en_def": "[U] a white substance with a strong smell, used esp. to keep insects away",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "camphor = 樟脑（名词） /ˈkæmfə/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-267",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "清澈的；透明的",
+  "options": {},
+  "answer": [
+   "lucid"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈluːsɪd/",
+   "en_def": "clear, transparent",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "lucid = 清澈的；透明的（形容词） /ˈluːsɪd/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-268",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "葱郁的；草木茂盛的",
+  "options": {},
+  "answer": [
+   "lush"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/lʌʃ/",
+   "en_def": "having a lot of very healthy grass or plants",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "lush = 葱郁的；草木茂盛的（形容词） /lʌʃ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-269",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "使精神振奋的",
+  "options": {},
+  "answer": [
+   "invigorating"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ɪnˈvɪɡəreɪtɪŋ/",
+   "en_def": "making people feel healthier, stronger, and energetic",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "invigorating = 使精神振奋的（形容词） /ɪnˈvɪɡəreɪtɪŋ/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-270",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "繁荣的；兴旺的",
+  "options": {},
+  "answer": [
+   "prosperous"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "形容词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/ˈprɒspərəs/",
+   "en_def": "rich and successful",
+   "pos": "形容词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "prosperous = 繁荣的；兴旺的（形容词） /ˈprɒspərəs/",
+  "version": 2
+ },
+ {
+  "id": "enao-u5-271",
+  "bank": "english_advanced_other",
+  "type": "spell",
+  "stem": "宁静；安宁",
+  "options": {},
+  "answer": [
+   "tranquility"
+  ],
+  "topic": "Unit 5 · Reading B",
+  "tags": [
+   "Reading B",
+   "名词"
+  ],
+  "source": {
+   "file": "五单元单词表.md",
+   "unit": 5,
+   "section": "Reading B",
+   "phonetic": "/træŋˈkwɪləti/",
+   "en_def": "[U] a state of peace and quiet",
+   "pos": "名词"
+  },
+  "quality": {
+   "ocr": "manual",
+   "reviewed": true,
+   "needs_review": false
+  },
+  "explanation": "tranquility = 宁静；安宁（名词） /træŋˈkwɪləti/",
+  "version": 2
  }
 ];
