@@ -74862,6 +74862,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/dazzling.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -74896,6 +74897,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/array.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -74930,6 +74932,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/innumerable.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -74964,6 +74967,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/reputed.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -74998,6 +75002,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/controversy.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75032,6 +75037,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/anthropologist.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75066,6 +75072,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/empirical.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75100,6 +75107,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/reside.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75134,6 +75142,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/aboriginal.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75168,6 +75177,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/cardinal.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75202,6 +75212,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/consequence.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75236,6 +75247,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/oriented.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75270,6 +75282,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/navigational.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75304,6 +75317,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/feat.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75338,6 +75352,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/fundamental.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75372,6 +75387,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/domain.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75406,6 +75422,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/temporal.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75440,6 +75457,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/shuffle.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75474,6 +75492,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/proceed.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75508,6 +75527,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/random.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75542,6 +75562,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/spontaneously.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75576,6 +75597,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/orientation.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75610,6 +75632,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/meddle.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75644,6 +75667,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/perception.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75678,6 +75702,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/continuum.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75712,6 +75737,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/discriminate.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75746,6 +75772,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/obligatory.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75780,6 +75807,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/frivolous.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75814,6 +75842,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/fluke.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75848,6 +75877,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/subconscious.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75882,6 +75912,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/masculine.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75916,6 +75947,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/feminine.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75950,6 +75982,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/possessive.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -75984,6 +76017,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/numeral.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -76018,6 +76052,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/jagged.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -76052,6 +76087,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/serrated.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -76086,6 +76122,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/whereas.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -76120,6 +76157,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/intricate.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -76154,6 +76192,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/pervasive.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -76188,6 +76227,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/underpinning.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76222,6 +76262,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/succinct.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76256,6 +76297,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/nutshell.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76290,6 +76332,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/probe.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76324,6 +76367,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/mathematician.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76358,6 +76402,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/acknowledge.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76392,6 +76437,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/impertinent.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76426,6 +76472,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/intrinsic.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76460,6 +76507,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/constantly.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76494,6 +76542,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/dedication.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76528,6 +76577,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/commendable.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76562,6 +76612,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/reverence.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76596,6 +76647,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/uphold.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76630,6 +76682,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/unwavering.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76664,6 +76717,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/commitment.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76698,6 +76752,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/ultimately.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76732,6 +76787,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/endeavor.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76766,6 +76822,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/investigate.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76800,6 +76857,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/laureate.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76834,6 +76892,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/delve.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76868,6 +76927,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/quest.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76902,6 +76962,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/ambit.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76936,6 +76997,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/explicate.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -76970,6 +77032,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/enact.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77004,6 +77067,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/portray.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77038,6 +77102,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/galaxy.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77072,6 +77137,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/purview.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77106,6 +77172,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/symphony.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77140,6 +77207,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/sculpture.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77174,6 +77242,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/evolutionary.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77208,6 +77277,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/confirmation.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77242,6 +77312,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/contingency.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77276,6 +77347,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/assure.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77310,6 +77382,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/minutiae.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77344,6 +77417,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/trillion.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77378,6 +77452,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/scribe.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77412,6 +77487,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/unravel.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77446,6 +77522,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/dimension.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77480,6 +77557,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/tapestry.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -77514,6 +77592,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/rink.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77548,6 +77627,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/luminous.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77582,6 +77662,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/architectural.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77616,6 +77697,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/immaculate.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77650,6 +77732,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/high_rise.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77684,6 +77767,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/complex.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77718,6 +77802,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/obstruction.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77752,6 +77837,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/stakeholder.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77786,6 +77872,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/strenuously.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77820,6 +77907,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/decree.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77854,6 +77942,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/landmark.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77888,6 +77977,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/permanently.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77922,6 +78012,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/ratify.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77956,6 +78047,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/looting.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -77990,6 +78082,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/inherently.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78024,6 +78117,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/fraught.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78058,6 +78152,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/proposition.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78092,6 +78187,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/inception.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78126,6 +78222,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/emblematic.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78160,6 +78257,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/designation.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78194,6 +78292,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/deluge.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78228,6 +78327,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/somnolent.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78262,6 +78362,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/locale.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78296,6 +78397,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/accessible.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78330,6 +78432,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/inscribe.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78364,6 +78467,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/staggering.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78398,6 +78502,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/sustain.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78432,6 +78537,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/concede.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78466,6 +78572,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/imperil.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78500,6 +78607,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/stability.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78534,6 +78642,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/insulate.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78568,6 +78677,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/malevolent.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78602,6 +78712,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/belligerence.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78636,6 +78747,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/biodiversity.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78670,6 +78782,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/hotspot.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78704,6 +78817,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/archaeological.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78738,6 +78852,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/sprawling.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78772,6 +78887,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/earthen.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78806,6 +78922,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/intense.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78840,6 +78957,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/precipitation.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78874,6 +78992,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/ecosystem.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78908,6 +79027,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/defer.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78942,6 +79062,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/lagoon.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -78976,6 +79097,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/beset.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -79010,6 +79132,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/stupefying.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -79044,6 +79167,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/exacerbate.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -79078,6 +79202,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/avalanche.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -79112,6 +79237,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/inconclusive.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -79146,6 +79272,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/relevant.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -79180,6 +79307,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/espouse.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -79214,6 +79342,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/focal.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -79248,6 +79377,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/icon.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79282,6 +79412,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/synonymous.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79316,6 +79447,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/unify.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79350,6 +79482,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/disparate.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79384,6 +79517,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/bestow.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79418,6 +79552,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/hypersensitive.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79452,6 +79587,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/exquisite.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79486,6 +79622,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/monarch_butterfly.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79520,6 +79657,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/alteration.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79554,6 +79692,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/clime.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79588,6 +79727,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/precariousness.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79622,6 +79762,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/dainty.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79656,6 +79797,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/skittish.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79690,6 +79832,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/metamorphose.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79724,6 +79867,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/caterpillar.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79758,6 +79902,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/flit.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79792,6 +79937,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/flutter.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79826,6 +79972,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/instability.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79860,6 +80007,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/subservient.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79894,6 +80042,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/flip.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79928,6 +80077,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/insubstantial.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79962,6 +80112,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/fluttering.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -79996,6 +80147,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/strikingly.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80030,6 +80182,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/treatise.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80064,6 +80217,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/cocoon.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80098,6 +80252,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/corpse.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80132,6 +80287,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/materialistic.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80166,6 +80322,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/red_admiral.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80200,6 +80357,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/accrue.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80234,6 +80392,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/spectacular.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80268,6 +80427,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/transience.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80302,6 +80462,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/symbolism.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80336,6 +80497,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/mutate.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80370,6 +80532,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/disperse.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80404,6 +80567,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/asymmetrically.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80438,6 +80602,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/canvas.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80472,6 +80637,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/despise.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80506,6 +80672,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/massacre.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80540,6 +80707,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/oeuvre.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80574,6 +80742,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/harbinger.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80608,6 +80777,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/contemporary.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80642,6 +80812,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/culminating.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80676,6 +80847,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/deploy.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80710,6 +80882,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/kaleidoscopic.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80744,6 +80917,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/radiate.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80778,6 +80952,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/cinematic.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80812,6 +80987,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/sublime.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80846,6 +81022,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/disconcertingly.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80880,6 +81057,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/electrify.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80914,6 +81092,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/ethereally.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80948,6 +81127,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/attuned.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -80982,6 +81162,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/revitalization.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81016,6 +81197,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/persistent.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81050,6 +81232,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/inevitable.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81084,6 +81267,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/inadequate.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81118,6 +81302,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/holistic.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81152,6 +81337,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/leverage.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81186,6 +81372,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/comprehensive.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81220,6 +81407,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/foster.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81254,6 +81442,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/prioritize.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81288,6 +81477,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/linkage.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81322,6 +81512,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/symbiotic.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81356,6 +81547,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/springboard.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81390,6 +81582,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/facilitate.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81424,6 +81617,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/diversified.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81458,6 +81652,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/empower.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81492,6 +81687,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/compartmentalized.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81526,6 +81722,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/reliance.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81560,6 +81757,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/undeniably.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81594,6 +81792,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/nutritious.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81628,6 +81827,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/horticultural.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81662,6 +81862,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/wholesaling.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81696,6 +81897,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/welfare.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81730,6 +81932,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/distorted.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81764,6 +81967,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/incentive.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81798,6 +82002,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/institutional.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81832,6 +82037,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/profitability.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81866,6 +82072,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/transition.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81900,6 +82107,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/sanitation.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81934,6 +82142,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/cluster.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -81968,6 +82177,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/transfer.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82002,6 +82212,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/motorized.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82036,6 +82247,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/resident.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82070,6 +82282,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/distribution.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82104,6 +82317,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/deforestation.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82138,6 +82352,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/vibrant.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82172,6 +82387,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/retain.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82206,6 +82422,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/socioeconomic.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82240,6 +82457,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/mitigate.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82274,6 +82492,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/rectify.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82308,6 +82527,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/touch_on.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82342,6 +82562,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/weigh_in_on.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82376,6 +82597,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/line_up.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82410,6 +82632,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/subject_sb_sth_to_sth.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -82444,6 +82667,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/bid_bade_bidden_sb_to_do_sth.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -82478,6 +82702,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/at_one_s_disposal.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -82512,6 +82737,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/factor_into.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -82546,6 +82772,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/be_steeped_with.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -82580,6 +82807,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/stem_from.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -82614,6 +82842,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/on_the_cusp_of.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -82648,6 +82877,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/bear_suffer_the_brunt_of.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82682,6 +82912,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/in_terms_of.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -82711,6 +82942,7 @@ window.QUIZ_DATA = [
   "answer": [
    "dazzling"
   ],
+  "audio": "audio/dazzling.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82741,6 +82973,7 @@ window.QUIZ_DATA = [
   "answer": [
    "array"
   ],
+  "audio": "audio/array.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82771,6 +83004,7 @@ window.QUIZ_DATA = [
   "answer": [
    "innumerable"
   ],
+  "audio": "audio/innumerable.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82801,6 +83035,7 @@ window.QUIZ_DATA = [
   "answer": [
    "reputed"
   ],
+  "audio": "audio/reputed.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82831,6 +83066,7 @@ window.QUIZ_DATA = [
   "answer": [
    "controversy"
   ],
+  "audio": "audio/controversy.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82861,6 +83097,7 @@ window.QUIZ_DATA = [
   "answer": [
    "anthropologist"
   ],
+  "audio": "audio/anthropologist.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82891,6 +83128,7 @@ window.QUIZ_DATA = [
   "answer": [
    "empirical"
   ],
+  "audio": "audio/empirical.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82921,6 +83159,7 @@ window.QUIZ_DATA = [
   "answer": [
    "reside"
   ],
+  "audio": "audio/reside.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82951,6 +83190,7 @@ window.QUIZ_DATA = [
   "answer": [
    "aboriginal"
   ],
+  "audio": "audio/aboriginal.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -82981,6 +83221,7 @@ window.QUIZ_DATA = [
   "answer": [
    "cardinal"
   ],
+  "audio": "audio/cardinal.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83011,6 +83252,7 @@ window.QUIZ_DATA = [
   "answer": [
    "consequence"
   ],
+  "audio": "audio/consequence.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83041,6 +83283,7 @@ window.QUIZ_DATA = [
   "answer": [
    "oriented"
   ],
+  "audio": "audio/oriented.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83071,6 +83314,7 @@ window.QUIZ_DATA = [
   "answer": [
    "navigational"
   ],
+  "audio": "audio/navigational.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83101,6 +83345,7 @@ window.QUIZ_DATA = [
   "answer": [
    "feat"
   ],
+  "audio": "audio/feat.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83131,6 +83376,7 @@ window.QUIZ_DATA = [
   "answer": [
    "fundamental"
   ],
+  "audio": "audio/fundamental.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83161,6 +83407,7 @@ window.QUIZ_DATA = [
   "answer": [
    "domain"
   ],
+  "audio": "audio/domain.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83191,6 +83438,7 @@ window.QUIZ_DATA = [
   "answer": [
    "temporal"
   ],
+  "audio": "audio/temporal.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83221,6 +83469,7 @@ window.QUIZ_DATA = [
   "answer": [
    "shuffle"
   ],
+  "audio": "audio/shuffle.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83251,6 +83500,7 @@ window.QUIZ_DATA = [
   "answer": [
    "proceed"
   ],
+  "audio": "audio/proceed.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83281,6 +83531,7 @@ window.QUIZ_DATA = [
   "answer": [
    "random"
   ],
+  "audio": "audio/random.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83311,6 +83562,7 @@ window.QUIZ_DATA = [
   "answer": [
    "spontaneously"
   ],
+  "audio": "audio/spontaneously.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83341,6 +83593,7 @@ window.QUIZ_DATA = [
   "answer": [
    "orientation"
   ],
+  "audio": "audio/orientation.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83371,6 +83624,7 @@ window.QUIZ_DATA = [
   "answer": [
    "meddle"
   ],
+  "audio": "audio/meddle.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83401,6 +83655,7 @@ window.QUIZ_DATA = [
   "answer": [
    "perception"
   ],
+  "audio": "audio/perception.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83431,6 +83686,7 @@ window.QUIZ_DATA = [
   "answer": [
    "continuum"
   ],
+  "audio": "audio/continuum.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83461,6 +83717,7 @@ window.QUIZ_DATA = [
   "answer": [
    "discriminate"
   ],
+  "audio": "audio/discriminate.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83491,6 +83748,7 @@ window.QUIZ_DATA = [
   "answer": [
    "obligatory"
   ],
+  "audio": "audio/obligatory.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83521,6 +83779,7 @@ window.QUIZ_DATA = [
   "answer": [
    "frivolous"
   ],
+  "audio": "audio/frivolous.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83551,6 +83810,7 @@ window.QUIZ_DATA = [
   "answer": [
    "fluke"
   ],
+  "audio": "audio/fluke.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83581,6 +83841,7 @@ window.QUIZ_DATA = [
   "answer": [
    "subconscious"
   ],
+  "audio": "audio/subconscious.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83611,6 +83872,7 @@ window.QUIZ_DATA = [
   "answer": [
    "masculine"
   ],
+  "audio": "audio/masculine.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83641,6 +83903,7 @@ window.QUIZ_DATA = [
   "answer": [
    "feminine"
   ],
+  "audio": "audio/feminine.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83671,6 +83934,7 @@ window.QUIZ_DATA = [
   "answer": [
    "possessive"
   ],
+  "audio": "audio/possessive.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83701,6 +83965,7 @@ window.QUIZ_DATA = [
   "answer": [
    "numeral"
   ],
+  "audio": "audio/numeral.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83731,6 +83996,7 @@ window.QUIZ_DATA = [
   "answer": [
    "jagged"
   ],
+  "audio": "audio/jagged.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83761,6 +84027,7 @@ window.QUIZ_DATA = [
   "answer": [
    "serrated"
   ],
+  "audio": "audio/serrated.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83791,6 +84058,7 @@ window.QUIZ_DATA = [
   "answer": [
    "whereas"
   ],
+  "audio": "audio/whereas.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83821,6 +84089,7 @@ window.QUIZ_DATA = [
   "answer": [
    "intricate"
   ],
+  "audio": "audio/intricate.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83851,6 +84120,7 @@ window.QUIZ_DATA = [
   "answer": [
    "pervasive"
   ],
+  "audio": "audio/pervasive.mp3",
   "topic": "Unit 1",
   "tags": [
    "Reading A",
@@ -83881,6 +84151,7 @@ window.QUIZ_DATA = [
   "answer": [
    "underpinning"
   ],
+  "audio": "audio/underpinning.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -83911,6 +84182,7 @@ window.QUIZ_DATA = [
   "answer": [
    "succinct"
   ],
+  "audio": "audio/succinct.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -83941,6 +84213,7 @@ window.QUIZ_DATA = [
   "answer": [
    "nutshell"
   ],
+  "audio": "audio/nutshell.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -83971,6 +84244,7 @@ window.QUIZ_DATA = [
   "answer": [
    "probe"
   ],
+  "audio": "audio/probe.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84001,6 +84275,7 @@ window.QUIZ_DATA = [
   "answer": [
    "mathematician"
   ],
+  "audio": "audio/mathematician.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84031,6 +84306,7 @@ window.QUIZ_DATA = [
   "answer": [
    "acknowledge"
   ],
+  "audio": "audio/acknowledge.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84061,6 +84337,7 @@ window.QUIZ_DATA = [
   "answer": [
    "impertinent"
   ],
+  "audio": "audio/impertinent.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84091,6 +84368,7 @@ window.QUIZ_DATA = [
   "answer": [
    "intrinsic"
   ],
+  "audio": "audio/intrinsic.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84121,6 +84399,7 @@ window.QUIZ_DATA = [
   "answer": [
    "constantly"
   ],
+  "audio": "audio/constantly.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84151,6 +84430,7 @@ window.QUIZ_DATA = [
   "answer": [
    "dedication"
   ],
+  "audio": "audio/dedication.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84181,6 +84461,7 @@ window.QUIZ_DATA = [
   "answer": [
    "commendable"
   ],
+  "audio": "audio/commendable.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84211,6 +84492,7 @@ window.QUIZ_DATA = [
   "answer": [
    "reverence"
   ],
+  "audio": "audio/reverence.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84241,6 +84523,7 @@ window.QUIZ_DATA = [
   "answer": [
    "uphold"
   ],
+  "audio": "audio/uphold.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84271,6 +84554,7 @@ window.QUIZ_DATA = [
   "answer": [
    "unwavering"
   ],
+  "audio": "audio/unwavering.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84301,6 +84585,7 @@ window.QUIZ_DATA = [
   "answer": [
    "commitment"
   ],
+  "audio": "audio/commitment.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84331,6 +84616,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ultimately"
   ],
+  "audio": "audio/ultimately.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84361,6 +84647,7 @@ window.QUIZ_DATA = [
   "answer": [
    "endeavor"
   ],
+  "audio": "audio/endeavor.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84391,6 +84678,7 @@ window.QUIZ_DATA = [
   "answer": [
    "investigate"
   ],
+  "audio": "audio/investigate.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84421,6 +84709,7 @@ window.QUIZ_DATA = [
   "answer": [
    "laureate"
   ],
+  "audio": "audio/laureate.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84451,6 +84740,7 @@ window.QUIZ_DATA = [
   "answer": [
    "delve"
   ],
+  "audio": "audio/delve.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84481,6 +84771,7 @@ window.QUIZ_DATA = [
   "answer": [
    "quest"
   ],
+  "audio": "audio/quest.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84511,6 +84802,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ambit"
   ],
+  "audio": "audio/ambit.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84541,6 +84833,7 @@ window.QUIZ_DATA = [
   "answer": [
    "explicate"
   ],
+  "audio": "audio/explicate.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84571,6 +84864,7 @@ window.QUIZ_DATA = [
   "answer": [
    "enact"
   ],
+  "audio": "audio/enact.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84601,6 +84895,7 @@ window.QUIZ_DATA = [
   "answer": [
    "portray"
   ],
+  "audio": "audio/portray.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84631,6 +84926,7 @@ window.QUIZ_DATA = [
   "answer": [
    "galaxy"
   ],
+  "audio": "audio/galaxy.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84661,6 +84957,7 @@ window.QUIZ_DATA = [
   "answer": [
    "purview"
   ],
+  "audio": "audio/purview.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84691,6 +84988,7 @@ window.QUIZ_DATA = [
   "answer": [
    "symphony"
   ],
+  "audio": "audio/symphony.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84721,6 +85019,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sculpture"
   ],
+  "audio": "audio/sculpture.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84751,6 +85050,7 @@ window.QUIZ_DATA = [
   "answer": [
    "evolutionary"
   ],
+  "audio": "audio/evolutionary.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84781,6 +85081,7 @@ window.QUIZ_DATA = [
   "answer": [
    "confirmation"
   ],
+  "audio": "audio/confirmation.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84811,6 +85112,7 @@ window.QUIZ_DATA = [
   "answer": [
    "contingency"
   ],
+  "audio": "audio/contingency.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84841,6 +85143,7 @@ window.QUIZ_DATA = [
   "answer": [
    "assure"
   ],
+  "audio": "audio/assure.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84871,6 +85174,7 @@ window.QUIZ_DATA = [
   "answer": [
    "minutiae"
   ],
+  "audio": "audio/minutiae.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84901,6 +85205,7 @@ window.QUIZ_DATA = [
   "answer": [
    "trillion"
   ],
+  "audio": "audio/trillion.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84931,6 +85236,7 @@ window.QUIZ_DATA = [
   "answer": [
    "scribe"
   ],
+  "audio": "audio/scribe.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84961,6 +85267,7 @@ window.QUIZ_DATA = [
   "answer": [
    "unravel"
   ],
+  "audio": "audio/unravel.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -84991,6 +85298,7 @@ window.QUIZ_DATA = [
   "answer": [
    "dimension"
   ],
+  "audio": "audio/dimension.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -85021,6 +85329,7 @@ window.QUIZ_DATA = [
   "answer": [
    "tapestry"
   ],
+  "audio": "audio/tapestry.mp3",
   "topic": "Unit 2",
   "tags": [
    "Reading A",
@@ -85051,6 +85360,7 @@ window.QUIZ_DATA = [
   "answer": [
    "rink"
   ],
+  "audio": "audio/rink.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85081,6 +85391,7 @@ window.QUIZ_DATA = [
   "answer": [
    "luminous"
   ],
+  "audio": "audio/luminous.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85111,6 +85422,7 @@ window.QUIZ_DATA = [
   "answer": [
    "architectural"
   ],
+  "audio": "audio/architectural.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85141,6 +85453,7 @@ window.QUIZ_DATA = [
   "answer": [
    "immaculate"
   ],
+  "audio": "audio/immaculate.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85171,6 +85484,7 @@ window.QUIZ_DATA = [
   "answer": [
    "high-rise"
   ],
+  "audio": "audio/high_rise.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85201,6 +85515,7 @@ window.QUIZ_DATA = [
   "answer": [
    "complex"
   ],
+  "audio": "audio/complex.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85231,6 +85546,7 @@ window.QUIZ_DATA = [
   "answer": [
    "obstruction"
   ],
+  "audio": "audio/obstruction.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85261,6 +85577,7 @@ window.QUIZ_DATA = [
   "answer": [
    "stakeholder"
   ],
+  "audio": "audio/stakeholder.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85291,6 +85608,7 @@ window.QUIZ_DATA = [
   "answer": [
    "strenuously"
   ],
+  "audio": "audio/strenuously.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85321,6 +85639,7 @@ window.QUIZ_DATA = [
   "answer": [
    "decree"
   ],
+  "audio": "audio/decree.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85351,6 +85670,7 @@ window.QUIZ_DATA = [
   "answer": [
    "landmark"
   ],
+  "audio": "audio/landmark.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85381,6 +85701,7 @@ window.QUIZ_DATA = [
   "answer": [
    "permanently"
   ],
+  "audio": "audio/permanently.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85411,6 +85732,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ratify"
   ],
+  "audio": "audio/ratify.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85441,6 +85763,7 @@ window.QUIZ_DATA = [
   "answer": [
    "looting"
   ],
+  "audio": "audio/looting.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85471,6 +85794,7 @@ window.QUIZ_DATA = [
   "answer": [
    "inherently"
   ],
+  "audio": "audio/inherently.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85501,6 +85825,7 @@ window.QUIZ_DATA = [
   "answer": [
    "fraught"
   ],
+  "audio": "audio/fraught.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85531,6 +85856,7 @@ window.QUIZ_DATA = [
   "answer": [
    "proposition"
   ],
+  "audio": "audio/proposition.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85561,6 +85887,7 @@ window.QUIZ_DATA = [
   "answer": [
    "inception"
   ],
+  "audio": "audio/inception.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85591,6 +85918,7 @@ window.QUIZ_DATA = [
   "answer": [
    "emblematic"
   ],
+  "audio": "audio/emblematic.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85621,6 +85949,7 @@ window.QUIZ_DATA = [
   "answer": [
    "designation"
   ],
+  "audio": "audio/designation.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85651,6 +85980,7 @@ window.QUIZ_DATA = [
   "answer": [
    "deluge"
   ],
+  "audio": "audio/deluge.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85681,6 +86011,7 @@ window.QUIZ_DATA = [
   "answer": [
    "somnolent"
   ],
+  "audio": "audio/somnolent.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85711,6 +86042,7 @@ window.QUIZ_DATA = [
   "answer": [
    "locale"
   ],
+  "audio": "audio/locale.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85741,6 +86073,7 @@ window.QUIZ_DATA = [
   "answer": [
    "accessible"
   ],
+  "audio": "audio/accessible.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85771,6 +86104,7 @@ window.QUIZ_DATA = [
   "answer": [
    "inscribe"
   ],
+  "audio": "audio/inscribe.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85801,6 +86135,7 @@ window.QUIZ_DATA = [
   "answer": [
    "staggering"
   ],
+  "audio": "audio/staggering.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85831,6 +86166,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sustain"
   ],
+  "audio": "audio/sustain.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85861,6 +86197,7 @@ window.QUIZ_DATA = [
   "answer": [
    "concede"
   ],
+  "audio": "audio/concede.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85891,6 +86228,7 @@ window.QUIZ_DATA = [
   "answer": [
    "imperil"
   ],
+  "audio": "audio/imperil.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85921,6 +86259,7 @@ window.QUIZ_DATA = [
   "answer": [
    "stability"
   ],
+  "audio": "audio/stability.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85951,6 +86290,7 @@ window.QUIZ_DATA = [
   "answer": [
    "insulate"
   ],
+  "audio": "audio/insulate.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -85981,6 +86321,7 @@ window.QUIZ_DATA = [
   "answer": [
    "malevolent"
   ],
+  "audio": "audio/malevolent.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86011,6 +86352,7 @@ window.QUIZ_DATA = [
   "answer": [
    "belligerence"
   ],
+  "audio": "audio/belligerence.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86041,6 +86383,7 @@ window.QUIZ_DATA = [
   "answer": [
    "biodiversity"
   ],
+  "audio": "audio/biodiversity.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86071,6 +86414,7 @@ window.QUIZ_DATA = [
   "answer": [
    "hotspot"
   ],
+  "audio": "audio/hotspot.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86101,6 +86445,7 @@ window.QUIZ_DATA = [
   "answer": [
    "archaeological"
   ],
+  "audio": "audio/archaeological.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86131,6 +86476,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sprawling"
   ],
+  "audio": "audio/sprawling.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86161,6 +86507,7 @@ window.QUIZ_DATA = [
   "answer": [
    "earthen"
   ],
+  "audio": "audio/earthen.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86191,6 +86538,7 @@ window.QUIZ_DATA = [
   "answer": [
    "intense"
   ],
+  "audio": "audio/intense.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86221,6 +86569,7 @@ window.QUIZ_DATA = [
   "answer": [
    "precipitation"
   ],
+  "audio": "audio/precipitation.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86251,6 +86600,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ecosystem"
   ],
+  "audio": "audio/ecosystem.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86281,6 +86631,7 @@ window.QUIZ_DATA = [
   "answer": [
    "defer"
   ],
+  "audio": "audio/defer.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86311,6 +86662,7 @@ window.QUIZ_DATA = [
   "answer": [
    "lagoon"
   ],
+  "audio": "audio/lagoon.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86341,6 +86693,7 @@ window.QUIZ_DATA = [
   "answer": [
    "beset"
   ],
+  "audio": "audio/beset.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86371,6 +86724,7 @@ window.QUIZ_DATA = [
   "answer": [
    "stupefying"
   ],
+  "audio": "audio/stupefying.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86401,6 +86755,7 @@ window.QUIZ_DATA = [
   "answer": [
    "exacerbate"
   ],
+  "audio": "audio/exacerbate.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86431,6 +86786,7 @@ window.QUIZ_DATA = [
   "answer": [
    "avalanche"
   ],
+  "audio": "audio/avalanche.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86461,6 +86817,7 @@ window.QUIZ_DATA = [
   "answer": [
    "inconclusive"
   ],
+  "audio": "audio/inconclusive.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86491,6 +86848,7 @@ window.QUIZ_DATA = [
   "answer": [
    "relevant"
   ],
+  "audio": "audio/relevant.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86521,6 +86879,7 @@ window.QUIZ_DATA = [
   "answer": [
    "espouse"
   ],
+  "audio": "audio/espouse.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86551,6 +86910,7 @@ window.QUIZ_DATA = [
   "answer": [
    "focal"
   ],
+  "audio": "audio/focal.mp3",
   "topic": "Unit 3",
   "tags": [
    "Reading A",
@@ -86581,6 +86941,7 @@ window.QUIZ_DATA = [
   "answer": [
    "icon"
   ],
+  "audio": "audio/icon.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86611,6 +86972,7 @@ window.QUIZ_DATA = [
   "answer": [
    "synonymous"
   ],
+  "audio": "audio/synonymous.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86641,6 +87003,7 @@ window.QUIZ_DATA = [
   "answer": [
    "unify"
   ],
+  "audio": "audio/unify.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86671,6 +87034,7 @@ window.QUIZ_DATA = [
   "answer": [
    "disparate"
   ],
+  "audio": "audio/disparate.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86701,6 +87065,7 @@ window.QUIZ_DATA = [
   "answer": [
    "bestow"
   ],
+  "audio": "audio/bestow.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86731,6 +87096,7 @@ window.QUIZ_DATA = [
   "answer": [
    "hypersensitive"
   ],
+  "audio": "audio/hypersensitive.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86761,6 +87127,7 @@ window.QUIZ_DATA = [
   "answer": [
    "exquisite"
   ],
+  "audio": "audio/exquisite.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86791,6 +87158,7 @@ window.QUIZ_DATA = [
   "answer": [
    "monarch butterfly"
   ],
+  "audio": "audio/monarch_butterfly.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86821,6 +87189,7 @@ window.QUIZ_DATA = [
   "answer": [
    "alteration"
   ],
+  "audio": "audio/alteration.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86851,6 +87220,7 @@ window.QUIZ_DATA = [
   "answer": [
    "clime"
   ],
+  "audio": "audio/clime.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86881,6 +87251,7 @@ window.QUIZ_DATA = [
   "answer": [
    "precariousness"
   ],
+  "audio": "audio/precariousness.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86911,6 +87282,7 @@ window.QUIZ_DATA = [
   "answer": [
    "dainty"
   ],
+  "audio": "audio/dainty.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86941,6 +87313,7 @@ window.QUIZ_DATA = [
   "answer": [
    "skittish"
   ],
+  "audio": "audio/skittish.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -86971,6 +87344,7 @@ window.QUIZ_DATA = [
   "answer": [
    "metamorphose"
   ],
+  "audio": "audio/metamorphose.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87001,6 +87375,7 @@ window.QUIZ_DATA = [
   "answer": [
    "caterpillar"
   ],
+  "audio": "audio/caterpillar.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87031,6 +87406,7 @@ window.QUIZ_DATA = [
   "answer": [
    "flit"
   ],
+  "audio": "audio/flit.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87061,6 +87437,7 @@ window.QUIZ_DATA = [
   "answer": [
    "flutter"
   ],
+  "audio": "audio/flutter.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87091,6 +87468,7 @@ window.QUIZ_DATA = [
   "answer": [
    "instability"
   ],
+  "audio": "audio/instability.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87121,6 +87499,7 @@ window.QUIZ_DATA = [
   "answer": [
    "subservient"
   ],
+  "audio": "audio/subservient.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87151,6 +87530,7 @@ window.QUIZ_DATA = [
   "answer": [
    "flip"
   ],
+  "audio": "audio/flip.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87181,6 +87561,7 @@ window.QUIZ_DATA = [
   "answer": [
    "insubstantial"
   ],
+  "audio": "audio/insubstantial.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87211,6 +87592,7 @@ window.QUIZ_DATA = [
   "answer": [
    "fluttering"
   ],
+  "audio": "audio/fluttering.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87241,6 +87623,7 @@ window.QUIZ_DATA = [
   "answer": [
    "strikingly"
   ],
+  "audio": "audio/strikingly.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87271,6 +87654,7 @@ window.QUIZ_DATA = [
   "answer": [
    "treatise"
   ],
+  "audio": "audio/treatise.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87301,6 +87685,7 @@ window.QUIZ_DATA = [
   "answer": [
    "cocoon"
   ],
+  "audio": "audio/cocoon.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87331,6 +87716,7 @@ window.QUIZ_DATA = [
   "answer": [
    "corpse"
   ],
+  "audio": "audio/corpse.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87361,6 +87747,7 @@ window.QUIZ_DATA = [
   "answer": [
    "materialistic"
   ],
+  "audio": "audio/materialistic.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87391,6 +87778,7 @@ window.QUIZ_DATA = [
   "answer": [
    "red admiral"
   ],
+  "audio": "audio/red_admiral.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87421,6 +87809,7 @@ window.QUIZ_DATA = [
   "answer": [
    "accrue"
   ],
+  "audio": "audio/accrue.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87451,6 +87840,7 @@ window.QUIZ_DATA = [
   "answer": [
    "spectacular"
   ],
+  "audio": "audio/spectacular.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87481,6 +87871,7 @@ window.QUIZ_DATA = [
   "answer": [
    "transience"
   ],
+  "audio": "audio/transience.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87511,6 +87902,7 @@ window.QUIZ_DATA = [
   "answer": [
    "symbolism"
   ],
+  "audio": "audio/symbolism.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87541,6 +87933,7 @@ window.QUIZ_DATA = [
   "answer": [
    "mutate"
   ],
+  "audio": "audio/mutate.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87571,6 +87964,7 @@ window.QUIZ_DATA = [
   "answer": [
    "disperse"
   ],
+  "audio": "audio/disperse.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87601,6 +87995,7 @@ window.QUIZ_DATA = [
   "answer": [
    "asymmetrically"
   ],
+  "audio": "audio/asymmetrically.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87631,6 +88026,7 @@ window.QUIZ_DATA = [
   "answer": [
    "canvas"
   ],
+  "audio": "audio/canvas.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87661,6 +88057,7 @@ window.QUIZ_DATA = [
   "answer": [
    "despise"
   ],
+  "audio": "audio/despise.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87691,6 +88088,7 @@ window.QUIZ_DATA = [
   "answer": [
    "massacre"
   ],
+  "audio": "audio/massacre.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87721,6 +88119,7 @@ window.QUIZ_DATA = [
   "answer": [
    "oeuvre"
   ],
+  "audio": "audio/oeuvre.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87751,6 +88150,7 @@ window.QUIZ_DATA = [
   "answer": [
    "harbinger"
   ],
+  "audio": "audio/harbinger.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87781,6 +88181,7 @@ window.QUIZ_DATA = [
   "answer": [
    "contemporary"
   ],
+  "audio": "audio/contemporary.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87811,6 +88212,7 @@ window.QUIZ_DATA = [
   "answer": [
    "culminating"
   ],
+  "audio": "audio/culminating.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87841,6 +88243,7 @@ window.QUIZ_DATA = [
   "answer": [
    "deploy"
   ],
+  "audio": "audio/deploy.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87871,6 +88274,7 @@ window.QUIZ_DATA = [
   "answer": [
    "kaleidoscopic"
   ],
+  "audio": "audio/kaleidoscopic.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87901,6 +88305,7 @@ window.QUIZ_DATA = [
   "answer": [
    "radiate"
   ],
+  "audio": "audio/radiate.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87931,6 +88336,7 @@ window.QUIZ_DATA = [
   "answer": [
    "cinematic"
   ],
+  "audio": "audio/cinematic.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87961,6 +88367,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sublime"
   ],
+  "audio": "audio/sublime.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -87991,6 +88398,7 @@ window.QUIZ_DATA = [
   "answer": [
    "disconcertingly"
   ],
+  "audio": "audio/disconcertingly.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -88021,6 +88429,7 @@ window.QUIZ_DATA = [
   "answer": [
    "electrify"
   ],
+  "audio": "audio/electrify.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -88051,6 +88460,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ethereally"
   ],
+  "audio": "audio/ethereally.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -88081,6 +88491,7 @@ window.QUIZ_DATA = [
   "answer": [
    "attuned"
   ],
+  "audio": "audio/attuned.mp3",
   "topic": "Unit 4",
   "tags": [
    "Reading A",
@@ -88111,6 +88522,7 @@ window.QUIZ_DATA = [
   "answer": [
    "revitalization"
   ],
+  "audio": "audio/revitalization.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88141,6 +88553,7 @@ window.QUIZ_DATA = [
   "answer": [
    "persistent"
   ],
+  "audio": "audio/persistent.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88171,6 +88584,7 @@ window.QUIZ_DATA = [
   "answer": [
    "inevitable"
   ],
+  "audio": "audio/inevitable.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88201,6 +88615,7 @@ window.QUIZ_DATA = [
   "answer": [
    "inadequate"
   ],
+  "audio": "audio/inadequate.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88231,6 +88646,7 @@ window.QUIZ_DATA = [
   "answer": [
    "holistic"
   ],
+  "audio": "audio/holistic.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88261,6 +88677,7 @@ window.QUIZ_DATA = [
   "answer": [
    "leverage"
   ],
+  "audio": "audio/leverage.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88291,6 +88708,7 @@ window.QUIZ_DATA = [
   "answer": [
    "comprehensive"
   ],
+  "audio": "audio/comprehensive.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88321,6 +88739,7 @@ window.QUIZ_DATA = [
   "answer": [
    "foster"
   ],
+  "audio": "audio/foster.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88351,6 +88770,7 @@ window.QUIZ_DATA = [
   "answer": [
    "prioritize"
   ],
+  "audio": "audio/prioritize.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88381,6 +88801,7 @@ window.QUIZ_DATA = [
   "answer": [
    "linkage"
   ],
+  "audio": "audio/linkage.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88411,6 +88832,7 @@ window.QUIZ_DATA = [
   "answer": [
    "symbiotic"
   ],
+  "audio": "audio/symbiotic.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88441,6 +88863,7 @@ window.QUIZ_DATA = [
   "answer": [
    "springboard"
   ],
+  "audio": "audio/springboard.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88471,6 +88894,7 @@ window.QUIZ_DATA = [
   "answer": [
    "facilitate"
   ],
+  "audio": "audio/facilitate.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88501,6 +88925,7 @@ window.QUIZ_DATA = [
   "answer": [
    "diversified"
   ],
+  "audio": "audio/diversified.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88531,6 +88956,7 @@ window.QUIZ_DATA = [
   "answer": [
    "empower"
   ],
+  "audio": "audio/empower.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88561,6 +88987,7 @@ window.QUIZ_DATA = [
   "answer": [
    "compartmentalized"
   ],
+  "audio": "audio/compartmentalized.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88591,6 +89018,7 @@ window.QUIZ_DATA = [
   "answer": [
    "reliance"
   ],
+  "audio": "audio/reliance.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88621,6 +89049,7 @@ window.QUIZ_DATA = [
   "answer": [
    "undeniably"
   ],
+  "audio": "audio/undeniably.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88651,6 +89080,7 @@ window.QUIZ_DATA = [
   "answer": [
    "nutritious"
   ],
+  "audio": "audio/nutritious.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88681,6 +89111,7 @@ window.QUIZ_DATA = [
   "answer": [
    "horticultural"
   ],
+  "audio": "audio/horticultural.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88711,6 +89142,7 @@ window.QUIZ_DATA = [
   "answer": [
    "wholesaling"
   ],
+  "audio": "audio/wholesaling.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88741,6 +89173,7 @@ window.QUIZ_DATA = [
   "answer": [
    "welfare"
   ],
+  "audio": "audio/welfare.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88771,6 +89204,7 @@ window.QUIZ_DATA = [
   "answer": [
    "distorted"
   ],
+  "audio": "audio/distorted.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88801,6 +89235,7 @@ window.QUIZ_DATA = [
   "answer": [
    "incentive"
   ],
+  "audio": "audio/incentive.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88831,6 +89266,7 @@ window.QUIZ_DATA = [
   "answer": [
    "institutional"
   ],
+  "audio": "audio/institutional.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88861,6 +89297,7 @@ window.QUIZ_DATA = [
   "answer": [
    "profitability"
   ],
+  "audio": "audio/profitability.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88891,6 +89328,7 @@ window.QUIZ_DATA = [
   "answer": [
    "transition"
   ],
+  "audio": "audio/transition.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88921,6 +89359,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sanitation"
   ],
+  "audio": "audio/sanitation.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88951,6 +89390,7 @@ window.QUIZ_DATA = [
   "answer": [
    "cluster"
   ],
+  "audio": "audio/cluster.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -88981,6 +89421,7 @@ window.QUIZ_DATA = [
   "answer": [
    "transfer"
   ],
+  "audio": "audio/transfer.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -89011,6 +89452,7 @@ window.QUIZ_DATA = [
   "answer": [
    "motorized"
   ],
+  "audio": "audio/motorized.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -89041,6 +89483,7 @@ window.QUIZ_DATA = [
   "answer": [
    "resident"
   ],
+  "audio": "audio/resident.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -89071,6 +89514,7 @@ window.QUIZ_DATA = [
   "answer": [
    "distribution"
   ],
+  "audio": "audio/distribution.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -89101,6 +89545,7 @@ window.QUIZ_DATA = [
   "answer": [
    "deforestation"
   ],
+  "audio": "audio/deforestation.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -89131,6 +89576,7 @@ window.QUIZ_DATA = [
   "answer": [
    "vibrant"
   ],
+  "audio": "audio/vibrant.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -89161,6 +89607,7 @@ window.QUIZ_DATA = [
   "answer": [
    "retain"
   ],
+  "audio": "audio/retain.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -89191,6 +89638,7 @@ window.QUIZ_DATA = [
   "answer": [
    "socioeconomic"
   ],
+  "audio": "audio/socioeconomic.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -89221,6 +89669,7 @@ window.QUIZ_DATA = [
   "answer": [
    "mitigate"
   ],
+  "audio": "audio/mitigate.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -89251,6 +89700,7 @@ window.QUIZ_DATA = [
   "answer": [
    "rectify"
   ],
+  "audio": "audio/rectify.mp3",
   "topic": "Unit 5",
   "tags": [
    "Reading A",
@@ -89286,6 +89736,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/linguistic.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -89320,6 +89771,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/interdependent.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -89354,6 +89806,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/hypothetical.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -89388,6 +89841,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/phenomenon.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -89422,6 +89876,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/psychologist.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -89456,6 +89911,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/innate.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -89490,6 +89946,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/vice_versa.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -89524,6 +89981,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/hold_true.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -89558,6 +90016,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/integrated.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89592,6 +90051,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/constitute.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89626,6 +90086,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/syntactic.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89660,6 +90121,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/inflection.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89694,6 +90156,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/tense.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89728,6 +90191,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/punctuation.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89762,6 +90226,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/couplet.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89796,6 +90261,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/inscription.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89830,6 +90296,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/crossroads.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89864,6 +90331,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/derive.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89898,6 +90366,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/idiomatically.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89932,6 +90401,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/invoke.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -89966,6 +90436,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/demonstrable.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90000,6 +90471,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/symbolize.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90034,6 +90506,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/metaphorical.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90068,6 +90541,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/corporeal.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90102,6 +90576,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/culmination.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90136,6 +90611,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/component.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90170,6 +90646,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/attribute.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90204,6 +90681,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/conceive.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90238,6 +90716,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/static.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90272,6 +90751,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/metaphysics.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90306,6 +90786,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/entity.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90340,6 +90821,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/minimalist.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90374,6 +90856,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/philosophical.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90408,6 +90891,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/be_composed_of.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90442,6 +90926,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/consist_of.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90476,6 +90961,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/be_a_testament_to.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -90510,6 +90996,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/perspective.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90544,6 +91031,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/receptor.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90578,6 +91066,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/clutter.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90612,6 +91101,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/concise.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90646,6 +91136,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/memorable.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90680,6 +91171,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/articulate.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90714,6 +91206,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/physically.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90748,6 +91241,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/summon.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90782,6 +91276,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/awaken.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90816,6 +91311,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/perfunctory.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90850,6 +91346,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/ambiguity.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90884,6 +91381,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/consolation.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90918,6 +91416,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/console.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90952,6 +91451,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/commemorate.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -90986,6 +91486,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/be_hardwired_in.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -91020,6 +91521,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/by_extension.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -91054,6 +91556,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/alert_to.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -91088,6 +91591,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/antiquity.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91122,6 +91626,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/anthology.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91156,6 +91661,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/compile.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91190,6 +91696,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/duplicate.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91224,6 +91731,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/ritual.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91258,6 +91766,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/academy.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91292,6 +91801,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/epic.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91326,6 +91836,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/communal.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91360,6 +91871,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/commentary.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91394,6 +91906,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/circumstance.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91428,6 +91941,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/edification.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91462,6 +91976,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/hymn.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91496,6 +92011,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/eulogy.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91530,6 +92046,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/purportedly.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91564,6 +92081,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/aromatic.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91598,6 +92116,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/rite.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91632,6 +92151,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/regulate.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91666,6 +92186,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/enforce.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91700,6 +92221,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/expansive.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91734,6 +92256,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/archaic.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91768,6 +92291,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/straightforward.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91802,6 +92326,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/deceptively.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91836,6 +92361,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/lament.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91870,6 +92396,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/align.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91904,6 +92431,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/hence.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91938,6 +92466,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/diction.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -91972,6 +92501,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/advocate.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92006,6 +92536,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/veritable.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92040,6 +92571,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/excavation.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92074,6 +92606,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/commentator.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92108,6 +92641,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/imagery.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92142,6 +92676,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/parallel.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92176,6 +92711,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/allusion.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92210,6 +92746,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/remarkably.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92244,6 +92781,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/sentiment.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92278,6 +92816,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/tomb.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92312,6 +92851,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/manuscript.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92346,6 +92886,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/allure.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92380,6 +92921,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/propriety.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92414,6 +92956,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/subtlety.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92448,6 +92991,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/anonymous.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92482,6 +93026,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/diminish.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92516,6 +93061,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/wayward.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92550,6 +93096,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/flexibly.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92584,6 +93131,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/date_back_to.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92618,6 +93166,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/at_face_value.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -92652,6 +93201,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/pandemic.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -92686,6 +93236,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/noteworthy.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -92720,6 +93271,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/coral.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -92754,6 +93306,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/reef.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -92788,6 +93341,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/convention.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -92822,6 +93376,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/mound.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -92856,6 +93411,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/delta.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -92890,6 +93446,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/virtually.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -92924,6 +93481,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/nominate.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -92958,6 +93516,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/criterion.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -92992,6 +93551,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/submission.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -93026,6 +93586,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/preempt.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -93060,6 +93621,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/annual.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -93094,6 +93656,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/monitor.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -93128,6 +93691,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/prestige.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -93162,6 +93726,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/tropical.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -93196,6 +93761,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/ongoing.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -93230,6 +93796,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/poaching.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -93264,6 +93831,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/exploitation.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -93298,6 +93866,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/depict.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93332,6 +93901,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/crag.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93366,6 +93936,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/southerly.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93400,6 +93971,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/maze.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93434,6 +94006,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/cobbled.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93468,6 +94041,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/blaze.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93502,6 +94076,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/zigzag.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93536,6 +94111,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/sturdy.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93570,6 +94146,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/pony.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93604,6 +94181,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/mule.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93638,6 +94216,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/yak.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93672,6 +94251,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/far_flung.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93706,6 +94286,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/scale.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93740,6 +94321,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/tassel.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93774,6 +94356,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/bandit.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93808,6 +94391,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/musket.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93842,6 +94426,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/supernova.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93876,6 +94461,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/nomad.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93910,6 +94496,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/bohemian.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93944,6 +94531,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/misfit.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -93978,6 +94566,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/roam.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94012,6 +94601,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/crisscross.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94046,6 +94636,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/botany.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94080,6 +94671,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/spawn.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94114,6 +94706,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/undertake.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94148,6 +94741,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/traverse.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94182,6 +94776,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/clamber.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94216,6 +94811,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/jug.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94250,6 +94846,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/patron_saint.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94284,6 +94881,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/backpacker.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94318,6 +94916,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/bead.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94352,6 +94951,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/prod.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94386,6 +94986,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/sling.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94420,6 +95021,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/saddle.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94454,6 +95056,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/iconoclast.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94488,6 +95091,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/bulk.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94522,6 +95126,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/polymath.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94556,6 +95161,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/botanical.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94590,6 +95196,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/ideographic.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94624,6 +95231,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/utopian.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94658,6 +95266,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/distribute.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94692,6 +95301,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/mecca.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94726,6 +95336,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/huff.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94760,6 +95371,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/piney.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94794,6 +95406,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/ridge.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94828,6 +95441,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/pyramid.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94862,6 +95476,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/suspend.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94896,6 +95511,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/sinewy.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94930,6 +95546,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/utilize.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94964,6 +95581,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/the_masses.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -94998,6 +95616,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/ideology.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95032,6 +95651,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/underlying.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95066,6 +95686,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/calligraphy.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95100,6 +95721,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/refined.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95134,6 +95756,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/stylized.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95168,6 +95791,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/embroidery.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95202,6 +95826,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/insight.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95236,6 +95861,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/manifest.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95270,6 +95896,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/exponential.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95304,6 +95931,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/grandiose.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95338,6 +95966,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/spectacle.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95372,6 +96001,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/in_the_service_of.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95406,6 +96036,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/make_money_off_of_sth.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95440,6 +96071,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/lay_one_s_eyes_hands_on.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -95474,6 +96106,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/vigorously.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95508,6 +96141,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/glee.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95542,6 +96176,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/reluctance.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95576,6 +96211,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/innovation.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95610,6 +96246,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/primal.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95644,6 +96281,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/mechanism.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95678,6 +96316,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/hieroglyphics.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95712,6 +96351,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/fragility.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95746,6 +96386,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/subtle.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95780,6 +96421,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/simplistic.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95814,6 +96456,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/mannerism.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95848,6 +96491,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/constraint.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95882,6 +96526,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/appropriate.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95916,6 +96561,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/accelerate.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95950,6 +96596,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/prior.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -95984,6 +96631,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/acute.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -96018,6 +96666,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/stipulation.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -96052,6 +96701,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/pertain_to.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -96086,6 +96736,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/lay_the_groundwork_for.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -96120,6 +96771,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/meld.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96154,6 +96806,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/notably.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96188,6 +96841,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/seminal.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96222,6 +96876,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/racket.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96256,6 +96911,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/chrysanthemum.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96290,6 +96946,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/scroll.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96324,6 +96981,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/cursory.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96358,6 +97016,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/conceptual.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96392,6 +97051,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/cosmology.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96426,6 +97086,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/inexplicably.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96460,6 +97121,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/generative.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96494,6 +97156,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/transformation.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96528,6 +97191,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/void.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96562,6 +97226,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/burgeon.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96596,6 +97261,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/ontological.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96630,6 +97296,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/infuse.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96664,6 +97331,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/portion.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96698,6 +97366,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/integral.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96732,6 +97401,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/meditate.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96766,6 +97436,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/merge.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96800,6 +97471,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/microcosm.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96834,6 +97506,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/meditative.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96868,6 +97541,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/ingrained.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96902,6 +97576,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/integration.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96936,6 +97611,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/inexhaustible.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -96970,6 +97646,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/come_into_existence.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -97004,6 +97681,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/undernourished.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97038,6 +97716,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/asymmetry.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97072,6 +97751,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/incur.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97106,6 +97786,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/volume.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97140,6 +97821,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/equity.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97174,6 +97856,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/smallholder.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97208,6 +97891,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/marginalized.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97242,6 +97926,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/agribusiness.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97276,6 +97961,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/creditworthiness.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97310,6 +97996,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/sufficient.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97344,6 +98031,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/governance.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97378,6 +98066,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/tempt.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97412,6 +98101,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/infrastructure.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97446,6 +98136,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/innovative.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97480,6 +98171,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/entrepreneurship.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -97514,6 +98206,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/estate.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97548,6 +98241,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/laconic.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97582,6 +98276,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/enclose.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97616,6 +98311,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/sacred.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97650,6 +98346,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/prefecture.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97684,6 +98381,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/watershed.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97718,6 +98416,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/radical.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97752,6 +98451,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/unbalanced.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97786,6 +98486,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/contradiction.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97820,6 +98521,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/sewer.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97854,6 +98556,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/alleviate.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97888,6 +98591,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/impoverished.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97922,6 +98626,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/redistribute.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97956,6 +98661,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/pastoral.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -97990,6 +98696,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/archive.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98024,6 +98731,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/legacy.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98058,6 +98766,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/encompass.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98092,6 +98801,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/publication.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98126,6 +98836,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/rigorous.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98160,6 +98871,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/intangible.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98194,6 +98906,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/guideline.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98228,6 +98941,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/regulation.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98262,6 +98976,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/panoramic.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98296,6 +99011,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/postal.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98330,6 +99046,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/demolition.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98364,6 +99081,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/reconstruction.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98398,6 +99116,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/bolster.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98432,6 +99151,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/guarantee.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98466,6 +99186,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/safeguard.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98500,6 +99221,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/demolish.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98534,6 +99256,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/hamlet.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98568,6 +99291,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/distinctive.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98602,6 +99326,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/perceive.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98636,6 +99361,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/commodity.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98670,6 +99396,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/complementary.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98704,6 +99431,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/aesthetic.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98738,6 +99466,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/unprecedented.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98772,6 +99501,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/reconcile.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98806,6 +99536,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/camphor.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98840,6 +99571,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/lucid.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98874,6 +99606,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/lush.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98908,6 +99641,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/invigorating.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98942,6 +99676,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/prosperous.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -98976,6 +99711,7 @@ window.QUIZ_DATA = [
   "answer": [
    "A"
   ],
+  "audio": "audio/tranquility.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -99010,6 +99746,7 @@ window.QUIZ_DATA = [
   "answer": [
    "B"
   ],
+  "audio": "audio/do_justice_to.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -99044,6 +99781,7 @@ window.QUIZ_DATA = [
   "answer": [
    "C"
   ],
+  "audio": "audio/be_brimming_with.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -99078,6 +99816,7 @@ window.QUIZ_DATA = [
   "answer": [
    "D"
   ],
+  "audio": "audio/extend_to.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -99107,6 +99846,7 @@ window.QUIZ_DATA = [
   "answer": [
    "linguistic"
   ],
+  "audio": "audio/linguistic.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -99137,6 +99877,7 @@ window.QUIZ_DATA = [
   "answer": [
    "interdependent"
   ],
+  "audio": "audio/interdependent.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -99167,6 +99908,7 @@ window.QUIZ_DATA = [
   "answer": [
    "hypothetical"
   ],
+  "audio": "audio/hypothetical.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -99197,6 +99939,7 @@ window.QUIZ_DATA = [
   "answer": [
    "phenomenon"
   ],
+  "audio": "audio/phenomenon.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -99227,6 +99970,7 @@ window.QUIZ_DATA = [
   "answer": [
    "psychologist"
   ],
+  "audio": "audio/psychologist.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -99257,6 +100001,7 @@ window.QUIZ_DATA = [
   "answer": [
    "innate"
   ],
+  "audio": "audio/innate.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -99287,6 +100032,7 @@ window.QUIZ_DATA = [
   "answer": [
    "vice versa"
   ],
+  "audio": "audio/vice_versa.mp3",
   "topic": "Unit 1 · Viewing",
   "tags": [
    "Viewing",
@@ -99317,6 +100063,7 @@ window.QUIZ_DATA = [
   "answer": [
    "integrated"
   ],
+  "audio": "audio/integrated.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99347,6 +100094,7 @@ window.QUIZ_DATA = [
   "answer": [
    "constitute"
   ],
+  "audio": "audio/constitute.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99377,6 +100125,7 @@ window.QUIZ_DATA = [
   "answer": [
    "syntactic"
   ],
+  "audio": "audio/syntactic.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99407,6 +100156,7 @@ window.QUIZ_DATA = [
   "answer": [
    "inflection"
   ],
+  "audio": "audio/inflection.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99437,6 +100187,7 @@ window.QUIZ_DATA = [
   "answer": [
    "tense"
   ],
+  "audio": "audio/tense.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99467,6 +100218,7 @@ window.QUIZ_DATA = [
   "answer": [
    "punctuation"
   ],
+  "audio": "audio/punctuation.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99497,6 +100249,7 @@ window.QUIZ_DATA = [
   "answer": [
    "couplet"
   ],
+  "audio": "audio/couplet.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99527,6 +100280,7 @@ window.QUIZ_DATA = [
   "answer": [
    "inscription"
   ],
+  "audio": "audio/inscription.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99557,6 +100311,7 @@ window.QUIZ_DATA = [
   "answer": [
    "crossroads"
   ],
+  "audio": "audio/crossroads.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99587,6 +100342,7 @@ window.QUIZ_DATA = [
   "answer": [
    "derive"
   ],
+  "audio": "audio/derive.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99617,6 +100373,7 @@ window.QUIZ_DATA = [
   "answer": [
    "idiomatically"
   ],
+  "audio": "audio/idiomatically.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99647,6 +100404,7 @@ window.QUIZ_DATA = [
   "answer": [
    "invoke"
   ],
+  "audio": "audio/invoke.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99677,6 +100435,7 @@ window.QUIZ_DATA = [
   "answer": [
    "demonstrable"
   ],
+  "audio": "audio/demonstrable.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99707,6 +100466,7 @@ window.QUIZ_DATA = [
   "answer": [
    "symbolize"
   ],
+  "audio": "audio/symbolize.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99737,6 +100497,7 @@ window.QUIZ_DATA = [
   "answer": [
    "metaphorical"
   ],
+  "audio": "audio/metaphorical.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99767,6 +100528,7 @@ window.QUIZ_DATA = [
   "answer": [
    "corporeal"
   ],
+  "audio": "audio/corporeal.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99797,6 +100559,7 @@ window.QUIZ_DATA = [
   "answer": [
    "culmination"
   ],
+  "audio": "audio/culmination.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99827,6 +100590,7 @@ window.QUIZ_DATA = [
   "answer": [
    "component"
   ],
+  "audio": "audio/component.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99857,6 +100621,7 @@ window.QUIZ_DATA = [
   "answer": [
    "attribute"
   ],
+  "audio": "audio/attribute.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99887,6 +100652,7 @@ window.QUIZ_DATA = [
   "answer": [
    "conceive"
   ],
+  "audio": "audio/conceive.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99917,6 +100683,7 @@ window.QUIZ_DATA = [
   "answer": [
    "static"
   ],
+  "audio": "audio/static.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99947,6 +100714,7 @@ window.QUIZ_DATA = [
   "answer": [
    "metaphysics"
   ],
+  "audio": "audio/metaphysics.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -99977,6 +100745,7 @@ window.QUIZ_DATA = [
   "answer": [
    "entity"
   ],
+  "audio": "audio/entity.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -100007,6 +100776,7 @@ window.QUIZ_DATA = [
   "answer": [
    "minimalist"
   ],
+  "audio": "audio/minimalist.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -100037,6 +100807,7 @@ window.QUIZ_DATA = [
   "answer": [
    "philosophical"
   ],
+  "audio": "audio/philosophical.mp3",
   "topic": "Unit 1 · Reading B",
   "tags": [
    "Reading B",
@@ -100067,6 +100838,7 @@ window.QUIZ_DATA = [
   "answer": [
    "perspective"
   ],
+  "audio": "audio/perspective.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100097,6 +100869,7 @@ window.QUIZ_DATA = [
   "answer": [
    "receptor"
   ],
+  "audio": "audio/receptor.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100127,6 +100900,7 @@ window.QUIZ_DATA = [
   "answer": [
    "clutter"
   ],
+  "audio": "audio/clutter.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100157,6 +100931,7 @@ window.QUIZ_DATA = [
   "answer": [
    "concise"
   ],
+  "audio": "audio/concise.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100187,6 +100962,7 @@ window.QUIZ_DATA = [
   "answer": [
    "memorable"
   ],
+  "audio": "audio/memorable.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100217,6 +100993,7 @@ window.QUIZ_DATA = [
   "answer": [
    "articulate"
   ],
+  "audio": "audio/articulate.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100247,6 +101024,7 @@ window.QUIZ_DATA = [
   "answer": [
    "physically"
   ],
+  "audio": "audio/physically.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100277,6 +101055,7 @@ window.QUIZ_DATA = [
   "answer": [
    "summon"
   ],
+  "audio": "audio/summon.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100307,6 +101086,7 @@ window.QUIZ_DATA = [
   "answer": [
    "awaken"
   ],
+  "audio": "audio/awaken.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100337,6 +101117,7 @@ window.QUIZ_DATA = [
   "answer": [
    "perfunctory"
   ],
+  "audio": "audio/perfunctory.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100367,6 +101148,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ambiguity"
   ],
+  "audio": "audio/ambiguity.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100397,6 +101179,7 @@ window.QUIZ_DATA = [
   "answer": [
    "consolation"
   ],
+  "audio": "audio/consolation.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100427,6 +101210,7 @@ window.QUIZ_DATA = [
   "answer": [
    "console"
   ],
+  "audio": "audio/console.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100457,6 +101241,7 @@ window.QUIZ_DATA = [
   "answer": [
    "commemorate"
   ],
+  "audio": "audio/commemorate.mp3",
   "topic": "Unit 2 · Viewing",
   "tags": [
    "Viewing",
@@ -100487,6 +101272,7 @@ window.QUIZ_DATA = [
   "answer": [
    "antiquity"
   ],
+  "audio": "audio/antiquity.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100517,6 +101303,7 @@ window.QUIZ_DATA = [
   "answer": [
    "anthology"
   ],
+  "audio": "audio/anthology.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100547,6 +101334,7 @@ window.QUIZ_DATA = [
   "answer": [
    "compile"
   ],
+  "audio": "audio/compile.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100577,6 +101365,7 @@ window.QUIZ_DATA = [
   "answer": [
    "duplicate"
   ],
+  "audio": "audio/duplicate.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100607,6 +101396,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ritual"
   ],
+  "audio": "audio/ritual.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100637,6 +101427,7 @@ window.QUIZ_DATA = [
   "answer": [
    "academy"
   ],
+  "audio": "audio/academy.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100667,6 +101458,7 @@ window.QUIZ_DATA = [
   "answer": [
    "epic"
   ],
+  "audio": "audio/epic.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100697,6 +101489,7 @@ window.QUIZ_DATA = [
   "answer": [
    "communal"
   ],
+  "audio": "audio/communal.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100727,6 +101520,7 @@ window.QUIZ_DATA = [
   "answer": [
    "commentary"
   ],
+  "audio": "audio/commentary.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100757,6 +101551,7 @@ window.QUIZ_DATA = [
   "answer": [
    "circumstance"
   ],
+  "audio": "audio/circumstance.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100787,6 +101582,7 @@ window.QUIZ_DATA = [
   "answer": [
    "edification"
   ],
+  "audio": "audio/edification.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100817,6 +101613,7 @@ window.QUIZ_DATA = [
   "answer": [
    "hymn"
   ],
+  "audio": "audio/hymn.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100847,6 +101644,7 @@ window.QUIZ_DATA = [
   "answer": [
    "eulogy"
   ],
+  "audio": "audio/eulogy.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100877,6 +101675,7 @@ window.QUIZ_DATA = [
   "answer": [
    "purportedly"
   ],
+  "audio": "audio/purportedly.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100907,6 +101706,7 @@ window.QUIZ_DATA = [
   "answer": [
    "aromatic"
   ],
+  "audio": "audio/aromatic.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100937,6 +101737,7 @@ window.QUIZ_DATA = [
   "answer": [
    "rite"
   ],
+  "audio": "audio/rite.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100967,6 +101768,7 @@ window.QUIZ_DATA = [
   "answer": [
    "regulate"
   ],
+  "audio": "audio/regulate.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -100997,6 +101799,7 @@ window.QUIZ_DATA = [
   "answer": [
    "enforce"
   ],
+  "audio": "audio/enforce.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101027,6 +101830,7 @@ window.QUIZ_DATA = [
   "answer": [
    "expansive"
   ],
+  "audio": "audio/expansive.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101057,6 +101861,7 @@ window.QUIZ_DATA = [
   "answer": [
    "archaic"
   ],
+  "audio": "audio/archaic.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101087,6 +101892,7 @@ window.QUIZ_DATA = [
   "answer": [
    "straightforward"
   ],
+  "audio": "audio/straightforward.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101117,6 +101923,7 @@ window.QUIZ_DATA = [
   "answer": [
    "deceptively"
   ],
+  "audio": "audio/deceptively.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101147,6 +101954,7 @@ window.QUIZ_DATA = [
   "answer": [
    "lament"
   ],
+  "audio": "audio/lament.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101177,6 +101985,7 @@ window.QUIZ_DATA = [
   "answer": [
    "align"
   ],
+  "audio": "audio/align.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101207,6 +102016,7 @@ window.QUIZ_DATA = [
   "answer": [
    "hence"
   ],
+  "audio": "audio/hence.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101237,6 +102047,7 @@ window.QUIZ_DATA = [
   "answer": [
    "diction"
   ],
+  "audio": "audio/diction.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101267,6 +102078,7 @@ window.QUIZ_DATA = [
   "answer": [
    "advocate"
   ],
+  "audio": "audio/advocate.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101297,6 +102109,7 @@ window.QUIZ_DATA = [
   "answer": [
    "veritable"
   ],
+  "audio": "audio/veritable.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101327,6 +102140,7 @@ window.QUIZ_DATA = [
   "answer": [
    "excavation"
   ],
+  "audio": "audio/excavation.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101357,6 +102171,7 @@ window.QUIZ_DATA = [
   "answer": [
    "commentator"
   ],
+  "audio": "audio/commentator.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101387,6 +102202,7 @@ window.QUIZ_DATA = [
   "answer": [
    "imagery"
   ],
+  "audio": "audio/imagery.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101417,6 +102233,7 @@ window.QUIZ_DATA = [
   "answer": [
    "parallel"
   ],
+  "audio": "audio/parallel.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101447,6 +102264,7 @@ window.QUIZ_DATA = [
   "answer": [
    "allusion"
   ],
+  "audio": "audio/allusion.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101477,6 +102295,7 @@ window.QUIZ_DATA = [
   "answer": [
    "remarkably"
   ],
+  "audio": "audio/remarkably.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101507,6 +102326,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sentiment"
   ],
+  "audio": "audio/sentiment.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101537,6 +102357,7 @@ window.QUIZ_DATA = [
   "answer": [
    "tomb"
   ],
+  "audio": "audio/tomb.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101567,6 +102388,7 @@ window.QUIZ_DATA = [
   "answer": [
    "manuscript"
   ],
+  "audio": "audio/manuscript.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101597,6 +102419,7 @@ window.QUIZ_DATA = [
   "answer": [
    "allure"
   ],
+  "audio": "audio/allure.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101627,6 +102450,7 @@ window.QUIZ_DATA = [
   "answer": [
    "propriety"
   ],
+  "audio": "audio/propriety.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101657,6 +102481,7 @@ window.QUIZ_DATA = [
   "answer": [
    "subtlety"
   ],
+  "audio": "audio/subtlety.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101687,6 +102512,7 @@ window.QUIZ_DATA = [
   "answer": [
    "anonymous"
   ],
+  "audio": "audio/anonymous.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101717,6 +102543,7 @@ window.QUIZ_DATA = [
   "answer": [
    "diminish"
   ],
+  "audio": "audio/diminish.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101747,6 +102574,7 @@ window.QUIZ_DATA = [
   "answer": [
    "wayward"
   ],
+  "audio": "audio/wayward.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101777,6 +102605,7 @@ window.QUIZ_DATA = [
   "answer": [
    "flexibly"
   ],
+  "audio": "audio/flexibly.mp3",
   "topic": "Unit 2 · Reading B",
   "tags": [
    "Reading B",
@@ -101807,6 +102636,7 @@ window.QUIZ_DATA = [
   "answer": [
    "pandemic"
   ],
+  "audio": "audio/pandemic.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -101837,6 +102667,7 @@ window.QUIZ_DATA = [
   "answer": [
    "noteworthy"
   ],
+  "audio": "audio/noteworthy.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -101867,6 +102698,7 @@ window.QUIZ_DATA = [
   "answer": [
    "coral"
   ],
+  "audio": "audio/coral.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -101897,6 +102729,7 @@ window.QUIZ_DATA = [
   "answer": [
    "reef"
   ],
+  "audio": "audio/reef.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -101927,6 +102760,7 @@ window.QUIZ_DATA = [
   "answer": [
    "convention"
   ],
+  "audio": "audio/convention.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -101957,6 +102791,7 @@ window.QUIZ_DATA = [
   "answer": [
    "mound"
   ],
+  "audio": "audio/mound.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -101987,6 +102822,7 @@ window.QUIZ_DATA = [
   "answer": [
    "delta"
   ],
+  "audio": "audio/delta.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102017,6 +102853,7 @@ window.QUIZ_DATA = [
   "answer": [
    "virtually"
   ],
+  "audio": "audio/virtually.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102047,6 +102884,7 @@ window.QUIZ_DATA = [
   "answer": [
    "nominate"
   ],
+  "audio": "audio/nominate.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102077,6 +102915,7 @@ window.QUIZ_DATA = [
   "answer": [
    "criterion"
   ],
+  "audio": "audio/criterion.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102107,6 +102946,7 @@ window.QUIZ_DATA = [
   "answer": [
    "submission"
   ],
+  "audio": "audio/submission.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102137,6 +102977,7 @@ window.QUIZ_DATA = [
   "answer": [
    "preempt"
   ],
+  "audio": "audio/preempt.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102167,6 +103008,7 @@ window.QUIZ_DATA = [
   "answer": [
    "annual"
   ],
+  "audio": "audio/annual.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102197,6 +103039,7 @@ window.QUIZ_DATA = [
   "answer": [
    "monitor"
   ],
+  "audio": "audio/monitor.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102227,6 +103070,7 @@ window.QUIZ_DATA = [
   "answer": [
    "prestige"
   ],
+  "audio": "audio/prestige.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102257,6 +103101,7 @@ window.QUIZ_DATA = [
   "answer": [
    "tropical"
   ],
+  "audio": "audio/tropical.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102287,6 +103132,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ongoing"
   ],
+  "audio": "audio/ongoing.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102317,6 +103163,7 @@ window.QUIZ_DATA = [
   "answer": [
    "poaching"
   ],
+  "audio": "audio/poaching.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102347,6 +103194,7 @@ window.QUIZ_DATA = [
   "answer": [
    "exploitation"
   ],
+  "audio": "audio/exploitation.mp3",
   "topic": "Unit 3 · Viewing",
   "tags": [
    "Viewing",
@@ -102377,6 +103225,7 @@ window.QUIZ_DATA = [
   "answer": [
    "depict"
   ],
+  "audio": "audio/depict.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102407,6 +103256,7 @@ window.QUIZ_DATA = [
   "answer": [
    "crag"
   ],
+  "audio": "audio/crag.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102437,6 +103287,7 @@ window.QUIZ_DATA = [
   "answer": [
    "southerly"
   ],
+  "audio": "audio/southerly.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102467,6 +103318,7 @@ window.QUIZ_DATA = [
   "answer": [
    "maze"
   ],
+  "audio": "audio/maze.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102497,6 +103349,7 @@ window.QUIZ_DATA = [
   "answer": [
    "cobbled"
   ],
+  "audio": "audio/cobbled.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102527,6 +103380,7 @@ window.QUIZ_DATA = [
   "answer": [
    "blaze"
   ],
+  "audio": "audio/blaze.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102557,6 +103411,7 @@ window.QUIZ_DATA = [
   "answer": [
    "zigzag"
   ],
+  "audio": "audio/zigzag.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102587,6 +103442,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sturdy"
   ],
+  "audio": "audio/sturdy.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102617,6 +103473,7 @@ window.QUIZ_DATA = [
   "answer": [
    "pony"
   ],
+  "audio": "audio/pony.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102647,6 +103504,7 @@ window.QUIZ_DATA = [
   "answer": [
    "mule"
   ],
+  "audio": "audio/mule.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102677,6 +103535,7 @@ window.QUIZ_DATA = [
   "answer": [
    "yak"
   ],
+  "audio": "audio/yak.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102707,6 +103566,7 @@ window.QUIZ_DATA = [
   "answer": [
    "far-flung"
   ],
+  "audio": "audio/far_flung.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102737,6 +103597,7 @@ window.QUIZ_DATA = [
   "answer": [
    "scale"
   ],
+  "audio": "audio/scale.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102767,6 +103628,7 @@ window.QUIZ_DATA = [
   "answer": [
    "tassel"
   ],
+  "audio": "audio/tassel.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102797,6 +103659,7 @@ window.QUIZ_DATA = [
   "answer": [
    "bandit"
   ],
+  "audio": "audio/bandit.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102827,6 +103690,7 @@ window.QUIZ_DATA = [
   "answer": [
    "musket"
   ],
+  "audio": "audio/musket.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102857,6 +103721,7 @@ window.QUIZ_DATA = [
   "answer": [
    "supernova"
   ],
+  "audio": "audio/supernova.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102887,6 +103752,7 @@ window.QUIZ_DATA = [
   "answer": [
    "nomad"
   ],
+  "audio": "audio/nomad.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102917,6 +103783,7 @@ window.QUIZ_DATA = [
   "answer": [
    "bohemian"
   ],
+  "audio": "audio/bohemian.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102947,6 +103814,7 @@ window.QUIZ_DATA = [
   "answer": [
    "misfit"
   ],
+  "audio": "audio/misfit.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -102977,6 +103845,7 @@ window.QUIZ_DATA = [
   "answer": [
    "roam"
   ],
+  "audio": "audio/roam.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103007,6 +103876,7 @@ window.QUIZ_DATA = [
   "answer": [
    "crisscross"
   ],
+  "audio": "audio/crisscross.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103037,6 +103907,7 @@ window.QUIZ_DATA = [
   "answer": [
    "botany"
   ],
+  "audio": "audio/botany.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103067,6 +103938,7 @@ window.QUIZ_DATA = [
   "answer": [
    "spawn"
   ],
+  "audio": "audio/spawn.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103097,6 +103969,7 @@ window.QUIZ_DATA = [
   "answer": [
    "undertake"
   ],
+  "audio": "audio/undertake.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103127,6 +104000,7 @@ window.QUIZ_DATA = [
   "answer": [
    "traverse"
   ],
+  "audio": "audio/traverse.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103157,6 +104031,7 @@ window.QUIZ_DATA = [
   "answer": [
    "clamber"
   ],
+  "audio": "audio/clamber.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103187,6 +104062,7 @@ window.QUIZ_DATA = [
   "answer": [
    "jug"
   ],
+  "audio": "audio/jug.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103217,6 +104093,7 @@ window.QUIZ_DATA = [
   "answer": [
    "patron saint"
   ],
+  "audio": "audio/patron_saint.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103247,6 +104124,7 @@ window.QUIZ_DATA = [
   "answer": [
    "backpacker"
   ],
+  "audio": "audio/backpacker.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103277,6 +104155,7 @@ window.QUIZ_DATA = [
   "answer": [
    "bead"
   ],
+  "audio": "audio/bead.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103307,6 +104186,7 @@ window.QUIZ_DATA = [
   "answer": [
    "prod"
   ],
+  "audio": "audio/prod.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103337,6 +104217,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sling"
   ],
+  "audio": "audio/sling.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103367,6 +104248,7 @@ window.QUIZ_DATA = [
   "answer": [
    "saddle"
   ],
+  "audio": "audio/saddle.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103397,6 +104279,7 @@ window.QUIZ_DATA = [
   "answer": [
    "iconoclast"
   ],
+  "audio": "audio/iconoclast.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103427,6 +104310,7 @@ window.QUIZ_DATA = [
   "answer": [
    "bulk"
   ],
+  "audio": "audio/bulk.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103457,6 +104341,7 @@ window.QUIZ_DATA = [
   "answer": [
    "polymath"
   ],
+  "audio": "audio/polymath.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103487,6 +104372,7 @@ window.QUIZ_DATA = [
   "answer": [
    "botanical"
   ],
+  "audio": "audio/botanical.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103517,6 +104403,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ideographic"
   ],
+  "audio": "audio/ideographic.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103547,6 +104434,7 @@ window.QUIZ_DATA = [
   "answer": [
    "utopian"
   ],
+  "audio": "audio/utopian.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103577,6 +104465,7 @@ window.QUIZ_DATA = [
   "answer": [
    "distribute"
   ],
+  "audio": "audio/distribute.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103607,6 +104496,7 @@ window.QUIZ_DATA = [
   "answer": [
    "mecca"
   ],
+  "audio": "audio/mecca.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103637,6 +104527,7 @@ window.QUIZ_DATA = [
   "answer": [
    "huff"
   ],
+  "audio": "audio/huff.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103667,6 +104558,7 @@ window.QUIZ_DATA = [
   "answer": [
    "piney"
   ],
+  "audio": "audio/piney.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103697,6 +104589,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ridge"
   ],
+  "audio": "audio/ridge.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103727,6 +104620,7 @@ window.QUIZ_DATA = [
   "answer": [
    "pyramid"
   ],
+  "audio": "audio/pyramid.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103757,6 +104651,7 @@ window.QUIZ_DATA = [
   "answer": [
    "suspend"
   ],
+  "audio": "audio/suspend.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103787,6 +104682,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sinewy"
   ],
+  "audio": "audio/sinewy.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103817,6 +104713,7 @@ window.QUIZ_DATA = [
   "answer": [
    "utilize"
   ],
+  "audio": "audio/utilize.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103847,6 +104744,7 @@ window.QUIZ_DATA = [
   "answer": [
    "(the) masses"
   ],
+  "audio": "audio/the_masses.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103877,6 +104775,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ideology"
   ],
+  "audio": "audio/ideology.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103907,6 +104806,7 @@ window.QUIZ_DATA = [
   "answer": [
    "underlying"
   ],
+  "audio": "audio/underlying.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103937,6 +104837,7 @@ window.QUIZ_DATA = [
   "answer": [
    "calligraphy"
   ],
+  "audio": "audio/calligraphy.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103967,6 +104868,7 @@ window.QUIZ_DATA = [
   "answer": [
    "refined"
   ],
+  "audio": "audio/refined.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -103997,6 +104899,7 @@ window.QUIZ_DATA = [
   "answer": [
    "stylized"
   ],
+  "audio": "audio/stylized.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -104027,6 +104930,7 @@ window.QUIZ_DATA = [
   "answer": [
    "embroidery"
   ],
+  "audio": "audio/embroidery.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -104057,6 +104961,7 @@ window.QUIZ_DATA = [
   "answer": [
    "insight"
   ],
+  "audio": "audio/insight.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -104087,6 +104992,7 @@ window.QUIZ_DATA = [
   "answer": [
    "manifest"
   ],
+  "audio": "audio/manifest.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -104117,6 +105023,7 @@ window.QUIZ_DATA = [
   "answer": [
    "exponential"
   ],
+  "audio": "audio/exponential.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -104147,6 +105054,7 @@ window.QUIZ_DATA = [
   "answer": [
    "grandiose"
   ],
+  "audio": "audio/grandiose.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -104177,6 +105085,7 @@ window.QUIZ_DATA = [
   "answer": [
    "spectacle"
   ],
+  "audio": "audio/spectacle.mp3",
   "topic": "Unit 3 · Reading B",
   "tags": [
    "Reading B",
@@ -104207,6 +105116,7 @@ window.QUIZ_DATA = [
   "answer": [
    "vigorously"
   ],
+  "audio": "audio/vigorously.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104237,6 +105147,7 @@ window.QUIZ_DATA = [
   "answer": [
    "glee"
   ],
+  "audio": "audio/glee.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104267,6 +105178,7 @@ window.QUIZ_DATA = [
   "answer": [
    "reluctance"
   ],
+  "audio": "audio/reluctance.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104297,6 +105209,7 @@ window.QUIZ_DATA = [
   "answer": [
    "innovation"
   ],
+  "audio": "audio/innovation.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104327,6 +105240,7 @@ window.QUIZ_DATA = [
   "answer": [
    "primal"
   ],
+  "audio": "audio/primal.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104357,6 +105271,7 @@ window.QUIZ_DATA = [
   "answer": [
    "mechanism"
   ],
+  "audio": "audio/mechanism.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104387,6 +105302,7 @@ window.QUIZ_DATA = [
   "answer": [
    "hieroglyphics"
   ],
+  "audio": "audio/hieroglyphics.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104417,6 +105333,7 @@ window.QUIZ_DATA = [
   "answer": [
    "fragility"
   ],
+  "audio": "audio/fragility.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104447,6 +105364,7 @@ window.QUIZ_DATA = [
   "answer": [
    "subtle"
   ],
+  "audio": "audio/subtle.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104477,6 +105395,7 @@ window.QUIZ_DATA = [
   "answer": [
    "simplistic"
   ],
+  "audio": "audio/simplistic.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104507,6 +105426,7 @@ window.QUIZ_DATA = [
   "answer": [
    "mannerism"
   ],
+  "audio": "audio/mannerism.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104537,6 +105457,7 @@ window.QUIZ_DATA = [
   "answer": [
    "constraint"
   ],
+  "audio": "audio/constraint.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104567,6 +105488,7 @@ window.QUIZ_DATA = [
   "answer": [
    "appropriate"
   ],
+  "audio": "audio/appropriate.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104597,6 +105519,7 @@ window.QUIZ_DATA = [
   "answer": [
    "accelerate"
   ],
+  "audio": "audio/accelerate.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104627,6 +105550,7 @@ window.QUIZ_DATA = [
   "answer": [
    "prior"
   ],
+  "audio": "audio/prior.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104657,6 +105581,7 @@ window.QUIZ_DATA = [
   "answer": [
    "acute"
   ],
+  "audio": "audio/acute.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104687,6 +105612,7 @@ window.QUIZ_DATA = [
   "answer": [
    "stipulation"
   ],
+  "audio": "audio/stipulation.mp3",
   "topic": "Unit 4 · Viewing",
   "tags": [
    "Viewing",
@@ -104717,6 +105643,7 @@ window.QUIZ_DATA = [
   "answer": [
    "meld"
   ],
+  "audio": "audio/meld.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -104747,6 +105674,7 @@ window.QUIZ_DATA = [
   "answer": [
    "notably"
   ],
+  "audio": "audio/notably.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -104777,6 +105705,7 @@ window.QUIZ_DATA = [
   "answer": [
    "seminal"
   ],
+  "audio": "audio/seminal.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -104807,6 +105736,7 @@ window.QUIZ_DATA = [
   "answer": [
    "racket"
   ],
+  "audio": "audio/racket.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -104837,6 +105767,7 @@ window.QUIZ_DATA = [
   "answer": [
    "chrysanthemum"
   ],
+  "audio": "audio/chrysanthemum.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -104867,6 +105798,7 @@ window.QUIZ_DATA = [
   "answer": [
    "scroll"
   ],
+  "audio": "audio/scroll.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -104897,6 +105829,7 @@ window.QUIZ_DATA = [
   "answer": [
    "cursory"
   ],
+  "audio": "audio/cursory.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -104927,6 +105860,7 @@ window.QUIZ_DATA = [
   "answer": [
    "conceptual"
   ],
+  "audio": "audio/conceptual.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -104957,6 +105891,7 @@ window.QUIZ_DATA = [
   "answer": [
    "cosmology"
   ],
+  "audio": "audio/cosmology.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -104987,6 +105922,7 @@ window.QUIZ_DATA = [
   "answer": [
    "inexplicably"
   ],
+  "audio": "audio/inexplicably.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105017,6 +105953,7 @@ window.QUIZ_DATA = [
   "answer": [
    "generative"
   ],
+  "audio": "audio/generative.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105047,6 +105984,7 @@ window.QUIZ_DATA = [
   "answer": [
    "transformation"
   ],
+  "audio": "audio/transformation.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105077,6 +106015,7 @@ window.QUIZ_DATA = [
   "answer": [
    "void"
   ],
+  "audio": "audio/void.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105107,6 +106046,7 @@ window.QUIZ_DATA = [
   "answer": [
    "burgeon"
   ],
+  "audio": "audio/burgeon.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105137,6 +106077,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ontological"
   ],
+  "audio": "audio/ontological.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105167,6 +106108,7 @@ window.QUIZ_DATA = [
   "answer": [
    "infuse"
   ],
+  "audio": "audio/infuse.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105197,6 +106139,7 @@ window.QUIZ_DATA = [
   "answer": [
    "portion"
   ],
+  "audio": "audio/portion.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105227,6 +106170,7 @@ window.QUIZ_DATA = [
   "answer": [
    "integral"
   ],
+  "audio": "audio/integral.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105257,6 +106201,7 @@ window.QUIZ_DATA = [
   "answer": [
    "meditate"
   ],
+  "audio": "audio/meditate.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105287,6 +106232,7 @@ window.QUIZ_DATA = [
   "answer": [
    "merge"
   ],
+  "audio": "audio/merge.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105317,6 +106263,7 @@ window.QUIZ_DATA = [
   "answer": [
    "microcosm"
   ],
+  "audio": "audio/microcosm.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105347,6 +106294,7 @@ window.QUIZ_DATA = [
   "answer": [
    "meditative"
   ],
+  "audio": "audio/meditative.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105377,6 +106325,7 @@ window.QUIZ_DATA = [
   "answer": [
    "ingrained"
   ],
+  "audio": "audio/ingrained.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105407,6 +106356,7 @@ window.QUIZ_DATA = [
   "answer": [
    "integration"
   ],
+  "audio": "audio/integration.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105437,6 +106387,7 @@ window.QUIZ_DATA = [
   "answer": [
    "inexhaustible"
   ],
+  "audio": "audio/inexhaustible.mp3",
   "topic": "Unit 4 · Reading B",
   "tags": [
    "Reading B",
@@ -105467,6 +106418,7 @@ window.QUIZ_DATA = [
   "answer": [
    "undernourished"
   ],
+  "audio": "audio/undernourished.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105497,6 +106449,7 @@ window.QUIZ_DATA = [
   "answer": [
    "asymmetry"
   ],
+  "audio": "audio/asymmetry.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105527,6 +106480,7 @@ window.QUIZ_DATA = [
   "answer": [
    "incur"
   ],
+  "audio": "audio/incur.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105557,6 +106511,7 @@ window.QUIZ_DATA = [
   "answer": [
    "volume"
   ],
+  "audio": "audio/volume.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105587,6 +106542,7 @@ window.QUIZ_DATA = [
   "answer": [
    "equity"
   ],
+  "audio": "audio/equity.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105617,6 +106573,7 @@ window.QUIZ_DATA = [
   "answer": [
    "smallholder"
   ],
+  "audio": "audio/smallholder.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105647,6 +106604,7 @@ window.QUIZ_DATA = [
   "answer": [
    "marginalized"
   ],
+  "audio": "audio/marginalized.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105677,6 +106635,7 @@ window.QUIZ_DATA = [
   "answer": [
    "agribusiness"
   ],
+  "audio": "audio/agribusiness.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105707,6 +106666,7 @@ window.QUIZ_DATA = [
   "answer": [
    "creditworthiness"
   ],
+  "audio": "audio/creditworthiness.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105737,6 +106697,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sufficient"
   ],
+  "audio": "audio/sufficient.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105767,6 +106728,7 @@ window.QUIZ_DATA = [
   "answer": [
    "governance"
   ],
+  "audio": "audio/governance.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105797,6 +106759,7 @@ window.QUIZ_DATA = [
   "answer": [
    "tempt"
   ],
+  "audio": "audio/tempt.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105827,6 +106790,7 @@ window.QUIZ_DATA = [
   "answer": [
    "infrastructure"
   ],
+  "audio": "audio/infrastructure.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105857,6 +106821,7 @@ window.QUIZ_DATA = [
   "answer": [
    "innovative"
   ],
+  "audio": "audio/innovative.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105887,6 +106852,7 @@ window.QUIZ_DATA = [
   "answer": [
    "entrepreneurship"
   ],
+  "audio": "audio/entrepreneurship.mp3",
   "topic": "Unit 5 · Viewing",
   "tags": [
    "Viewing",
@@ -105917,6 +106883,7 @@ window.QUIZ_DATA = [
   "answer": [
    "estate"
   ],
+  "audio": "audio/estate.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -105947,6 +106914,7 @@ window.QUIZ_DATA = [
   "answer": [
    "laconic"
   ],
+  "audio": "audio/laconic.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -105977,6 +106945,7 @@ window.QUIZ_DATA = [
   "answer": [
    "enclose"
   ],
+  "audio": "audio/enclose.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106007,6 +106976,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sacred"
   ],
+  "audio": "audio/sacred.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106037,6 +107007,7 @@ window.QUIZ_DATA = [
   "answer": [
    "prefecture"
   ],
+  "audio": "audio/prefecture.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106067,6 +107038,7 @@ window.QUIZ_DATA = [
   "answer": [
    "watershed"
   ],
+  "audio": "audio/watershed.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106097,6 +107069,7 @@ window.QUIZ_DATA = [
   "answer": [
    "radical"
   ],
+  "audio": "audio/radical.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106127,6 +107100,7 @@ window.QUIZ_DATA = [
   "answer": [
    "unbalanced"
   ],
+  "audio": "audio/unbalanced.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106157,6 +107131,7 @@ window.QUIZ_DATA = [
   "answer": [
    "contradiction"
   ],
+  "audio": "audio/contradiction.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106187,6 +107162,7 @@ window.QUIZ_DATA = [
   "answer": [
    "sewer"
   ],
+  "audio": "audio/sewer.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106217,6 +107193,7 @@ window.QUIZ_DATA = [
   "answer": [
    "alleviate"
   ],
+  "audio": "audio/alleviate.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106247,6 +107224,7 @@ window.QUIZ_DATA = [
   "answer": [
    "impoverished"
   ],
+  "audio": "audio/impoverished.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106277,6 +107255,7 @@ window.QUIZ_DATA = [
   "answer": [
    "redistribute"
   ],
+  "audio": "audio/redistribute.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106307,6 +107286,7 @@ window.QUIZ_DATA = [
   "answer": [
    "pastoral"
   ],
+  "audio": "audio/pastoral.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106337,6 +107317,7 @@ window.QUIZ_DATA = [
   "answer": [
    "archive"
   ],
+  "audio": "audio/archive.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106367,6 +107348,7 @@ window.QUIZ_DATA = [
   "answer": [
    "legacy"
   ],
+  "audio": "audio/legacy.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106397,6 +107379,7 @@ window.QUIZ_DATA = [
   "answer": [
    "encompass"
   ],
+  "audio": "audio/encompass.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106427,6 +107410,7 @@ window.QUIZ_DATA = [
   "answer": [
    "publication"
   ],
+  "audio": "audio/publication.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106457,6 +107441,7 @@ window.QUIZ_DATA = [
   "answer": [
    "rigorous"
   ],
+  "audio": "audio/rigorous.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106487,6 +107472,7 @@ window.QUIZ_DATA = [
   "answer": [
    "intangible"
   ],
+  "audio": "audio/intangible.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106517,6 +107503,7 @@ window.QUIZ_DATA = [
   "answer": [
    "guideline"
   ],
+  "audio": "audio/guideline.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106547,6 +107534,7 @@ window.QUIZ_DATA = [
   "answer": [
    "regulation"
   ],
+  "audio": "audio/regulation.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106577,6 +107565,7 @@ window.QUIZ_DATA = [
   "answer": [
    "panoramic"
   ],
+  "audio": "audio/panoramic.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106607,6 +107596,7 @@ window.QUIZ_DATA = [
   "answer": [
    "postal"
   ],
+  "audio": "audio/postal.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106637,6 +107627,7 @@ window.QUIZ_DATA = [
   "answer": [
    "demolition"
   ],
+  "audio": "audio/demolition.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106667,6 +107658,7 @@ window.QUIZ_DATA = [
   "answer": [
    "reconstruction"
   ],
+  "audio": "audio/reconstruction.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106697,6 +107689,7 @@ window.QUIZ_DATA = [
   "answer": [
    "bolster"
   ],
+  "audio": "audio/bolster.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106727,6 +107720,7 @@ window.QUIZ_DATA = [
   "answer": [
    "guarantee"
   ],
+  "audio": "audio/guarantee.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106757,6 +107751,7 @@ window.QUIZ_DATA = [
   "answer": [
    "safeguard"
   ],
+  "audio": "audio/safeguard.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106787,6 +107782,7 @@ window.QUIZ_DATA = [
   "answer": [
    "demolish"
   ],
+  "audio": "audio/demolish.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106817,6 +107813,7 @@ window.QUIZ_DATA = [
   "answer": [
    "hamlet"
   ],
+  "audio": "audio/hamlet.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106847,6 +107844,7 @@ window.QUIZ_DATA = [
   "answer": [
    "distinctive"
   ],
+  "audio": "audio/distinctive.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106877,6 +107875,7 @@ window.QUIZ_DATA = [
   "answer": [
    "perceive"
   ],
+  "audio": "audio/perceive.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106907,6 +107906,7 @@ window.QUIZ_DATA = [
   "answer": [
    "commodity"
   ],
+  "audio": "audio/commodity.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106937,6 +107937,7 @@ window.QUIZ_DATA = [
   "answer": [
    "complementary"
   ],
+  "audio": "audio/complementary.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106967,6 +107968,7 @@ window.QUIZ_DATA = [
   "answer": [
    "aesthetic"
   ],
+  "audio": "audio/aesthetic.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -106997,6 +107999,7 @@ window.QUIZ_DATA = [
   "answer": [
    "unprecedented"
   ],
+  "audio": "audio/unprecedented.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -107027,6 +108030,7 @@ window.QUIZ_DATA = [
   "answer": [
    "reconcile"
   ],
+  "audio": "audio/reconcile.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -107057,6 +108061,7 @@ window.QUIZ_DATA = [
   "answer": [
    "camphor"
   ],
+  "audio": "audio/camphor.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -107087,6 +108092,7 @@ window.QUIZ_DATA = [
   "answer": [
    "lucid"
   ],
+  "audio": "audio/lucid.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -107117,6 +108123,7 @@ window.QUIZ_DATA = [
   "answer": [
    "lush"
   ],
+  "audio": "audio/lush.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -107147,6 +108154,7 @@ window.QUIZ_DATA = [
   "answer": [
    "invigorating"
   ],
+  "audio": "audio/invigorating.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -107177,6 +108185,7 @@ window.QUIZ_DATA = [
   "answer": [
    "prosperous"
   ],
+  "audio": "audio/prosperous.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",
@@ -107207,6 +108216,7 @@ window.QUIZ_DATA = [
   "answer": [
    "tranquility"
   ],
+  "audio": "audio/tranquility.mp3",
   "topic": "Unit 5 · Reading B",
   "tags": [
    "Reading B",

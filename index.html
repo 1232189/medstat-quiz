@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = 'cf4e32bb';
+  var LOCAL = '49366b0c';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -115,6 +115,10 @@ h1{font-family:var(--display);font-size:clamp(36px,7vw,60px);line-height:1.14;le
 .link{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;font-family:var(--body)}
 .link:hover{border-color:var(--red);color:var(--red)}
 .stem{font-size:20px;line-height:1.75;font-weight:600;margin:0 0 26px;word-break:break-word}
+.speak{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin-left:10px;vertical-align:middle;border:1px solid var(--line);border-radius:50%;background:var(--sheet);color:var(--ink);cursor:pointer;padding:0;flex:none}
+.speak:hover{background:var(--ink);color:#fff}
+.speak.playing{background:var(--ink);color:#fff}
+.speak:active{transform:scale(.94)}
 .opts{display:flex;flex-direction:column;gap:10px}
 .opt{display:flex;align-items:flex-start;gap:14px;width:100%;padding:15px 17px;border:1px solid var(--line);border-radius:11px;background:var(--sheet);text-align:left;transition:transform .15s,border-color .15s,background .15s}
 .opt:hover:not(:disabled){border-color:var(--ink);transform:translateY(-1px)}
@@ -253,7 +257,7 @@ button{touch-action:manipulation}
 </head>
 <body>
 <div id="app"></div>
-<script src="questions.js?v=e47befdc"></script>
+<script src="questions.js?v=e906b341"></script>
 <script src="feedback-config.js?v=b920c553"></script>
 <script>
 (function(){
@@ -630,6 +634,20 @@ function optionHtml(q){
       '<span class="box"></span><span class="otext">'+lead+esc(text)+'</span></button>';
   }).join('');
 }
+var _audioEl = null;
+function playAudio(src, btn){
+  try{
+    if(_audioEl){ try{ _audioEl.pause(); }catch(e){} }
+    _audioEl = new Audio(src);
+    if(btn){
+      btn.classList.add('playing');
+      _audioEl.onended = function(){ btn.classList.remove('playing'); };
+      _audioEl.onerror = function(){ btn.classList.remove('playing'); };
+    }
+    var p = _audioEl.play();
+    if(p && p.catch){ p.catch(function(){ if(btn) btn.classList.remove('playing'); }); }
+  }catch(e){ if(btn) btn.classList.remove('playing'); }
+}
 function feedbackHtml(q){
   var ok = isCorrect(q, st.chosen[q.id]);
   var correct = answerArray(q);
@@ -680,7 +698,7 @@ function renderQuiz(){
               '<button class="linkbtn" data-act="vopen" data-v="'+esc(q.id)+':clean">去红版 ↗</button>'
             : '') +
           '<button class="linkbtn" data-act="feedback" data-v="'+esc(q.id)+'">反馈这道题</button></div>' +
-        '<h2 class="stem">'+esc(q.stem)+'</h2>' +
+        '<h2 class="stem">'+esc(q.stem)+(q.audio?'<button class="speak" data-act="speak" data-v="'+esc(q.audio)+'" aria-label="播放读音" title="播放读音"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg></button>':'')+'</h2>' +
         '<div class="opts">'+optionHtml(q)+'</div>' +
         (st.locked ? feedbackHtml(q) : '') +
       '</article>' +
@@ -1122,6 +1140,7 @@ document.addEventListener('click', function(e){
   }
   else if(act==='wrongbook'){ st.view='wrongbook'; st.wbconfirm=false; render(); }
   else if(act==='home' || act==='exit'){ st.view='home'; render(); }
+  else if(act==='speak'){ playAudio(v, b); }
   else if(act==='choose'){ choose(v); }
   else if(act==='next'){ next(); }
   else if(act==='flag'){ toggleFlag(); }
