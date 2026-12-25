@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = '79ca1462';
+  var LOCAL = '722ac27f';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -310,7 +310,7 @@ var toastTimer = null;
 
 /* ---------- 随屏幕翻转：系统方向优先、传感器补位；最多 180° ---------- */
 var FK = 'quiz_flip_pref_v1';
-var FLIP_STABLE_MS = 250;
+var FLIP_STABLE_MS = 600;
 /* active=开关；deg=页面 CSS 补偿角度（0/180）；sys180=系统已完成倒置，无需 CSS 补偿 */
 var flip = {
   active:false, deg:0, listening:false,
@@ -409,9 +409,9 @@ function onOrientation(e){
   var ang = flipDeltaAngle(e);
   if(ang === null) return;
   flip.lastAng = ang;
-  /* 90° 是「上下颠倒 / 未颠倒」的几何分界，不是经验阈值；
-     用 250ms 持续稳定代替角度滞回，避免手抖误翻 */
-  var want = ang > 90 ? 180 : 0;
+  /* 45°~135° 滞回带：只有接近真正倒置才翻过去、接近正立才翻回来，
+     且需连续稳定 600ms，避免翻身、换手或半倾斜误触 */
+  var want = ang > 135 ? 180 : (ang < 45 ? 0 : flip.deg);
   if(want !== flip.stableWant){
     flip.stableWant = want;
     clearTimeout(flip.stableTimer);
