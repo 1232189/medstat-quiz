@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = '77c230a1';
+  var LOCAL = '4804f299';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -255,10 +255,19 @@ button{touch-action:manipulation}
   .chip{padding:8px 12px;font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* 手机重力感应翻转：0° / 180° 两档，最多 180° */
+#flipWrap{display:block}
+body.flip-on #flipWrap{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;transform:rotate(180deg);-webkit-overflow-scrolling:touch;z-index:1}
+body.flip-on #app{transform:rotate(180deg);min-height:100%}
+body.flip-on .viewer,body.flip-on .sheet{transform:rotate(180deg)}
+body.flip-on .toast{transform:translateX(-50%) rotate(180deg)}
+.flipbtn{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.flipbtn[aria-pressed="true"]{border-color:var(--ink);background:#EEF4F8;color:var(--ink)}
+.flipbtn b{font-family:var(--mono);font-size:11px;color:var(--red)}
 </style>
 </head>
 <body>
-<div id="app"></div>
+<div id="flipWrap"><div id="app"></div></div>
 <script src="questions.js?v=e906b341"></script>
 <script src="feedback-config.js?v=b920c553"></script>
 <script>
@@ -297,6 +306,112 @@ var CATS = [
 ];
 var fbDraft = null;
 var toastTimer = null;
+
+/* ---------- 手机重力感应翻转：0° / 180° 两档，最多 180° ---------- */
+var FK = 'quiz_flip_pref_v1';
+/* active=感应开关是否打开；deg=当前页面角度（只取 0 或 180） */
+var flip = {active:false, deg:0, listening:false, pending:0, lastBeta:null, noSensorTimer:null};
+function flipWrap(){ return document.getElementById('flipWrap'); }
+function flipBtnHtml(){
+  return '<button class="ghost flipbtn" data-act="flip" aria-pressed="'+(flip.active?'true':'false')+
+    '" title="感应手机上下倒置，页面跟随翻转180°">感应翻转'+(flip.active?' <b>'+flip.deg+'°</b>':'')+'</button>';
+}
+function scrollTopReset(){
+  if(flip.deg===180){ var w=flipWrap(); if(w) w.scrollTop=0; }
+  else window.scrollTo(0,0);
+}
+function syncFlipButtons(){
+  var bs = document.querySelectorAll ? document.querySelectorAll('[data-act="flip"]') : [];
+  for(var i=0;i<bs.length;i++){
+    bs[i].setAttribute('aria-pressed', String(flip.active));
+    bs[i].innerHTML = '感应翻转'+(flip.active?' <b>'+flip.deg+'°</b>':'');
+  }
+}
+function setFlipDeg(deg){
+  deg = deg===180 ? 180 : 0;
+  var body = document.body, w = flipWrap(), from = flip.deg===180;
+  if(deg===180){
+    var prev = from ? 0 : (window.scrollY || document.documentElement.scrollTop || 0);
+    if(!from) body.classList.add('flip-on');
+    flip.deg = 180;
+    if(w){
+      var max = Math.max(0, w.scrollHeight - w.clientHeight);
+      w.scrollTop = from ? w.scrollTop : Math.max(0, max - prev);
+    }
+  } else {
+    var y = w ? w.scrollTop : 0;
+    body.classList.remove('flip-on');
+    flip.deg = 0;
+    if(from){
+      var maxDoc = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      window.scrollTo(0, Math.max(0, maxDoc - y));
+    }
+  }
+  syncFlipButtons();
+}
+function onOrientation(e){
+  if(!flip.active) return;
+  var beta = e && e.beta;
+  if(typeof beta !== 'number' || isNaN(beta)) return;
+  flip.lastBeta = beta;
+  var ab = Math.abs(beta);
+  /* 45°~135° 滞回区：保持当前角度，避免手抖来回翻 */
+  var want = ab > 135 ? 180 : (ab < 45 ? 0 : flip.deg);
+  if(want !== flip.deg){
+    flip.pending += 1;
+    if(flip.pending >= 3){ flip.pending = 0; setFlipDeg(want); }
+  } else flip.pending = 0;
+}
+function startFlipSensor(){
+  if(flip.listening) return;
+  window.addEventListener('deviceorientation', onOrientation, true);
+  flip.listening = true;
+  clearTimeout(flip.noSensorTimer);
+  flip.noSensorTimer = setTimeout(function(){
+    if(flip.active && flip.lastBeta === null){
+      toggleFlip(true);
+      toast('没收到方向传感器数据，这台设备可能不支持');
+    }
+  }, 3000);
+}
+function stopFlipSensor(){
+  if(!flip.listening) return;
+  window.removeEventListener('deviceorientation', onOrientation, true);
+  flip.listening = false;
+  flip.lastBeta = null; flip.pending = 0;
+  clearTimeout(flip.noSensorTimer);
+}
+function toggleFlip(forceOff){
+  if(forceOff || flip.active){
+    stopFlipSensor();
+    setFlipDeg(0);
+    flip.active = false;
+    store.set(FK, false);
+    syncFlipButtons();
+    if(!forceOff) toast('已关闭感应翻转');
+    return;
+  }
+  if(!window.DeviceOrientationEvent){
+    toast('这台设备不支持重力感应，无法开启翻转');
+    return;
+  }
+  var enable = function(){
+    setFlipDeg(0);
+    flip.active = true;
+    startFlipSensor();
+    store.set(FK, true);
+    syncFlipButtons();
+    toast('已开启感应翻转：把手机上下倒置即可翻转180°');
+  };
+  if(typeof window.DeviceOrientationEvent.requestPermission === 'function'){
+    /* iOS 13+ 必须在用户点击手势里申请「动作与方向」权限 */
+    window.DeviceOrientationEvent.requestPermission().then(function(res){
+      if(res === 'granted') enable();
+      else toast('需要允许「动作与方向访问」才能感应翻转');
+    }).catch(function(){ toast('传感器授权失败，请检查浏览器权限'); });
+  } else enable();
+}
+
 function bankPool(){
   return st.bank==='__all__' ? DATA.slice()
     : DATA.filter(function(q){ return bankOf(q)===st.bank; });
@@ -447,7 +562,8 @@ function marksHtml(list, current){
   }).join('');
 }
 function bar(right, middle, left){
-  return '<header class="topbar"><div class="wrap bar">'+right+middle+left+'</div></header>';
+  return '<header class="topbar"><div class="wrap bar">'+right+middle+
+    '<div class="bar-actions">'+(left||'')+flipBtnHtml()+'</div></div></header>';
 }
 
 /* 会话持久化：页面被刷新或浏览器重载后回到原题 */
@@ -536,7 +652,7 @@ function render(){
   else if(st.view==='result') renderResult();
   else if(st.view==='tickets') renderTickets();
   else renderWrongBook();
-  window.scrollTo(0,0);
+  scrollTopReset();
   saveSession();
   renderFeedbackSheet();
 }
@@ -566,10 +682,8 @@ function renderHome(){
   app.innerHTML =
     bar('<div class="brand"><span class="seal">题</span> '+esc(curBank)+'</div>',
         '',
-        '<div class="bar-actions">'+
-          '<button class="ghost" data-act="tickets">反馈 <b>'+getTickets().length+'</b></button>'+
-          '<button class="ghost" data-act="wrongbook">错题本 <b>'+wrong.length+'</b></button>'+
-        '</div>') +
+        '<button class="ghost" data-act="tickets">反馈 <b>'+getTickets().length+'</b></button>'+
+          '<button class="ghost" data-act="wrongbook">错题本 <b>'+wrong.length+'</b></button>') +
     '<main class="wrap">' +
       '<section class="hero">' +
         '<p class="eyebrow">'+((BANKS||[]).map(function(b){return esc(b.name);}).join(' · ')||'Answer sheet')+'</p>' +
@@ -1189,6 +1303,7 @@ document.addEventListener('click', function(e){
   else if(act==='wrongbook'){ st.view='wrongbook'; st.wbconfirm=false; render(); }
   else if(act==='home' || act==='exit'){ st.view='home'; render(); }
   else if(act==='speak'){ playAudio(v, b); }
+  else if(act==='flip'){ toggleFlip(); }
   else if(act==='choose'){ choose(v); }
   else if(act==='next'){ next(); }
   else if(act==='flag'){ toggleFlag(); }
@@ -1261,6 +1376,14 @@ window.addEventListener('popstate', function(){
 });
 restoreSession();
 render();
+/* 非 iOS 设备记住上次的开启偏好；iOS 需点一次按钮完成方向权限授权 */
+if(store.get(FK,false) && window.DeviceOrientationEvent &&
+   typeof window.DeviceOrientationEvent.requestPermission !== 'function'){
+  setFlipDeg(0);
+  flip.active = true;
+  startFlipSensor();
+  syncFlipButtons();
+}
 })();
 </script>
 </body>
