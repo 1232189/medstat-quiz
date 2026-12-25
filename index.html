@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = '1d13dd43';
+  var LOCAL = 'f3b54c74';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -308,14 +308,19 @@ var CATS = [
 var fbDraft = null;
 var toastTimer = null;
 
-/* ---------- 手机重力感应翻转：0° / 180° 两档，最多 180° ---------- */
+/* ---------- 随屏幕翻转：系统方向优先、传感器补位；最多 180° ---------- */
 var FK = 'quiz_flip_pref_v1';
-/* active=感应开关是否打开；deg=当前页面角度（只取 0 或 180）；baseG=开启时的重力方向 */
-var flip = {active:false, deg:0, listening:false, pending:0, baseG:null, lastAng:null, noSensorTimer:null};
+var FLIP_STABLE_MS = 250;
+/* active=开关；deg=页面 CSS 补偿角度（0/180）；sys180=系统已完成倒置，无需 CSS 补偿 */
+var flip = {
+  active:false, deg:0, listening:false,
+  baseG:null, lastAng:null, sysAngle:null, sys180:false,
+  stableWant:null, stableTimer:null, noSensorTimer:null
+};
 function flipWrap(){ return document.getElementById('flipWrap'); }
 function flipBtnHtml(){
   return '<button class="ghost flipbtn" data-act="flip" aria-pressed="'+(flip.active?'true':'false')+
-    '" title="以当前姿态为正立基准，把手机倒置即翻转180°">翻转'+
+    '" title="随屏幕方向/重力感应翻转，最多180°">翻转'+
     (flip.active?' <b>'+flip.deg+'°</b>':'')+
     (flip.active && flip.lastAng!==null ? ' <i class="flipdeg">'+Math.round(flip.lastAng)+'°</i>' : '')+
     '</button>';
@@ -373,26 +378,65 @@ function setFlipDeg(deg){
   }
   syncFlipButtons();
 }
-function onOrientation(e){
+/* 主流方案：跟随系统屏幕方向（Screen Orientation API，兼容 window.orientation） */
+function sysOrientationAngle(){
+  try{
+    if(window.screen && screen.orientation && typeof screen.orientation.angle === 'number')
+      return ((screen.orientation.angle % 360) + 360) % 360;
+  }catch(e){}
+  if(typeof window.orientation === 'number')
+    return ((window.orientation % 360) + 360) % 360;
+  return null;
+}
+function onScreenOrientation(){
   if(!flip.active) return;
+  /* iOS 触发 orientationchange 时数值可能尚未更新，延后读取 */
+  setTimeout(function(){
+    if(!flip.active) return;
+    var a = sysOrientationAngle();
+    flip.sysAngle = a;
+    var sys180 = (a === 180);
+    if(sys180 !== flip.sys180){
+      flip.sys180 = sys180;
+      flip.stableWant = null;
+      clearTimeout(flip.stableTimer);
+      if(sys180){
+        /* 系统已把视口倒置，页面本身已是正的，撤销 CSS 补偿避免转两遍 */
+        setFlipDeg(0);
+      }
+      /* 系统倒置期间传感器被跳过，正立基准保持不变，回正后直接继续生效 */
+    }
+  }, 120);
+}
+function onOrientation(e){
+  if(!flip.active || flip.sys180) return;
   var ang = flipDeltaAngle(e);
   if(ang === null) return;
   flip.lastAng = ang;
-  /* 45°~135° 滞回区：保持当前角度，避免手抖来回翻 */
-  var want = ang > 135 ? 180 : (ang < 45 ? 0 : flip.deg);
-  if(want !== flip.deg){
-    flip.pending += 1;
-    if(flip.pending >= 3){ flip.pending = 0; setFlipDeg(want); }
-  } else flip.pending = 0;
+  /* 90° 是「上下颠倒 / 未颠倒」的几何分界，不是经验阈值；
+     用 250ms 持续稳定代替角度滞回，避免手抖误翻 */
+  var want = ang > 90 ? 180 : 0;
+  if(want !== flip.stableWant){
+    flip.stableWant = want;
+    clearTimeout(flip.stableTimer);
+    flip.stableTimer = setTimeout(function(){
+      if(flip.active && !flip.sys180 && flip.stableWant === want && flip.deg !== want)
+        setFlipDeg(want);
+    }, FLIP_STABLE_MS);
+  }
   syncFlipReadout();
 }
 function startFlipSensor(){
   if(flip.listening) return;
   window.addEventListener('deviceorientation', onOrientation, true);
+  window.addEventListener('orientationchange', onScreenOrientation, false);
+  if(window.screen && screen.orientation && screen.orientation.addEventListener)
+    screen.orientation.addEventListener('change', onScreenOrientation, false);
   flip.listening = true;
+  onScreenOrientation();
   clearTimeout(flip.noSensorTimer);
   flip.noSensorTimer = setTimeout(function(){
-    if(flip.active && flip.lastAng === null){
+    if(flip.active && flip.lastAng === null && !flip.sys180){
       toggleFlip(true);
       toast('没收到方向传感器数据，这台设备可能不支持');
     }
@@ -401,8 +445,13 @@ function startFlipSensor(){
 function stopFlipSensor(){
   if(!flip.listening) return;
   window.removeEventListener('deviceorientation', onOrientation, true);
+  window.removeEventListener('orientationchange', onScreenOrientation, false);
+  if(window.screen && screen.orientation && screen.orientation.removeEventListener)
+    screen.orientation.removeEventListener('change', onScreenOrientation, false);
   flip.listening = false;
-  flip.baseG = null; flip.lastAng = null; flip.pending = 0;
+  flip.baseG = null; flip.lastAng = null; flip.sysAngle = null; flip.sys180 = false;
+  flip.stableWant = null;
+  clearTimeout(flip.stableTimer);
   clearTimeout(flip.noSensorTimer);
 }
 function toggleFlip(forceOff){
@@ -415,20 +464,17 @@ function toggleFlip(forceOff){
     if(!forceOff) toast('已关闭感应翻转');
     return;
   }
-  if(!window.DeviceOrientationEvent){
-    toast('这台设备不支持重力感应，无法开启翻转');
-    return;
-  }
   var enable = function(){
     setFlipDeg(0);
     flip.active = true;
-    flip.baseG = null; flip.lastAng = null;
+    flip.baseG = null; flip.lastAng = null; flip.sysAngle = null; flip.sys180 = false;
+    flip.stableWant = null;
     startFlipSensor();
     store.set(FK, true);
     syncFlipButtons();
-    toast('已开启感应翻转：以当前姿态为正立，倒置即翻转180°');
+    toast('已开启：随屏幕方向翻转，倒置最多180°');
   };
-  if(typeof window.DeviceOrientationEvent.requestPermission === 'function'){
+  if(window.DeviceOrientationEvent && typeof window.DeviceOrientationEvent.requestPermission === 'function'){
     /* iOS 13+ 必须在用户点击手势里申请「动作与方向」权限 */
     window.DeviceOrientationEvent.requestPermission().then(function(res){
       if(res === 'granted') enable();
