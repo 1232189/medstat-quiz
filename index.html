@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = '4804f299';
+  var LOCAL = '1d13dd43';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -264,6 +264,7 @@ body.flip-on .toast{transform:translateX(-50%) rotate(180deg)}
 .flipbtn{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .flipbtn[aria-pressed="true"]{border-color:var(--ink);background:#EEF4F8;color:var(--ink)}
 .flipbtn b{font-family:var(--mono);font-size:11px;color:var(--red)}
+.flipbtn i{font-style:normal;font-family:var(--mono);font-size:10px;color:var(--sub);opacity:.75}
 </style>
 </head>
 <body>
@@ -309,12 +310,15 @@ var toastTimer = null;
 
 /* ---------- 手机重力感应翻转：0° / 180° 两档，最多 180° ---------- */
 var FK = 'quiz_flip_pref_v1';
-/* active=感应开关是否打开；deg=当前页面角度（只取 0 或 180） */
-var flip = {active:false, deg:0, listening:false, pending:0, lastBeta:null, noSensorTimer:null};
+/* active=感应开关是否打开；deg=当前页面角度（只取 0 或 180）；baseG=开启时的重力方向 */
+var flip = {active:false, deg:0, listening:false, pending:0, baseG:null, lastAng:null, noSensorTimer:null};
 function flipWrap(){ return document.getElementById('flipWrap'); }
 function flipBtnHtml(){
   return '<button class="ghost flipbtn" data-act="flip" aria-pressed="'+(flip.active?'true':'false')+
-    '" title="感应手机上下倒置，页面跟随翻转180°">感应翻转'+(flip.active?' <b>'+flip.deg+'°</b>':'')+'</button>';
+    '" title="以当前姿态为正立基准，把手机倒置即翻转180°">翻转'+
+    (flip.active?' <b>'+flip.deg+'°</b>':'')+
+    (flip.active && flip.lastAng!==null ? ' <i class="flipdeg">'+Math.round(flip.lastAng)+'°</i>' : '')+
+    '</button>';
 }
 function scrollTopReset(){
   if(flip.deg===180){ var w=flipWrap(); if(w) w.scrollTop=0; }
@@ -324,8 +328,28 @@ function syncFlipButtons(){
   var bs = document.querySelectorAll ? document.querySelectorAll('[data-act="flip"]') : [];
   for(var i=0;i<bs.length;i++){
     bs[i].setAttribute('aria-pressed', String(flip.active));
-    bs[i].innerHTML = '感应翻转'+(flip.active?' <b>'+flip.deg+'°</b>':'');
+    bs[i].innerHTML = '翻转'+(flip.active?' <b>'+flip.deg+'°</b>':'')+
+      (flip.active && flip.lastAng!==null ? ' <i class="flipdeg">'+Math.round(flip.lastAng)+'°</i>' : '');
   }
+}
+function syncFlipReadout(){
+  var bs = document.querySelectorAll ? document.querySelectorAll('[data-act="flip"] .flipdeg') : [];
+  var txt = flip.lastAng===null ? '' : Math.round(flip.lastAng)+'°';
+  for(var i=0;i<bs.length;i++) bs[i].textContent = txt;
+}
+function gravityVec(beta, gamma){
+  /* 由 beta/gamma 还原重力在设备坐标系中的方向（单位向量） */
+  var b = beta * Math.PI / 180, g = gamma * Math.PI / 180;
+  return [Math.cos(b)*Math.sin(g), -Math.sin(b), -Math.cos(b)*Math.cos(g)];
+}
+function flipDeltaAngle(e){
+  var beta = e && e.beta, gamma = e && e.gamma;
+  if(typeof beta !== 'number' || typeof gamma !== 'number' || isNaN(beta) || isNaN(gamma)) return null;
+  var v = gravityVec(beta, gamma);
+  if(!flip.baseG) flip.baseG = v;
+  var dot = v[0]*flip.baseG[0] + v[1]*flip.baseG[1] + v[2]*flip.baseG[2];
+  dot = Math.max(-1, Math.min(1, dot));
+  return Math.acos(dot) * 180 / Math.PI;   /* 相对正立基准的倾角，0~180° */
 }
 function setFlipDeg(deg){
   deg = deg===180 ? 180 : 0;
@@ -351,16 +375,16 @@ function setFlipDeg(deg){
 }
 function onOrientation(e){
   if(!flip.active) return;
-  var beta = e && e.beta;
-  if(typeof beta !== 'number' || isNaN(beta)) return;
-  flip.lastBeta = beta;
-  var ab = Math.abs(beta);
+  var ang = flipDeltaAngle(e);
+  if(ang === null) return;
+  flip.lastAng = ang;
   /* 45°~135° 滞回区：保持当前角度，避免手抖来回翻 */
-  var want = ab > 135 ? 180 : (ab < 45 ? 0 : flip.deg);
+  var want = ang > 135 ? 180 : (ang < 45 ? 0 : flip.deg);
   if(want !== flip.deg){
     flip.pending += 1;
     if(flip.pending >= 3){ flip.pending = 0; setFlipDeg(want); }
   } else flip.pending = 0;
+  syncFlipReadout();
 }
 function startFlipSensor(){
   if(flip.listening) return;
@@ -368,7 +392,7 @@ function startFlipSensor(){
   flip.listening = true;
   clearTimeout(flip.noSensorTimer);
   flip.noSensorTimer = setTimeout(function(){
-    if(flip.active && flip.lastBeta === null){
+    if(flip.active && flip.lastAng === null){
       toggleFlip(true);
       toast('没收到方向传感器数据，这台设备可能不支持');
     }
@@ -378,7 +402,7 @@ function stopFlipSensor(){
   if(!flip.listening) return;
   window.removeEventListener('deviceorientation', onOrientation, true);
   flip.listening = false;
-  flip.lastBeta = null; flip.pending = 0;
+  flip.baseG = null; flip.lastAng = null; flip.pending = 0;
   clearTimeout(flip.noSensorTimer);
 }
 function toggleFlip(forceOff){
@@ -398,10 +422,11 @@ function toggleFlip(forceOff){
   var enable = function(){
     setFlipDeg(0);
     flip.active = true;
+    flip.baseG = null; flip.lastAng = null;
     startFlipSensor();
     store.set(FK, true);
     syncFlipButtons();
-    toast('已开启感应翻转：把手机上下倒置即可翻转180°');
+    toast('已开启感应翻转：以当前姿态为正立，倒置即翻转180°');
   };
   if(typeof window.DeviceOrientationEvent.requestPermission === 'function'){
     /* iOS 13+ 必须在用户点击手势里申请「动作与方向」权限 */
