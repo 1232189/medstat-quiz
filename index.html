@@ -10,7 +10,7 @@
 <script>
 /* 版本自检：页面被微信或浏览器缓存后，用 version.json 比对，过期就自动跳到新地址 */
 (function(){
-  var LOCAL = 'f3b54c74';
+  var LOCAL = '79ca1462';
   if (!window.fetch || LOCAL.indexOf('__BUILD') === 0) return;   /* 本地开发不检查 */
   var key = 'quiz_build_seen';
   try {
@@ -257,8 +257,8 @@ button{touch-action:manipulation}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 /* 手机重力感应翻转：0° / 180° 两档，最多 180° */
 #flipWrap{display:block}
-body.flip-on #flipWrap{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;transform:rotate(180deg);-webkit-overflow-scrolling:touch;z-index:1}
-body.flip-on #app{transform:rotate(180deg);min-height:100%}
+/* 只转滚动容器一次 180°：外层坐标系倒置，滚动方向也自然；再加二层会 180+180=360 抵消 */
+body.flip-on #flipWrap{position:fixed;top:0;right:0;bottom:0;left:0;overflow-y:auto;overflow-x:hidden;transform:rotate(180deg);-webkit-overflow-scrolling:touch;z-index:1}
 body.flip-on .viewer,body.flip-on .sheet{transform:rotate(180deg)}
 body.flip-on .toast{transform:translateX(-50%) rotate(180deg)}
 .flipbtn{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
@@ -360,21 +360,17 @@ function setFlipDeg(deg){
   deg = deg===180 ? 180 : 0;
   var body = document.body, w = flipWrap(), from = flip.deg===180;
   if(deg===180){
-    var prev = from ? 0 : (window.scrollY || document.documentElement.scrollTop || 0);
+    /* 单层旋转下文档位置不变：先记 window 滚动量，再交给 #flipWrap 保持同一位置 */
+    var prev = from ? (w ? w.scrollTop : 0)
+      : (window.scrollY || document.documentElement.scrollTop || 0);
     if(!from) body.classList.add('flip-on');
     flip.deg = 180;
-    if(w){
-      var max = Math.max(0, w.scrollHeight - w.clientHeight);
-      w.scrollTop = from ? w.scrollTop : Math.max(0, max - prev);
-    }
+    if(w) w.scrollTop = prev;
   } else {
-    var y = w ? w.scrollTop : 0;
+    var y = w ? w.scrollTop : (window.scrollY || document.documentElement.scrollTop || 0);
     body.classList.remove('flip-on');
     flip.deg = 0;
-    if(from){
-      var maxDoc = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-      window.scrollTo(0, Math.max(0, maxDoc - y));
-    }
+    window.scrollTo(0, y);
   }
   syncFlipButtons();
 }
